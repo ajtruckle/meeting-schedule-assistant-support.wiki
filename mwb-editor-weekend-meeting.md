@@ -1,9 +1,5 @@
 # Weekend Meeting Editor
 
-|  |
-| --- |
-
-
 The **Weekend Meeting** window is available from the **File** menu.
 
 Or you can press **CTRL + SHIFT + W**
@@ -62,7 +58,7 @@ The link setting is remembered and becomes the default for scheduling future wee
 
 Uncheck this option if you have not yet confirmed the home talk assignment.
 
-![Image](<lib/NewItem 6.png>)
+![Home talk - Confirm Status](<lib/DLG\_Weekend\_HomeTalk\_ConfirmedStatus.png>)
 
 Unconfirmed assignments can be highlighted in a separate text colour on some of the reports that can be generated. Set this option once you have confirmed the assignment details.
 
@@ -70,16 +66,16 @@ Unconfirmed assignments can be highlighted in a separate text colour on some of 
 
 The Body of Elders decides whether it is beneficial for an inexperienced public speaker to deliver the first 15 minutes of a talk, followed by a more experienced speaker for the remaining 15 minutes.
 
-![Image](<lib/NewItem.png>)
+![Home Talk - Symposium](<lib/DLG\_Weekend\_HomeTalk\_Symposium.png>)
 
 * Check the box to activate the **Symposium** feature.
 * Click the **Symposium** button to open a small popup window where you can select the second speaker.
 
-![Image](<lib/NewItem 2.png>)
+![Home Talk - Symposium popup](<lib/DLG\_Weekend\_HomeTalk\_SymposiumPopup.png>)
 
 * Hover over the **Symposium** button to view both speakers in a tooltip.
 
-![Image](<lib/NewItem 3.png>)
+![Home Talk - Symposium - Tooltip](<lib/DLG\_Weekend\_HomeTalk\_SymposiumTooltip.png>)
 
 * Uncheck the box to deactivate the **Symposium** feature.
 
@@ -115,7 +111,7 @@ Click on the **hamburger** symbol to display this context menu.
 
 If the talk number is not yet included in the speakers’ list of assigned talks, the menu item **Add to list of assigned talks** will be available. You will be asked to confirm whether you want to add the talk number to the selected speaker. If you answer **Yes**, it will automatically add this talk number to their list of talks. This saves you from having to go through the [Congregations Database](<msa-database-congregations>) menu navigation to do it.
 
-| The context menu appears slightly different when the public talk is given as a symposium. This allows you to assign the selected talk to either speaker, if needed. ![Image](<lib/NewItem 4.png>) |
+| The context menu appears slightly different when the public talk is given as a symposium. This allows you to assign the selected talk to either speaker, if needed. ![Image](<lib/DLG\_Weekend\_AddTalkToSpeaker\_Symposium.png>) |
 | --- |
 
 
@@ -161,7 +157,7 @@ Press the **Speaker** button to automatically copy the **Speaker** over to the *
 
 ![Speaker button](<lib/DLG\_Weekend\_WatchtowerStudy\_Speaker.png>)
 
-| The context menu appears slightly different when the public talk is given as a symposium. This allows you to select either speaker to conclude in prayer. ![Image](<lib/NewItem 5.png>) |
+| The context menu appears slightly different when the public talk is given as a symposium. This allows you to select either speaker to conclude in prayer. ![Image](<lib/DLG\_Weekend\_WatchtowerStudy\_Speaker\_Symposium.png>) |
 | --- |
 
 

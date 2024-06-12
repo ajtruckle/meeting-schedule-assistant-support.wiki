@@ -2,7 +2,7 @@
 
 The CSV file format is actually based on the one used by **NW Scheduler**. This means that you can export data from [NW Scheduler](<https://nwscheduler.com/how-to/import-export/export-nw-scheduler-data/> "target=\"\_blank\"") and import it directly into *Meeting Schedule Assistant*.
 
-![Image](<lib/NewItem 1.png>)
+![Image](<lib/DLG\_NWScheduler\_ImportExport.png>)
 
 ![Notes Icon](<lib/IMG\_Note.png>)The text file must be **UTF-8 encoded.** You can use Notepad to save files with this encoding.
 
