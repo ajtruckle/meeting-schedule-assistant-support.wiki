@@ -1,6 +1,6 @@
 # Outlook Calendar Authorization
 
-To utilize the **Outlook Calendar** feature, you’ll need an existing valid **Outlook / Hotmail account**. Afterward, you’ll **authorize** my application to access your calendars. Typically, this authorization process only needs to be completed **once**.&nbsp;
+To utilize the **Outlook Calendar** feature, you’ll need an existing valid **Outlook / Hotmail account**. Afterwards, you’ll **authorize** my application to access your calendars. Typically, this authorization process only needs to be completed **once**.&nbsp;
 
 ![Note Icon](<lib/IMG\_Note.png>)To proceed, ensure that you have **internet access**. Additionally, if you have a **software firewall** installed, be prepared to encounter pop-up windows requesting permission to access the internet. Please **grant permission** when prompted.
 

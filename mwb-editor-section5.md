@@ -20,7 +20,7 @@ Sometimes you may need to play a song that isn't in the songbook yet. You can ov
 
 ![Middle Song — Custom Text](<lib/DLG\_MWBEditor\_SongMiddleCustom.png>)
 
-Press the **Pencil** button to display a pop-up windowand enter the text you want to use and press the **OK** button.
+Press the **Pencil** button to display a pop-up window and enter the text you want to use and press the **OK** button.
 
 The current text will be displayed in a tooltip if you hover the mouse over the pencil. And your custom text will be saved to the MWB data file and displayed on the schedule automatically.
 
@@ -123,7 +123,7 @@ Sometimes you may need to play a song that isn't in the songbook yet. You can ov
 
 ![Closing Song — Custom Text](<lib/DLG\_MWBEditor\_SongCloseCustom.png>)
 
-Press the **Pencil** button to display a pop-up windowand enter the text you want to use and press the **OK** button
+Press the **Pencil** button to display a pop-up window and enter the text you want to use and press the **OK** button
 
 The current text will be displayed in a tooltip if you hover the mouse over the pencil. And your custom text will be saved to the MWB data file and displayed on the schedule automatically.
 

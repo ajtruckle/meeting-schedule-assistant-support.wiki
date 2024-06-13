@@ -59,7 +59,7 @@ The **date range** determines how much information is included from the **assign
 | --- |
 
 
-| Selection list The information displayed in the list depends upon the selected [report mode](<msa-congdb-report-viewer-setup#REPORT\_MODE>). Select which **congregations** / **talk numbers** to include in the report. ![Congregation database report setup - selection list](<lib/DLG\_CongDB\_Setup\_SelectionListCheck.png>) Check All Press this button to auomatically **check all** the entries in the list. Uncheck All Press this button to automatically **uncheck** **all** highlighted entries in the selection list box. |
+| Selection list The information displayed in the list depends upon the selected [report mode](<msa-congdb-report-viewer-setup#REPORT\_MODE>). Select which **congregations** / **talk numbers** to include in the report. ![Congregation database report setup - selection list](<lib/DLG\_CongDB\_Setup\_SelectionListCheck.png>) Check All Press this button to automatically **check all** the entries in the list. Uncheck All Press this button to automatically **uncheck** **all** highlighted entries in the selection list box. |
 | --- |
 
 

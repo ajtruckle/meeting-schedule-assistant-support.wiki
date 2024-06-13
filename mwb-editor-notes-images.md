@@ -2,7 +2,7 @@
 
 ![Notes and Images Window](<lib/DLG\_NotesAndImages.png>)
 
-A speaker might choose to use digital media for his talk as teaching aids. And, he might have some instructions to go along with the media for the Audio / Visual Team. Use the **Notes and Images** winndow to input this information.
+A speaker might choose to use digital media for his talk as teaching aids. And, he might have some instructions to go along with the media for the Audio / Visual Team. Use the **Notes and Images** window to input this information.
 
 Notes and Images can be specified for the following talks:
 

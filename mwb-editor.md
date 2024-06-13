@@ -6,7 +6,7 @@ The **Our Christian Life and Ministry** midweek meeting was introduce in January
 
 The **Coordinator of the Body of Elders** has been instructed to prepare a schedule for the **complete** meeting. As a result, there is a lot of information that needs to be entered.
 
-![Note Icon](<lib/IMG\_Note.png>)Your computer screen resolution must be set to a minimum height of **768 pixels**. A warning is displayed if this requirement is not satisfied. If your resolution is correct, but you still find that you can't see all of the controls, then please have a look at your operating system text size. If it is set to the default size then it should all fit on. *Having said this, it seems that a mininum height of **768 pixels** is no longer sufficient for newer versions of Windows.* This will not be an issue for you if you have a larger screen.&nbsp;
+![Note Icon](<lib/IMG\_Note.png>)Your computer screen resolution must be set to a minimum height of **768 pixels**. A warning is displayed if this requirement is not satisfied. If your resolution is correct, but you still find that you can't see all of the controls, then please have a look at your operating system text size. If it is set to the default size then it should all fit on. *Having said this, it seems that a minimum height of **768 pixels** is no longer sufficient for newer versions of Windows.* This will not be an issue for you if you have a larger screen.&nbsp;
 
 You should find all the information you need to understand the functionality of the Meeting Editor. The links provided below will take you to the respective topics.
 

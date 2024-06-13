@@ -2,7 +2,7 @@
 
 ![Meeting Schedules - Active Schedule Type](<lib/DLG\_MSA\_OVERVIEW.png>)
 
-This is the main (resizable) application window and can be broken down into 7 sections:
+This is the main (resizeable) application window and can be broken down into 7 sections:
 
 * Section 1 — [Menu Bar](<msa#MENU\_BAR>)
 * Section 2 — [Toolbar](<msa#TOOLBAR>)

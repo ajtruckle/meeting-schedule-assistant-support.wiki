@@ -17,7 +17,7 @@ Right-click the schedule / report preview and choose from the following to displ
 ### Supported Features
 
 * **Syntax Highlighting:**\
-The editor automatically color-codes keywords, tags, and elements specific to CSS, XML, and XSL. This improves readability and helps you quickly identify different parts of your code.
+The editor automatically colour-codes keywords, tags, and elements specific to CSS, XML, and XSL. This improves readability and helps you quickly identify different parts of your code.
 * **Code Folding:**\
 Collapse sections of your code to focus on specific areas and declutter your workspace. This is particularly helpful for large and complex files.
 

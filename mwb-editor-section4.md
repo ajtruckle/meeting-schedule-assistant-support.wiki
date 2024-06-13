@@ -47,7 +47,7 @@ You populate the student assignments in exactly the same way as you do for the *
 The following student items do not have an **Assistant**:
 
 * *Talk*
-* *Explain Your Beleifs (Talk)*
+* *Explain Your Beliefs (Talk)*
 
 The **auxiliary classes** will be made available as appropriate.
 

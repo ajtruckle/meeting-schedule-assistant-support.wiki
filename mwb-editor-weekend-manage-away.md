@@ -24,7 +24,7 @@ Use the drop-down list to select the **congregation** that the talk is being **g
 
 Uncheck this option if you have not yet confirmed the away talk assignment.
 
-![Image](<lib/NewItem 7.png>)
+![Away talk - Confirmed Status](<lib/DLG\_Weekend\_AwayTalk\_ConfirmedStatus.png>)
 
 Unconfirmed assignments can be highlighted in a separate text colour on some of the reports that can be generated. Set this option once you have confirmed the assignment details.
 

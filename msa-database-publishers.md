@@ -99,7 +99,7 @@ You can filter by:
 
 * The **empty** option at the top will **include** **everyone** in the publishers database.
 * The **Unassigned** option at the bottom will include those who are **not assigned** to any field service group.
-* All other options will only include publishsers for the respective field service group.
+* All other options will only include publishers for the respective field service group.
 
 ### Extra Publisher Filters
 

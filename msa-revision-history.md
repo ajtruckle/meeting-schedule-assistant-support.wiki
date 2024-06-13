@@ -3,13 +3,17 @@
 ### ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.10.0 - 2024 Edition (xxx 2024)
 
 * &nbsp;
+  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Resolved some issues with importing generic [CSV](<mwb-editor-import-history#CSV>) data files.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Home Talk** assignments can now be set up as a [Symposium](<mwb-editor-weekend-meeting#SYMPOSIUM>). Built-in templates have been updated. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/3> "target=\"\_blank\""))
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now set a [Confirmed](<mwb-editor-weekend-meeting#CONFIRMED\_STATUS>) status property for each **home talk**. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/82> "target=\"\_blank\""))
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now set a [Confirmed](<mwb-editor-weekend-meeting#CONFIRMED\_STATUS>) status property for each **away talk**. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/82> "target=\"\_blank\""))
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Confirmed** status of each public talk is now included in the underlying XML data file in the **Meeting Editor**. This allows for [customized](<mwb-editor>) styling and content in your schedules and reports for unconfirmed talks.
   * ![Image](<lib/IMG\_New.png>) The public talk [Summary](<msa-talkdb-report-viewer-setup#SUMMARY>) template now highlights all unconfirmed talk exchanges in **blue**.
   * ![Image](<lib/IMG\_New.png>) The public talk [Summary](<msa-talkdb-report-viewer-setup#SUMMARY>) template now includes the **second speaker** when the talk is a **symposium**.
-  * Internal: Updated **WebView2** NuGet Package.
+  * Internal: Update **Boost** to version 1.85.0
+  * Internal: Update **TinyXML-2** to version 10.0.0.
+  * Internal: Update **MSA Tools** NuGet Packages.
+  * Internal: Update **WebView2** NuGet Package.
 
 ***
 
@@ -18,8 +22,8 @@
 * &nbsp;
   * ![Image](<lib/IMG\_New.png>) Added the ability to **indent** / **outdent** from within the [Script Editor](<msa-advanced-editor-menu-edit>). (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/80> "target=\"\_blank\""))
   * ![Image](<lib/IMG\_New.png>) Added the ability to **set** / **clear** the Windows Operating System (OS) **read-only attribute** from within the [Script Editor](<msa-advanced-editor-menu-edit>). (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/71> "target=\"\_blank\""))
-  * ![Image](<lib/IMG\_Bug.png>) The highlighted text occasionally becomes unreadable due to the low contrast between the text color and the highlight color when using the **Find**/**Find Next** feature in the [Script Editor](<msa-advanced-editor-menu-search#FIND>). (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/74> "target=\"\_blank\""))
-  * ![Image](<lib/IMG\_New.png>) The **current line** in the [Script Editor](<msa-advanced-editor>) is now highlighted with a **light grey** background. Additionally, the colors used for **selected text** have been improved. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/74> "target=\"\_blank\""))
+  * ![Image](<lib/IMG\_Bug.png>) The highlighted text occasionally becomes unreadable due to the low contrast between the text colour and the highlight colour when using the **Find**/**Find Next** feature in the [Script Editor](<msa-advanced-editor-menu-search#FIND>). (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/74> "target=\"\_blank\""))
+  * ![Image](<lib/IMG\_New.png>) The **current line** in the [Script Editor](<msa-advanced-editor>) is now highlighted with a **light grey** background. Additionally, the colours used for **selected text** have been improved. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/74> "target=\"\_blank\""))
   * ![Image](<lib/IMG\_New.png>) Redesigned the **Public Talks** window to display the [category](<msa-talkdb-manage-public-talks#CATEGORY>) for each outline. It now includes a [category filter](<msa-talkdb-manage-public-talks#CATEGORY\_FILTER>), allowing you to limit the displayed list of outlines to a specific category. And you can now indicate changes to a public talk outline **category** using the [Submit Update](<msa-talkdb-manage-public-talks#SUBMIT\_UPDATE>) tool. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/66> "target=\"\_blank\""))
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated the **Weekend Meeting Editor** to display the **category** for each outline. And it now includes a **category filter**, allowing you to limit the displayed drop-down list of outlines to a specific category. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/66> "target=\"\_blank\""))
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated "Sing Out Joyfully" to Jehovah (#152 - #158) for Setswana and Zulu. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/60> "target=\"\_blank\""))
