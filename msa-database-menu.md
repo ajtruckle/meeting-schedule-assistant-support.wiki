@@ -23,3 +23,7 @@ Use the [Field Service Group Manager](<msa-group-manager>) to add, edit, or dele
 ## Public Talks
 
 Detailed information about the [Public Talks](<msa-database-publictalks>) database. From here you can manage information about each outline.
+
+## Options
+
+Customise text colours, memo label descriptions and other settings on the [Options](<msa-database-options>) window.

@@ -1,6 +1,6 @@
 # Section 8: Styles and other settings
 
-At the bottom of the view you will see these additional settings:
+At the top of the view you will see these additional settings:
 
 ![Styles options](<lib/DLG\_MWBEditor\_Section7.png>)
 

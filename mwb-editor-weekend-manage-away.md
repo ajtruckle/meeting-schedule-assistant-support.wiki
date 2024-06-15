@@ -32,7 +32,7 @@ Unconfirmed assignments can be highlighted in a separate text colour on some of 
 
 Use the drop-down list to select the brother who will be giving this public talk. Is the brother you want to select not displayed in the list? In this case you must add him to the **Congregations Database**. Use the [Manage](<mwb-editor-weekend-manage-away#MANAGE>) menu button to add, edit or delete speakers as required.
 
-![Notes Icon](<lib/IMG\_Note.png>)Brothers who are appointed as **Ministerial Servants** will be shown in your **chosen colour** (see [Options](<msa-congdb-options#TEXT\_COLOURS>)).
+![Notes Icon](<lib/IMG\_Note.png>)Brothers who are appointed as **Ministerial Servants** will be shown in your **chosen colour** (see [Options](<msa-database-options#TEXT\_COLOURS>)).
 
 ## Manage
 

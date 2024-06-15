@@ -61,7 +61,7 @@ You may optionally use the note and memo fields to include any additional inform
 * **Congregation**
 * **Talk Coordinator**
 
-![Note Icon](<lib/IMG\_Note.png>)The **descriptive labels** used for the notes / memos might be different on your version of this window. You can change them in the [Options](<msa-congdb-options#LABELS>).
+![Note Icon](<lib/IMG\_Note.png>)The **descriptive labels** used for the notes / memos might be different on your version of this window. You can change them in the [Options](<msa-database-options#LABELS>).
 
 ## Manage Speakers
 
@@ -73,7 +73,7 @@ You may optionally use the note and memo fields to include any additional inform
 
 ## Options
 
-Displays the [Options](<msa-congdb-options>) window where you can customize various settings.
+Displays the [Options](<msa-database-options>) window where you can customize various settings.
 
 ## Reset
 
