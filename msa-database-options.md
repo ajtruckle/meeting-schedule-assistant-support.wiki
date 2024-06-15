@@ -2,13 +2,13 @@
 
 Click [Options](<msa-database-options>) on the **Database** menu.
 
-![Options menu item](<lib/DLG\_CongDb\_Options\_MenuItem.png>)
+![Options menu item](<lib/DLG\_Database\_Options\_MenuItem.png>)
 
 You can also click the [Options](<msa-congdb-manage-congregations#OPTIONS>) button on the **Congregation** window.
 
 ***
 
-![Congregation Database Options](<lib/DLG\_CongDb\_Options.png>)
+![Congregation Database Options](<lib/DLG\_Database\_Options.png>)
 
 You can fine-tune several aspects of the Congregation Database behaviour from this window. You are presented with a property grid of settings:
 
@@ -36,11 +36,11 @@ There are several locations in the application where text is displayed in a diff
 
 Use the drop-down arrow to display a choice of colours.
 
-![Text colour](<lib/DLG\_CongDb\_Options\_Colour.png>)
+![Text colour](<lib/DLG\_Database\_Options\_Colour.png>)
 
 Note that you can use a **custom** colour as well so you are not tied down to the colours available from the palette. Click on **Other** to use a custom colour to display a colour window:
 
-![Colours Window](<lib/DLG\_CongDb\_Options\_Custom\_Colour.png>)
+![Colours Window](<lib/DLG\_Database\_Options\_Custom\_Colour.png>)
 
 Use the options and features available to choose your desired colour.
 
@@ -50,7 +50,7 @@ Use the options and features available to choose your desired colour.
 
 Use this window to personalize all of the various label descriptions.
 
-![Labels](<lib/DLG\_CongDb\_Options\_Labels.png>)
+![Labels](<lib/DLG\_Database\_Options\_Labels.png>)
 
 This way you can customize the application to your requirements and have meaningful descriptions.
 
@@ -66,4 +66,18 @@ For each of these categories you can customize **5 Memo** labels and a **Notes**
 
 ## Start Up
 
-Help text still needs to be written.
+The software can perform various tasks **automatically** upon startup.
+
+### Confirm Status
+
+Automatically check the **confirmed status** for one or more upcoming public talk exchanges.
+
+| **Setting** | **Description** |
+| --- | --- |
+| Check | Determines if the **Confirmed Status** check should be performed. Options include: Yes No Default setting: No |
+| Number of Meetings | Use the drop-down list to indicate **how many meetings** to check. Options include: 1 2 3 4 Default setting: 1 Note: The **Check** setting must be be activated for this option to be available. |
+
+
+Sample popup message:
+
+![Example of Confirm Status pop-up window](<lib/DLG\_Database\_Options\_StartUp\_ConfirmStatus.png>)
