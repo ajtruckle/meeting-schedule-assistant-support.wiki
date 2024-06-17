@@ -10,7 +10,7 @@ You can also click the [Options](<msa-congdb-manage-congregations#OPTIONS>) butt
 
 ![Congregation Database Options](<lib/DLG\_Database\_Options.png>)
 
-You can fine-tune several aspects of the Congregation Database behaviour from this window. You are presented with a property grid of settings:
+You can fine-tune several aspects of database behaviour from this window. You are presented with a property grid of settings:
 
 * The **left** column has the **name** of the setting.
 * The **right** column is where you **specify** the value for the setting.
@@ -19,6 +19,7 @@ These settings are grouped into three categories:
 
 * [Text Colours](<msa-database-options#TEXT\_COLOURS>)
 * [Labels](<msa-database-options#LABELS>)
+* [Public Talks](<msa-database-options#PUBLIC\_TALKS>)
 * [Start Up](<msa-database-options#STARTUP>)
 
 ![Note Icon](<lib/IMG\_Note.png>)At the very bottom is a **information** **panel**. This will provide you with a description about what the setting is. Please make use of this information panel as this help topic only provides and overview of these settings.
@@ -44,8 +45,6 @@ Note that you can use a **custom** colour as well so you are not tied down to th
 
 Use the options and features available to choose your desired colour.
 
-## ***
-
 ## Labels
 
 Use this window to personalize all of the various label descriptions.
@@ -62,7 +61,14 @@ The labels fall into **three** categories:
 
 For each of these categories you can customize **5 Memo** labels and a **Notes** label.
 
-***
+## Public Talks
+
+Specify the **default behaviour** for database features:
+
+| **Setting** | **Description** |
+| --- | --- |
+| Confirmed Status | Determines the default **Confirmed Status** setting for new schedules. Options include: Yes No Default setting: Yes |
+
 
 ## Start Up
 
@@ -78,6 +84,6 @@ Automatically check the **confirmed status** for one or more upcoming public tal
 | Number of Meetings | Use the drop-down list to indicate **how many meetings** to check. Options include: 1 2 3 4 Default setting: 1 Note: The **Check** setting must be be activated for this option to be available. |
 
 
-Sample popup message:
+Sample pop-up message:
 
 ![Example of Confirm Status pop-up window](<lib/DLG\_Database\_Options\_StartUp\_ConfirmStatus.png>)
