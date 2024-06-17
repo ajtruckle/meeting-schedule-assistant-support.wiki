@@ -3,11 +3,13 @@
 ### ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.10.0 - 2024 Edition (xxx 2024)
 
 * &nbsp;
+  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) The [View](<srr-editor-view-menu>) menu was permanently disabled in the **Assignments Editor**.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Resolved some issues with importing generic [CSV](<mwb-editor-import-history#CSV>) data files.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Home Talk** assignments can now be set up as a [Symposium](<mwb-editor-weekend-meeting#SYMPOSIUM>). Built-in templates have been updated. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/3> "target=\"\_blank\""))
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now set a [Confirmed](<mwb-editor-weekend-meeting#CONFIRMED\_STATUS>) status property for each **home talk**. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/82> "target=\"\_blank\""))
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now set a [Confirmed](<mwb-editor-weekend-meeting#CONFIRMED\_STATUS>) status property for each **away talk**. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/82> "target=\"\_blank\""))
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Confirmed** status of each public talk is now included in the underlying XML data file in the **Meeting Editor**. This allows for [customized](<mwb-editor>) styling and content in your schedules and reports for unconfirmed talks.
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now set the default [Confirmed](<msa-database-options#PUBLIC\_TALKS>) status for talk exchanges. This setting affects how **new schedules** are created. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/82> "target=\"\_blank\""))
   * ![Image](<lib/IMG\_New.png>) The public talk [Summary](<msa-talkdb-report-viewer-setup#SUMMARY>) template now highlights all unconfirmed talk exchanges in **blue**.
   * ![Image](<lib/IMG\_New.png>) The public talk [Summary](<msa-talkdb-report-viewer-setup#SUMMARY>) template now includes the **second speaker** when the talk is a **symposium**.
   * Internal: Update **Boost** to version 1.85.0

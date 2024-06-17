@@ -62,6 +62,8 @@ Uncheck this option if you have not yet confirmed the home talk assignment.
 
 Unconfirmed assignments can be highlighted in a separate text colour on some of the reports that can be generated. Set this option once you have confirmed the assignment details.
 
+![Notes Icon](<lib/IMG\_Note.png>)To set the *default* Confirmed Status for new schedules, go to the [Database Options](<msa-database-options#PUBLIC\_TALKS>) window.
+
 ## Symposium
 
 The Body of Elders decides whether it is beneficial for an inexperienced public speaker to deliver the first 15 minutes of a talk, followed by a more experienced speaker for the remaining 15 minutes.

@@ -28,6 +28,8 @@ Uncheck this option if you have not yet confirmed the away talk assignment.
 
 Unconfirmed assignments can be highlighted in a separate text colour on some of the reports that can be generated. Set this option once you have confirmed the assignment details.
 
+![Notes Icon](<lib/IMG\_Note.png>)To set the *default* Confirmed Status for new schedules, go to the [Database Options](<msa-database-options#PUBLIC\_TALKS>) window.
+
 ## Speaker
 
 Use the drop-down list to select the brother who will be giving this public talk. Is the brother you want to select not displayed in the list? In this case you must add him to the **Congregations Database**. Use the [Manage](<mwb-editor-weekend-manage-away#MANAGE>) menu button to add, edit or delete speakers as required.
