@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.10.0 - 2024 Edition (07.2024)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.10.0 - 2024 Edition (18.06.2024)
 
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) The [View](<srr-editor-view-menu>) menu was permanently disabled in the **Assignments Editor**.
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Resolved some issues with importing generic [CSV](<mwb-editor-import-history#CSV>) data files.
@@ -11,6 +11,7 @@
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now set the default [Confirmed](<msa-database-options#PUBLIC\_TALKS>) status for talk exchanges. This setting affects how **new schedules** are created. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/82> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) The public talk [Summary](<msa-talkdb-report-viewer-setup#SUMMARY>) template now highlights all unconfirmed talk exchanges in **blue**.
 * ![Image](<lib/IMG\_New.png>) The public talk [Summary](<msa-talkdb-report-viewer-setup#SUMMARY>) template now includes the **second speaker** when the talk is a **symposium**.
+* ![Image](<lib/IMG\_Bug.png>) [Installing](<msa-file-menu#INSTALL\_S89\_TEMPLATES>) **S-89 11/23** templates was not working correctly. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/83> "target=\"\_blank\""))
 * Internal: Update **Boost** to version 1.85.0
 * Internal: Update **TinyXML-2** to version 10.0.0.
 * Internal: Update **MSA Tools** NuGet Packages.
