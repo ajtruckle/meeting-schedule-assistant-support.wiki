@@ -1,5 +1,10 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.10.1 - 2024 Edition (24.06.2024)
+
+* ![Image](<lib/IMG\_Bug.png>) Fixed bug with installing templates from a ZIP archive.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated "Sing Out Joyfully" to Jehovah (#152 - #158) for Gujarati. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/60> "target=\"\_blank\""))
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.10.0 - 2024 Edition (18.06.2024)
 
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) The [View](<srr-editor-view-menu>) menu was permanently disabled in the **Assignments Editor**.
