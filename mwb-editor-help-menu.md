@@ -10,7 +10,7 @@ Overview of the Meeting Editor **Help Menu**:
 
 Let’s explore its essential features:
 
-| Help Select this menu item to display this help topic. |
+| Help Select this menu item to display this help topic. Sample Scripts Additional report templates are available online for you to download and install: [Workbook](<https://github.com/ajtruckle/meeting-schedule-assistant-support/discussions/categories/workbook> "target=\"\_blank\"") [Custom](<https://github.com/ajtruckle/meeting-schedule-assistant-support/discussions/categories/custom> "target=\"\_blank\"") |
 | --- |
 
 

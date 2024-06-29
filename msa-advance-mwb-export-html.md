@@ -7,13 +7,11 @@ But, there are some things you need to be aware of if you are using a customized
 Example:
 
 \<?xml version="1.0" encoding="utf-8"?\>\
-\<**xsl:stylesheet** version="**1.0**" xmlns:xsl="**http://www.w3.org/1999/XSL/Transform**" xmlns="**http://www.w3.org/1999/xhtml**"\>\
-**&nbsp;** \<**xsl:output** method="**html**" indent="**yes**" version="**4.01**"\
-&nbsp; &nbsp; doctype-system="**http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd**"\
-&nbsp; &nbsp; doctype-public="**-//W3C//DTD XHTML 1.0 Transitional//EN**"/\>\
+\<**xsl:stylesheet** version="**1.0**" xmlns:xsl="**http://www.w3.org/1999/XSL/Transform**"\>\
+**&nbsp;** \<**xsl:output** method="**html**"/\>\
 **&nbsp;** \<**xsl:param** name="**CSSFile1**"\>\</**xsl:param**\>\
 **&nbsp;** \<**xsl:template** match="**/**"\>\
-**&nbsp;** &nbsp; \<**html** xmlns="**http://www.w3.org/1999/xhtml**"\>\
+**&nbsp;** &nbsp; \<**html**\>\
 **&nbsp;** &nbsp; &nbsp; \<**xsl:attribute** name="**lang**"\>\
 **&nbsp;** &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**//Settings//LanguageCode**"/\>\
 **&nbsp;** &nbsp; &nbsp; \</**xsl:attribute**\>\

@@ -1,5 +1,11 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.10.2 - 2024 Edition (29.06.2024)
+
+* ![Image](<lib/IMG\_New.png>) Reviewed all built-in templates to ensure consistent functionality across both editors.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added a new [Sample Scripts](<mwb-editor-help-menu#SAMPLE\_SCRIPTS>) sub-menu to the Help menu, providing direct access to additional report templates for easy download and installation.
+* Internal: Update **WebView2** NuGet Package.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.10.1 - 2024 Edition (24.06.2024)
 
 * ![Image](<lib/IMG\_Bug.png>) Fixed bug with installing templates from a ZIP archive.
