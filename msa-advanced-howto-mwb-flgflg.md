@@ -126,4 +126,4 @@ This last change ensures that we correctly insert the right term for the auxilia
 
 We hope you have found this article helpful and that it has given you an insight into the power of using XML / XSL scripting. You should be able to prepare your schedules in such a manner that fits the needs of your congregation and Foreign-Language Group.
 
-![Note Icon](<lib/IMG\_Note.png>)This customized script is available to [download](<https://www.publictalksoftware.co.uk/sdm\_downloads/workbook-s140-fgroup/> "target=\"\_blank\"") on the website. Feel free to give it a try and see if it meets the needs of your group.
+![Note Icon](<lib/IMG\_Note.png>)This customized script is available to [download](<https://github.com/ajtruckle/meeting-schedule-assistant-support/discussions/90> "target=\"\_blank\"") on the website. Feel free to give it a try and see if it meets the needs of your group.
