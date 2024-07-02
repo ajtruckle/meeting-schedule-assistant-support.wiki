@@ -125,8 +125,4 @@ Copy the **actual function** and paste it towards the bottom of the XSL file:
 Help Topics
 
 * [Duty Assignment History](<msa-advanced-srr-duty-hist>)
-* [Script Builder](<mwb-editor-script-builder>)&nbsp;
-
-Other Templates / Tutorials
-
-* [Custom Workbook S-140: With Weekend Meeting and Duty Assignments (in English)](<https://www.publictalksoftware.co.uk/sdm\_downloads/workbook-s-140-with-weekend-meeting-and-duty-assignments-in-english/> "target=\"\_blank\"")
+* [Script Builder](<mwb-editor-script-builder>)
