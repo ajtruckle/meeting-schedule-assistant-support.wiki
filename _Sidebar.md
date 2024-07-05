@@ -21,6 +21,7 @@
     - [Speakers](<msa-congdb-manage-speakers>)
     - [Hyperlinks](<msa-congdb-congregation-links>)
     - [Export](<msa-congdb-congregation-export>)
+    - [Import](<msa-congdb-congregation-import>)
     - [Time Changes Manager](<msa-congdb-times-manager>)
     - [Report Viewer](<msa-congdb-report-viewer>)
       - [Setup](<msa-congdb-report-viewer-setup>)

@@ -24,7 +24,10 @@ Select the congregation that you want to [delete](<msa-congdb-manage-congregatio
 
 ## Import
 
-Do you use **Public Talks**? Then use the **import** feature to read in all available congregation / speaker data from your database.
+There are two [import](<msa-congdb-congregation-import>) modes to choose from:
+
+* Import from MSA
+* Import from PTS
 
 ## Export
 
