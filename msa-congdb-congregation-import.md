@@ -11,33 +11,29 @@ There are two [import](<msa-database-congregations#IMPORT>) modes on the [Congre
 
 The **Import from MSA** tool enables you to import congregation data seamlessly into the Congregations database. Follow these steps to use the import feature:
 
-1. **Accessing the Import Tool**:
+### &#49;. Accessing the Import Tool:
 
-&nbsp;&nbsp; - Navigate to the Congregations database menu.
+* Navigate to the Congregations database menu.
+* Select the option "Import from MSA".
 
-&nbsp;&nbsp; - Select the option "Import from MSA".
+### &#50;. Selecting the Database:
 
-&nbsp;
+* A prompt will appear asking you to choose the database file to import.
+* Browse to locate the desired database file and select it.
 
-2. **Selecting the Database**:
-
-&nbsp;&nbsp; - A prompt will appear asking you to choose the database file to import.
-
-&nbsp;&nbsp; - Browse to locate the desired database file and select it.
-
-3. **Confirmation**:
+### &#51;. Confirmation:
 
 A confirmation message will be displayed indicating the number of congregations successfully imported into the database.
 
 ![Popup confirmation message](<lib/IMG\_Import\_Congregations\_Confirmation.png>)
 
-4. **Handling Duplicates**:
+## Handling Duplicates
 
 During the import process, if any congregation names duplicate those already in the database, the importer will append a unique number to the name of the new congregations to avoid conflicts.
 
 ![Image](<lib/IMG\_Import\_Congregations\_Duplicates.png>)
 
-5. **File Compatibility**:
+### File Compatibility
 
 Ensure that the file you are importing has been previously exported from *Meeting Schedule Assistant*. This tool is optimized for compatibility with such files, ensuring a smooth and error-free import process.
 
