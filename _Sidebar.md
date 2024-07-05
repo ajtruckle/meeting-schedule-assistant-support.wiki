@@ -20,6 +20,7 @@
     - [Congregations](<msa-congdb-manage-congregations>)
     - [Speakers](<msa-congdb-manage-speakers>)
     - [Hyperlinks](<msa-congdb-congregation-links>)
+    - [Export](<msa-congdb-congregation-export>)
     - [Time Changes Manager](<msa-congdb-times-manager>)
     - [Report Viewer](<msa-congdb-report-viewer>)
       - [Setup](<msa-congdb-report-viewer-setup>)
