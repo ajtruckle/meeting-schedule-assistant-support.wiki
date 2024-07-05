@@ -6,7 +6,7 @@ Click [Export](<msa-database-congregations#EXPORT>) on the [Congregations Databa
 
 ***
 
-![Image](<lib/DLG\_Export\_Congregations.png>)
+![Image](<lib/IMG\_Export\_Congregations.png>)
 
 The **Export Congregations** tool allows you to select and export congregation data with ease. Here's how to use it:
 
