@@ -4,8 +4,8 @@ There are two [import](<msa-database-congregations#IMPORT>) modes on the [Congre
 
 ![Image](<lib/DLG\_Import\_MenuItems.png>)
 
-* **Import from PTS**: Do you use **Public Talks**? Then use this importer to read in all available congregation / speaker data from your database. You'll be up and running in no time.
 * **Import from MSA**: Received a **Congregations** database from another *Meeting Schedule Assistant* talk coordinator? Use this importer to update your database.
+* **Import from PTS**: Do you use **Public Talks**? Then use this importer to read in all available congregation / speaker data from your database. You'll be up and running in no time.
 
 ## Import from MSA
 
@@ -25,17 +25,21 @@ The **Import from MSA** tool enables you to import congregation data seamlessly 
 
 &nbsp;&nbsp; - Browse to locate the desired database file and select it.
 
-&nbsp;
+3. **Confirmation**:
 
-3. **Handling Duplicates**:
+A confirmation message will be displayed indicating the number of congregations successfully imported into the database.
 
-&nbsp;&nbsp; - During the import process, if any congregation names duplicate those already in the database, the importer will append a unique number to the name of the new congregations to avoid conflicts.
+![Popup confirmation message](<lib/IMG\_Import\_Congregations\_Confirmation.png>)
+
+4. **Handling Duplicates**:
+
+During the import process, if any congregation names duplicate those already in the database, the importer will append a unique number to the name of the new congregations to avoid conflicts.
 
 ![Image](<lib/IMG\_Import\_Congregations\_Duplicates.png>)
 
-4. **File Compatibility**:
+5. **File Compatibility**:
 
-&nbsp;&nbsp; - Ensure that the file you are importing has been previously exported from *Meeting Schedule Assistant*. This tool is optimized for compatibility with such files, ensuring a smooth and error-free import process.
+Ensure that the file you are importing has been previously exported from *Meeting Schedule Assistant*. This tool is optimized for compatibility with such files, ensuring a smooth and error-free import process.
 
 &nbsp;
 

@@ -1,5 +1,10 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.0 - 2024 Edition (08.2024)
+
+* ![Image](<lib/IMG\_New.png>) Added the ability to [Import](<msa-congdb-congregation-import>) and [Export](<msa-congdb-congregation-export>) data from the Congregation Database.&nbsp; (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/5> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue where the [Auto Assign](<mwb-editor-auto-assign-menu#AUTO\_ASSIGN>) feature in the Meeting Editor could cause the application to shut down under certain conditions.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.10.2 - 2024 Edition (29.06.2024)
 
 * ![Image](<lib/IMG\_New.png>) Reviewed all built-in templates to ensure consistent functionality across both editors.
