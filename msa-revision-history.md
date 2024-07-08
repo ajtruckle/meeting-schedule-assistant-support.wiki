@@ -2,6 +2,7 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.0 - 2024 Edition (08.2024)
 
+* ![Image](<lib/IMG\_New.png>) The [Appointed As](<msa-database-publishers#PUBLISHER\_DETAILS>) drop-down list in the **Publishers Database** window is now disabled when the publisher is a sister. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/93> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) Added [Clear Filter](<msa-database-publishers#EXTRA\_PUBLISHER\_FILTER>) button to the **Publishers Database** window. So now you can easily reset the current filter by clicking this button. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/92> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) **Brother** and **Sister** have been added to the [Extended Publisher Filters](<msa-database-publishers#EXTRA\_PUBLISHER\_FILTER>) menu. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/92> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) Added the ability to [Import](<msa-congdb-congregation-import>) and [Export](<msa-congdb-congregation-export>) data from the Congregation Database. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/5> "target=\"\_blank\""))
