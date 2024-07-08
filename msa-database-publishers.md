@@ -78,7 +78,7 @@ This displays a list of all of the publishers held in your database. There are t
 
 You can limit the names displayed in the list by using this filter.
 
-![Image](<lib/DLG\_PublisherDB\_DisplayFilter.png>)
+![Display drop-list](<lib/DLG\_PublisherDB\_DisplayFilter.png>)
 
 There are three choices available:
 
