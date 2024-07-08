@@ -2,7 +2,8 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.0 - 2024 Edition (08.2024)
 
-* ![Image](<lib/IMG\_New.png>) Added the ability to [Import](<msa-congdb-congregation-import>) and [Export](<msa-congdb-congregation-export>) data from the Congregation Database.&nbsp; (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/5> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) Added [Clear Filter](<msa-database-publishers#EXTRA\_PUBLISHER\_FILTER>) button to the **Publishers Database** window. So now you can easily reset the current filter by clicking this button. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/92> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) Added the ability to [Import](<msa-congdb-congregation-import>) and [Export](<msa-congdb-congregation-export>) data from the Congregation Database. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/5> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue where the [Auto Assign](<mwb-editor-auto-assign-menu#AUTO\_ASSIGN>) feature in the Meeting Editor could cause the application to shut down under certain conditions.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.10.2 - 2024 Edition (29.06.2024)

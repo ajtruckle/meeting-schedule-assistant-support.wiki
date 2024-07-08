@@ -105,14 +105,11 @@ You can filter by:
 
 Click the drop-down arrow on the right to display a drop-down **filter** menu to fine tune which publishers are displayed.
 
-![Image](<lib/DLG\_PublisherDB\_ExtraPublisherFilter.png>)
-
-You can filter by:
-
-* Serving As
-* Appointed as
+![Filter menu](<lib/DLG\_PublisherDB\_ExtraPublisherFilter.png>)
 
 Select any combination of options that you want to filter by and the list of publishers will be updated.
+
+![Notes Icon](<lib/IMG\_Note.png>)Did you know you can easily reset the current filter by clicking the **Clear Filter** button?
 
 ### Filter by Name
 
