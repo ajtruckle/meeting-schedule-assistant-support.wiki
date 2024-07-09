@@ -11,22 +11,19 @@ There are two [import](<msa-database-congregations#IMPORT>) modes on the [Congre
 
 The **Import from MSA** tool enables you to import congregation data seamlessly into the Congregations database. Follow these steps to use the import feature:
 
-1. **Accessing the Import Tool**:
-1) &nbsp;
+### &#49;. Accessing the Import Tool:
 
-   - Navigate to the Congregations database menu.
-   - Select the option "Import from MSA".
+* Navigate to the Congregations database menu.
+* Select the option "Import from MSA".
 
-2. **Selecting the Database:**
-1) &nbsp;
+### &#50;. Selecting the Database:
 
-   - A prompt will appear asking you to choose the database file to import.
-   - Browse to locate the desired database file and select it.
+* A prompt will appear asking you to choose the database file to import.
+* Browse to locate the desired database file and select it.
 
-3. Confirmation:
-1) &nbsp;
+### &#51;. Confirmation:
 
-   - A confirmation message will be displayed indicating the number of congregations successfully imported into the database.
+A confirmation message will be displayed indicating the number of congregations successfully imported into the database.
 
 ![Popup confirmation message](<lib/IMG\_Import\_Congregations\_Confirmation.png>)
 
