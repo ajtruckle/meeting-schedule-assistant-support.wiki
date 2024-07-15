@@ -113,9 +113,9 @@ Click on the **hamburger** symbol to display this context menu.
 
 If the talk number is not yet included in the speakers’ list of assigned talks, the menu item **Add to list of assigned talks** will be available. You will be asked to confirm whether you want to add the talk number to the selected speaker. If you answer **Yes**, it will automatically add this talk number to their list of talks. This saves you from having to go through the [Congregations Database](<msa-database-congregations>) menu navigation to do it.
 
-| The context menu appears slightly different when the public talk is given as a symposium. This allows you to assign the selected talk to either speaker, if needed. ![Image](<lib/DLG\_Weekend\_AddTalkToSpeaker\_Symposium.png>) |
-| --- |
+The context menu appears slightly different when the public talk is given as a **symposium**. This allows you to assign the selected talk to either speaker, if needed:
 
+![Context menu](<lib/DLG\_Weekend\_AddTalkToSpeaker\_Symposium.png>)
 
 ## Manage
 
@@ -159,9 +159,9 @@ Press the **Speaker** button to automatically copy the **Speaker** over to the *
 
 ![Speaker button](<lib/DLG\_Weekend\_WatchtowerStudy\_Speaker.png>)
 
-| The context menu appears slightly different when the public talk is given as a symposium. This allows you to select either speaker to conclude in prayer. ![Image](<lib/DLG\_Weekend\_WatchtowerStudy\_Speaker\_Symposium.png>) |
-| --- |
+The context menu appears slightly different when the public talk is given as a **symposium**. This allows you to select either speaker to conclude in prayer:
 
+![Image](<lib/DLG\_Weekend\_WatchtowerStudy\_Speaker\_Symposium.png>)
 
 ## Circuit Overseer Service Talk
 
@@ -175,14 +175,39 @@ Press the **Notes and Images** button to display the [Notes and Images](<mwb-edi
 
 ## Video Conferencing
 
-| ![Video Conferencing](<lib/DLG\_Weekend\_Video\_Conferencing.png>)Use these drop-down lists to specify who will be the **Host**, **Co-host** and **Zoom Attendant** for your hybrid meetings.. Pressing **Copy from Midweek Meeting** will transfer the **Host** **Co-host** and **Zoom Attendant** from the Midweek Meeting. |
-| --- |
+Use these drop-down lists to specify who will be the **Host**, **Co-host** and **Zoom Attendant** for your hybrid meetings.
 
+![Video Conferencing](<lib/DLG\_Weekend\_Video\_Conferencing.png>)
 
-| Assignment History It is possible to use the Assignment History feature to assist in making some of your assignments. ![Image](<lib/DLG\_Weekend\_Assign\_Hist.png>) This is how you use the feature: Click on the **assignment** that you want to populate. Click on the **name** in the history list that you would like to use. The following assignments make use of this feature: Host Co-host Zoom Attendant Chairman Interpreter Conductor Reader Bible Verses Reader Opening Prayer Concluding Prayer |
-| --- |
-| ![Notes Icon](<lib/IMG\_Note.png>)Things work differently for the **Away Speaker** assignment. It will display the history but clicking on a name in the history will not update the assignment. Changes to away talks need to be done by using the [Add](<mwb-editor-weekend-meeting#ADD>) / [Edit](<mwb-editor-weekend-meeting#EDIT>) / [Delete](<mwb-editor-weekend-meeting#DELETE>) buttons provided (or double-clicking the away talk assignment).&nbsp; |
+Pressing **Copy from Midweek Meeting** will transfer the **Host** **Co-host** and **Zoom Attendant** from the Midweek Meeting.
 
+## Assignment History
+
+It is possible to use the Assignment History feature to assist in making some of your assignments.
+
+![Image](<lib/DLG\_Weekend\_Assign\_Hist.png>)
+
+This is how you use the feature:
+
+1. Click on the **assignment** that you want to populate.
+1. Click on the **name** in the history list that you would like to use.
+
+The following assignments make use of this feature:
+
+* Host
+* Co-host
+* Zoom Attendant
+* Chairman
+* Home Congregation
+* Home Speaker
+* Interpreter
+* Conductor
+* Reader
+* Bible Verses Reader
+* Opening Prayer
+* Concluding Prayer
+
+![Notes Icon](<lib/IMG\_Note.png>)Things work differently for the **Away Speaker** assignment. It will display the history but clicking on a name in the history will not update the assignment. Changes to away talks need to be done by using the [Add](<mwb-editor-weekend-meeting#ADD>) / [Edit](<mwb-editor-weekend-meeting#EDIT>) / [Delete](<mwb-editor-weekend-meeting#DELETE>) buttons provided (or double-clicking the away talk assignment).&nbsp;
 
 ## Database Menu — Congregations
 
