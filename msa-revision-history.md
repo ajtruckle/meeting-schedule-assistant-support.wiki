@@ -2,6 +2,9 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.0 - 2024 Edition (08.2024)
 
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Assignment History](<mwb-editor-weekend-meeting#ASSIGNMENT\_HISTORY>) panel now has full support for the **Home Congregation** and **Home Speaker** drop-down lists. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/4> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated "Sing Out Joyfully" to Jehovah (#152) for Afrikaans. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/60> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated "Sing Out Joyfully" to Jehovah (#152, #155) for Maltese. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/60> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) The [Appointed As](<msa-database-publishers#PUBLISHER\_DETAILS>) drop-down list in the **Publishers Database** window is now disabled when the publisher is a sister. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/93> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) Added [Clear Filter](<msa-database-publishers#EXTRA\_PUBLISHER\_FILTER>) button to the **Publishers Database** window. So now you can easily reset the current filter by clicking this button. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/92> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) **Brother** and **Sister** have been added to the [Extended Publisher Filters](<msa-database-publishers#EXTRA\_PUBLISHER\_FILTER>) menu. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/92> "target=\"\_blank\""))
