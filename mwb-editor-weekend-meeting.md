@@ -255,8 +255,6 @@ Closes the dialogue and **aborts** all changes made to the schedule.
 
 Displays this **help** topic.
 
-***
-
 ## Lookup
 
 ![Popup Lookup Window](<lib/DLG\_Weekend\_Lookup.png>)Clicking on the **Lookup** symbol will display a list of the most recent dates that the selected publisher has handled this assignment (in descending date order).
