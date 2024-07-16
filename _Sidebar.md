@@ -119,6 +119,7 @@
   - [Weekend Meeting Editor](<mwb-editor-weekend-meeting>)
     - [Managing Away Talks](<mwb-editor-weekend-manage-away>)
     - [Moving and Swapping Assignments](<mwb-editor-weekend-meeting-swap>)
+    - [Using the Assignment History Panel](<mwb-editor-weekend-meeting-hist>)
     - [Weekend Meeting Worksheet](<mwb-editor-weekend-meeting-sheet>)
   - [Notes and Images](<mwb-editor-notes-images>)
     - [Notes: Hotkeys](<mwb-editor-notes-hotkeys>)
