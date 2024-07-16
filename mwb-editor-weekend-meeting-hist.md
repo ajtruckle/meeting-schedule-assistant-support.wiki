@@ -10,7 +10,7 @@ Here’s how to use it:
 
 * **View Assignment History**: Click on the **assignment** for which you want to see the history. The panel will display a brief history of all the **previous instances** of that assignment.
 
-![Image](<lib/NewItem.png>)
+![Image](<lib/DLG\_Weekend\_Assign\_Hist\_Select\_Assignment.png>)
 
 * **Viewing Upcoming Assignments**: A bold **Lookup** button signals that there are future assignments available. Click the button to see the complete list of assignments, including upcoming ones, in a popup window.
 
@@ -18,7 +18,7 @@ Here’s how to use it:
 
 * **Select from History**: Clicking on a name that you would like to use from in the history panel list to automatically select them in the associated drop-down list.
 
-![Image](<lib/NewItem 1.png>)
+![Image](<lib/DLG\_Weekend\_Assign\_Hist\_Select\_Name.png>)
 
 The **Assignment History** panel is a valuable tool for managing assignments effectively, providing you with a quick reference to past (and upcoming) information. Thus assisting you in allocating assignments in a balanced and fair manor.
 
