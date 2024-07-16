@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.0 - 2024 Edition (08.2024)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.0 - 2024 Edition (16.07.2024)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Assignment History](<mwb-editor-weekend-meeting#ASSIGNMENT\_HISTORY>) panel now has full support for the **Home Congregation** and **Home Speaker** drop-down lists. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/4> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated "Sing Out Joyfully" to Jehovah (#152) for Afrikaans. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/60> "target=\"\_blank\""))
