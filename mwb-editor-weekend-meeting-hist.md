@@ -1,6 +1,6 @@
 # Using the Assignment History Panel
 
-The **Assignment History** feature provides you with a concise history of the selected assignment. This tool is designed to help you make informed decisions when making new assignments by showing past assignments.
+The **Assignment History** feature provides you with a concise history of the selected assignment. This tool is designed to help you make informed decisions when making new assignments by showing past / upcoming assignments.
 
 ![Image](<lib/DLG\_Weekend\_Assign\_Hist.png>)
 

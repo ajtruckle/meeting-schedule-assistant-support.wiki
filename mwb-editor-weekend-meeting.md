@@ -183,31 +183,9 @@ Pressing **Copy from Midweek Meeting** will transfer the **Host** **Co-host** an
 
 ## Assignment History
 
-It is possible to use the Assignment History feature to assist in making some of your assignments.
+The **Assignment History** feature provides a quick overview of past / upcoming assignments, helping you make informed decisions. Click on an assignment to view its history and easily reuse previous entries. For more details on how to use this feature, visit the related topic [Using the Assignment History Panel](<mwb-editor-weekend-meeting-hist>).
 
 ![Image](<lib/DLG\_Weekend\_Assign\_Hist.png>)
-
-This is how you use the feature:
-
-1. Click on the **assignment** that you want to populate.
-1. Click on the **name** in the history list that you would like to use.
-
-The following assignments make use of this feature:
-
-* Host
-* Co-host
-* Zoom Attendant
-* Chairman
-* Home Congregation
-* Home Speaker
-* Interpreter
-* Conductor
-* Reader
-* Bible Verses Reader
-* Opening Prayer
-* Concluding Prayer
-
-![Notes Icon](<lib/IMG\_Note.png>)Things work differently for the **Away Speaker** assignment. It will display the history but clicking on a name in the history will not update the assignment. Changes to away talks need to be done by using the [Add](<mwb-editor-weekend-meeting#ADD>) / [Edit](<mwb-editor-weekend-meeting#EDIT>) / [Delete](<mwb-editor-weekend-meeting#DELETE>) buttons provided (or double-clicking the away talk assignment).&nbsp;
 
 ## Database Menu — Congregations
 
