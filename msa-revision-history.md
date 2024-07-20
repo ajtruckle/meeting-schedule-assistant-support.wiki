@@ -1,5 +1,13 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.1 - 2024 Edition (xx.07.2024)
+
+* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The Meeting Editor was displaying incorrect [student material information](<mwb-editor-section4#EDIT\_STUDENT\_ASSIGNMENTS>) and would cause the software to silently crash in certain scenarios.
+* ![Image](<lib/IMG\_Bug.png>) It was impossible to **reset** a speakers / publishers **availability** dates. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/96> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) The look and feel of the [Availability Dates](<msa-database-publishers#PUBLISHER\_AVAILABILITY>) checklist on the Publishers Database window is now consistent with the one on the **Speakers** window. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/95> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) The [Availability Dates](<msa-congdb-manage-speakers#SECTION2>) checklist on the **Speaker** window now functions similarly to the one in the **Publishers Database** window. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/95> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) A [Date Range](<msa-congdb-manage-speakers#DATE\_RANGE>) button has been added to the **Speaker** window to simplify managing a brother's availability. It functions the same way as the **Date Range** button in the **Publishers Database** window. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/95> "target=\"\_blank\""))
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.0 - 2024 Edition (16.07.2024)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Assignment History](<mwb-editor-weekend-meeting#ASSIGNMENT\_HISTORY>) panel now has full support for the **Home Congregation** and **Home Speaker** drop-down lists. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/4> "target=\"\_blank\""))

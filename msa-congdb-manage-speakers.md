@@ -42,13 +42,17 @@ You can set the **availability** for any speaker in any congregation. However, t
 
 You can make note of their circumstances in the Congregations Database using this feature. This feature will make sure you avoid making talk assignments for brothers when they are not available. Simply check the dates as required.
 
-Speakers who are not available on a given date will will be displayed in the drop-down lists using the specified text colour. See the [Options](<msa-database-options>) help topic for more information.
+Speakers who are not available on a given date will be displayed in the drop-down lists using the specified text colour. See the [Options](<msa-database-options>) help topic for more information.
 
 ![Note Icon](<lib/IMG\_Note.png>)The **Not Available** text colour will supersede the **Ministerial Servant** text colour.
 
 ### Not available at all
 
 You can also click **Not available at all**. This will make the speaker temporarily unavailable **until** you uncheck this setting.
+
+### Date Range
+
+Sometimes, you may need to adjust dates across several weeks. To help with this, use the **Date Range** button. It opens a window where you can select the start and end dates, specifying when the someone is available or unavailable.
 
 ### Clear All Dates
 
