@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.1 - 2024 Edition (xx.07.2024)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.1 - 2024 Edition (20.07.2024)
 
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The Meeting Editor was displaying incorrect [student material information](<mwb-editor-section4#EDIT\_STUDENT\_ASSIGNMENTS>) and would cause the software to silently crash in certain scenarios.
 * ![Image](<lib/IMG\_Bug.png>) It was impossible to **reset** a speakers / publishers **availability** dates. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/96> "target=\"\_blank\""))
