@@ -23,7 +23,7 @@ The **Import from MSA** tool enables you to import congregation data seamlessly 
 
 ### &#51;. Confirmation:
 
-A confirmation message will be displayed indicating the number of congregations successfully imported into the database.
+* A confirmation message will be displayed indicating the number of congregations successfully imported into the database.
 
 ![Popup confirmation message](<lib/IMG\_Import\_Congregations\_Confirmation.png>)
 
