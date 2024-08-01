@@ -4,9 +4,9 @@
 
 # Introduction
 
-*Meeting Schedule Assistant* includes a style which displays the Videoconference Events that were introduced in version 20.2.9. Select **Workbook-S-140-PublicTalk-WatchtowerStudy-ServiceTalk-Videoconference** from the drop-down list of available styles.
+All built-in **workbook** **templates** can display the **Videoconference** event on your schedule. They are designed to complement the look and feel of default **Workbook S-140** schedule.
 
-You are free to copy the template and customize it as you see fit and from herein it is assumed that you are already familiar with advanced customization.
+Feel free to copy the templates and customize it as you see fit and from herein it is assumed that you are already familiar with advanced customization.
 
 ### Quick Navigation
 

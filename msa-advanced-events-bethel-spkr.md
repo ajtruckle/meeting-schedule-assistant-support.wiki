@@ -4,11 +4,9 @@
 
 # Introduction
 
-You can use the following **templates** to display the **Bethel Speaker Service Talk** event on your schedule. They are designed to complement the look and feel of default **Workbook S-140** schedule.
+All built-in **workbook** **templates** can display the **Bethel Speaker Service Talk** event on your schedule. They are designed to complement the look and feel of default **Workbook S-140** schedule.
 
-Feel free to copy the template and customize it as you see fit and from herein it is assumed that you are already familiar with advanced customization.
-
-![Notes Icon](<lib/IMG\_Note.png>)The default template **Workbook-S-140-PublicTalk-WatchtowerStudy-ServiceTalk-Videoconference** supports this special event.
+Feel free to copy the templates and customize it as you see fit and from herein it is assumed that you are already familiar with advanced customization.
 
 ## Quick Navigation
 
@@ -21,7 +19,7 @@ Feel free to copy the template and customize it as you see fit and from herein i
 
 ## Underlying XML
 
-The **Bethel Speaker Service Talk** event is included in the underlying XML file using the following syntax.
+The **Bethel Speaker Service Talk** event is included in the Special Events XML database, using the following syntax.
 
 ![Notes Icon](<lib/IMG\_Note.png>)Long lines have been word-wrapped for ease of reading.
 

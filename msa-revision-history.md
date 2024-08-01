@@ -1,6 +1,16 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.1 - 2024 Edition (20.07.2024)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.8 - 2024 Edition (xx.08.2024)
+
+* ![Image](<lib/IMG\_New.png>) **Special events** are now stored in an XML database. All existing special events are automatically imported into this new database. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/79> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Built-in **workbook** templates have been updated to display special event information directly from the new events database. Note that some templates have been removed to simplify the software. We recommend replicating any customizations you have made to a new copy of the updated templates. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/79> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_Bug.png>) The **Assignment History** database is now updated when a **Congregation** or **Speaker** is **renamed**. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/96> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_Bug.png>) **Multiple** **away talks** on the **same weekend** were not displaying correctly on the **TalkDB--Public Talk Report** template.
+* ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated "Sing Out Joyfully" to Jehovah for **Gujarati**.
+* ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated "Sing Out Joyfully" to Jehovah for **Sesotho (South Africa)**.
+* Internal: Updated **Scintilla**.
+
+![New Version Icon](<lib/IMG\_NewVersion.png>)**Version 24.11.1 - 2024 Edition** (20.07.2024)
 
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The Meeting Editor was displaying incorrect [student material information](<mwb-editor-section4#EDIT\_STUDENT\_ASSIGNMENTS>) and would cause the software to silently crash in certain scenarios.
 * ![Image](<lib/IMG\_Bug.png>) It was impossible to **reset** a speakers / publishers **availability** dates. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/96> "target=\"\_blank\""))
