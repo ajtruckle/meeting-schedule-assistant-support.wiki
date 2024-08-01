@@ -11,7 +11,9 @@ This help topic provides advanced information about custom scripting for Videoco
 
 # Overview
 
-Special events are stored in an XML database. Here is an example of a Memorial event:
+The Special Events are stored in a XML database file named **MSA\_SpecialEventsDatabase.xml**, which is located in the software's user data folder. This database utilizes the **msa** namespace to structure and manage event data efficiently.&nbsp;
+
+Here is an example of a **Memorial** event:
 
 ![Notes Icon](<lib/IMG\_Note.png>)Long lines have been word-wrapped for ease of reading.
 
@@ -84,7 +86,9 @@ Special events are stored in an XML database. Here is an example of a Memorial e
 
 ## Understanding the SpecialEvent Element
 
-The **\<SpecialEvent\>** element encapsulates all the details for a special event. Here’s a breakdown of its components:
+The **\<SpecialEvent\>** element contains all the details for a special event. Note that some of these elements are included only for specific types of events, such as a *Bethel Speaker Visit*, *Memorial*, or *Videoconference*.
+
+Here’s a breakdown of its components:
 
 ## Attributes:
 
