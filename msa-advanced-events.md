@@ -185,11 +185,5 @@ Here’s a breakdown of its components:
 
 This structure ensures all necessary information for a special event is well-organized and easily accessible for you to use in your own custom report scripts.
 
-* [Bethel Speaker Service Talk ](<msa-advanced-events-bethel-spkr>)\
-This help topic provides advanced information about custom scripting for Bethel Speaker Service Talk events.
-
-- [Memorial ](<msa-advanced-events-memorial>)\
-This help topic provides advanced information about custom scripting for Memorial events.
-
-* [Videoconference ](<msa-advanced-events-videoconf>)\
-This help topic provides advanced information about custom scripting for Videoconference events.
+* [Cascade Style Sheets ](<msa-advanced-events-css>)\
+This help topic provides details about the built-in CSS classes used for Special Events

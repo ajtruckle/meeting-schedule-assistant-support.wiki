@@ -63,4 +63,4 @@ This makes it a bit easier for fine-tuning how the image and text will display a
 
 ## Customization
 
-Read this [help topic](<msa-advanced-events-bethel-spkr>) if you are interested in changing the look and feel of how the **Bethel Speaker Service Talk** event is displayed on your schedules. Only perform this kind of advanced customization if you are happy working with the underlying template files.
+Read this [help topic](<msa-advanced-events-css>) if you are interested in changing the look and feel of how the **Bethel Speaker Service Talk** event is displayed on your schedules. Only perform this kind of advanced customization if you are happy working with the underlying template files.
