@@ -41,7 +41,7 @@ Of course, you can undo this change to the report by right-clicking again and se
 
 If you would like further options as to how these events are displayed in the reports, then consider exporting the report to HTML by the Export button. By using the [Export Settings](<srr-editor-settings-overview#FONT>), you can alter the font that is used for the events.
 
-You can use the [Events Manager](<msa-options-special-events>) to automatically show special events on all new reports. However, when you set a special event from within the report itself, it will get added to the special events list. Also, there are times when you might want this event excluded from a service meeting schedule, in which case you should set the Exclude from Service Meeting schedule option.
+You can use the [Events Manager](<msa-database-special-events>) to automatically show special events on all new reports. However, when you set a special event from within the report itself, it will get added to the special events list. Also, there are times when you might want this event excluded from a service meeting schedule, in which case you should set the Exclude from Service Meeting schedule option.
 
 ## Swap Brothers
 

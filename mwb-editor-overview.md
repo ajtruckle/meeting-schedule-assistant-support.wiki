@@ -18,7 +18,7 @@ Update the various settings related to OCLM scheduling from the **Options** menu
 
 * Select [Options](<msa-options-settings>) to customize your preference for meeting **day** and **time**. Adjust other settings according to your needs.
 * Update the [Publishers Database](<msa-database-publishers>) (if required). Within the **Assignment** field are entries for: **Midweek Chairman**, **Midweek Prayer** and **Midweek Meeting**. Add the names of brothers used for the OCLM meeting program parts. While there, you may determine the individual brothers [Availability](<msa-database-publishers#PUBLISHER\_AVAILABILITY>). You should also add names into the **CBS Conductor** and **CBS Reader** assignments too.
-* Set any [Special Events](<msa-options-special-events>).
+* Set any [Special Events](<msa-database-special-events>).
 
 ## Step 2
 

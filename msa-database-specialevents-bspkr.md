@@ -4,7 +4,7 @@ The **Bethel Speaker Service Talk** window is available from the **Special Event
 
 You must specify the **Bethel Speaker Service Talk** special event for this button to be enabled.
 
-You can also access this window from within the [Meeting Editor](<msa-options-special-events-bspkr#EDIT\_IN\_EDITOR>) via the **Special Events** context menu.
+You can also access this window from within the [Meeting Editor](<msa-database-specialevents-bspkr#EDIT\_IN\_EDITOR>) via the **Special Events** context menu.
 
 ![Special events by by Bethel Speaker - Button](<lib/DLG\_BethelSpeaker\_Button.png>)
 
@@ -22,14 +22,14 @@ Here is an example of how these events look like on the schedule when you use th
 
 ![Bethel Speaker Service Talk sample](<lib/DLG\_BethelSpeaker\_Sample.png>)
 
-Feel free to copy the supplied template and adjust the **look and feel** as required to suit your taste. Information about [customization](<msa-options-special-events-vconf#CUSTOMIZATION>) can be found at the end of this help topic.
+Feel free to copy the supplied template and adjust the **look and feel** as required to suit your taste. Information about [customization](<msa-database-specialevents-vconf#CUSTOMIZATION>) can be found at the end of this help topic.
 
 ## Configuration
 
 This window can be broken down into two sections:
 
-* [Assignments](<msa-options-special-events-bspkr#ASSIGNMENTS>)
-* [Bethel Speaker](<msa-options-special-events-bspkr#BETHEL\_SPEAKER>)
+* [Assignments](<msa-database-specialevents-bspkr#ASSIGNMENTS>)
+* [Bethel Speaker](<msa-database-specialevents-bspkr#BETHEL\_SPEAKER>)
 
 ## Assignments
 

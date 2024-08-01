@@ -29,15 +29,15 @@ Clicking the **calendar** button displays this pop-up menu:
 ![Special events context menu](<lib/DLG\_MWBEditor\_MNU\_SpecialEvents.png>)
 
 * **Set Special Event**\
-Displays the [Special Event](<msa-options-special-events#ADDEVENT>) window where you can set things as required.
+Displays the [Special Event](<msa-database-special-events#ADDEVENT>) window where you can set things as required.
 * **Remove Special Event**\
 Removes the special event from the application and reverts things back to a normal meeting.
 * **Edit Videoconferencing Info**\
-Displays the [Videoconferencing Info](<msa-options-special-events-vconf>) window where you can amend the information as required.
+Displays the [Videoconferencing Info](<msa-database-specialevents-vconf>) window where you can amend the information as required.
 * **Edit Bethel Speaker Service Talk Info**\
-Displays the [Bethel Speaker Service Talk Info](<msa-options-special-events-bspkr>) window where you can amend the information as required.
+Displays the [Bethel Speaker Service Talk Info](<msa-database-specialevents-bspkr>) window where you can amend the information as required.
 * **Edit Memorial Info**\
-Displays the [Memorial Info](<msa-options-special-events-memor>) window where you can amend the information as required.
+Displays the [Memorial Info](<msa-database-specialevents-mem>) window where you can amend the information as required.
 
 ![Notes Icon](<lib/IMG\_Note.png>)Special events are indicated with a small **alarm** symbol.
 

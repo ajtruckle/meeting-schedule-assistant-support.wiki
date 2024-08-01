@@ -38,7 +38,7 @@ The toolbar has several handy shortcuts to some of the commonly used features in
 * [Field Service Group Manager](<msa-group-manager>)
 * [Congregations Database Report Viewer](<msa-congdb-report-viewer>)
 * [Public Talks](<msa-database-publictalks>)
-* [Special Events](<msa-options-special-events>)
+* [Special Events](<msa-database-special-events>)
 * [Calendar Options](<msa-options-calendars>)
 * [Settings](<msa-options-settings>)
 * [Backup Settings](<msa-backup-settings>)
@@ -57,7 +57,7 @@ A date range can be selected in several ways:
 * Click the start date and Shift-click the end date.
 * Click on the start date, hold down the Shift key and use the LEFT/RIGHT arrow keys to move to the end date.
 
-Any [Special Events](<msa-options-special-events>) are displayed if you hover the mouse over the date.
+Any [Special Events](<msa-database-special-events>) are displayed if you hover the mouse over the date.
 
 ![Note Icon](<lib/IMG\_Note.png>)The **date range** must be set when you need to create a **new schedule**.&nbsp;
 

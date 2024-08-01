@@ -118,7 +118,7 @@
 **Version 14.1.1 - 2014 Edition** (20th December 2014)
 
 * Update: Demonstration Details - Oldest on top. (MantisBT: 0000281).
-* Update: Possibility of customizing the default [location](<msa-options-special-events#Location>) of the meeting. (MantisBT: 0000315).
+* Update: Possibility of customizing the default [location](<msa-database-special-events#Location>) of the meeting. (MantisBT: 0000315).
 * Update: Update default Special event option. (MantisBT: 0000327).
 * Update: SM Automatic Schedule Download within application - TWI. (MantisBT: 0000336).
 * Update: Can't enter a special event title beyond the width of the dropdown list. (MantisBT: 0000338).

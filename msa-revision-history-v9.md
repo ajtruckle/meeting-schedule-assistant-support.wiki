@@ -196,7 +196,7 @@ Version 9.0.1 - 2009 Edition (released 1st October 2008)
 &#50;.10 (November 2006)
 
 * Update: **Import** names from Public Talks.
-* Update: Additional [meetings](<msa-options-special-events#addevent>) can be inserted automatically.
+* Update: Additional [meetings](<msa-database-special-events#addevent>) can be inserted automatically.
 * Update: Adding custom assignment is now in a [popup](<msa-options-custom-assign#popup>) dialogue.
 
 &#50;.00 (October 2006)
@@ -239,7 +239,7 @@ Version 9.0.1 - 2009 Edition (released 1st October 2008)
 * [Export Settings](<srr-editor#exportsettings>) button has been added to the report dialogue.
 * Schedules can now be printed or exported for a [selected list](<srr-editor#selectedpages>) of brothers. See help for full details.
 * The [Highlight Brother](<srr-editor#brother>) list of names was sorted incorrectly when opening a saved report. Now fixed.
-* A [Special Events](<msa-options-special-events>) manager has been implemented. These events will automatically display on new schedules.
+* A [Special Events](<msa-database-special-events>) manager has been implemented. These events will automatically display on new schedules.
 * Minimizing the Report dialogue will now also minimize the main application window.
 * You can now set the number of [mike handlers](<msa-options-settings#mikeusers>) to 0 on the options dialogue. You must re-specify the number of mike users because of this change.
 * You can now set the number of [attendants](<msa-options-settings#mikeusers>) to 0 on the options dialogue. You must re-specify the number of attendants because of this change.

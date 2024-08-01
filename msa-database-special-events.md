@@ -1,6 +1,6 @@
 # Special Events
 
-**Special Events** is available from the **Options** menu.
+**Special Events** is available from the **Database** menu.
 
 ![Options - Special Events](<lib/MNU\_Item\_SpecialEvents.png>)
 
@@ -45,7 +45,7 @@ Select the **date** for the special event (this is disabled if you are editing a
 ![Image](<lib/DLG\_Events\_Details.png>)
 
 * Type in the **description** for the event (or use the dropdown list to choose one of the predefined choices).
-* See notes below about the [location](<msa-options-special-events#LOCATION>) details.
+* See notes below about the [location](<msa-database-special-events#LOCATION>) details.
 
 ## Location
 
@@ -114,11 +114,11 @@ This will cause the schedule to show just the event **details** and **location**
 * *Include as a special event*\
 This will cause the schedule to show just the event **details** and **location** for the event.
 * *Include as Circuit Assembly by videoconferencing*\
-This will enable the [Videoconferencing](<msa-options-special-events#VIDEOCONFERENCING>) button to allow you to provide extra information to display on the schedule.
+This will enable the [Videoconferencing](<msa-database-special-events#VIDEOCONFERENCING>) button to allow you to provide extra information to display on the schedule.
 * *Include as Regional Convention by videoconferencing*\
-This will display the [Videoconferencing](<msa-options-special-events#VIDEOCONFERENCING>) button to allow you to provide extra information to display on the schedule.
+This will display the [Videoconferencing](<msa-database-special-events#VIDEOCONFERENCING>) button to allow you to provide extra information to display on the schedule.
 * *Include as Bethel Speaker Service Talk*\
-This will display the [Bethel Speaker Service Talk](<msa-options-special-events-bspkr>) button to allow you to provide extra information to display on the schedule.
+This will display the [Bethel Speaker Service Talk](<msa-database-specialevents-bspkr>) button to allow you to provide extra information to display on the schedule.
 * *Exclude from schedule*\
 There may be some events that you want included only on sound rota schedules. This setting will **suppress** them from being included in the midweek schedules.
 
@@ -131,7 +131,7 @@ More Information:
 
 Since March 2020 we have been using videoconferencing for our Meetings and Special Events. This is due to the COVID-19 pandemic and at the time of writing we do not know when we will be able to return to our normal routine.
 
-The way these videoconferencing events work and how they affect the Midweek Meeting is a bit different to regular events. As a result this new feature was implemented in version 20.2.9. Please read this [help topic](<msa-options-special-events-vconf>) to find out about videoconferencing events and how they work in the Meeting Editor.
+The way these videoconferencing events work and how they affect the Midweek Meeting is a bit different to regular events. As a result this new feature was implemented in version 20.2.9. Please read this [help topic](<msa-database-specialevents-vconf>) to find out about videoconferencing events and how they work in the Meeting Editor.
 
 You can hover your mouse over the Videoconferencing button to temporarily display the current information in a tooltip:
 
@@ -141,7 +141,7 @@ You can hover your mouse over the Videoconferencing button to temporarily displa
 
 Each time you select an event in the list, the date, description and location get revised. Note that the **date** is **always** disabled. So if you want to change the event date, you must delete the existing event and add the revised event with the modified date.
 
-![Notes Icon](<lib/IMG\_Note.png>)Or, you can use the [Copy Event](<msa-options-special-events#COPYEVENT>) to copy it to the correct date and then delete the original.
+![Notes Icon](<lib/IMG\_Note.png>)Or, you can use the [Copy Event](<msa-database-special-events#COPYEVENT>) to copy it to the correct date and then delete the original.
 
 The description / location of the event can be changed to whatever you like. As soon as you change either of them, the **Apply Changes** and **Cancel Changes** buttons become enabled. So, if you want to back out, press **Cancel Changes**. You will not be able to add or delete events until you have either applied or cancelled your changes.
 

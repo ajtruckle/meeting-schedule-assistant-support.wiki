@@ -4,7 +4,7 @@ The **Memorial** window is available from the **Special Events Manager**.
 
 You must specify the **Memorial** special event for this button to be enabled.
 
-You can also access this window from within the [Meeting Editor](<msa-options-special-events-memor#EDIT\_IN\_EDITOR>) via the **Special Events** context menu.
+You can also access this window from within the [Meeting Editor](<msa-database-specialevents-mem#EDIT\_IN\_EDITOR>) via the **Special Events** context menu.
 
 ![Memorial Button](<lib/DLG\_Memorial\_Button.png>)
 
@@ -22,7 +22,7 @@ Here is an example of how these events look like on the schedule when you use an
 
 ![Memorial sample preview](<lib/DLG\_Memorial\_SamplePreview.png>)
 
-Feel free to copy the supplied templates and adjust the **look and feel** as required to suit your taste. Information about [customization](<msa-options-special-events-memor#CUSTOMIZATION>) can be found at the end of this help topic.
+Feel free to copy the supplied templates and adjust the **look and feel** as required to suit your taste. Information about [customization](<msa-database-specialevents-mem#CUSTOMIZATION>) can be found at the end of this help topic.
 
 ***
 
@@ -30,11 +30,11 @@ Feel free to copy the supplied templates and adjust the **look and feel** as req
 
 There are several things that you can specify for the Memorial event:
 
-1. [Assignments](<msa-options-special-events-memor#ASSIGNMENTS>)
-1. [Memorial](<msa-options-special-events-memor#MEMORIAL>)
-1. [Text Before Image](<msa-options-special-events-memor#TEXT\_BEFORE\_IMAGE>)
-1. [Text After Image](<msa-options-special-events-memor#TEXT\_AFTER\_IMAGE>)
-1. [Image Details](<msa-options-special-events-memor#IMAGE\_DETAILS>)
+1. [Assignments](<msa-database-specialevents-mem#ASSIGNMENTS>)
+1. [Memorial](<msa-database-specialevents-mem#MEMORIAL>)
+1. [Text Before Image](<msa-database-specialevents-mem#TEXT\_BEFORE\_IMAGE>)
+1. [Text After Image](<msa-database-specialevents-mem#TEXT\_AFTER\_IMAGE>)
+1. [Image Details](<msa-database-specialevents-mem#IMAGE\_DETAILS>)
 
 ### Step 1 — Assignments
 
@@ -76,7 +76,7 @@ You can likewise provide multiline text that is displayed after the image on the
 
 *Please conclude with a prayer.*
 
-![Notes Icon](<lib/IMG\_Note.png>)The template that has been provided will display this text *after* the **Description** of the special event. The **Description** is maintained on the [Special Events Manager](<msa-options-special-events#EVENT\_DETAILS>).
+![Notes Icon](<lib/IMG\_Note.png>)The template that has been provided will display this text *after* the **Description** of the special event. The **Description** is maintained on the [Special Events Manager](<msa-database-special-events#EVENT\_DETAILS>).
 
 ### Step 5 — Image Details
 
@@ -88,7 +88,7 @@ Where can you find a suitable image? One thing you can do is navigate to the JW.
 
 ![Image information](<lib/DLG\_Memorial\_ImageInfo.png>)
 
-A slider has been provided for you to specify the width of the image on the schedule. You can select a percentage within the range 50% - 100% and the default is 80% which gives a nice margin on either side. You can [adjust](<msa-options-special-events-vconf#CUSTOMIZATION>) the template script if you desire a percentage outside of this range.
+A slider has been provided for you to specify the width of the image on the schedule. You can select a percentage within the range 50% - 100% and the default is 80% which gives a nice margin on either side. You can [adjust](<msa-database-specialevents-vconf#CUSTOMIZATION>) the template script if you desire a percentage outside of this range.
 
 ![Notes Icon](<lib/IMG\_Note.png>)The image is displayed from the **path** you select. So if you delete the image, rename it or move it, it will no longer be visible on the schedule.
 

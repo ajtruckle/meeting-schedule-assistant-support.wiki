@@ -59,7 +59,7 @@ We are nearly ready to start using the software\! Just a few more things to do.
 
 1. **Settings** — Fine-tune how the two editors will work on the [Settings](<msa-options-settings>) window. E.g. Day of Meeting / [Automatic Backup](<msa-options-automatic-backup>).
 1. **Headings** — Confirm how you want the [Headings](<msa-options-headings>) to appear on your **Assignment History** schedules.
-1. **Special Events** — Specify any upcoming dates for [Special Events](<msa-options-special-events>) (Theocratic).
+1. **Special Events** — Specify any upcoming dates for [Special Events](<msa-database-special-events>) (Theocratic).
 1. **Calendar Options** — Connect to your Google / Outlook [Calendars](<msa-options-calendars>) for synchronization.
 
 ## Step 4 — Backup Settings

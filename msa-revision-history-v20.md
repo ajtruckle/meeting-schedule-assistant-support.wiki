@@ -64,7 +64,7 @@
 * &nbsp;
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Leave enabled week bible reading textbox for special event (support forum [topic](<https://www.publictalksoftware.co.uk/support-forums/topic/leave-enabled-week-bible-reading-textbox-for-special-event/> "target=\"\_blank\"")).
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Student times are wrong on the schedule (support forum [topic](<https://www.publictalksoftware.co.uk/support-forums/topic/student-times-are-wrong-on-the-schedule/> "target=\"\_blank\"")).
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Support has been added for Circuit Assembly / Regional Convention [Videoconferencing](<msa-options-special-events#VIDEOCONFERENCING>) events on the **Special Events Manager**. You can input additional information for these, and a customized **Workbook-S-140** template comes installed which displays them. Feel free to modify this new template to achieve your desired look and feel. Read the help topics provided to learn more.
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Support has been added for Circuit Assembly / Regional Convention [Videoconferencing](<msa-database-special-events#VIDEOCONFERENCING>) events on the **Special Events Manager**. You can input additional information for these, and a customized **Workbook-S-140** template comes installed which displays them. Feel free to modify this new template to achieve your desired look and feel. Read the help topics provided to learn more.
 
 ***
 
@@ -345,7 +345,7 @@
 
 * &nbsp;
   * Update: A new [context menu](<mwb-editor-section7#CONTEXT\_MENU>) is displayed when you right-click the preview in the **Meeting Editor** (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/remove-highlight-when-printing/#4880> "target=\"\_blank\""))
-  * Bug: Adjusting the **Start Time** / **End Time** for existing [Special Events](<msa-options-special-events>) (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/changing-the-start-end-time-for-existing-special-events/> "target=\"\_blank\""))
+  * Bug: Adjusting the **Start Time** / **End Time** for existing [Special Events](<msa-database-special-events>) (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/changing-the-start-end-time-for-existing-special-events/> "target=\"\_blank\""))
 
 ***
 
@@ -353,7 +353,7 @@
 
 * &nbsp;
   * Update: The **Meeting Editor** now displays a new pop-up window when you [update](<mwb-editor-file-menu#UPDATE\_CALENDARS>) your calendar(s). It is now possible to synchronize a **single week**.
-  * Update: A change has been made to [Validation](<mwb-editor-data-validation>) for **monthly workbook data** [Volunteers](<mwb-editor-data-volunteering>). The validation process was creating several false positives during the week of a **Midweek Memorial** (since there was no meeting). The software now takes the **Memorial** into account (as long as the volunteer has correctly added it as a [Special Event](<msa-options-special-events>)). (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/providing-monthly-workbook-data-including-the-memorial-week/> "target=\"\_blank\""))
+  * Update: A change has been made to [Validation](<mwb-editor-data-validation>) for **monthly workbook data** [Volunteers](<mwb-editor-data-volunteering>). The validation process was creating several false positives during the week of a **Midweek Memorial** (since there was no meeting). The software now takes the **Memorial** into account (as long as the volunteer has correctly added it as a [Special Event](<msa-database-special-events>)). (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/providing-monthly-workbook-data-including-the-memorial-week/> "target=\"\_blank\""))
   * Update: You can now synchronize [Weekend meetings](<msa-options-calendars#CREATE\_WEEKEND\_MEETING\_CALENDAR\_EVENTS>) with **Google Calendar** (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/synchronise-weekend-meetings-with-google-calendar/> "target=\"\_blank\""))
   * Bug: **Outlook Calendar** now correctly supports the **Memorial** and **Midweek** / **Weekend** meetings.
   * Bug: Issue with the function [Import from OCLM History](<srr-editor-import-mwb-history>) (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/issue-with-the-function-import-from-oclm-history/> "target=\"\_blank\""))
@@ -379,7 +379,7 @@
 
 
 * &nbsp;
-  * Update: You can now specify if an event is the [Memorial](<msa-options-special-events#INCLUDE\_AS\_MEMORIAL>) the **Special Events Manager**. (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/do-we-need-improvements-for-displaying-the-memorial-on-the-schedule> "target=\"\_blank\""))
+  * Update: You can now specify if an event is the [Memorial](<msa-database-special-events#INCLUDE\_AS\_MEMORIAL>) the **Special Events Manager**. (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/do-we-need-improvements-for-displaying-the-memorial-on-the-schedule> "target=\"\_blank\""))
 
 | ![Note Icon](<lib/IMG\_Note.png>)Please note that any changes you make to existing special events will only be detected on **new** Midweek Meeting schedules. |
 | --- |

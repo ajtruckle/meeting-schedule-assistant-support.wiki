@@ -1,80 +1,56 @@
 # Bethel Speaker Service Talk
 
-![Notes Icon](<lib/IMG\_Note.png>)Have a read of this [help topic](<msa-advanced-mwb>) to get a basic understanding of what is involved with advanced customization.
-
-# Introduction
-
-All built-in **workbook** **templates** can display the **Bethel Speaker Service Talk** event on your schedule. They are designed to complement the look and feel of default **Workbook S-140** schedule.
-
-Feel free to copy the templates and customize it as you see fit and from herein it is assumed that you are already familiar with advanced customization.
-
-## Quick Navigation
-
-* [Underlying XML](<msa-advanced-events-bethel-spkr#UNDERLYING\_XML>)
-* [Bethel Speaker Service Talk](<msa-advanced-events-bethel-spkr#BETHEL\_SPEAKER\_SERVICE\_TALK>)
-* [Song Titles](<msa-advanced-events-bethel-spkr#SONG\_TITLES>)
-* [Stylesheet Classes](<msa-advanced-events-bethel-spkr#STYLESHEET\_CLASSES>)
-
-***
-
-## Underlying XML
-
-The **Bethel Speaker Service Talk** event is included in the Special Events XML database, using the following syntax.
-
-![Notes Icon](<lib/IMG\_Note.png>)Long lines have been word-wrapped for ease of reading.
-
-| \<**SpecialEvent**\> &nbsp; &nbsp; \<**Event**\>**Saturday Service Talk**\</**Event**\> &nbsp; &nbsp; \<**Location**\>**Videoconferencing**\</**Location**\> &nbsp; &nbsp; \<**Date** Day="**14**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; DayShort="**Sat**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; DayFull="**Saturday**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Month="**5**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; MonthShort="**May**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; MonthFull="**May**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Year="**2022**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Memorial="**0**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; AllDayEvent="**0**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; StartTime12="**7:00**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; StartTime24="**19:00**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; EndTime12="**8:00**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; EndTime24="**20:00**" MidweekEvent="**0**"\>**14/05/2022**\</**Date**\> &nbsp; &nbsp; \<**BethelSpeakerServiceTalk**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**SongOpen** Title="**Jehovah’s Attributes**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; StartTime12="**7:00**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; StartTime24="**19:00**"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; EndTime12="**7:05**" EndTime24="**19:05**" DurationShort="**5 min.**"\>**1**\</**SongOpen**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**VideoConferenceHost**\>**Name 1**\</**VideoConferenceHost**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**VideoConferenceCohost**\>**Name 2**\</**VideoConferenceCohost**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**Chairman**\>**Name 3**\</**Chairman**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**PrayerOpen**\>**Name 4**\</**PrayerOpen**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**PrayerClose**\>**Name 5**\</**PrayerClose**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**Speaker** StartTime12="**7:05**" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; StartTime24="**19:05**" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; EndTime12="**8:05**" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; EndTime24="**20:05**" DurationShort="**60 min.**"\>**Name 5**\</**Speaker**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**Theme**\>**How Does Jehovah Help Us?**\</**Theme**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**SongEnd** Title="**Jehovah Is Your Name**" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; StartTime12="**8:05**" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; StartTime24="**20:05**" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; EndTime12="**8:10**" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; EndTime24="**20:10**" DurationShort="**5 min.**"\>**2**\</**SongEnd**\> &nbsp; &nbsp; \</**BethelSpeakerServiceTalk**\> \</**SpecialEvent**\> |
-| --- |
-
-
-## Bethel Speaker Service Talk
-
-Use this template to display the event on your schedule. Please note the following:
-
-* The special event **Description** is used as the **Heading**.
-* The **Videoconference** information is only included when both assignments have been provided.
-
-| \<\!-- ***Bethel Speaker Service Talk Event*** --\> \<**xsl:template** match="**BethelSpeakerServiceTalk**"\> &nbsp; &nbsp; \<**table** class="**tableBethelSpeakerServiceTalk**"\> &nbsp; &nbsp; &nbsp; &nbsp; \<**colgroup**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**col** class="**columnTime**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**col** class="**columnPublicTalk**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**col** class="**columnName**"/\> &nbsp; &nbsp; &nbsp; &nbsp; \</**colgroup**\> &nbsp; &nbsp; &nbsp; &nbsp; \<\!-- ***Row: Heading*** --\> &nbsp; &nbsp; &nbsp; &nbsp; \<**tr**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**td** class="**cellWEEKEND**" colspan="**3**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**div** class="**textBethelSpeakerHeading**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**../Event**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**div**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; &nbsp; &nbsp; \</**tr**\> &nbsp; &nbsp; &nbsp; &nbsp; \<\!-- ***Date and Chairman*** --\> &nbsp; &nbsp; &nbsp; &nbsp; \<**tr**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**td** class="**cellWEEKEND**" colspan="**2**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**div** class="**textBethelSpeakerDate**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**../Date/@DayFull**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:text**\> \</**xsl:text**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**../Date/@Day**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:text**\> **\|** \</**xsl:text**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**../Date/@MonthFull**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**div**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**div** class="**floatRight textHeadingLabel**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**//Labels/PTS\_Chairman**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**div**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**td** class="**cellName**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**Chairman**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; &nbsp; &nbsp; \</**tr**\> &nbsp; &nbsp; &nbsp; &nbsp; \<\!-- ***Row: Host and Co-host (if both names provided)*** --\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:if** test="**VideoConferenceHost \!= '' and VideoConferenceCohost \!= ''**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**tr**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**td** colspan="**2**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**div** class="**floatRight**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**//Labels/VideoConferenceHost**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**br**/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**//Labels/VideoConferenceCohost**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**div**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**td** class="**cellName**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**VideoConferenceHost**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**br**/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**VideoConferenceCohost**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**tr**\> &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:if**\> &nbsp; &nbsp; &nbsp; &nbsp; \<\!-- ***Row: Opening Song and Opening Prayer*** --\> &nbsp; &nbsp; &nbsp; &nbsp; \<**tr**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**SongOpen**" mode="**BethelSpeakerServiceTalk**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**PrayerOpen**" /\> &nbsp; &nbsp; &nbsp; &nbsp; \</**tr**\> &nbsp; &nbsp; &nbsp; &nbsp; \<\!-- ***Row: Service Talk Theme and Speaker*** --\> &nbsp; &nbsp; &nbsp; &nbsp; \<**tr**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**td** class="**cellTime**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**Speaker/@EndTime24**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**td** class="**cellTheme**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**span** class="**bulletBSST**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:text**\>**\&#8226;**\</**xsl:text**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**span**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**span** class="**textPTSLabel**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**//Labels/PTS\_Theme**"/\>**:** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**span**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:text**\> \</**xsl:text**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**span** class="**textPTSValue**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**Theme**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**span**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**div** class="**floatRight**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**//Labels/PTS\_Speaker**"/\>**:** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**div**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**td** class="**cellName**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**Speaker**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; &nbsp; &nbsp; \</**tr**\> &nbsp; &nbsp; &nbsp; &nbsp; \<\!-- ***Row: Closing Song and Closing Prayer*** --\> &nbsp; &nbsp; &nbsp; &nbsp; \<**tr**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**SongEnd**" mode="**BethelSpeakerServiceTalk**" /\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**Speaker**" /\> &nbsp; &nbsp; &nbsp; &nbsp; \</**tr**\> &nbsp; &nbsp; \</**table**\> \</**xsl:template**\> |
-| --- |
-
-
-Apply the above template when you want to display the special event on your schedule. For example:
-
-| \<\!-- ***Cater for Bethel Speaker Service Talk*** --\> \<**xsl:apply-templates** select="**SpecialEvent/BethelSpeakerServiceTalk**"/\> |
-| --- |
-
-
-There is an adjustment that you will need to make to to the existing script to ensure the **Weekend Meeting** continues to display on the schedule.
-
-![Notes Icon](<lib/IMG\_Note.png>)Long lines have been word-wrapped for ease of reading.
-
-| \<\!-- ***Weekend Meeting*** --\> \<**xsl:if** test="**@SpecialEvent=0**&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **or @CircuitVisit=1**&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **or (SpecialEvent/Date/@MidweekEvent=1 and SpecialEvent/Date/@Memorial=1)**&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **or count(SpecialEvent/BethelSpeakerServiceTalk) = 1**"\> &nbsp; &nbsp; \<\!-- ***Possible options are:*** --\> &nbsp; &nbsp; \<\!-- ***1. Normal meeting*** --\> &nbsp; &nbsp; \<\!-- ***2. Circuit Visit*** --\> &nbsp; &nbsp; \<\!-- ***3. Midweek Memorial*** --\> &nbsp; &nbsp; \<\!-- ***4. Bethel Speaker Service Talk Weekend*** --\> &nbsp; &nbsp; \<**xsl:apply-templates** select="**PUBLICTALK**"/\> \</**xsl:if**\> |
-| --- |
-
-
-An extra clause was added to the test.
-
-## Song Titles
-
-Use this **template** to display the two song numbers on the schedule.
-
-| \<\!--***Displays the song information for Bethel Speaker Service Talk Event*** --\> \<**xsl:template** match="**SongOpen \| SongEnd**" mode="**BethelSpeakerServiceTalk**"\> &nbsp; &nbsp; \<**td** class="**cellTime**"\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**@EndTime24**"/\> &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; \<**td** class="**cellTheme**"\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:if** test="**. \!= 0**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**span** class="**bulletBSST**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:text**\>**\&#8226;**\</**xsl:text**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**span**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**span** class="**textSongLabel**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**//Labels/Song**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**span**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**span** class="**textSongNumber**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**.**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**span**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**span** class="**textSongTitle**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**@Title**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**span**\> &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:if**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**div** class="**floatRight**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**//Labels/Prayer**"/\> &nbsp; &nbsp; &nbsp; &nbsp; \</**div**\> &nbsp; &nbsp; \</**td**\> \</**xsl:template**\> |
-| --- |
-
-
-![Notes Icon](<lib/IMG\_Note.png>)The song information is not displayed when the song number has a value of 0. This value represents the first (blank) item in the drop-down list of song titles on the [Bethel Speaker Service Talk](<msa-options-special-events-bspkr>) window.
-
-## Stylesheet Classes
+# Stylesheet Classes
 
 These **classes** have been provided for you to customize how the information is displayed. These can be found towards the end of the stylesheet:
 
-| **.tableBethelSpeakerServiceTalk** { &nbsp; &nbsp; **margin-bottom**: 2mm; }&nbsp; **.textBethelSpeakerHeading** { &nbsp; &nbsp; **padding**: 1mm; &nbsp; &nbsp; **color**: #fff; &nbsp; &nbsp; **background-color**: #FD00FF; &nbsp; &nbsp; **width**: 90mm; &nbsp; &nbsp; **font-size**: 12pt; &nbsp; &nbsp; **font-weight**: 700; &nbsp; &nbsp; **text-transform**: uppercase; &nbsp; &nbsp; **vertical-align**: middle; }&nbsp; **.textBethelSpeakerDate** { &nbsp; &nbsp; **padding-left**: 1mm; &nbsp; &nbsp; **float**: left; &nbsp; &nbsp; **text-transform**: uppercase; &nbsp; &nbsp; **font-size**: 11pt; &nbsp; &nbsp; **font-weight**: 700; }&nbsp; **.bulletBSST** { &nbsp; &nbsp; **padding-right**: 1mm; &nbsp; &nbsp; **color**: #FD00FF; &nbsp; &nbsp; **font-weight**: normal; } |
-| --- |
+**.tableBethelSpeakerServiceTalk** {\
+&nbsp; &nbsp; **margin-bottom**: 2mm;\
+}\
+\
+**.textBethelSpeakerHeading** {\
+&nbsp; &nbsp; **padding**: 1mm;\
+&nbsp; &nbsp; **color**: #fff;\
+&nbsp; &nbsp; **background-color**: #FD00FF;\
+&nbsp; &nbsp; **width**: 90mm;\
+&nbsp; &nbsp; **font-size**: 12pt;\
+&nbsp; &nbsp; **font-weight**: 700;\
+&nbsp; &nbsp; **text-transform**: uppercase;\
+&nbsp; &nbsp; **vertical-align**: middle;\
+}\
+\
+**.textBethelSpeakerDate** {\
+&nbsp; &nbsp; **padding-left**: 1mm;\
+&nbsp; &nbsp; **float**: left;\
+&nbsp; &nbsp; **text-transform**: uppercase;\
+&nbsp; &nbsp; **font-size**: 11pt;\
+&nbsp; &nbsp; **font-weight**: 700;\
+}\
+\
+**.bulletBSST** {\
+&nbsp; &nbsp; **padding-right**: 1mm;\
+&nbsp; &nbsp; **color**: #FD00FF;\
+&nbsp; &nbsp; **font-weight**: normal;\
+}
 
+&nbsp;
 
 The **tableBethelSpeakerServiceTalk** class needs to be added to the print section of the CSS file too:
 
-| @media print { &nbsp; &nbsp; **body** { &nbsp; &nbsp; &nbsp; &nbsp; **background**: #FFF; &nbsp; &nbsp; }&nbsp; &nbsp; &nbsp; **.containerPage, .containerMeeting,** &nbsp; &nbsp; &nbsp; **.tableDATE, .tableHEADING, .tableTFGW,** &nbsp; &nbsp; &nbsp; **.tableAYFM, .tableLAC, .tableWeekend, .tableBethelSpeakerServiceTalk** { &nbsp; &nbsp; &nbsp; &nbsp; **width**: 99%; &nbsp; &nbsp; &nbsp; &nbsp; **min-width**: 99%; &nbsp; &nbsp; &nbsp; &nbsp; **max-width**: 99%; &nbsp; &nbsp; &nbsp; &nbsp; **padding-left**: 0; &nbsp; &nbsp; &nbsp; &nbsp; **padding-right**: 0; &nbsp; &nbsp; &nbsp; &nbsp; **margin-left**: auto; &nbsp; &nbsp; &nbsp; &nbsp; **margin-right**: auto; &nbsp; &nbsp; } } |
-| --- |
-
-
+@media print {\
+&nbsp; &nbsp; **body** {\
+&nbsp; &nbsp; &nbsp; &nbsp; **background**: #FFF;\
+&nbsp; &nbsp; }\
+\
+**&nbsp; &nbsp; .containerPage, .containerMeeting,** \
+**&nbsp; &nbsp; .tableDATE, .tableHEADING, .tableTFGW,** \
+**&nbsp; &nbsp; .tableAYFM, .tableLAC, .tableWeekend, .tableBethelSpeakerServiceTalk** {\
+&nbsp; &nbsp; &nbsp; &nbsp; **width**: 99%;\
+&nbsp; &nbsp; &nbsp; &nbsp; **min-width**: 99%;\
+&nbsp; &nbsp; &nbsp; &nbsp; **max-width**: 99%;\
+&nbsp; &nbsp; &nbsp; &nbsp; **padding-left**: 0;\
+&nbsp; &nbsp; &nbsp; &nbsp; **padding-right**: 0;\
+&nbsp; &nbsp; &nbsp; &nbsp; **margin-left**: auto;\
+&nbsp; &nbsp; &nbsp; &nbsp; **margin-right**: auto;\
+&nbsp; &nbsp; }\
+}

@@ -54,7 +54,7 @@ However, a new feature has been implemented to allow you to make the help docume
 ![New Version Icon](<lib/IMG\_NewVersion.png>)**Version 19.1.4 - 2019 Edition** (20th June 2019)
 
 * &nbsp;
-  * Update: Special Events for [Foreign-Language Groups](<msa-options-special-events#FOREIGN\_LANGUAGE\_GROUP>). (MantisBT: 0000838).
+  * Update: Special Events for [Foreign-Language Groups](<msa-database-special-events#FOREIGN\_LANGUAGE\_GROUP>). (MantisBT: 0000838).
   * Update: [Auxiliary Classes](<mwb-editor-section3#AUX\_CLASSROOM>) can now be assigned during the Circuit Visit. This is when you are using [Foreign Language Group](<mwb-editor-foreign-lg>) mode. This change is in harmony with the **S-38 instructions, paragraph 10**. (MantisBT: 0000839).
   * Update: Implemented a **new tool** for [Monthly Volunteers](<mwb-editor-data-volunteering>). Gmail users are no longer required to [allow less secure apps](<https://support.google.com/accounts/answer/6010255?hl=en> "target=\"\_blank\"") in their profile. Instead, go to the **Email Settings** window and click the new [Connect to Google](<msa-options-email#CONNECT\_TO\_GOOGLE>) check option. This new tool needs to be **authorised**. Read about the authorisation process [here](<msa-options-email-google>). (MantisBT: 0000840).
   * Update: [Preview in Browser](<mwb-editor-file-menu#PREVIEW\_IN\_BROWSER>) feature has been improved. You can now preview the schedule in a number of different Internet Browsers (if they are installed).

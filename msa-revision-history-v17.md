@@ -102,7 +102,7 @@ Note: Phase 3 during *December 2017* and final phase 4 during *March 2018*.
   * Update: Add **non-Publisher** to the options for those in the [Publisher Database](<msa-database-publishers>) (MantisBT: 0000688)
   * Update: Italian title of song 121 is changed (MantisBT: 0000689)
   * Bug: *Sing Out Joyfully To Jehovah* in **Haitian Creole** had several typographical errors.
-  * Update: **Custom** Special Event [duration and reminder](<msa-options-special-events#duration>) for **Google Calendar** entries (MantisBT: 0000685)
+  * Update: **Custom** Special Event [duration and reminder](<msa-database-special-events#duration>) for **Google Calendar** entries (MantisBT: 0000685)
   * Bug: [Upgrade Publisher Database](<msa-database-publishers>) was failing in certain scenarios.
   * Minor bug fixes.
 

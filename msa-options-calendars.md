@@ -63,7 +63,7 @@ Select the **calendar** that you would like to use with *Meeting Schedule Assist
 
 ## Location
 
-A default location can be specified for each calendar event. This will usually be the address of your Kingdom Hall. More details are provided [here](<msa-options-special-events#LOCATION>) about the benefits of specifying locations.
+A default location can be specified for each calendar event. This will usually be the address of your Kingdom Hall. More details are provided [here](<msa-database-special-events#LOCATION>) about the benefits of specifying locations.
 
 ![Image](<lib/DLG\_CalendarOptions\_Location.png>)
 

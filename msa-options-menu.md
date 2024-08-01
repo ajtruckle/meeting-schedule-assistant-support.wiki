@@ -26,12 +26,6 @@ Details how to manage the default [Headings](<msa-options-headings>) used on new
 
 The [Reminders](<msa-options-reminders>) system, when integrated with the Meeting Editor, automatically generates pop-up messages. These reminders serve as prompts to keep track of important tasks or events related to the meetings.
 
-## Special Events
-
-An overview of the [Special Events](<msa-options-special-events>) manager. By keeping special events correct and up to date, they will automatically get included on new schedules. Special events will also be indicated on the main calendars by using a **bold** font.
-
-![Notes Icon](<lib/IMG\_Note.png>)You can hover the mouse over the bold dates on the calendar to see the description of the special event.
-
 ## Calendar Options
 
 Details how to set-up the application to synchronize assignments with **Google** or **Outlook [**Calendars](<msa-options-calendars>). The idea is that you share this calendar with the publishers and thus they will have access to all assignments using their mobile devices.

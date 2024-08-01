@@ -4,8 +4,8 @@
 
 * &nbsp;
   * ![Image](<lib/IMG\_Bug.png>) Fixed an issue with **adding** a publisher to the [Publishers Database](<msa-database-publishers>).
-  * ![Image](<lib/IMG\_Bug.png>) Fixed an issue with setting the special event **type** on the [Special Events](<msa-options-special-events>) manager.
-  * ![Image](<lib/IMG\_New.png>) You can now press the **Del** key to [delete](<msa-options-special-events#DELETEEVENT>) the selected special event in the **Special Events** manager.
+  * ![Image](<lib/IMG\_Bug.png>) Fixed an issue with setting the special event **type** on the [Special Events](<msa-database-special-events>) manager.
+  * ![Image](<lib/IMG\_New.png>) You can now press the **Del** key to [delete](<msa-database-special-events#DELETEEVENT>) the selected special event in the **Special Events** manager.
   * ![Image](<lib/IMG\_New.png>) You can now press the **Del** key to [delete](<msa-database-publishers#PUBLISHERS\_LIST>) the selected publisher in the **Publishers Database** manager.
   * ![Image](<lib/IMG\_New.png>) You can now press the **Del** key to **delete** the selected custom assignment in the [Custom Assignments](<msa-options-custom-assign>) manager.
   * ![Image](<lib/IMG\_New.png>) You can now press the **Del** key to **delete** the selected reminder in the [Reminders](<msa-options-reminders>) window.
@@ -278,7 +278,7 @@
 * &nbsp;
   * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated **Danish** public talk titles (#73, #77, #81, #86, #88, #89, #129).
   * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated **English** public talk titles (#34, #68, #93, #95, #100, #101, #129).
-  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue with syncing [Memorial](<msa-options-special-events-memor>) special events to online calendars.
+  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue with syncing [Memorial](<msa-database-specialevents-mem>) special events to online calendars.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The [Edit Duty Assignments](<mwb-editor-edit-duty-assign#MEETING\_DATE>) tool did not include the last meeting date in the drop-down list.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The [Preview in Browser](<mwb-editor-file-menu#PREVIEW\_IN\_BROWSER>) sub-menu was not populated with the available browsers. This bug was caused when we adjusted the **File** menu for the new **Transfer** feature.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now [Link the Chairman and Opening Prayer](<mwb-editor-section1#LINK\_CHAIRMAN\_OPENING\_PRAYER>) assignments on the **Meeting Editor** (just like you can on the **Weekend Meeting Editor**).
@@ -317,7 +317,7 @@
   * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated **Punjabi** song titles (#70, #72, #94, #100, #106).
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_SRR.png>) The **Assignments Editor** now prompts to save your changes when you [close](<srr-editor#EXIT>) it#8202;**.**&nbsp;
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_SRR.png>) The **Zoom Attendant** assignment has been added to the **Assignments Editor**. This might cause some settings in the editor to reset. Please check as required.
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now provide [Memorial](<msa-options-special-events-memor>) information and all default **Workbook-S-140** templates have been updated to support it.
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now provide [Memorial](<msa-database-specialevents-mem>) information and all default **Workbook-S-140** templates have been updated to support it.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Complete overhaul of the **Workbook** templates#8202;**.** These now show the **Zoom Attendant**.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Generic Importer](<msa-pub-db-import-generic>) (for assignment history) now supports the **Zoom Attendant** assignment#8202;**.**&nbsp;
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Meeting Editor** now prompts to save your changes when you [close](<mwb-editor-overview#EXIT>) it#8202;**.**&nbsp;

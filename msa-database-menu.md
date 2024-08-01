@@ -24,6 +24,12 @@ Use the [Field Service Group Manager](<msa-group-manager>) to add, edit, or dele
 
 Detailed information about the [Public Talks](<msa-database-publictalks>) database. From here you can manage information about each outline.
 
+## Special Events
+
+An overview of the [Special Events](<msa-database-special-events>) manager. By keeping special events correct and up to date, they will automatically get included on new schedules. Special events will also be indicated on the main calendars by using a **bold** font.
+
+![Notes Icon](<lib/IMG\_Note.png>)You can hover the mouse over the bold dates on the calendar to see the description of the special event.
+
 ## Options
 
 Customise text colours, memo label descriptions and other settings on the [Options](<msa-database-options>) window.

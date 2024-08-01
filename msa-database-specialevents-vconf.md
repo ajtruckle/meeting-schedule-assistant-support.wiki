@@ -29,16 +29,16 @@ Here is an example of how these events look like on the schedule when you use th
 
 ![Videoconference Sample Schedule](<lib/DLG\_VideoConf\_Sample.png>)
 
-Feel free to copy the supplied template and adjust the **look and feel** as required to suit your taste. Information about [customization](<msa-options-special-events-vconf#CUSTOMIZATION>) can be found at the end of this help topic.
+Feel free to copy the supplied template and adjust the **look and feel** as required to suit your taste. Information about [customization](<msa-database-specialevents-vconf#CUSTOMIZATION>) can be found at the end of this help topic.
 
 ## Configuration
 
 There are several things that you can specify for the videoconference event:
 
-1. [Image Details](<msa-options-special-events-vconf#IMAGE\_DETAILS>)
-1. [Text Before Image](<msa-options-special-events-vconf#TEXT\_BEFORE\_IMAGE>)
-1. [Text After Image](<msa-options-special-events-vconf#TEXT\_AFTER\_IMAGE>)
-1. [Videoconference Type](<msa-options-special-events-vconf#VIDEOCONFERENCE\_TYPE>)
+1. [Image Details](<msa-database-specialevents-vconf#IMAGE\_DETAILS>)
+1. [Text Before Image](<msa-database-specialevents-vconf#TEXT\_BEFORE\_IMAGE>)
+1. [Text After Image](<msa-database-specialevents-vconf#TEXT\_AFTER\_IMAGE>)
+1. [Videoconference Type](<msa-database-specialevents-vconf#VIDEOCONFERENCE\_TYPE>)
 
 ### Step 1 - Image Details
 
@@ -50,7 +50,7 @@ Where can you find a suitable image? One thing you can do is navigate to the JW.
 
 ![Image information](<lib/DLG\_VideoConf\_ImageInfo.png>)
 
-A slider has been provided for you to specify the width of the image on the schedule. You can select a percentage within the range 50% - 100% and the default is 80% which gives a nice margin on either side. You can [adjust](<msa-options-special-events-vconf#CUSTOMIZATION>) the template script if you desire a percentage outside of this range.
+A slider has been provided for you to specify the width of the image on the schedule. You can select a percentage within the range 50% - 100% and the default is 80% which gives a nice margin on either side. You can [adjust](<msa-database-specialevents-vconf#CUSTOMIZATION>) the template script if you desire a percentage outside of this range.
 
 ![Notes Icon](<lib/IMG\_Note.png>)The image is displayed from the **path** you select. So if you delete the image, rename it or move it, it will no longer be visible on the schedule.
 
@@ -74,7 +74,7 @@ You can likewise provide multiline text that is displayed after the image on the
 
 *Please conclude with a prayer.*
 
-![Notes Icon](<lib/IMG\_Note.png>)The template that has been provided will display this text *after* the **Description** of the special event. The **Description** is maintained on the [Special Events Manager](<msa-options-special-events#EVENT\_DETAILS>).
+![Notes Icon](<lib/IMG\_Note.png>)The template that has been provided will display this text *after* the **Description** of the special event. The **Description** is maintained on the [Special Events Manager](<msa-database-special-events#EVENT\_DETAILS>).
 
 ### Step 4 - Type of Videoconference
 

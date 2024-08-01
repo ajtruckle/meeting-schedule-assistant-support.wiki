@@ -283,7 +283,7 @@
   * Update: Unique history assignment of prayers (MantisBT: 0000471).
   * Help: Revised [MWB Overview](<mwb-editor-overview>) topic.
   * Help: Revised [Options](<msa-options-settings>) topic.
-  * Help: Revised [Special Events](<msa-options-special-events>) topic.
+  * Help: Revised [Special Events](<msa-database-special-events>) topic.
   * Help: New [Christian Life and Ministry Editor](<mwb-editor>) topic (including details about [advanced customization](<mwb-editor#Advanced\_Customization>) and [volunteering](<mwb-editor#volunteering>)).
   * Translation: Songs #143, #144, #145 provided for (MantisBT: 0000383):\
 \- Haitian Creole\

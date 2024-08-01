@@ -205,10 +205,10 @@ Google.Apis.Core.1.51.0 -\> Google.Apis.Core.1.52.0
 ### ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 21.1.4 - 2021 Edition (30th May 2021)
 
 * &nbsp;
-  * ![Image](<lib/IMG\_New.png>) The [Special Events](<msa-options-special-events>) manager now warns you if you forget to **Apply Changes** before selecting another special event.
-  * ![Image](<lib/IMG\_New.png>) Added a **Help** button to the [Videoconferencing](<msa-options-special-events-vconf>) window.
-  * ![Image](<lib/IMG\_New.png>) A **tooltip** is now displayed when you hover the mouse over the [Videoconferencing](<msa-options-special-events#VIDEOCONFERENCING>) button on the **Special Events** manager window.
-  * ![Image](<lib/IMG\_New.png>) Added a [Copy Event](<msa-options-special-events#COPYEVENT>) button to the [Special Events](<msa-options-special-events>) manager window.
+  * ![Image](<lib/IMG\_New.png>) The [Special Events](<msa-database-special-events>) manager now warns you if you forget to **Apply Changes** before selecting another special event.
+  * ![Image](<lib/IMG\_New.png>) Added a **Help** button to the [Videoconferencing](<msa-database-specialevents-vconf>) window.
+  * ![Image](<lib/IMG\_New.png>) A **tooltip** is now displayed when you hover the mouse over the [Videoconferencing](<msa-database-special-events#VIDEOCONFERENCING>) button on the **Special Events** manager window.
+  * ![Image](<lib/IMG\_New.png>) Added a [Copy Event](<msa-database-special-events#COPYEVENT>) button to the [Special Events](<msa-database-special-events>) manager window.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Meeting Editor** now automatically looks for **new** special events when opening existing **MWB** schedule files.
   * ![Image](<lib/IMG\_New.png>) You can now fine tune the displayed list of publishers on the **Publishers Database** window by using a new drop-down [filter menu](<msa-database-publishers#EXTRA\_PUBLISHER\_FILTER>).
   * ![Image](<lib/IMG\_New.png>) A new [text filter](<msa-database-publishers#FILTER\_BY\_NAME>) has been added to the **Publishers Database** window. This filter allows you to limit the displayed list of publishers **by name**.
@@ -329,7 +329,7 @@ NLog.Schema.4.7.6 -\> NLog.Schema.4.7.8
 * &nbsp;
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) The **Videoconference** information was not being saved to the database when using [Set Special Event](<srr-editor-menus#SPECIAL\_EVENTS>) within the **Assignments Editor**.
   * ![Image](<lib/IMG\_Bug.png>) Fixed issue with **Uninstaller**.
-  * ![Image](<lib/IMG\_New.png>) You can now indicate the [type](<msa-options-special-events-vconf#VIDEOCONFERENCE\_TYPE>) of the videoconference. This affects what is displayed on the schedule.
+  * ![Image](<lib/IMG\_New.png>) You can now indicate the [type](<msa-database-specialevents-vconf#VIDEOCONFERENCE\_TYPE>) of the videoconference. This affects what is displayed on the schedule.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Using **Refresh** on the Meeting Editor preview [context menu](<mwb-editor-section7#CONTEXT\_MENU>) was not working like **Refresh** on the **View** menu.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now [Include next weeks students](<mwb-editor-chairman-notes#INCLUDE\_NEXT\_WEEKS\_STUDENTS>) in the **Concluding Comments** section of the **Chairman's Worksheet Notes**. This feature is **off** by default and can be changed using the new [Set Defaults](<mwb-editor-options-menu#SET\_DEFAULTS>) sub-menu found on the **Options** menu. Click the link to find out more.
 

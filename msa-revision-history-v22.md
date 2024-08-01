@@ -145,8 +145,8 @@
 
 * &nbsp;
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The [Weekend Meeting](<mwb-editor-weekend-meeting>) was not synchronizing to the **Google** / **Outlook Calendar** when there was a **Midweek Memorial** special event.
-  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) In certain situations any changes made to [Special Events](<msa-options-special-events>) were not being detected when opening a **MWB** data file#8202;**.**
-  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The **Videoconference** information is now reset (if required) when you click [Apply Changes](<msa-options-special-events#APPLY\_CANCEL\_CHANGES>) on the **Special Events Manager** window. This change in behaviour was added to prevent the **Meeting Editor** from constantly telling you that the special events had been modified when opening the MWB file.
+  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) In certain situations any changes made to [Special Events](<msa-database-special-events>) were not being detected when opening a **MWB** data file#8202;**.**
+  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The **Videoconference** information is now reset (if required) when you click [Apply Changes](<msa-database-special-events#APPLY\_CANCEL\_CHANGES>) on the **Special Events Manager** window. This change in behaviour was added to prevent the **Meeting Editor** from constantly telling you that the special events had been modified when opening the MWB file.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The names in the [Assignment History](<mwb-editor-weekend-meeting#ASSIGNMENT\_HISTORY>) list on the **Weekend Meeting** window are now limited to those in the **Publishers Database**. This change in behaviour was added to prevent an ever increasing list of visiting **Home Speakers** from displaying for the **Closing Prayer** assignment.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue on the **Weekend Meeting** window. If you selected the **Chairman** from the **Assignment History** list, and the [Link](<mwb-editor-weekend-meeting#LINK\_CHAIRMAN\_OPENING\_PRAYER>) was active, the **Opening Prayer** assignment would not stay in sync.
   * ![Image](<lib/IMG\_Bug.png>) Fixed several issues with how the **Publishers Database** was saving **Custom Assignment** information.
@@ -161,7 +161,7 @@
 * &nbsp;
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_Workbook.png>) Monthly workbook data in **Cibemba**.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_Language.png>) Partial translation: **Cibemba**.
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now include a [Bethel Speaker Service Talk](<msa-options-special-events-bspkr>) special event on your schedule.
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now include a [Bethel Speaker Service Talk](<msa-database-specialevents-bspkr>) special event on your schedule.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) Resolved some minor bugs that were lurking in the background\!
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Resolved some minor bugs that were lurking in the background\!
   * Internal: Updated **Google Calendar Interface** NuGet Packages:\

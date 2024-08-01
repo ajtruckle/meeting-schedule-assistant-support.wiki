@@ -1,14 +1,5 @@
 # Special Events
 
-* [Bethel Speaker Service Talk ](<msa-advanced-events-bethel-spkr>)\
-This help topic provides advanced information about custom scripting for Bethel Speaker Service Talk events.
-
-- [Memorial ](<msa-advanced-events-memorial>)\
-This help topic provides advanced information about custom scripting for Memorial events.
-
-* [Videoconference ](<msa-advanced-events-videoconf>)\
-This help topic provides advanced information about custom scripting for Videoconference events.
-
 # Overview
 
 The Special Events are stored in a XML database file named **MSA\_SpecialEventsDatabase.xml**, which is located in the software's user data folder. This database utilizes the **msa** namespace to structure and manage event data efficiently.&nbsp;
@@ -193,3 +184,12 @@ Here’s a breakdown of its components:
        * **Content**: Number of units before the event when the reminder should be sent.
 
 This structure ensures all necessary information for a special event is well-organized and easily accessible for you to use in your own custom report scripts.
+
+* [Bethel Speaker Service Talk ](<msa-advanced-events-bethel-spkr>)\
+This help topic provides advanced information about custom scripting for Bethel Speaker Service Talk events.
+
+- [Memorial ](<msa-advanced-events-memorial>)\
+This help topic provides advanced information about custom scripting for Memorial events.
+
+* [Videoconference ](<msa-advanced-events-videoconf>)\
+This help topic provides advanced information about custom scripting for Videoconference events.

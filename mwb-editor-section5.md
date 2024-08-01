@@ -97,7 +97,7 @@ In addition, the schedule will adjust so that the chairman gives his final comme
 
 The **Notes and Images** button is displayed in this mode. Press it to display the [Notes and Images](<mwb-editor-notes-images>) pop-up window. Use this window to provide details about the required notes and images for the service talk.
 
-![Note Icon](<lib/IMG\_Note.png>)Consider using the [Special Events](<msa-options-special-events>) manager to specify your circuit visits. If you set the options correctly then the editor will **automatically detect** your visit when you create your new schedule.
+![Note Icon](<lib/IMG\_Note.png>)Consider using the [Special Events](<msa-database-special-events>) manager to specify your circuit visits. If you set the options correctly then the editor will **automatically detect** your visit when you create your new schedule.
 
 The Circuit Overseer will choose the closing song. You should have sufficient time to **contact him** and request this information so that your schedule can be complete.
 

@@ -149,10 +149,10 @@ As a result, some of the controls have been moved over to the right to make bett
 
 * &nbsp;
   * Partial Translation: **Aukan** (thank you to our translator\!).
-  * Update: Default times when adding a [special event](<msa-options-special-events>) (MantisBT: 0000757).
+  * Update: Default times when adding a [special event](<msa-database-special-events>) (MantisBT: 0000757).
   * Update: Added **menu item bitmaps** to the [Meeting Editor](<mwb-editor>).
   * Update: Add all of the headings to **LabelsInfo.XML** (MantisBT: 0000755).
-  * Bug: Some of the controls should be disabled on the [Special Events Manager](<msa-options-special-events>) (when there are no special events) (MantisBT: 0000756).
+  * Bug: Some of the controls should be disabled on the [Special Events Manager](<msa-database-special-events>) (when there are no special events) (MantisBT: 0000756).
   * Bug: Updating **Google Calendar** from [SRR Editor](<srr-editor>) was showing as **???** characters. Now resolved\!
   * Update: [Swap Assignments](<mwb-editor-swapassign-references#Swapping%20Assignments>).
   * Update: [Reference schedule](<mwb-editor-swapassign-references#Referenced\_Schedules>) (primarily for use with *Swap Assignments* feature).
