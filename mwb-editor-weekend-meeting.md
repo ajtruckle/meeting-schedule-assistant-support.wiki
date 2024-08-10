@@ -40,7 +40,7 @@ The other assignments are optional.
 
 Use to **hamburger** icon to [move / swap](<mwb-editor-weekend-meeting-swap>) assignments as necessary.
 
-![Note Icon](<lib/IMG\_Note.png>)Most of the dropdown lists are **dynamic**. Typing in a new name and closing the dialogue with OK will cause that name to become available in the dropdown list next time. Likewise, hovering the mouse over a name in the dropdown list and pressing DEL will cause it to be permanently removed (as long as you subsequently close the dialogue with OK\!). The only exceptions are the **Host**, **Co-host** and **Zoom Attendant** assignments which use the [Publishers Database](<msa-database-publishers>).
+![Note Icon](<lib/IMG\_Note.png>)The **Hospitality** and **Miscellaneous** dropdown lists are **dynamic**. When you enter a new name and close the dialogue by clicking OK, that name will be added to the dropdown list for future use. Similarly, if you hover over a name in the dropdown list and press DEL, it will be permanently removed — just make sure to close the dialogue by clicking OK to save the changes. The remaining assignments are managed through the [Publishers Database](<msa-database-publishers>).
 
 ## Linking Chairman and Opening Prayer
 

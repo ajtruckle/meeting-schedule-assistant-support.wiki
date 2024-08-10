@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.11 - 2024 Edition (xx.09.2024)
+
+* ![Image](<lib/IMG\_New.png>) These assignments have been added to the Publishers Database: Weekend Chairman, Weekend Prayer, Interpreter, WAtchtower Conductor, Watchtower Reader and Bible Verses Reader.&nbsp;
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.8 - 2024 Edition (04.08.2024)
 
 * ![Image](<lib/IMG\_New.png>) **Special events** are now stored in an XML database. All existing special events are automatically imported into this new database. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/79> "target=\"\_blank\""))
@@ -11,7 +15,7 @@
 * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated "Sing Out Joyfully" to Jehovah for **Sesotho (South Africa)**.
 * Internal: Updated **Scintilla**.
 * Internal: Updated **Google Calendar Interface** NuGet Packages.
-* Internal: Update **MSA Tools** NuGet Packages.
+* Internal: Updated **MSA Tools** NuGet Packages.
 
 ![New Version Icon](<lib/IMG\_NewVersion.png>)**Version 24.11.1 - 2024 Edition** (20.07.2024)
 
