@@ -130,7 +130,7 @@ The student data is exported using the S-89 11/20 assignment slip field names (t
 | **Main Hall** | &#57;00\_5\_CheckBox | &#57;00\_13\_CheckBox | &#57;00\_15\_CheckBox | Check Box08 | mainHall0 |
 | **Auxiliary Classroom 1** | &#57;00\_6\_CheckBox | &#57;00\_14\_CheckBox | &#57;00\_16\_CheckBox | Check Box09 | auxiliaryCR1\_0 |
 | **Auxiliary Classroom 2** | &#57;00\_7\_CheckBox | &#57;00\_15\_CheckBox | &#57;00\_17\_CheckBox | Check Box10 | auxiliaryCR2\_0 |
-| **Supported Languages** | All remaining languages (not mentioned for the other 4 types of S-89 Assignment slips). | Setswana TNA \| TN Turkish TRK \| TK | Haitian Creole HTC \| CR Punjabi PAN \| PJ Sranantongo SRN \| SR Zulu ZUL \| ZU | Czech CSY \| B Aukan DRK \| AKN Hindi HIN \| HI Maltese MLT \| MT Saramaccan SRM \| SRM Tamil TAI \| TL | Estonian ETI \| ST Gun GUN \| EG Malagasy MGY \| MG |
+| **Supported Languages** | All remaining languages (not mentioned for the other 4 types of S-89 Assignment slips). | Setswana TNA \| TN Turkish TRK \| TK | Haitian Creole HTC \| CR Punjabi PAN \| PJ Sranantongo SRN \| SR | Czech CSY \| B Aukan DRK \| AKN Hindi HIN \| HI Maltese MLT \| MT Saramaccan SRM \| SRM Tamil TAI \| TL | Estonian ETI \| ST Gun GUN \| EG Malagasy MGY \| MG |
 
 
 ## Multi-Slip Field Names
