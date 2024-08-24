@@ -1,8 +1,13 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.11 - 2024 Edition (14.08.2024)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.12 - 2024 Edition (xx.09.2024)
 
-* ![Image](<lib/IMG\_New.png>) These assignments have been added to the Publishers Database: Weekend Chairman, Weekend Prayer, Interpreter, WAtchtower Conductor, Watchtower Reader and Bible Verses Reader.&nbsp; (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/2> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added an **Exchange Notes** field to home/away talk assignments on the **Weekend Meeting Editor**. These notes are now included in the history database.
+* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed some minor bugs with the [CSV Importer](<mwb-editor-import-history#CSV>).
+
+![New Version Icon](<lib/IMG\_NewVersion.png>)**Version 24.11.11 - 2024 Edition** (14.08.2024)
+
+* ![Image](<lib/IMG\_New.png>) These assignments have been added to the Publishers Database: Weekend Chairman, Weekend Prayer, Interpreter, Watchtower Conductor, Watchtower Reader and Bible Verses Reader.&nbsp; (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/2> "target=\"\_blank\""))
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.8 - 2024 Edition (04.08.2024)
 
