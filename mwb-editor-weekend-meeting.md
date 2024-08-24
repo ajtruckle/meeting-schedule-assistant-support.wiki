@@ -99,9 +99,9 @@ Some talks have a **Has multimedia** label displayed, which is set by the Organi
 
 &nbsp;
 
-| ![Talk History](<lib/DLG\_Weekend\_Talk History.jpg>)Talk History This is a list of all the available talk numbers and the date they were last heard, or if appropriate, the latest date they are next **scheduled** for. The default sort order is **ascending date** order. This means the talks which have not been heard for the longest amount of time are listed **first**. You can sort with either column by clicking on the **headings**. As you select a speaker to give the home talk, his **favourite and assigned talk numbers** get highlighted in this list.&nbsp; His talks are grouped together and listed first to make it easier to see which of his talks can be heard next. Click on a talk number in the list and it will be **automatically selected** as the chosen home talk for the given date. Click on the **lookup** symbol it you want to see how has given this talk in your kingdom all and when. |
+| Talk History This is a list of all the available talk numbers and the date they were last heard, or if appropriate, the latest date they are next **scheduled** for. ![Talk History](<lib/DLG\_Weekend\_Talk History.jpg>) The default sort order is ascending date order. This means the talks which have not been heard for the longest amount of time are listed first. You can sort with either column by clicking on the headings. As you select a speaker to give the home talk, his **favourite and assigned talk numbers** get highlighted in this list.&nbsp; His talks are grouped together and listed first to make it easier to see which of his talks can be heard next. Click on a talk number in the list and it will be **automatically selected** as the chosen home talk for the given date. Click on the **lookup** symbol it you want to see how has given this talk in your kingdom all and when. |
 | --- |
-| Lookup History ![Talk history - Lookup](<lib/DLG\_Weekend\_Talk History\_Lookup.png>)The information is displayed in a popup window in descending date order. It displays: The **date** of the talk The **speaker** who was assigned The **congregation** he was from. The talk history list is a very powerful feature of the program. If used correctly, you can easily determine which talk number you would like the speaker to give. |
+| Lookup History The information is displayed in a popup window in descending date order. ![Talk history - Lookup](<lib/DLG\_Weekend\_Talk History\_Lookup.png>) It displays: The **date** of the talk The **speaker** who was assigned The **congregation** he was from. The talk history list is a very powerful feature of the program. If used correctly, you can easily determine which talk number you would like the speaker to give. |
 | ![Notes Icon](<lib/IMG\_Note.png>)Please also keep in mind that the needs of the congregation / neighbourhood should be of primary concern when selecting outlines. But using this feature can help you avoid the speaker giving the **same talk twice in a row**. |
 
 
@@ -119,7 +119,18 @@ The context menu appears slightly different when the public talk is given as a *
 
 ## Manage
 
-The **Manage** menu buttons can be used to add, edit or remove public talk [speakers](<msa-congdb-manage-speakers>) from the database. It is also possible to **move** a speaker from one congregation to **another** in the database. Use these shortcuts to avoid navigating the [Congregations Database](<mwb-editor-weekend-meeting#CONGREGATIONS\_DATABASE>) menu.
+This menu is displayed when you click the **Manage** button:
+
+![Manage congregation speakers](<lib/DLG\_Weekend\_Manage\_Speakers.png>)
+
+Here is a brief review of the available actions:
+
+* **Add**: add a new public talk [speaker](<msa-congdb-manage-speakers>) to the congregations database
+* **Edit**: edit an existing public talk [speaker](<msa-congdb-manage-speakers>) in the congregations database
+* **Delete**: delete an existing public talk [speaker](<msa-congdb-manage-speakers>) from the congregations database
+* **Change Congregation**: move the selected speaker from one congregation to another in the database
+
+![Notes Icon](<lib/IMG\_Note.png>)Use these shortcuts to avoid navigating the [Congregations Database](<mwb-editor-weekend-meeting#CONGREGATIONS\_DATABASE>) menu.
 
 ## Away Speakers
 
@@ -235,10 +246,10 @@ Displays this **help** topic.
 
 ## Lookup
 
-![Popup Lookup Window](<lib/DLG\_Weekend\_Lookup.png>)Clicking on the **Lookup** symbol will display a list of the most recent dates that the selected publisher has handled this assignment (in descending date order).
+Clicking on the **Lookup** symbol will display a list of the most recent dates that the selected publisher has handled this assignment (in descending date order).
+
+![Popup Lookup Window](<lib/DLG\_Weekend\_Lookup.png>)
 
 In addition, it will display all **upcoming** assignments for the publisher in **bold** text. This includes those future assignments on the **current** schedule, and any held in the **assignment history** file.
 
 Future assignments are included as this can be useful if you need to make changes to existing student arrangements.
-
-This window can be **resized**.
