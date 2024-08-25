@@ -2,11 +2,11 @@
 
 **Thank you for your dedication to supporting the congregation\!** If you're responsible for preparing the Christian Life and Ministry schedule in your language and are interested in volunteering to assist with providing monthly data, you might find that it doesn't require much additional effort.
 
-### Volunteer Requirements
+## Volunteer Requirements
 
 To ensure a smooth workflow, volunteers should be able to allocate time to provide the necessary details on a monthly basis without compromising other commitments.
 
-### Volunteer Tasks
+## Volunteer Tasks
 
 **Here's a step-by-step guide to your responsibilities:**
 
