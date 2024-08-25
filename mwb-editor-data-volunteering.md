@@ -29,5 +29,3 @@ To ensure a smooth workflow, volunteers should be able to allocate time to provi
 1. **Zip and Send:** Zip the file and email it to the Meeting Schedule Assistant author for uploading. You can also use **CTRL+F7** to automate this process and view a detailed progress log.
 
 **Important Note:** Only volunteers should use the **F7** function. Unauthorized use can lead to data loss. Additionally, volunteers can use **SHIFT+F6** to download the English monthly workbook (if available) as a reference.
-
-By following these steps, you can contribute significantly to the spiritual well-being of the congregation and reach a wider audience with the Christian Life and Ministry program.
