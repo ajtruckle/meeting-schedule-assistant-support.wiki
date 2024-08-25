@@ -48,9 +48,18 @@ Here is a brief review of the available actions:
 * **Edit**: edit an existing public talk [speaker](<msa-congdb-manage-speakers>) in the congregations database
 * **Delete**: delete an existing public talk [speaker](<msa-congdb-manage-speakers>) from the congregations database
 * **Change Congregation**: move the selected speaker from one congregation to another in the database
-* **Exchange Notes**: shows a popup window for you to type in a note about this talk exchange.
 
 ![Notes Icon](<lib/IMG\_Note.png>)Use these shortcuts to avoid navigating the [Congregations Database](<mwb-editor-weekend-meeting#CONGREGATIONS\_DATABASE>) menu.
+
+## Exchange Notes
+
+![Image](<lib/WM\_ExchangeNotes.png>)
+
+Shows a popup window for you to type in a note about this talk exchange. Some examples:
+
+* Email reminder sent (20/03/2024)
+* Confirmed with \[Talk Coordinator\] (10/07/23)
+* Request sent (26/04/24)
 
 ## Meeting Date and Time
 

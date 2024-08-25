@@ -153,6 +153,16 @@ Here is a brief review of the available actions:
 
 ![Notes Icon](<lib/IMG\_Note.png>)Use these shortcuts to avoid navigating the [Congregations Database](<mwb-editor-weekend-meeting#CONGREGATIONS\_DATABASE>) menu.
 
+## Exchange Notes
+
+![Image](<lib/DLG\_Weekend\_Exchange\_Notes.png>)
+
+Shows a popup window for you to type in a note about this talk exchange. Some examples:
+
+* Email reminder sent (20/03/2024)
+* Confirmed with \[Talk Coordinator\] (10/07/23)
+* Request sent (26/04/24)
+
 ## Away Speakers
 
 This is a list of away talks that have been assigned during the **same week** as the currently displayed home talk.

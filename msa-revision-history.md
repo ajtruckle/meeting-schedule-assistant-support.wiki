@@ -2,7 +2,8 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.12 - 2024 Edition (xx.09.2024)
 
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added an **Exchange Notes** field to home/away talk assignments on the **Weekend Meeting Editor**. These notes are now included in the history database.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added an [Exchange Notes](<mwb-editor-weekend-meeting#EXCHANGE\_NOTES>) field to home talk assignment on the **Weekend Meeting Editor**. These notes are now included in the history database.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added an [Exchange Notes](<mwb-editor-weekend-manage-away#EXCHANGE\_NOTES>) field to away talk assignment on the **Manage Away Talk** window. These notes are now included in the history database.
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed some minor bugs with the [CSV Importer](<mwb-editor-import-history#CSV>).
 
 ![New Version Icon](<lib/IMG\_NewVersion.png>)**Version 24.11.11 - 2024 Edition** (14.08.2024)
