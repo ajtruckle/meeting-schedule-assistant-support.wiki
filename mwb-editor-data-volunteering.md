@@ -1,29 +1,33 @@
 # Monthly Workbook Data - Volunteering
 
-If you have the responsibility of preparing the *Christian Life and Ministry* schedule, and want to be a volunteer for one of the other languages, then you may find that you won't need to take any more time than usual since you were typing the details in anyway.
+**Thank you for your dedication to supporting the congregation\!** If you're responsible for preparing the Christian Life and Ministry schedule in your language and are interested in volunteering to assist with providing monthly data, you might find that it doesn't require much additional effort.
 
-![Note Icon](<lib/IMG\_Note.png>)Volunteers need to be in a position to allocate the **time** to provide the needed details on a **monthly basis** without impacting on other secular, family and theocratic commitments.
+### Volunteer Requirements
 
-## As a volunteer, what kind of things are you required to do?
+To ensure a smooth workflow, volunteers should be able to allocate time to provide the necessary details on a monthly basis without compromising other commitments.
 
-* Step **one**: Receive your workbook in the chosen language (paper or digital).
-* Step **two**: Enter the generic schedule details into the editor
+### Volunteer Tasks
 
-  * song numbers (and if applicable, the closing song custom text)
-  * themes
-  * methods
-  * weekly bible reading
-  * student material / references / study points
-  * student settings
-  * first week of month setting
-  * congregation bible study material
-  * number of minutes
-  * Watchtower study themes
+**Here's a step-by-step guide to your responsibilities:**
 
-* Step **three**: Validate that the entered data is correct (the author of *Meeting Schedule Assistant* is not able to do this\!).
-* Step **four**: Update the active schedule detail file by pressing **F7** (or **CTRL + F7**) whilst in the editor.
-* Step **five**: Zip up the file and forward via email to the author of *Meeting Schedule Assistant* for uploading to the web space for others to be able to use.
+1. **Receive the Workbook:** Obtain the workbook in your chosen language (either physical or digital).
+1. **Enter Schedule Details:** Use the editor to input the following information:
 
-![Note Icon](<lib/IMG\_Note.png>)There is now a [facility](<msa-options-email>) in place where you can get the application to automatically zip up the file and email it on your behalf. Use **CTRL+F7** to display a detailed *progress log* of the email process.\
-\
-Only volunteers should use the **F7** function. Anyone else doing so is likely to cause loss of data to the application data files.
+   * Song numbers (and custom song text if applicable)
+   * Themes
+   * Methods
+   * Weekly Bible reading
+   * Student material, references, and study points
+   * Student settings
+   * Discussion with video items
+   * Congregation Bible study material
+   * Number of minutes
+   * Watchtower study themes
+
+1. **Validate Data:** Carefully review your entries to ensure accuracy. See the [Monthly Workbook Data - Validation](<mwb-editor-data-validation>) help topic for more information about this.
+1. **Update the Active Schedule:** Press **F7** (or **CTRL+F7**) while in the editor to update the active schedule detail file.
+1. **Zip and Send:** Zip the file and email it to the Meeting Schedule Assistant author for uploading. You can also use **CTRL+F7** to automate this process and view a detailed progress log.
+
+**Important Note:** Only volunteers should use the **F7** function. Unauthorized use can lead to data loss. Additionally, volunteers can use **SHIFT+F6** to download the English monthly workbook (if available) as a reference.
+
+By following these steps, you can contribute significantly to the spiritual well-being of the congregation and reach a wider audience with the Christian Life and Ministry program.
