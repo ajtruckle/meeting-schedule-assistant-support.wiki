@@ -42,7 +42,7 @@ Pressing **Yes** will cause the editor to export the information again (**withou
 | Student 3 item type | The third student's item type has not been specified |
 | Student 4 material | The fourth student's material has not been specified |
 | Student 4 item type | The fourth student's item type has not been specified |
-| Material Study Points | All student material study points are set to the default value of 1 - **This might be OK** |
+| Material Study Points | One or more study points might be incorrect |
 | Living 1 | The first Living As Christians item theme has not been specified |
 | Living 2 | The second Living As Christians item theme has not been specified |
 | CBS Material | The Congregation Bible Study material has not been specified |
