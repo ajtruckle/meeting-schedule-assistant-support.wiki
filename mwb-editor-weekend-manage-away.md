@@ -77,9 +77,10 @@ Use the drop-down list to select the assigned talk number. The **theme** gets di
 
 ![Notes Icon](<lib/IMG\_Note.png>)Is the public talk outline number you want to use not in the list? Use the [Submit Update](<msa-talkdb-manage-public-talks#SUBMIT\_UPDATE>) feature on the **Public Talks** database manager window to let us know.
 
-&nbsp;
+## Add to list of assigned talks
 
-| Add to list of assigned talks Click on the **hamburger** symbol to display this context menu. ![Add to list of assigned talks](<lib/DLG\_Weekend\_AddTalkToSpeaker\_Away.png>) If the talk number is not yet included in the speakers’ list of assigned talks, the menu item **Add to list of assigned talks** will be available. You will be asked to confirm whether you want to add the talk number to the selected speaker. If you answer **Yes**, it will automatically add this talk number to their list of talks. This saves you from having to go through the [Congregations Database](<msa-database-congregations>) menu navigation to do it. |
-| --- |
+Click on the **hamburger** symbol to display this context menu.
 
+![Add to list of assigned talks](<lib/DLG\_Weekend\_AddTalkToSpeaker\_Away.png>)
 
+If the talk number is not yet included in the speakers’ list of assigned talks, the menu item **Add to list of assigned talks** will be available. You will be asked to confirm whether you want to add the talk number to the selected speaker. If you answer **Yes**, it will automatically add this talk number to their list of talks. This saves you from having to go through the [Congregations Database](<msa-database-congregations>) menu navigation to do it.
