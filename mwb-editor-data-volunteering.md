@@ -28,4 +28,4 @@ To ensure a smooth workflow, volunteers should be able to allocate time to provi
 1. **Update the Active Schedule:** Press **F7** (or **CTRL+F7**) while in the editor to update the active schedule detail file.
 1. **Zip and Send:** Zip the file and email it to the Meeting Schedule Assistant author for uploading. You can also use **CTRL+F7** to automate this process and view a detailed progress log.
 
-**Important Note:** Only volunteers should use the **F7** function. Unauthorized use can lead to data loss. Additionally, volunteers can use **SHIFT+F6** to download the English monthly workbook (if available) as a reference.
+**Important Note:** Only volunteers should use the **F7** function. Unauthorized use can lead to data loss. Additionally, volunteers can use **SHIFT+F6** to download the English monthly workbook (if available) as a starting point.
