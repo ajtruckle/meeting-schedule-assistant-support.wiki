@@ -12,8 +12,6 @@ If you are creating a **new** away talk assignment, then all fields will be **em
 
 ![Notes Icon](<lib/IMG\_Note.png>)To learn more about the features of this window, glance down the table below or highlight the control you are interested in by clicking on the screenshot above.
 
-&nbsp;
-
 ## Congregation
 
 Use the drop-down list to select the **congregation** that the talk is being **given** in.
