@@ -47,7 +47,33 @@ Displays the familiar Microsoft Edge Print user interface for you to print the r
 
 ## Context Menu
 
-| ![Image](<lib/MNU\_IE\_Context\_Menu.png>)Did you know that you can right-click the preview area to display this context menu? This menu provides the following shortcuts: **Refresh** the schedule view. **Export** the schedule to CSV, HTML or PDF. [Print](<msa-talkdb-report-viewer#PRINT>) the schedule (you can also save as PDF this way). **Screenshot** The [Screenshot](<https://www.groovypost.com/howto/use-the-web-capture-tool-in-microsoft-edge-for-screenshots/> "target=\"\_blank\"") tool allows you to take screenshots of the schedule. You can use it to take sections of the schedule or the entire schedule itself. You can also use the tool to annotate your shot with comments or highlights, for example. **View \> CSS** This allows you to view the underlying **CSS stylesheet(s)** that is used (with the **XSL transformation** template) to **create** the schedule. **View \> XML** This allows you to view the underlying **XML source** that is used (with the **XSL transformation** template) to **create** the schedule. **View \> XSL** This allows you to view the underlying **XSL transformation** **template**. **View \> View Source** This allows you to view the underlying **HTML** that is used to **display** the schedule. ![Notes Icon](<lib/IMG\_Note.png>)The *View CSS / XML / XSL / Source* features are used to **customize** or **create templates**. **Find** a word or phrase on the schedule. **Open File Location** Displays the working data folder in **File Explorer** and automatically selects the active schedule template file. **Inspect** Analyse the schedule using the [Inspect](<https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/css/inspect> "target=\"\_blank\"") tool&nbsp; Click on the respective links to learn more about each of these features. |
-| --- |
+Did you know that you can right-click the preview area to display this context menu? This menu provides the following shortcuts:
 
+![Context menu](<lib/MNU\_IE\_Context\_Menu.png>)
 
+* **Refresh** the schedule view.
+* **Export** the schedule to CSV, HTML or PDF.
+* [Print](<msa-talkdb-report-viewer#PRINT>) the schedule (you can also save as PDF this way).
+* **Screenshot**\
+The [Screenshot](<https://www.groovypost.com/howto/use-the-web-capture-tool-in-microsoft-edge-for-screenshots/> "target=\"\_blank\"") tool allows you to take screenshots of the schedule. You can use it to take sections of the schedule or the entire schedule itself. You can also use the tool to annotate your shot with comments or highlights, for example.
+
+- **View \> CSS**\
+This allows you to view the underlying **CSS stylesheet(s)** that is used (with the **XSL transformation** template) to **create** the schedule.
+- **View \> XML**\
+This allows you to view the underlying **XML source** that is used (with the **XSL transformation** template) to **create** the schedule.
+- **View \> XSL**\
+This allows you to view the underlying **XSL transformation** **template**.
+- **View \> View Source**\
+This allows you to view the underlying **HTML** that is used to **display** the schedule.
+
+![Notes Icon](<lib/IMG\_Note.png>)The *View CSS / XML / XSL / Source* features are used to **customize** or **create templates**.
+
+* **Find** a word or phrase on the schedule.
+* **Open File Location**\
+Displays the working data folder in **File Explorer** and automatically selects the active schedule template file.
+* **Inspect**\
+Analyse the schedule using the [Inspect](<https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/css/inspect> "target=\"\_blank\"") tool
+
+&nbsp;
+
+Click on the respective links to learn more about each of these features.
