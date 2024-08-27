@@ -60,21 +60,22 @@ Did you know that you can right-click the preview area to display this context m
 * **Screenshot**\
 The [Screenshot](<https://www.groovypost.com/howto/use-the-web-capture-tool-in-microsoft-edge-for-screenshots/> "target=\"\_blank\"") tool allows you to take screenshots of the schedule. You can use it to take sections of the schedule or the entire schedule itself. You can also use the tool to annotate your shot with comments or highlights, for example.
 * **View \> CSS**\
-This allows you to view the underlying **CSS stylesheet(s)** that is used (with the **XSL transformation** template) to **create** the schedule.
+View the underlying **CSS stylesheets** used in conjunction with the XSL transformation template to format the schedule's appearance.
 
 - **View \> XML**\
-This allows you to view the underlying **XML source** that is used (with the **XSL transformation** template) to **create** the schedule.
+Access the raw **XML data** that, along with the XSL transformation template, is used to generate the schedule..
 - **View \> XSL**\
-This allows you to view the underlying **XSL transformation** **template**.
+View the **XSL transformation** template that processes the XML data to create the schedule.
 - **View \> View Source**\
-This allows you to view the underlying **HTML** that is used to **display** the schedule.
+View the underlying **HTML** code used to render the schedule on the page.
 
 ![Notes Icon](<lib/IMG\_Note.png>)The *View CSS / XML / XSL / Source* features are used to **customize** or **create templates**.
 
-* **Find** a word or phrase on the schedule.
+* **Find**\
+Quickly **search** for specific words or phrases within the schedule.
 * **Open File Location**\
-Displays the working data folder in **File Explorer** and automatically selects the active schedule template file.
+Open the working data folder in **File Explorer** and automatically highlight the active schedule template file.
 * **Inspect**\
-Analyse the schedule using the [Inspect](<https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/css/inspect> "target=\"\_blank\"") tool
+Analyse the schedule's structure and content using the [Inspect](<https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/css/inspect> "target=\"\_blank\"") tool for a deeper understanding.
 
 Click on the respective links to learn more about each of these features.
