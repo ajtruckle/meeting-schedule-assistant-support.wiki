@@ -30,6 +30,12 @@ An overview of the [Special Events](<msa-database-special-events>) manager. By k
 
 ![Notes Icon](<lib/IMG\_Note.png>)You can hover the mouse over the bold dates on the calendar to see the description of the special event.
 
+## Report Viewer
+
+Displays the [Report Viewer](<msa-congdb-report-viewer>) which lets you select one of several reports for printing or saving as PDF.
+
+![Notes Icon](<lib/IMG\_Note.png>)Several **Custom** templates were moved from the **Meeting Editor** to the **Report Viewer** in version 24.0.0. And a new template was added for displaying the **Field Service Group** information in a nice report. Click the link to find out more.
+
 ## Options
 
 Customise text colours, memo label descriptions and other settings on the [Options](<msa-database-options>) window.

@@ -1,12 +1,9 @@
 # Report Viewer
 
-The **Report Viewer** can be displayed from three locations in *Meeting Schedule Assistant*.
+Display the **Report Viewer** from#8202;*:*
 
-* [Database](<msa-database-publishers#REPORT\_VIEWER>) menu on the **Publishers Database** window.
-* [Congregations](<msa-database-congregations#REPORT\_VIEWER>) sub-menu on the main application **Database** menu.
-* [Congregations Database](<mwb-editor-weekend-meeting>) menu on the Weekend Meeting Editor window.
-
-And the **Congregations Database Report Viewer** can be displayed directly from the main application [toolbar](<msa#TOOLBAR>).
+* [Database](<msa-database-menu#REPORT\_VIEWER>) menu on the main application menu.
+* Directly from the main application [toolbar](<msa#TOOLBAR>).
 
 ![Report Viewer toolbar icon](<lib/MAP\_DLG\_ReportViewer\_Toolbar.png>)
 
@@ -40,9 +37,11 @@ Click this button to display a **file selection** window. You can then select **
 
 ## Setup
 
-Displays the **Congregation Database** [Setup](<msa-congdb-report-viewer-setup>) window (other Setup variations may be added in the future). Use this window to specify the type of report to create and what information to include.
+Use this window to specify the type of report to create and what information to include. The window that gets displayed depends upon which report view mode you are using:
 
-![Notes Icon](<lib/IMG\_Note.png>)The **Setup** button is *disabled* when you have displayed the **Report Viewer** from the [Publishers Database](<msa-database-publishers#REPORT\_VIEWER>) window.
+* **Congregations**: Displays the **Congregations** [Setup](<msa-congdb-report-viewer-setup>) window.&nbsp;
+* **Publishers**: The Setup button is disabled.
+* **Public Talks**: Displays the **Public Talks** [Setup](<msa-talkdb-report-viewer-setup>) window.&nbsp;
 
 ## Print
 

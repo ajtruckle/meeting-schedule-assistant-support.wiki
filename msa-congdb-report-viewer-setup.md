@@ -1,4 +1,4 @@
-# Setup
+# Setup - Congregations
 
 Click **Setup** the [Report Viewer](<msa-congdb-report-viewer>) window.
 

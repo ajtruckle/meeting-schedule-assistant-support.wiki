@@ -32,4 +32,4 @@ The following information is updated for each public talk:
 
 ## Report Viewer
 
-This will display the [Report Viewer](<msa-talkdb-report-viewer>). Select one of several reports and print or save to PDF. Other templates can be imported into the viewer, but they must begin with the term **talkdb**.
+This will display the Report Viewer. Select one of several reports and print or save to PDF. Other templates can be imported into the viewer, but they must begin with the term **talkdb**.
