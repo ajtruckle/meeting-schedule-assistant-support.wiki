@@ -1,6 +1,6 @@
 # Setup - Public Talks
 
-Click **Setup** the Report Viewer window.
+Click **Setup** the [Report Viewer](<msa-congdb-report-viewer>) window.
 
 ![Congregation database report setup button](<lib/DLG\_CongDB\_Setup\_Button.png>)
 
