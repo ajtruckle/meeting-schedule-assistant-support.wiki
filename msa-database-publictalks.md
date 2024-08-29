@@ -10,7 +10,7 @@ Let’s explore its essential features:
 
 ## Manage
 
-Displays the **Public Talks [**Manager](<msa-talkdb-manage-public-talks>) window where you can see a lot of information about each talk outline. For example:
+Displays the **Public Talks** [Manager](<msa-talkdb-manage-public-talks>) window where you can see a lot of information about each talk outline. For example:
 
 * List of dates when the talk has been assigned at your congregation.
 * List of speakers who are able to give the talk.
