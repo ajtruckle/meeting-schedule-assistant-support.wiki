@@ -1,12 +1,8 @@
 # Report Viewer
 
-Display the **Report Viewer** from:
+**Report Viewer** is available from **Database** menu:
 
-[Database](<msa-database-menu#REPORT\_VIEWER>) menu on the main application menu.
-
-* Directly from the main application [toolbar](<msa#TOOLBAR>).
-
-![Report Viewer toolbar icon](<lib/MAP\_DLG\_ReportViewer\_Toolbar.png>)
+![Database menu - Report Viewer](<lib/MNU\_ReportViewer.png>)
 
 ***
 
