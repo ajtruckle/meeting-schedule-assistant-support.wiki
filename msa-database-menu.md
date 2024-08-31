@@ -49,8 +49,6 @@ The [Special Events Manager](<msa-database-special-events>) is a crucial tool fo
 
 Remember, keeping the Special Events Manager accurate benefits both scheduling efficiency and overall organization
 
-![Notes Icon](<lib/IMG\_Note.png>)When viewing the main calendar, simply hover your mouse over the bold dates representing special events. Doing so will reveal a description of the event.
-
 ## Report Viewer
 
 The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. Here’s what you can do with it:
