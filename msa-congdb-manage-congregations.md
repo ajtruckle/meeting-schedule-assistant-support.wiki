@@ -65,9 +65,13 @@ You may optionally use the note and memo fields to include any additional inform
 
 ## Manage Speakers
 
-| ![Manage Speakers](<lib/MAP\_DLG\_Congregation\_Manage.png>)Use the **Manage Speakers** menu button to add, edit or remove public talk [speakers](<msa-congdb-manage-speakers>) from the database. It is also possible to **move** a speaker from one congregation to **another** in the database. It displays the **Choose Congregation** window with which you simply select the **target** congregation. All the speaker's talk numbers will get moved automatically. You will not be permitted to duplicate an existing speakers name in the target congregation. |
-| --- |
+Use the **Manage Speakers** menu button to add, edit or remove public talk [speakers](<msa-congdb-manage-speakers>) from the database.
 
+![Manage Speakers](<lib/MAP\_DLG\_Congregation\_Manage.png>)
+
+It is also possible to **move** a speaker from one congregation to **another** in the database. It displays the **Choose Congregation** window with which you simply select the **target** congregation. All the speaker's talk numbers will get moved automatically.
+
+You will not be permitted to duplicate an existing speakers name in the target congregation.
 
 ![Notes Icon](<lib/IMG\_Note.png>)This will be disabled if you have made changes to the congregation information. You will need to click **Apply** when this happens.
 
