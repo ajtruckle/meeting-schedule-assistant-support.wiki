@@ -4,7 +4,7 @@ To display:
 
 Database \> Public Talks \> **Manage**
 
-![Manage Public Talks menu button](<lib/DLG\_PublicTalks\_Manage\_MenuButton.jpg>)
+![Manage Public Talks menu button](<lib/DLG\_PublicTalks\_Manage\_MenuButton.png>)
 
 ***
 
