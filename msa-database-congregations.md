@@ -35,12 +35,6 @@ Use the [Export](<msa-congdb-congregation-export>) feature if you want to send o
 
 ## Overview
 
-Displays this help topic.
-
-***
-
-## Overview
-
 The [Public Talks](<https://www.publictalksoftware.co.uk/public-talks/> "target=\"\_blank\"") software has been around for over 20 years (since 2002) and uses a Microsoft Access database to hold all the information. It has a powerful [Script Editor](<msa-advanced-editor>) for you to design your own reports. More and more brothers are starting to have issues with running the software due to database driver issues. I made the decision to start migrating some of the functionality in **Public Talks** to **Meeting Schedule Assistant** (beginning with version 24.0.0).
 
 The **Congregation Database** is designed for the **Public Talk Coordinator**. From the menu you can:
