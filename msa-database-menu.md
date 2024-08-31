@@ -24,7 +24,7 @@ This database is used when assigning **Public Talks** using the [Weekend Meeting
 The [Publishers](<msa-database-publishers>) database serves as a central hub for managing information related to publishers within the application. Here, you can perform several essential tasks:
 
 * **Add Publishers**: You have the ability to add new publishers to the database. When doing so, you’ll specify details such as their names, availability, and any relevant assignments they may have.
-* **Edit Publishers**: If any publisher details need updating—for instance, changes in assignments or availability—you can easily edit the existing records.
+* **Edit Publishers**: If any publisher details need updating — for instance, changes in assignments or availability — you can easily edit the existing records.
 * **Delete Publishers**: When necessary, you can remove publishers from the database. This might occur if a publisher relocates or is no longer active.
 
 ## Field Service Group Manager
@@ -32,7 +32,7 @@ The [Publishers](<msa-database-publishers>) database serves as a central hub for
 The [Field Service Group Manager](<msa-group-manager>) is a powerful tool that allows you to perform several essential tasks related to managing groups within your congregation. Here’s what you can do:
 
 * **Add Groups**: You can create new groups using this manager. Specify details such as the group’s name, overseer and assistant.
-* **Edit Groups**: If any group details need updating—for instance, changes in oversight—you can easily edit the existing records.
+* **Edit Groups**: If any group details need updating — for instance, changes in oversight — you can easily edit the existing records.
 * **Delete Groups**: When necessary, you can remove groups from the system. This might occur if a group merges with another.
 * **Assign Publishers**: The manager also facilitates the assignment of publishers to specific groups.
 
@@ -45,15 +45,15 @@ Detailed information about the [Public Talks](<msa-database-publictalks>) databa
 The [Special Events Manager](<msa-database-special-events>) is a crucial tool for maintaining accurate and up-to-date information about special events within your congregation. Here’s why it matters:
 
 * **Inclusion in New Schedules**: By ensuring that special events are correctly recorded in the manager, they will automatically be included in any new schedules generated. This streamlines the scheduling process and ensures that no important events are overlooked.
-* **Visual Indication on Calendars**: When you mark an event as “special,” it will be visually highlighted on the main calendars. Look out for **bold** fonts—those indicate special events. This helps you quickly identify and prioritize these important occasions.
+* **Visual Indication on Calendars**: When you mark an event as “special,” it will be visually highlighted on the main calendars. Look out for **bold** fonts — those indicate special events. This helps you quickly identify and prioritize these important occasions.
 
-Remember, keeping the Special Events Manager accurate benefits both scheduling efficiency and overall organization
+Remember, keeping the Special Events Manager accurate benefits both scheduling efficiency and overall organization.
 
 ## Report Viewer
 
 The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. Here’s what you can do with it:
 
-* **Select Reports**: When you open the Report Viewer, you’ll find a list of available reports. Choose the one that suits your needs—whether it’s congregation statistics, public talk summaries, or other relevant information.
+* **Select Reports**: When you open the Report Viewer, you’ll find a list of available reports. Choose the one that suits your needs — whether it’s congregation statistics, public talk summaries, or other relevant information.
 * **Custom Templates**: In version 24.0.0, several custom templates were moved from the **Meeting Editor** to the **Report Viewer**. These templates provide flexibility in formatting and content. You can tailor them to your specific requirements.
 * **New Field Service Group Template**: Additionally, a brand-new template was added specifically for displaying Field Service Group information. This template ensures that group details are presented in a visually appealing report format.
 
@@ -65,7 +65,7 @@ Customise text colours, memo label descriptions and other settings on the [Optio
 
 In the [Options](<msa-database-options>) window, you have the ability to customize various settings to tailor your experience. Here are some key adjustments you can make:
 
-* **Text Colors**: You can choose specific colors for different elements within the application. Personalizing these can enhance readability and aesthetics.
+* **Text Colours**: You can choose specific colours for different elements within the application. Personalizing these can enhance readability and aesthetics.
 * **Memo Label Descriptions**: Customize the labels associated with memos or notes. By providing clear and descriptive labels, you’ll be able to organize and find your memos more efficiently.
 * **Other Settings**: Explore additional options related to startup preferences, and any other features available in the Options window.
 
