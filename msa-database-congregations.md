@@ -33,10 +33,6 @@ There are two [import](<msa-congdb-congregation-import>) modes to choose from:
 
 Use the [Export](<msa-congdb-congregation-export>) feature if you want to send one or more congregations to another **Talk Coordinator**. You will be asked to provide the target database file name and location after dismissing the popup window with OK.
 
-## Report Viewer&nbsp;
-
-This will display the [Report Viewer](<msa-congdb-report-viewer>). Select one of several reports and print or save to PDF. Other templates can be imported into the viewer, but they must begin with the term **congdb**.
-
 ## Overview
 
 Displays this help topic.
