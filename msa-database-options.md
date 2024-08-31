@@ -1,10 +1,12 @@
 # Options
 
-Click [Options](<msa-database-options>) on the **Database** menu.
+**Options** is available from:
+
+* &nbsp;the **Database** menu:
 
 ![Options menu item](<lib/DLG\_Database\_Options\_MenuItem.png>)
 
-You can also click the [Options](<msa-congdb-manage-congregations#OPTIONS>) button on the **Congregation** window.
+* the [Options](<msa-congdb-manage-congregations#OPTIONS>) button on the **Congregation** window.
 
 ***
 
