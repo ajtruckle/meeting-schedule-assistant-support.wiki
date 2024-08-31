@@ -7,6 +7,8 @@
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Improvements to [Monthly Workbook Data - Validation](<mwb-editor-data-validation>) for student material study points (used by Monthly Data Volunteers).
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue with the **Sesotho (South Africa) public talks** database.
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed minor bugs with the [CSV Importer](<mwb-editor-import-history#CSV>).
+* Internal: Updated **Scintilla**.
+* Internal: Updated **WebView2** NuGet Package.
 
 ![New Version Icon](<lib/IMG\_NewVersion.png>)**Version 24.11.11 - 2024 Edition** (14.08.2024)
 
