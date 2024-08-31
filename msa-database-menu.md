@@ -29,8 +29,6 @@ The [Publishers](<msa-database-publishers>) database serves as a central hub for
 
 ## Field Service Group Manager
 
-Use the [Field Service Group Manager](<msa-group-manager>) to add, edit, or delete groups and manage the assignment of publishers to specific groups.
-
 The [Field Service Group Manager](<msa-group-manager>) is a powerful tool that allows you to perform several essential tasks related to managing groups within your congregation. Here’s what you can do:
 
 * **Add Groups**: You can create new groups using this manager. Specify details such as the group’s name, overseer and assistant.
