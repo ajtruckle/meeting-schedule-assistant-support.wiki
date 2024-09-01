@@ -2,6 +2,8 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.12 - 2024 Edition (xx.09.2024)
 
+* ![Image](<lib/IMG\_New.png>) **HTML sources** are now displayed in the Script Editor. In this way, users are provided with more usage opportunities. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/103> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) The [Report Viewer](<msa-congdb-report-viewer>) has been improved and menu navigation has been simplified. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/104> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added [Exchange Notes](<mwb-editor-weekend-meeting#EXCHANGE\_NOTES>) field to home talk assignment on the **Weekend Meeting Editor**. These notes are now included in the history database.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added [Exchange Notes](<mwb-editor-weekend-manage-away#EXCHANGE\_NOTES>) field to away talk assignment on the **Manage Away Talk** window. These notes are now included in the history database.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Improvements to [Monthly Workbook Data - Validation](<mwb-editor-data-validation>) for student material study points (used by Monthly Data Volunteers).
@@ -12,7 +14,7 @@
 
 ![New Version Icon](<lib/IMG\_NewVersion.png>)**Version 24.11.11 - 2024 Edition** (14.08.2024)
 
-* ![Image](<lib/IMG\_New.png>) These assignments have been added to the Publishers Database: Weekend Chairman, Weekend Prayer, Interpreter, Watchtower Conductor, Watchtower Reader and Bible Verses Reader.&nbsp; (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/2> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) These assignments have been added to the Publishers Database: Weekend Chairman, Weekend Prayer, Interpreter, Watchtower Conductor, Watchtower Reader and Bible Verses Reader. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/2> "target=\"\_blank\""))
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.8 - 2024 Edition (04.08.2024)
 
