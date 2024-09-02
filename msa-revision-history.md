@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.12.1 - 2024 Edition (xx.09.2024)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.12.1 - 2024 Edition (02.09.2024)
 
 * ![Image](<lib/IMG\_New.png>) **HTML sources** are now displayed in the Script Editor. In this way, users are provided with more usage opportunities. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/103> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) The [Report Viewer](<msa-congdb-report-viewer>) has been improved and menu navigation has been simplified. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/104> "target=\"\_blank\""))
@@ -90,7 +90,7 @@
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated the **Weekend Meeting Editor** to display the **category** for each outline. And it now includes a **category filter**, allowing you to limit the displayed drop-down list of outlines to a specific category. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/66> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated "Sing Out Joyfully" to Jehovah (#152 - #158) for Setswana and Zulu. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/60> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Implement **Public Talks** database in **Gujarati**.
-* ![Image](<lib/IMG\_Bug.png>) The **Database Report Viewer** was not updating the display when a different template was selected from the list. This bug affected both the [Congregation](<msa-congdb-report-viewer>) and Public Talk database viewers.
+* ![Image](<lib/IMG\_Bug.png>) The **Database Report Viewer** was not updating the display when a different template was selected from the list. This bug affected both the [Congregation](<msa-congdb-report-viewer>) and [Public Talk](<msa-congdb-report-viewer>) database viewers.
 * Internal: Updated **WebView2** NuGet Package.
 * Internal: Updated **MSA Tools** NuGet Packages.
 * Internal: Updated **MSA Tools Library** NuGet Packages.
@@ -282,7 +282,7 @@
 * ![Image](<lib/IMG\_New.png>) [Manage](<msa-talkdb-manage-public-talks>) public talk information.
 * ![Image](<lib/IMG\_New.png>) [Submit](<msa-talkdb-manage-public-talks#SUBMIT\_UPDATE>) changes to public talk information.
 * ![Image](<lib/IMG\_New.png>) Download and install [updates](<msa-database-publictalks#UPDATE>) to public talk information.
-* ![Image](<lib/IMG\_New.png>) Report Viewer for public talk information.
+* ![Image](<lib/IMG\_New.png>) [Report Viewer](<msa-congdb-report-viewer>) for public talk information.
 * ![Image](<lib/IMG\_New.png>) Choose from three built-in [reports](<msa-talkdb-report-viewer-setup#REPORT\_MODE>) or design your own custom script.
 * ![Image](<lib/IMG\_New.png>) The **Publishers** database is now located on the new [Database](<msa-database-menu>) menu.
 * ![Image](<lib/IMG\_New.png>) The **Congregations** database is now located on the new [Database](<msa-database-menu>) menu.
