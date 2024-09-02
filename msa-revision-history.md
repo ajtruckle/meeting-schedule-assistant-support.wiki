@@ -15,7 +15,7 @@
 * Internal: Updated **MSA Tools Library** NuGet Packages.
 * Internal: Updated **WebView2** NuGet Package.
 
-![New Version Icon](<lib/IMG\_NewVersion.png>)**Version 24.11.11 - 2024 Edition** (14.08.2024)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.11 - 2024 Edition (14.08.2024)
 
 * ![Image](<lib/IMG\_New.png>) These assignments have been added to the Publishers Database: Weekend Chairman, Weekend Prayer, Interpreter, Watchtower Conductor, Watchtower Reader and Bible Verses Reader. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/2> "target=\"\_blank\""))
 
