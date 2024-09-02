@@ -96,3 +96,13 @@ Closes the window and prompts you to saves your changes to the database (if requ
 ## Cancel
 
 Closes the window without saving anything to the database (but you will be prompted if you have unsaved changes).
+
+## View Menu —Report Viewer
+
+The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. Here’s what you can do with it:
+
+* **Select Reports**: When you open the Report Viewer, you’ll find a list of available reports. Choose the one that suits your needs — whether it’s congregation statistics, public talk summaries, or other relevant information.
+* **Custom Templates**: In version 24.0.0, several custom templates were moved from the **Meeting Editor** to the **Report Viewer**. These templates provide flexibility in formatting and content. You can tailor them to your specific requirements.
+* **New Field Service Group Template**: Additionally, a brand-new template was added specifically for displaying Field Service Group information. This template ensures that group details are presented in a visually appealing report format.
+
+Feel free to explore the reports and templates available in the Report Viewer.

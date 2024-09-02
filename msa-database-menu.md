@@ -49,8 +49,6 @@ The [Special Events Manager](<msa-database-special-events>) is a crucial tool fo
 
 Remember, keeping the Special Events Manager accurate benefits both scheduling efficiency and overall organization.
 
-## Report Viewer
-
 The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. Here’s what you can do with it:
 
 * **Select Reports**: When you open the Report Viewer, you’ll find a list of available reports. Choose the one that suits your needs — whether it’s congregation statistics, public talk summaries, or other relevant information.
