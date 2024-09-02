@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.12 - 2024 Edition (xx.09.2024)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.12.1 - 2024 Edition (xx.09.2024)
 
 * ![Image](<lib/IMG\_New.png>) **HTML sources** are now displayed in the Script Editor. In this way, users are provided with more usage opportunities. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/103> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) The [Report Viewer](<msa-congdb-report-viewer>) has been improved and menu navigation has been simplified. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/104> "target=\"\_blank\""))
@@ -10,6 +10,9 @@
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue with the **Sesotho (South Africa) public talks** database.
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed minor bugs with the [CSV Importer](<mwb-editor-import-history#CSV>).
 * Internal: Updated **Scintilla**.
+* Internal: Updated **Google Calendar Interface** NuGet Packages.
+* Internal: Updated **MSA Tools** NuGet Packages.
+* Internal: Updated **MSA Tools Library** NuGet Packages.
 * Internal: Updated **WebView2** NuGet Package.
 
 ![New Version Icon](<lib/IMG\_NewVersion.png>)**Version 24.11.11 - 2024 Edition** (14.08.2024)
@@ -28,6 +31,7 @@
 * Internal: Updated **Scintilla**.
 * Internal: Updated **Google Calendar Interface** NuGet Packages.
 * Internal: Updated **MSA Tools** NuGet Packages.
+* Internal: Updated **MSA Tools Library** NuGet Packages.
 
 ![New Version Icon](<lib/IMG\_NewVersion.png>)**Version 24.11.1 - 2024 Edition** (20.07.2024)
 
