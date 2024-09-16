@@ -1,5 +1,10 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.12.2 - 2024 Edition (16.09.2024)
+
+* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed issue with the [Monthly Workbook Data - Validation](<mwb-editor-data-validation>) process.
+* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed styling issue with the **Workbook S-140 Legacy** template. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/108> "target=\"\_blank\""))
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.12.1 - 2024 Edition (02.09.2024)
 
 * ![Image](<lib/IMG\_New.png>) **HTML sources** are now displayed in the Script Editor. In this way, users are provided with more usage opportunities. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/103> "target=\"\_blank\""))
