@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.12.3 - 2024 Edition (24.09.2024)
+
+* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue in the Meeting Editor where month names were not displaying correctly in some drop-down lists when using partial translations.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.12.2 - 2024 Edition (16.09.2024)
 
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed issue with the [Monthly Workbook Data - Validation](<mwb-editor-data-validation>) process.
