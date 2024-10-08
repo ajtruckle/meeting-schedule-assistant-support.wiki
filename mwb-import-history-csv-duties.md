@@ -39,9 +39,43 @@ The CSV file format is actually based on the one used by **NW Scheduler**. This 
 
 The data would be comma (or semi-colon) delimited:
 
-| Date,Person,Type,TypeName 2024/10/03,Brother 1,Duty4P1,Microphones 2024/10/03,Brother 2,Duty4P2,Microphones 2024/10/03,Brother 3,Duty5P1,Audio Operator 2024/10/03,Brother 5,Duty6P1,Video Operator 2024/10/03,Brother 6,Duty7P1,Platform 2024/10/03,Brother 7,Duty8P1,Zoom Attendant 2024/10/03,Brother 8,Duty1P1,Car Park Attendant 2024/10/03,Brother 9,Duty2P1,Entrance Attendant 2024/10/03,Brother 10,Duty3P1,Auditorium Attendant 2024/10/06,Brother 9,Duty4P1,Microphones 2024/10/06,Brother 3,Duty4P2,Microphones 2024/10/06,Brother 7,Duty5P1,Audio Operator 2024/10/06,Brother 11,Duty6P1,Video Operator 2024/10/06,Brother 12,Duty7P1,Platform 2024/10/06,Brother 5,Duty8P1,Zoom Attendant 2024/10/06,Brother 13,Duty1P1,Car Park Attendant 2024/10/06,Brother 14,Duty2P1,Entrance Attendant 2024/10/06,Brother 15,Duty3P1,Auditorium Attendant |
-| --- |
+Date,Person,Type,TypeName
 
+&#50;024/10/03,Brother 1,Duty4P1,Microphones
+
+&#50;024/10/03,Brother 2,Duty4P2,Microphones
+
+&#50;024/10/03,Brother 3,Duty5P1,Audio Operator
+
+&#50;024/10/03,Brother 5,Duty6P1,Video Operator
+
+&#50;024/10/03,Brother 6,Duty7P1,Platform
+
+&#50;024/10/03,Brother 7,Duty8P1,Zoom Attendant
+
+&#50;024/10/03,Brother 8,Duty1P1,Car Park Attendant
+
+&#50;024/10/03,Brother 9,Duty2P1,Entrance Attendant
+
+&#50;024/10/03,Brother 10,Duty3P1,Auditorium Attendant
+
+&#50;024/10/06,Brother 9,Duty4P1,Microphones
+
+&#50;024/10/06,Brother 3,Duty4P2,Microphones
+
+&#50;024/10/06,Brother 7,Duty5P1,Audio Operator
+
+&#50;024/10/06,Brother 11,Duty6P1,Video Operator
+
+&#50;024/10/06,Brother 12,Duty7P1,Platform
+
+&#50;024/10/06,Brother 5,Duty8P1,Zoom Attendant
+
+&#50;024/10/06,Brother 13,Duty1P1,Car Park Attendant
+
+&#50;024/10/06,Brother 14,Duty2P1,Entrance Attendant
+
+&#50;024/10/06,Brother 15,Duty3P1,Auditorium Attendant
 
 ### Footnote 1
 
