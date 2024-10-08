@@ -85,6 +85,7 @@
     - [File Menu](<mwb-editor-file-menu>)
       - [Meeting Workbook Transfer](<mwb-editor-workbook-transfer>)
       - [Import from Database History](<mwb-editor-import-history>)
+        - [CSV — Duties](<mwb-import-history-csv-duties>)
         - [CSV — Midweek Meetings](<mwb-import-history-csv-midweek>)
     - [Auto Assign Menu](<mwb-editor-auto-assign-menu>)
       - [Select Starting Names](<mwb-editor-auto-assign-names>)

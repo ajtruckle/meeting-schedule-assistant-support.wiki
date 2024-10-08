@@ -41,6 +41,8 @@ You can import assignments from several different history databases:
 Select this database if you want to populate the schedule from the [Meeting Editor](<mwb-editor>) history. This will import all possible data (based on your chosen settings). See [Section 5: Assignment History](<mwb-editor-section6>) for more details about this database.
 * **Assignments Editor**\
 Select this database if you want to populate the schedule from the [Assignments Editor](<srr-editor>) (duty) history. This will import all possible data (based on your chosen settings). See [Duty Assignment History](<msa-advanced-srr-duty-hist>) for more details about this database.
+* **CSV — Duties**\
+Select this option if you want to populate the Audio / Visual duties on your schedule from a CSV file. This will import all possible data (based on your chosen settings). Refer to the [CSV — ](<mwb-import-history-csv-midweek>)[CSV — Duties](<mwb-import-history-csv-duties>) section for more details about the format of these CSV files.
 * **CSV — Midweek Meetings**\
 Select this option if you want to populate your schedule from a CSV file. This will import all possible data (based on your chosen settings). Refer to the [CSV — Midweek Meetings](<mwb-import-history-csv-midweek>) section for more details about the format of these CSV files.
 * **CSV**\
