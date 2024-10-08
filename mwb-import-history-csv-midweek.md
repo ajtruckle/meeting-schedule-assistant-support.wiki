@@ -51,7 +51,7 @@ The CSV file format is actually based on the one used by **NW Scheduler**. This 
 | ZoomAttendant |
 
 
-## &nbsp;School
+## School
 
 | **Audience** | **Value** |
 | --- | --- |
