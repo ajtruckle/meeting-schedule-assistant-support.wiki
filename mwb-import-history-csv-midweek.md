@@ -64,9 +64,49 @@ The CSV file format is actually based on the one used by **NW Scheduler**. This 
 
 The data would be comma (or semi-colon) delimited:
 
-| Date,Person,PartType,Assignment,School 2024/05/27,Brother 1,Chairman,Chairman,1 2024/05/27,Brother 2,OpeningPrayer,Opening Prayer,1 2024/05/27,Brother 3,ClosingPrayer,Closing Prayer,1 2024/05/27,Brother 4,TreasuresTalk,1. Benefit Fully From Divine Education,1 2024/05/27,Brother 5,Gems,2. Spiritual Gems,1 2024/05/27,Brother 6,AuxiliaryCounselor,Auxiliary Counselor,2 2024/05/27,Student 1,BibleReading,3. Bible Reading,1 2024/05/27,Student 2,BibleReading,3. Bible Reading,2 2024/05/27,Student 3,Apply1,4. Starting a Conversation,1 2024/05/27,Student 4,Apply1,4. Starting a Conversation,2 2024/05/27,Student 5,Apply2,5. Following Up,1 2024/05/27,Student 6,Apply2,5. Following Up,2 2024/05/27,Student 7,Apply3,Talk,1 2024/05/27,Student 8,Apply3,Talk,2 2024/05/27,Student 9,Apply1Assistant,Assistant: 4. Starting a Conversation,1 2024/05/27,Student 10,Apply1Assistant,Assistant: 4. Starting a Conversation,2 2024/05/27,Student 11,Apply2Assistant,Assistant: 5. Following Up,1 2024/05/27,Student 12,Apply2Assistant,Assistant: 5. Following Up,2 2024/05/27,Brother 7,Living1,7. Make Wise Decisions About Work and Education,1 2024/05/27,Brother 8,CBS,8. Congregation Bible Study,1 2024/05/27,Brother 9,CBSReader,8. CBS Reader,1 |
-| --- |
+Date,Person,PartType,Assignment,School
 
+&#50;024/05/27,Brother 1,Chairman,Chairman,1
+
+&#50;024/05/27,Brother 2,OpeningPrayer,Opening Prayer,1
+
+&#50;024/05/27,Brother 3,ClosingPrayer,Closing Prayer,1
+
+&#50;024/05/27,Brother 4,TreasuresTalk,1. Benefit Fully From Divine Education,1
+
+&#50;024/05/27,Brother 5,Gems,2. Spiritual Gems,1
+
+&#50;024/05/27,Brother 6,AuxiliaryCounselor,Auxiliary Counselor,2
+
+&#50;024/05/27,Student 1,BibleReading,3. Bible Reading,1
+
+&#50;024/05/27,Student 2,BibleReading,3. Bible Reading,2
+
+&#50;024/05/27,Student 3,Apply1,4. Starting a Conversation,1
+
+&#50;024/05/27,Student 4,Apply1,4. Starting a Conversation,2
+
+&#50;024/05/27,Student 5,Apply2,5. Following Up,1
+
+&#50;024/05/27,Student 6,Apply2,5. Following Up,2
+
+&#50;024/05/27,Student 7,Apply3,Talk,1
+
+&#50;024/05/27,Student 8,Apply3,Talk,2
+
+&#50;024/05/27,Student 9,Apply1Assistant,Assistant: 4. Starting a Conversation,1
+
+&#50;024/05/27,Student 10,Apply1Assistant,Assistant: 4. Starting a Conversation,2
+
+&#50;024/05/27,Student 11,Apply2Assistant,Assistant: 5. Following Up,1
+
+&#50;024/05/27,Student 12,Apply2Assistant,Assistant: 5. Following Up,2
+
+&#50;024/05/27,Brother 7,Living1,7. Make Wise Decisions About Work and Education,1
+
+&#50;024/05/27,Brother 8,CBS,8. Congregation Bible Study,1
+
+&#50;024/05/27,Brother 9,CBSReader,8. CBS Reader,1
 
 ### Footnote 1
 
