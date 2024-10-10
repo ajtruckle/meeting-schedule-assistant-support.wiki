@@ -35,6 +35,10 @@ The CSV file format is actually based on the one used by **NW Scheduler**. This 
 | Duty8P1 up to Duty8P4 |
 
 
+The above field values are dermined by NW Scheduler, in the Duties section:
+
+![Image](<lib/NWScheduler\_Duties\_Settings.png>)
+
 ## Sample Data [\[2\]](<mwb-import-history-csv-duties#FOOTNOTE2>)
 
 The data would be comma (or semi-colon) delimited:
