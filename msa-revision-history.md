@@ -1,9 +1,10 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.13.0 - 2024 Edition (10.2024)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.13.0 - 2024 Edition (11.10.2024)
 
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The **Initial Prayer** drop-down list was not disabled when the week was **locked**.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Import [CSV — Duties](<mwb-import-history-csv-duties>) with the Meeting Editor.
+* ![Image](<lib/IMG\_Bug.png>) Fixed an issue where excluding a publisher by selecting an unavailable date did not allow changes to be applied, requiring the use of the date range option instead
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.12.3 - 2024 Edition (24.09.2024)
 
