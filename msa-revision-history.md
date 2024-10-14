@@ -1,5 +1,13 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.13.1 - 2024 Edition (14.10.2024)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) "Sing Out Joyfully" — Song 159 is now available for all languages, with the following exceptions: Aukan, Cebemba, Estonian, Finnish and Saramaccan.
+* Internal: Updated **Google Calendar Interface** NuGet Packages.
+* Internal: Updated **MSA Tools** NuGet Packages.
+* Internal: Updated **MSA Tools Library** NuGet Packages.
+* Internal: Updated **WebView2** NuGet Package.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.13.0 - 2024 Edition (11.10.2024)
 
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The **Initial Prayer** drop-down list was not disabled when the week was **locked**.
