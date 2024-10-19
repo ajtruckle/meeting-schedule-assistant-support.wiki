@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.13.2 - 2024 Edition (19.10.2024)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) "Sing Out Joyfully" — Song 159 is now available for Aukan, Cebemba, Estonian, and Finnish.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.13.1 - 2024 Edition (14.10.2024)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) "Sing Out Joyfully" — Song 159 is now available for all languages, with the following exceptions: Aukan, Cebemba, Estonian, Finnish and Saramaccan.
