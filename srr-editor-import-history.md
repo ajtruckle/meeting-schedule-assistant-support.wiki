@@ -71,11 +71,10 @@ There are some rules that you need to keep in mind about the structure of the CS
 * The date field value must be in the YYYY/MM/DD format.
 * The delimiter should be a comma or semi-colon.
 * Including public talk information? Then please ensure the fields are listed in *order of priority*:
-1) &nbsp;
 
-   1) Congregation
-   1) Speaker
-   1) Talk Outline
+  1. Congregation
+  1. Speaker
+  1. Talk Outline
 
 This needs to be done for the validation checker to work properly. Any errors will be displayed to you at the end of the import process.
 
