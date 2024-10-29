@@ -33,6 +33,22 @@ This import option is not available in the Assignments Editor.
 * **CSV**\
 Select this option if you want a more generic approach to importing from CSV. Refer to the [section](<mwb-editor-import-history#FIELD\_MAPPINGS>) below for more details.
 
+### CSV—Duties
+
+1. Select which duties you would like to import into (**Field** column).
+1. Click [Select CSV File](<srr-editor-import-history#DETECT\_SELECT\_CSV\_FILE>) from the **Detect** menu and choose the CSV file you want to import.
+1. Map each duty by using the drop down lists in the **Links To** column or load an existing JSON [mappings](<srr-editor-import-history#DETECT\_LOAD\_MAPPINGS>) file.
+
+![CSV—Duties](<lib/NewItem 3.png>)
+
+### Detect
+
+![Image](<lib/NewItem 4.png>)
+
+* **Select CSV File**: Displays file selection window for you to choose the CSV file to import.
+* **Load Mappings**: Displays file selection window for you to choose the JSON mappings file to load.
+* **Save Mappings**: Displays file selection window for you to choose the JSON mappings file to save to.
+
 ## Priority
 
 If you use this feature then it is suggested that you perform automatic assigning in this order:
