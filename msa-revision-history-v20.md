@@ -118,7 +118,7 @@
 ![New Version Icon](<lib/IMG\_NewVersion.png>)**Version 20.2.4 - 2020 Edition** (23rd August 2020)
 
 * &nbsp;
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_SRR.png>) The **Host** / **Co-host** assignments have been added to the [Import from OCLM Assignment History](<srr-editor-import-mwb-history>) window (support forum [topic](<https://www.publictalksoftware.co.uk/support-forums/topic/can-we-use-the-host-or-co-host-roles-in-the-assignments-editor/> "target=\"\_blank\"")).
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_SRR.png>) The **Host** / **Co-host** assignments have been added to the Import from OCLM Assignment History window (support forum [topic](<https://www.publictalksoftware.co.uk/support-forums/topic/can-we-use-the-host-or-co-host-roles-in-the-assignments-editor/> "target=\"\_blank\"")).
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Add column in Assistant selection window (support forum [topic](<https://www.publictalksoftware.co.uk/support-forums/topic/add-column-in-assistant-selection-window/> "target=\"\_blank\"")).
   * ![Image](<lib/IMG\_Bug.png>) Fixed some **memory leaks**.
 
@@ -356,7 +356,7 @@
   * Update: A change has been made to [Validation](<mwb-editor-data-validation>) for **monthly workbook data** [Volunteers](<mwb-editor-data-volunteering>). The validation process was creating several false positives during the week of a **Midweek Memorial** (since there was no meeting). The software now takes the **Memorial** into account (as long as the volunteer has correctly added it as a [Special Event](<msa-database-special-events>)). (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/providing-monthly-workbook-data-including-the-memorial-week/> "target=\"\_blank\""))
   * Update: You can now synchronize [Weekend meetings](<msa-options-calendars#CREATE\_WEEKEND\_MEETING\_CALENDAR\_EVENTS>) with **Google Calendar** (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/synchronise-weekend-meetings-with-google-calendar/> "target=\"\_blank\""))
   * Bug: **Outlook Calendar** now correctly supports the **Memorial** and **Midweek** / **Weekend** meetings.
-  * Bug: Issue with the function [Import from OCLM History](<srr-editor-import-mwb-history>) (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/issue-with-the-function-import-from-oclm-history/> "target=\"\_blank\""))
+  * Bug: Issue with the function Import from OCLM History (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/issue-with-the-function-import-from-oclm-history/> "target=\"\_blank\""))
   * Bug: Leap year bug fix (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/dates-is-blank-in-publishers-database/> "target=\"\_blank\""))
 
 ***

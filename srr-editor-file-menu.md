@@ -27,9 +27,9 @@ Once you have saved a schedule, it's file-name is displayed in the top left-hand
 
 ![Note Icon](<lib/IMG\_Note.png>)**Save As File** will always show a file dialogue whereas **Save** will only show one when saving a brand new schedule for the very first time.
 
-## Import From OCLM Assignment History
+## Import from Database History
 
-Press this menu item to display the [Import From OCLM Assignment History](<srr-editor-import-mwb-history>) dialogue. Click the link for more information.
+This allows you to **automatically** fill-in selected assignments on your schedule from the Assignment Editor/ Meeting Editor **history database**, or external CSV data file. Displays the [Import from Database History](<srr-editor-import-history>) window to let you customise the import process.
 
 ## Export
 

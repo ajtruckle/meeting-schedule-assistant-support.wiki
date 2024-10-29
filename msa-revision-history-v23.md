@@ -40,8 +40,8 @@
 
 * &nbsp;
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) The [Select Starting Names](<mwb-editor-auto-assign-names>) window was showing an the wrong list of assignments. They did not match the sorted / visible assignments in the editor.
-  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) The [Import From OCLM Assignment History](<srr-editor-import-mwb-history>) wasn't working correctly when you were using an **existing** SRR data file.
-  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) The [Import From OCLM Assignment History](<srr-editor-import-mwb-history>) wasn't working correctly for the **Zoom Attendant** assignment.
+  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) The Import From OCLM Assignment History wasn't working correctly when you were using an **existing** SRR data file.
+  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) The Import From OCLM Assignment History wasn't working correctly for the **Zoom Attendant** assignment.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The [Script Builder](<mwb-editor-script-builder>) was not rebuilding the XSL script when you **toggled** the checkbox for an assignment in the list.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The [Script Builder](<mwb-editor-script-builder>) was not using **zero based** indexing for **Custom** assignments in the **XSL** script.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Printing from the **Editor** tab now includes a **Cancel** button on the popup warning message window. This is handy for when you went to print by mistake.
@@ -158,7 +158,7 @@
 
 * &nbsp;
   * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated **Gujarati** translations.
-  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) The [Import From OCLM Assignment History](<srr-editor-import-mwb-history>) tool was displaying an "Out of Memory" error when importing the week of the **Memorial**. This is now fixed.
+  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) The Import From OCLM Assignment History tool was displaying an "Out of Memory" error when importing the week of the **Memorial**. This is now fixed.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The [Import from Database History](<mwb-editor-import-history>) tool was raising an exception when importing the week of the **Memorial**. This is now fixed.
 
 ***

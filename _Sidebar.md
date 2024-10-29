@@ -61,7 +61,7 @@
 - [Assignments Editor](<srr-editor>)
   - [Menus](<srr-editor-menus>)
     - [File Menu](<srr-editor-file-menu>)
-      - [Import From OCLM Assignment History](<srr-editor-import-mwb-history>)
+      - [Import from Database History](<srr-editor-import-history>)
     - [Auto Assign Menu](<srr-editor-auto-assign-menu>)
       - [Auto Assign Settings](<srr-editor-auto-assign-settings>)
       - [Single Column](<srr-editor-assign-single-column>)

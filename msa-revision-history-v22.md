@@ -115,7 +115,7 @@
 
 * &nbsp;
   * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated **Danish** public talk titles (#26, #40, #60, #74, #79, #121).
-  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) Resolved some issues with the [Import From OCLM Assignment History](<srr-editor-import-mwb-history>) feature.
+  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) Resolved some issues with the Import From OCLM Assignment History feature.
   * Internal: Updated **Google Calendar Interface** NuGet Packages.
   * Internal: Updated **Google Email** NuGet Packages.
   * Internal: Updated **Outlook Calendar Interface** NuGet Packages

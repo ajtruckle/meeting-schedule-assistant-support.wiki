@@ -235,7 +235,7 @@ The following operating systems are now officially supported:\
   * Update: Further customization of the Sound Rota Report (MantisBT: 0000621)
   * Update: Changing the Weekend Meeting time (MantisBT: 0000624)
   * Update: Facilitate current week change (MantisBT: 0000616)
-  * Update: Import **Home Talk Speaker** and **Theme** from [OCLM into SRR](<srr-editor-import-mwb-history>) (MantisBT: 0000613)
+  * Update: Import **Home Talk Speaker** and **Theme** from OCLM into SRR (MantisBT: 0000613)
   * Update: Directly [import schedule](<mwb-editor#Import\_Template>) templates from within the editor.
   * Templates: Alternative Chairman **Worksheet** (in Twi)\
 \- See [Worksheet-Style 2-TWI.xsl](<http://pastebin.com/YY1cptU7>)\

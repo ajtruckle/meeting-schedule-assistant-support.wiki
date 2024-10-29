@@ -38,7 +38,7 @@ The **Life and Ministry Meeting Overseer** is responsible for making the assignm
 
 ## Import from History Database
 
-This allows you to **automatically** fill-in selected assignments on your schedule from the Assignment Editor / Meeting Editor **history database**. Displays the [Import from Database History](<mwb-editor-import-history>) window to let you customise the import process.
+This allows you to **automatically** fill-in selected assignments on your schedule from the Assignment Editor / Meeting Editor **history database**, or external CSV data file. Displays the [Import from Database History](<mwb-editor-import-history>) window to let you customise the import process.
 
 ## Weekend Meeting
 
