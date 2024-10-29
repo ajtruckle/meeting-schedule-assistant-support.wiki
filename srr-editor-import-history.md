@@ -4,7 +4,7 @@
 
 You have the option to specify which weeks (or meetings) you’d like to import. The dates listed should match those in the **Assignments Editor**. By default, all dates are **selected**.
 
-![Checklist of weeks to import](<lib/NewItem.png>)
+![Checklist of weeks to import](<lib/DLG\_Assign\_ImportHistory\_WeeksToInclude.png>)
 
 If there are any meeting dates you don’t need processed, simply **uncheck** them. Or, make use of the **Quick Select** feature to easily make bulk selections:
 
@@ -14,13 +14,13 @@ If there are any meeting dates you don’t need processed, simply **uncheck** th
 
 The checklist of duties should match the **column headings** in the **Assignment Editor**. By default, all duties are **selected**.
 
-![Checklist of Duties](<lib/NewItem 1.png>)
+![Checklist of Duties](<lib/DLG\_Assign\_ImportHistory\_Duties.png>)
 
 ## History database to import from
 
 You can import assignments from several different history databases:
 
-![Image](<lib/NewItem 2.png>)
+![Image](<lib/DLG\_Assign\_ImportHistory\_ImportFrom.png>)
 
 ### Meeting Editor
 
@@ -32,7 +32,7 @@ Select this database if you want to populate the schedule from the [Assignments 
 
 * Select which duties you would like to import into (**Field** column) or load an existing JSON [mappings](<srr-editor-import-history#DETECT\_LOAD\_MAPPINGS>) file.
 
-![Image](<lib/NewItem 5.png>)
+![Image](<lib/DLG\_Assign\_ImportHistory\_AssignEditor.png>)
 
 * Save the [mappings](<srr-editor-import-history#DETECT\_SAVE\_MAPPINGS>) to a JSON file if required.
 * Click **Import**.
@@ -45,7 +45,7 @@ Select this option if you want to populate the duties on your schedule from a CS
 * Click [Select CSV File](<srr-editor-import-history#DETECT\_SELECT\_CSV\_FILE>) from the **Detect** menu and choose the CSV file you want to import.
 * Map each duty by using the drop down lists in the **Links To** column or load an existing JSON [mappings](<srr-editor-import-history#DETECT\_LOAD\_MAPPINGS>) file.
 
-![CSV—Duties](<lib/NewItem 3.png>)
+![CSV—Duties](<lib/DLG\_Assign\_ImportHistory\_CsvDuties.png>)
 
 * Save the [mappings](<srr-editor-import-history#DETECT\_SAVE\_MAPPINGS>) to a JSON file if required.
 * Click **Import**.
@@ -55,6 +55,12 @@ See the [CSV — Duties](<mwb-import-history-csv-duties>) help topic for more in
 ### CSV
 
 Select this option if you want a more generic approach to importing from CSV.
+
+Follow the same step-by-step process as for **CSV—Duties**.
+
+![Image](<lib/DLG\_Assign\_ImportHistory\_Csv.png>)
+
+Refer to the [Using CSV Files](<mwb-editor-import-history#FIELD\_MAPPINGS>) section below for additional information.
 
 ## Detect
 
