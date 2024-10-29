@@ -1,6 +1,6 @@
 # Import from Database History
 
-### Weeks to import
+## Weeks to import
 
 You have the option to specify which weeks (or meetings) you’d like to import. The dates listed should match those in the **Assignments Editor**. By default, all dates are **selected**.
 
@@ -10,7 +10,7 @@ If there are any meeting dates you don’t need processed, simply **uncheck** th
 
 ![Quick Select](<lib/MAP\_DLG\_ImportHistory\_QuickSelect.jpg>)
 
-### Duties
+## Duties
 
 The checklist of duties should match the **column headings** in the **Assignment Editor**. By default, all duties are **selected**.
 
@@ -40,6 +40,8 @@ Select this option if you want a more generic approach to importing from CSV. Re
 1. Map each duty by using the drop down lists in the **Links To** column or load an existing JSON [mappings](<srr-editor-import-history#DETECT\_LOAD\_MAPPINGS>) file.
 
 ![CSV—Duties](<lib/NewItem 3.png>)
+
+See the [CSV — Duties](<mwb-import-history-csv-duties>) help topic for more information about the Duties CSV file format.
 
 ### Detect
 
