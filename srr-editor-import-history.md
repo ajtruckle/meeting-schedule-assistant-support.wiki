@@ -35,6 +35,7 @@ Select this database if you want to populate the schedule from the [Assignments 
 ![Image](<lib/NewItem 5.png>)
 
 * Save the [mappings](<srr-editor-import-history#DETECT\_SAVE\_MAPPINGS>) to a JSON file if required.
+* Click **Import**.
 
 ### CSV—Duties
 
@@ -47,6 +48,7 @@ Select this option if you want to populate the duties on your schedule from a CS
 ![CSV—Duties](<lib/NewItem 3.png>)
 
 * Save the [mappings](<srr-editor-import-history#DETECT\_SAVE\_MAPPINGS>) to a JSON file if required.
+* Click **Import**.
 
 See the [CSV — Duties](<mwb-import-history-csv-duties>) help topic for more information about the Duties CSV file format.
 
@@ -61,6 +63,21 @@ Select this option if you want a more generic approach to importing from CSV.
 * **Select CSV File**: Displays file selection window for you to choose the CSV file to import.
 * **Load Mappings**: Displays file selection window for you to choose the JSON mappings file to load.
 * **Save Mappings**: Displays file selection window for you to choose the JSON mappings file to save to.
+
+## Using CSV Files
+
+There are some rules that you need to keep in mind about the structure of the CSV file data:
+
+* The date field value must be in the YYYY/MM/DD format.
+* The delimiter should be a comma or semi-colon.
+* Including public talk information? Then please ensure the fields are listed in *order of priority*:
+1) &nbsp;
+
+   1) Congregation
+   1) Speaker
+   1) Talk Outline
+
+This needs to be done for the validation checker to work properly. Any errors will be displayed to you at the end of the import process.
 
 ## Priority
 
