@@ -22,28 +22,39 @@ You can import assignments from several different history databases:
 
 ![Image](<lib/NewItem 2.png>)
 
-* **Meeting Editor**\
+### Meeting Editor
+
 Select this database if you want to populate the schedule from the [Meeting Editor](<mwb-editor>) history. This will import all possible data (based on your chosen settings). See [Section 5: Assignment History](<mwb-editor-section6>) for more details about this database.
-* **Assignments Editor**\
+
+### Assignments Editor
+
 Select this database if you want to populate the schedule from the [Assignments Editor](<srr-editor>) (duty) history. This will import all possible data (based on your chosen settings). See [Duty Assignment History](<msa-advanced-srr-duty-hist>) for more details about this database.
-* **CSV — Duties**\
-Select this option if you want to populate the duties on your schedule from a CSV file. This will import all possible data (based on your chosen settings). Refer to the [CSV — Duties](<mwb-import-history-csv-duties>) section for more details about the format of these CSV files.
-* **CSV — Midweek Meetings**\
-This import option is not available in the Assignments Editor.
-* **CSV**\
-Select this option if you want a more generic approach to importing from CSV. Refer to the [section](<mwb-editor-import-history#FIELD\_MAPPINGS>) below for more details.
+
+* Select which duties you would like to import into (**Field** column) or load an existing JSON [mappings](<srr-editor-import-history#DETECT\_LOAD\_MAPPINGS>) file.
+
+![Image](<lib/NewItem 5.png>)
+
+* Save the [mappings](<srr-editor-import-history#DETECT\_SAVE\_MAPPINGS>) to a JSON file if required.
 
 ### CSV—Duties
 
-1. Select which duties you would like to import into (**Field** column).
-1. Click [Select CSV File](<srr-editor-import-history#DETECT\_SELECT\_CSV\_FILE>) from the **Detect** menu and choose the CSV file you want to import.
-1. Map each duty by using the drop down lists in the **Links To** column or load an existing JSON [mappings](<srr-editor-import-history#DETECT\_LOAD\_MAPPINGS>) file.
+Select this option if you want to populate the duties on your schedule from a CSV file. This will import all possible data (based on your chosen settings). Refer to the [CSV — Duties](<mwb-import-history-csv-duties>) section for more details about the format of these CSV files.
+
+* Select which duties you would like to import into (**Field** column).
+* Click [Select CSV File](<srr-editor-import-history#DETECT\_SELECT\_CSV\_FILE>) from the **Detect** menu and choose the CSV file you want to import.
+* Map each duty by using the drop down lists in the **Links To** column or load an existing JSON [mappings](<srr-editor-import-history#DETECT\_LOAD\_MAPPINGS>) file.
 
 ![CSV—Duties](<lib/NewItem 3.png>)
 
+* Save the [mappings](<srr-editor-import-history#DETECT\_SAVE\_MAPPINGS>) to a JSON file if required.
+
 See the [CSV — Duties](<mwb-import-history-csv-duties>) help topic for more information about the Duties CSV file format.
 
-### Detect
+### CSV
+
+Select this option if you want a more generic approach to importing from CSV.
+
+## Detect
 
 ![Image](<lib/NewItem 4.png>)
 
