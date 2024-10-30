@@ -1,4 +1,4 @@
-# Import from Database History
+# Import
 
 The **Import from History Database** window is available from the **File** menu.
 

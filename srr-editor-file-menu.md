@@ -27,9 +27,9 @@ Once you have saved a schedule, it's file-name is displayed in the top left-hand
 
 ![Note Icon](<lib/IMG\_Note.png>)**Save As File** will always show a file dialogue whereas **Save** will only show one when saving a brand new schedule for the very first time.
 
-## Import from Database History
+## Import
 
-This allows you to **automatically** fill-in selected assignments on your schedule from the Assignment Editor/ Meeting Editor **history database**, or external CSV data file. Displays the [Import from Database History](<srr-editor-import-history>) window to let you customise the import process.
+This allows you to **automatically** fill-in selected assignments on your schedule from the Assignment Editor/ Meeting Editor **history database**, or external CSV data file. Displays the [Import](<srr-editor-import-history>) window to let you customise the import process.
 
 ## Export
 

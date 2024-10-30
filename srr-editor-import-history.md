@@ -1,10 +1,12 @@
-# Import from Database History
+# Import
 
 The **Import** window is available from the **File** menu.
 
 ![Image](<lib/DLG\_Assign\_ImportHistory\_Import.png>)
 
 This feature enables you to **automatically** populate specific assignments on your schedule using data from the selected **History Database** or **CSV** file.
+
+![Image](<lib/DLG\_Assign\_ImportHistory.png>)
 
 The **Import** tool is a versatile feature that can be useful in various scenarios. Here are some examples:
 

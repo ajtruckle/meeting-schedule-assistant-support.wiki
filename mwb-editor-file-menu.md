@@ -36,9 +36,9 @@ Changes are made to the format of the monthly data XML data file from time to ti
 
 The **Life and Ministry Meeting Overseer** is responsible for making the assignments for the **Midweek Meeting**. This also includes the **Student** assignments. But brothers (maybe the **Coordinator of the Body of Elders**) might have oversight for the **Weekend Meeting** and/or **Audio-Visual Team**. The [Meeting Workbook Transfer](<mwb-editor-workbook-transfer>) tool has been designed to make transferring the relevant information between each other as simple as possible.
 
-## Import from History Database
+## Import
 
-This allows you to **automatically** fill-in selected assignments on your schedule from the Assignment Editor / Meeting Editor **history database**, or external CSV data file. Displays the [Import from Database History](<mwb-editor-import-history>) window to let you customise the import process.
+This allows you to **automatically** fill-in selected assignments on your schedule from the Assignment Editor / Meeting Editor **history database**, or external CSV data file. Displays the [Import](<mwb-editor-import-history>) window to let you customise the import process.
 
 ## Weekend Meeting
 
