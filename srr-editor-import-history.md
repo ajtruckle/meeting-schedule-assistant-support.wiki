@@ -45,6 +45,14 @@ You can import assignments from several different history databases:
 
 Select this database if you want to populate the schedule from the [Meeting Editor](<mwb-editor>) history. This will import all possible data (based on your chosen settings). See [Section 5: Assignment History](<mwb-editor-section6>) for more details about this database.
 
+* Select which duties you would like to import into (**Field** column) or load an existing JSON [mappings](<srr-editor-import-history#DETECT\_LOAD\_MAPPINGS>) file.
+* Map each duty by using the drop down lists in the **Links To** column.
+
+![Image](<lib/DLG\_Assign\_ImportHistory\_MeetingEditor.png>)
+
+* Save the [mappings](<srr-editor-import-history#DETECT\_SAVE\_MAPPINGS>) to a JSON file if required.
+* Click **Import**.
+
 ### Assignments Editor
 
 Select this database if you want to populate the schedule from the [Assignments Editor](<srr-editor>) (duty) history. This will import all possible data (based on your chosen settings). See [Duty Assignment History](<msa-advanced-srr-duty-hist>) for more details about this database.
