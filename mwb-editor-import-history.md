@@ -1,14 +1,14 @@
 # Import
 
-The **Import from History Database** window is available from the **File** menu.
+The **Import** window is available from the **File** menu.
 
 ![File men — Import from History Database](<lib/MNU\_Item\_ImportHist.png>)
+
+This feature enables you to **automatically** populate specific assignments on your schedule using data from the selected **History Database** or **CSV** file#8202;**.**
 
 ***
 
 ![Dialog — Import from History Database](<lib/MAP\_DLG\_ImportHistory.png>)
-
-This feature enables you to **automatically** populate specific assignments on your schedule using data from the selected **History Database**.
 
 The **Import** tool is a versatile feature that can be useful in various scenarios. Here are some examples:
 
@@ -21,8 +21,6 @@ Various scheduling applications support **data export**, which can then be impor
 
 While this tool is not designed to replace a robust [backup](<msa-options-automatic-backup>) system, it can serve as a useful resource when the need arises.
 
-![Note Icon](<lib/IMG\_Note.png>)Learn more about the **Import from History Database** window by looking through the rest of this help topic. Or, as an alternative, click on the option you are interested in on the screenshot above.
-
 ## Weeks to import
 
 You have the option to specify which weeks you’d like to import. By default, all dates are **selected**. If there are any meeting dates you don’t need processed, simply **uncheck** them.
@@ -33,7 +31,7 @@ Use the **Quick Select** feature to easily make bulk selections:
 
 ![Quick Select](<lib/MAP\_DLG\_ImportHistory\_QuickSelect.jpg>)
 
-## History database to import from
+## Import from
 
 You can import assignments from several different history databases:
 
@@ -79,12 +77,12 @@ This is the **Weekend Assignments** tab:
 
 ![Importing CSV](<lib/MAP\_DLG\_ImportHistory\_CSV.png>)
 
-1. Click the **Detect** button and select your CSV file. This will populate the grid with all available **fields**.
+1. Click [Select CSV File](<mwb-editor-import-history#DETECT\_SELECT\_CSV\_FILE>) from the **Detect** menu and choose the CSV file you want to import. This will populate the grid with all available **fields**.
 1. Check the **fields** that you want to **import**.
 1. Indicate which **meeting** each field should be imported into.
 1. Select the **property** / **assignment** to field should be **linked** to.
 
-The **Detect** button also have a menu which some additional features: **Load Mappings** / **Save Mappings**.
+The **Detect** button also have a menu which some additional features: [Load Mappings](<mwb-editor-import-history#DETECT\_LOAD\_MAPPINGS>) / [Save Mappings](<mwb-editor-import-history#DETECT\_SAVE\_MAPPINGS>).
 
 ![Notes Icon](<lib/IMG\_Note.png>)One field must be **linked** to the **Date** property as this is the only way to determine which meeting the records are for.
 
@@ -100,6 +98,14 @@ There are some rules that you need to keep in mind about the structure of the CS
    1) Talk Outline
 
 ![Notes Icon](<lib/IMG\_Note.png>)This needs to be done for the validation checker to work properly. Any errors will be displayed to you at the end of the import process.
+
+## Detect
+
+![Image](<lib/NewItem 4.png>)
+
+* **Select CSV File**: Displays file selection window for you to choose the CSV file to import.
+* **Load Mappings**: Displays file selection window for you to choose the JSON mappings file to load.
+* **Save Mappings**: Displays file selection window for you to choose the JSON mappings file to save to.
 
 ## Check all
 ## Uncheck all

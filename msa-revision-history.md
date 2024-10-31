@@ -1,12 +1,18 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.14.0 - 2024 Edition (31.10.2024)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_SRR.png>) The **Assignments Editor** now includes a new [Import](<srr-editor-import-history>) tool, allowing you to import data from history databases or external CSV files. This tool replaces the former "Import From OCLM Assignment History" feature, which has been removed from the software. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/109> "target=\"\_blank\""))
+* Internal: Updated **Scintilla**.
+* Internal: Updated **WebView2** NuGet Package.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.13.2 - 2024 Edition (19.10.2024)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) "Sing Out Joyfully" — Song 159 is now available for Aukan, Cibemba, Estonian, and Finnish.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.13.1 - 2024 Edition (14.10.2024)
 
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) "Sing Out Joyfully" — Song 159 is now available for all languages, with the following exceptions: Aukan, Cebemba, Estonian, Finnish and Saramaccan.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) "Sing Out Joyfully" — Song 159 is now available for all languages, with the following exceptions: Aukan, Cibemba, Estonian, Finnish and Saramaccan.
 * Internal: Updated **Google Calendar Interface** NuGet Packages.
 * Internal: Updated **MSA Tools** NuGet Packages.
 * Internal: Updated **MSA Tools Library** NuGet Packages.
