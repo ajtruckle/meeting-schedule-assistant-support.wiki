@@ -1,5 +1,14 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.14.5 - 2024 Edition (11.2024)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) New built-in **Workbook-S-140-CLM Explorer** template. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/111> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) Automatically select the current publisher (if required) when displaying the [Manage Groups](<msa-database-publishers#MANAGE>) window.
+* ![Image](<lib/IMG\_New.png>) Re-select publisher after clicking [Manage Groups](<msa-database-publishers#MANAGE>) button on the **Publishers Database** window.
+* ![Image](<lib/IMG\_Bug.png>) Correct issue with **Publishers Database** window [Notes](<msa-database-publishers#NOTES>) control.
+* ![Image](<lib/IMG\_Bug.png>) **Reset** the publisher **assigned group** when moving them to **full list** on left of the [Manage Groups](<msa-group-manager>) window.
+* ![Image](<lib/IMG\_Language.png>) Installer now officially supports the [Tamil](<https://jrsoftware.org/files/istrans/> "target=\"\_blank\"") language.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.14.0 - 2024 Edition (31.10.2024)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_SRR.png>) The **Assignments Editor** now includes a new [Import](<srr-editor-import-history>) tool, allowing you to import data from history databases or external CSV files. This tool replaces the former "Import From OCLM Assignment History" feature, which has been removed from the software. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/109> "target=\"\_blank\""))
