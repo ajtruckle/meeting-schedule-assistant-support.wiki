@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.14.5 - 2024 Edition (11.2024)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.14.6 - 2024 Edition (10.11.2024)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) New built-in **Workbook-S-140-CLM Explorer** template. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/111> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) Automatically select the current publisher (if required) when displaying the [Manage Groups](<msa-database-publishers#MANAGE>) window.
