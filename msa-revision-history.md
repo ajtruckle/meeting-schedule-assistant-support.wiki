@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.14.7 - 2024 Edition (16.11.2024)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Workbook-S-140-CLM Explorer** template now supports **special events**. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/111> "target=\"\_blank\""))
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.14.6 - 2024 Edition (10.11.2024)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) New built-in **Workbook-S-140-CLM Explorer** template. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/111> "target=\"\_blank\""))
