@@ -152,6 +152,7 @@
     - [How to use Foreign-Language Group mode](<msa-advanced-howto-mwb-flgflg>)
     - [How to use Script Builder](<msa-advanced-howto-script-build>)
 - [Revision History](<msa-revision-history>)
+  - [Archived Revision History 24.0](<msa-revision-history-v24>)
   - [Archived Revision History 23.0](<msa-revision-history-v23>)
   - [Archived Revision History 22.0](<msa-revision-history-v22>)
   - [Archived Revision History 21.0](<msa-revision-history-v21>)

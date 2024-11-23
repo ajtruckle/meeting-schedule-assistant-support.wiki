@@ -572,4 +572,7 @@ Version 10.0.0 - 2010 Edition (released 28th August 2009)
 * Bug: Minor bug fixes.
 * Language Implemented: **Haitian Creole**
 
+&nbsp;
+
 [Meeting Schedule Assistant 9.0 and earlier](<msa-revision-history-v9>)
+
