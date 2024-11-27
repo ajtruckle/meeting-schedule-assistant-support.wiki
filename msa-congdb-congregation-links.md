@@ -41,10 +41,6 @@ mailto:email@address.com
 
 file://path\_to\_file.doc
 
-| The only thing to remember is that the hyperlink is limited to **255 characters**. This is a limitation of **Microsoft Access**. If you find this to be a problem then you might like to consider using [https://](<http://tinyurl.com/>)[tinyurl](<https://tinyurl.com/>)[.com/](<http://tinyurl.com/>). This is a handy way of making a very long hyperlink into a very short hyperlink\! Then you could keep the shorter hyperlink within the database. Let me know if you need any other **URL type** added into the drop-down list. |
-| --- |
-
-
 ## Browse
 
 The **Browse** button is only enabled when **file://** is selected. Then you can simply navigate to the file you want to link to. However the same limits apply as previously stated regarding the number of characters.

@@ -10,17 +10,9 @@ Overview of the **Congregations Menu**:
 
 Let’s explore its essential features:
 
-## Add
+## Manage
 
-Displays the [Congregation](<msa-congdb-manage-congregations>) window for you to [add](<msa-congdb-manage-congregations>) a new congregation to the database.
-
-## Edit
-
-Select the congregation that you want to [edit](<msa-congdb-manage-congregations>) from the scrollable fly-out menu. Make the required changes on the [Congregation](<msa-congdb-manage-congregations>) window.
-
-## Delete
-
-Select the congregation that you want to [delete](<msa-congdb-manage-congregations>) from the scrollable fly-out menu.
+Opens the [Congregation Manager](<msa-congdb-manage-congregations>) window, allowing you to add, edit, or delete congregations and their associated speakers in the database.
 
 ## Import
 
