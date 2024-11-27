@@ -17,7 +17,7 @@
 - [Tools Menu](<msa-tools-menu>)
 - [Database Menu](<msa-database-menu>)
   - [Congregations](<msa-database-congregations>)
-    - [Congregations](<msa-congdb-manage-congregations>)
+    - [Congregation Manager](<msa-congdb-manage-congregations>)
     - [Speakers](<msa-congdb-manage-speakers>)
     - [Hyperlinks](<msa-congdb-congregation-links>)
     - [Import](<msa-congdb-congregation-import>)

@@ -1,12 +1,10 @@
-# Congregations
+# Congregation Manager
 
-Click [Add](<msa-database-congregations#ADD>) or select the congregation from the [Edit](<msa-database-congregations#EDIT>) menu on the [Congregations Database](<msa-database-congregations>) menu.
+Click [Manage](<msa-database-congregations#MANAGE>) on the **Congregations Database** menu.
 
 ![Congregations Database — Add](<lib/DLG\_CongDB\_Add.png>)
 
 This menu can also be found on the **Weekend Meeting Editor** window.
-
-You can also use the hotkey CTRL + SHIFT + W.
 
 ***
 
@@ -17,6 +15,14 @@ This window allows you to add / edit **Congregations** in the database.
 ![Notes Icon](<lib/IMG\_Note.png>)You need to supply the **name** of the congregation as a minimum for it to be added to the database.
 
 ![Notes Icon](<lib/IMG\_Note.png>)To learn more about the features of this window, glance down the table below or highlight the control you are interested in by clicking on the screenshot above.
+
+## Add
+
+Add a new congregation to the database.
+
+## Delete
+
+Removes the selected congregation from the database.
 
 ## Congregation
 
@@ -63,11 +69,11 @@ You may optionally use the note and memo fields to include any additional inform
 
 ![Note Icon](<lib/IMG\_Note.png>)The **descriptive labels** used for the notes / memos might be different on your version of this window. You can change them in the [Options](<msa-database-options#LABELS>).
 
-## Manage Speakers
+## Managing Speakers
 
-Use the **Manage Speakers** menu button to add, edit or remove public talk [speakers](<msa-congdb-manage-speakers>) from the database.
+Use this area of the Congregation Manager to add, edit or remove public talk [Speakers](<msa-congdb-manage-speakers>) from the database.
 
-![Manage Speakers](<lib/MAP\_DLG\_Congregation\_Manage.png>)
+![Image](<lib/DLG\_Congregation\_Speakers.png>)
 
 It is also possible to **move** a speaker from one congregation to **another** in the database. It displays the **Choose Congregation** window with which you simply select the **target** congregation. All the speaker's talk numbers will get moved automatically.
 
