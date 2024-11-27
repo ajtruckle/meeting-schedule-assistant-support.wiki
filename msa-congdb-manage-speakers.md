@@ -18,6 +18,20 @@ You must dismiss the window with **OK** in order that your changes get updated i
 
 ![Notes Icon](<lib/IMG\_Note.png>)Or you can click the drop-down arrow and select **Add...** to automatically save the changes and begin adding another speaker.
 
+### Apply
+
+Click **Apply** to save your changes to the database.
+
+![Notes Icon](<lib/IMG\_Note.png>)Click the drop-down arrow and select **Apply \& Add** to automatically save the changes and begin adding another speaker.
+
+### OK
+
+Closes the window and prompts you to saves your changes to the database (if required).
+
+### Cancel
+
+Closes the window without saving anything to the database (but you will be prompted if you have unsaved changes).
+
 ## Section 1
 
 Use the left hand side to maintain the **contact details** for the speaker. These include:
@@ -69,19 +83,31 @@ favourite public talk
 * **Unchecked**\
 not assigned
 
-## Apply
+### Update List
 
-Click **Apply** to save your changes to the database.
+You can type the available talk numbers directly into the text box for convenience. Alternatively, you may copy and paste a comma-separated list into the text box, but make sure it adheres to the specified syntax rules.
 
-![Notes Icon](<lib/IMG\_Note.png>)Click the drop-down arrow and select **Apply \& Add** to automatically save the changes and begin adding another speaker.
+![Image](<lib/DLG\_Speaker\_UpdateList.png>)
 
-## OK
+#### Syntax Rules
 
-Closes the window and prompts you to saves your changes to the database (if required).
+* Enter talk numbers separated by commas.
+* Talk numbers can be listed in any order.
+* Mark favourite talk numbers with an asterisk (e.g., **1, 5, \*10, 50**).
+* Spaces are optional, so formats like **1,2,3,4,5** are also acceptable.
 
-## Cancel
+#### Updating the List
 
-Closes the window without saving anything to the database (but you will be prompted if you have unsaved changes).
+The **Update List** button is enabled whenever changes are made in the text box.
+
+* To synchronize the talk list, click Update List after editing the text.
+
+#### Validation
+
+* The program verifies all specified talk numbers to ensure they are valid and present in the database.
+* If invalid entries are detected (e.g., **1,,5** or **1, xyz**), an error message will appear to inform you of the issue.
+
+### &nbsp;
 
 ## View Menu —Report Viewer
 
