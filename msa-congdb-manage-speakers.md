@@ -107,8 +107,6 @@ The **Update List** button is enabled whenever changes are made in the text box.
 * The program verifies all specified talk numbers to ensure they are valid and present in the database.
 * If invalid entries are detected (e.g., **1,,5** or **1, xyz**), an error message will appear to inform you of the issue.
 
-### &nbsp;
-
 ## View Menu —Report Viewer
 
 The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. Here’s what you can do with it:
