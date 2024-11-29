@@ -56,7 +56,7 @@ This date will be automatically updated whenever you have an exchange with the c
 
 You can associate **hyperlinks** with each congregation. To add a hyperlink:
 
-1. Right-click and select **Add Hyperlink** from the context menu.
+1. Click the drop-down arrow and select **Add Hyperlink** from the context menu.
 1. This opens the [Hyperlinks](<msa-congdb-congregation-links>) window.
 
 Once a link is set, you can click it to navigate to the corresponding location. The current link will appear as a tooltip when hovering.
