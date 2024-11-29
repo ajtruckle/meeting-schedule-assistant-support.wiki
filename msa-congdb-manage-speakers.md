@@ -1,6 +1,6 @@
 # Speakers
 
-Click either **Add** or select the speaker from the **Edit** menu on the **Manage Speakers** menu button on the [Congregations](<msa-congdb-manage-congregations#MANAGE\_SPEAKERS>) window. This menu can also be found on the **Weekend Meeting Editor** window.
+In the [Congregation Manager](<msa-congdb-manage-congregations#MANAGE\_SPEAKERS>) window, you can add a speaker by clicking **Add** or edit an existing speaker by selecting them and clicking **Edit** (or by *double-clicking* their name). Alternatively, you can access the [Manage Speakers](<mwb-editor-weekend-meeting#MANAGE>) option via the context menu in the **Weekend Meeting Editor** window.
 
 ![Manage Speakers menu button](<lib/DLG\_Speakers\_MenuButton.png>)
 
