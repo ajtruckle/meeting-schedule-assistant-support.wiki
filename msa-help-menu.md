@@ -50,10 +50,6 @@ The fly-out Support menu provides some additional features.
 
 This links you to the [Support Forum](<https://www.publictalksoftware.co.uk/support-forums/> "target=\"\_blank\""). You will need a valid user account. Use this facility to keep abreast of active development of the latest edition. It is your chance to comment on the new features, support other users, and provide your own feedback.
 
-### AnyDesk
+### Remote Support
 
-This links you to the [AnyDesk](<https://anydesk.com/en/downloads/windows> "target=\"\_blank\"") website's download page. You can download AnyDesk for free and it allows us to remotely connect to your computer to help diagnose issues you might be having. Simply download and run the software and let us know your **address number**.
-
-![AnyDesk Address Number](<lib/AnyDesk\_AddressNumber.png>)
-
-![Notes Icon](<lib/IMG\_Note.png>)You need to keep AnyDesk running for us to establish a remote connection.
+This links you to the [Remote Support](<https://www.publictalksoftware.co.uk/remote-support/> "target=\"\_blank\"") page where you will be offered a choice of several available free-to-use programs for remote access. It will be then possible to get remote support with the program you choose.
