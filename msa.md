@@ -37,6 +37,7 @@ The toolbar has several handy shortcuts to some of the commonly used features in
 * [Publishers Database](<msa-database-publishers>)
 * [Field Service Group Manager](<msa-group-manager>)
 * [Congregation Manager](<msa-congdb-manage-congregations>)
+* [Field Ministry Manager](<msa-field-ministry-manager>)
 * [Public Talks](<msa-database-publictalks>)
 * [Special Events](<msa-database-special-events>)
 * [Calendar Options](<msa-options-calendars>)
