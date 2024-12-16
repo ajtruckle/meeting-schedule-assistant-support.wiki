@@ -13,3 +13,7 @@ Let’s explore its essential features:
 ## Publishers
 
 Do you need to make some changes to the [Publishers Database](<msa-database-publishers>)? This is now possible from inside the Meeting Editor. The editor will automatically update all the various drop-down lists when you close the Publisher Database window. The [Assignment History](<mwb-editor-section6>) is also automatically refreshed.
+
+## Field Ministry Manager
+
+The [Field Ministry Manager](<msa-field-ministry-manager>) window allows you to organize and manage field ministry meeting arrangements. You can schedule multiple meetings for different days, specify times, locations, and assign conductors or groups.
