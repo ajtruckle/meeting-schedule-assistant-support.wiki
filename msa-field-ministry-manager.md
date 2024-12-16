@@ -1,12 +1,16 @@
 # Field Ministry Manager
 
-## Overview
+You can access the [Field Ministry Manager](<msa-database-menu#MINISTRY\_MANAGER>) by selecting it from the Database menu in the main application window or through the Meeting Editor.
 
-The **Field Ministry Manager** window allows users to organize and manage field ministry meeting arrangements. You can schedule multiple meetings for different days, specify times, locations, and assign conductors or groups. The meetings are displayed and managed using a **tab control bar**, where each meeting is automatically assigned a sequential number (e.g., *Meeting 1, Meeting 2*).
+![Image](<lib/DLG\_Database\_MinistryManager\_MenuItem.png>)
 
 ***
 
-![Image](<lib/image\_2024-12-16\_15-51-06.png>)
+## Overview
+
+The **Field Ministry Manager** window allows you to organize and manage field ministry meeting arrangements. You can schedule multiple meetings for different days, specify times, locations, and assign conductors or groups. The meetings are displayed and managed using a **tab control bar**, where each meeting is automatically assigned a sequential number (e.g., *Meeting 1, Meeting 2*).
+
+![Image](<lib/DLG\_MinistryManager.png>)
 
 ### **Field Descriptions**:
 
@@ -74,13 +78,3 @@ If enabled, the current meeting settings will be saved as the default configurat
 1. Adjust the settings (e.g., **Day of Week**, **Time of Day**, **Location**, **Conductor**) for each tab as needed.
 1. Use the **Conductor** field to either select from the drop-down list or type custom text.
 1. Use the **-** button to remove unwanted meetings.
-
-***
-
-### **Tips**:
-
-* Use the **Day of Week** list to ensure meetings are appropriately scheduled.
-* Customize the **Time of Day** and **Location** for each meeting to ensure accuracy.
-* The **Conductor** field is flexible—either select from existing options or enter a new conductor name as needed.
-
-For further assistance, click **Help** or contact your system administrator.

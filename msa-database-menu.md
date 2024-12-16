@@ -36,6 +36,10 @@ The [Field Service Group Manager](<msa-group-manager>) is a powerful tool that a
 * **Delete Groups**: When necessary, you can remove groups from the system. This might occur if a group merges with another.
 * **Assign Publishers**: The manager also facilitates the assignment of publishers to specific groups.
 
+## Field Ministry Manager
+
+The [Field Ministry Manager](<msa-field-ministry-manager>) window allows you to organize and manage field ministry meeting arrangements. You can schedule multiple meetings for different days, specify times, locations, and assign conductors or groups.
+
 ## Public Talks
 
 Detailed information about the [Public Talks](<msa-database-publictalks>) database. From here you can manage information about each outline.
