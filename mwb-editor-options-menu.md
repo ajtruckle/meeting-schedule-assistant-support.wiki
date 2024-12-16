@@ -103,6 +103,8 @@ This setting activates only if any of the first two **Treasures** items are redu
 
 ![Notes Icon](<lib/IMG\_Note.png>)This is a **global** setting and affects all meetings on your schedules.
 
+* **Include Field Ministry information**\
+**This setting determines whether the field ministry arrangements for the week are visible on the schedules. Note that this information cannot be displayed in the Worksheet view.**
 * **Include next weeks students**\
 This setting affects the default behaviour of the [Chairman's Worksheet Notes](<mwb-editor-chairman-notes#INCLUDE\_NEXT\_WEEKS\_STUDENTS>) and will automatically update the active schedule (including referenced).
 * **Date and Time Settings**\
