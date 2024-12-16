@@ -6,8 +6,7 @@
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Customizable Ministry Arrangements**: Use the [Field Ministry Manager](<mwb-editor-database-menu#MINISTRY\_MANAGER>) in the Meeting Editor to tailor ministry schedules for specific weeks. Changes are saved within the data file, ensuring they’re retained, and you can update default arrangements to apply to future weeks.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **New Default Setting**: In the Meeting Editor, decide whether Field Ministry information should appear on your schedules by activating a new [default](<mwb-editor-options-menu#SET\_DEFAULTS>) option.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Workbook Template Updates**: Built-in Workbook templates now include Field Ministry details when the corresponding setting is enabled.
-
-- ![Image](<lib/IMG\_New.png>) **Field Ministry Assignments Template**: New template has been added to the [Report Viewer](<msa-database-menu#REPORT\_VIEWER>) that allows you to display default Field Ministry arrangements in a clear, visually appealing report format.
+* ![Image](<lib/IMG\_New.png>) **Field Ministry Assignments Template**: New template has been added to the [Report Viewer](<msa-database-menu#REPORT\_VIEWER>) that allows you to display default Field Ministry arrangements in a clear, visually appealing report format.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.0.0 - 2025 Edition (29.11.2024)
 
