@@ -31,6 +31,7 @@
         - [Method Abbreviations](<msa-import-gen-assign-hist-meth>)
     - [Importing Data from CLM Explorer](<msa-publishers-db-import-clm>)
       - [Using the right Date Format](<msa-pub-db-import-date-format>)
+  - [Field Ministry Manager](<msa-field-ministry-manager>)
   - [Field Service Group Manager](<msa-group-manager>)
   - [Public Talks](<msa-database-publictalks>)
     - [Manage](<msa-talkdb-manage-public-talks>)
