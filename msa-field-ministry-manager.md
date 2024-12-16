@@ -2,9 +2,11 @@
 
 ## Overview
 
-The **Field Ministry Manager** window allows you to organize and manage field ministry meeting arrangements. You can schedule multiple meetings for different days, specify times, locations, and assign conductors. The meetings are displayed and managed using a **tab control bar**, where each meeting is automatically assigned a sequential number (e.g., *Meeting 1, Meeting 2*).
+The **Field Ministry Manager** window allows users to organize and manage field ministry meeting arrangements. You can schedule multiple meetings for different days, specify times, locations, and assign conductors or groups. The meetings are displayed and managed using a **tab control bar**, where each meeting is automatically assigned a sequential number (e.g., *Meeting 1, Meeting 2*).
 
 ***
+
+![Image](<lib/image\_2024-12-16\_15-51-06.png>)
 
 ### **Field Descriptions**:
 
@@ -28,13 +30,14 @@ The **Field Ministry Manager** window allows you to organize and manage field mi
 1. **Location**
 
    * A text box displaying the meeting location.
-   * Example: *Kingdom Hall, Courthouse Walk, Keynsham*.
    * Edit the location as needed or enter a custom location.
 
 1. **Conductor**
 
-   * A drop-down menu for selecting the group or individual responsible for conducting the meeting.
-   * Example: *Sponsored Group*.
+   * A drop-down list that allows you to:
+
+     * Select a conductor from the drop-down list.
+     * Or type custom text as needed.
 
 1. **Location Map**
 
@@ -57,7 +60,7 @@ Opens this help topic to provide guidance.
 
 ***
 
-### Additional Features:
+### **Additional Features**:
 
 * **Save as default arrangements** (Optional):\
 If enabled, the current meeting settings will be saved as the default configuration for future use.
@@ -69,14 +72,15 @@ If enabled, the current meeting settings will be saved as the default configurat
 1. Use the **+** button to add a new meeting. Each meeting will appear as a new tab with a sequential number.
 1. To switch between meetings, click on the respective tab (e.g., *Meeting 1* or *Meeting 2*).
 1. Adjust the settings (e.g., **Day of Week**, **Time of Day**, **Location**, **Conductor**) for each tab as needed.
+1. Use the **Conductor** field to either select from the drop-down list or type custom text.
 1. Use the **-** button to remove unwanted meetings.
 
 ***
 
-### Tips:
+### **Tips**:
 
 * Use the **Day of Week** list to ensure meetings are appropriately scheduled.
-* Customize each meeting’s **Time of Day** and **Location** to avoid conflicts and ensure clarity.
-* Add as many meetings as needed using the **+** button.
+* Customize the **Time of Day** and **Location** for each meeting to ensure accuracy.
+* The **Conductor** field is flexible—either select from existing options or enter a new conductor name as needed.
 
 For further assistance, click **Help** or contact your system administrator.
