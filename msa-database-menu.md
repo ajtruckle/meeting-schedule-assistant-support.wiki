@@ -38,7 +38,7 @@ The [Field Service Group Manager](<msa-group-manager>) is a powerful tool that a
 
 ## Field Ministry Manager
 
-The [Field Ministry Manager](<msa-field-ministry-manager>) window allows you to organize and manage field ministry meeting arrangements. You can schedule multiple meetings for different days, specify times, locations, and assign conductors or groups.
+The [Field Ministry Manager](<msa-field-ministry-manager>) window allows you to organize and manage field ministry meeting arrangements. You can schedule multiple meetings for different days, specify times, locations, and assign conductors.
 
 ## Public Talks
 

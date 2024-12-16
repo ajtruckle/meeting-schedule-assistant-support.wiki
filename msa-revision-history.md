@@ -1,5 +1,12 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.1.0 - 2025 Edition (16.12.2024)
+
+* ![Image](<lib/IMG\_New.png>) [Field Ministry Manager](<msa-field-ministry-manager>): A new tool for organizing and managing field ministry meetings. Schedule multiple meetings across different days, specify times and locations, and assign conductors directly in the app. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/116> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Customizable Ministry Arrangements**: Use the [Field Ministry Manager](<mwb-editor-database-menu#MINISTRY\_MANAGER>) in the Meeting Editor to tailor ministry schedules for specific weeks. Changes are saved within the data file, ensuring they’re retained, and you can update default arrangements to apply to future weeks.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **New Default Setting**: In the Meeting Editor, decide whether Field Ministry information should appear on your schedules by activating a new [default](<mwb-editor-options-menu#SET\_DEFAULTS>) option.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Workbook Template Updates**: Built-in Workbook templates now include Field Ministry details when the corresponding setting is enabled..
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.0.0 - 2025 Edition (29.11.2024)
 
 * ![Image](<lib/IMG\_New.png>) The Congregation Report Viewer has been removed from the main toolbar and replaced with the option to display the [Congregation Manager](<msa-congdb-manage-congregations>).

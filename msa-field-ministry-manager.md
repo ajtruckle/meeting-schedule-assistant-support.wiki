@@ -8,7 +8,7 @@ You can access the [Field Ministry Manager](<msa-database-menu#MINISTRY\_MANAGER
 
 ## Overview
 
-The **Field Ministry Manager** window allows you to organize and manage field ministry meeting arrangements. You can schedule multiple meetings for different days, specify times, locations, and assign conductors or groups. The meetings are displayed and managed using a **tab control bar**, where each meeting is automatically assigned a sequential number (e.g., *Meeting 1, Meeting 2*).
+The **Field Ministry Manager** window allows you to organize and manage field ministry meeting arrangements. You can schedule multiple meetings for different days, specify times, locations, and assign conductors. The meetings are displayed and managed using a **tab control bar**, where each meeting is automatically assigned a sequential number (e.g., *Meeting 1, Meeting 2*).
 
 ![Image](<lib/DLG\_MinistryManager.png>)
 
