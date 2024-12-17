@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.1.0 - 2025 Edition (16.12.2024)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.1.0 - 2025 Edition (17.12.2024)
 
 * ![Image](<lib/IMG\_New.png>) [Field Ministry Manager](<msa-field-ministry-manager>): A new tool for organizing and managing field ministry meetings. Schedule multiple meetings across different days, specify times and locations, and assign conductors directly in the app. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/116> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Customizable Ministry Arrangements**: Use the [Field Ministry Manager](<mwb-editor-database-menu#MINISTRY\_MANAGER>) in the Meeting Editor to tailor ministry schedules for specific weeks. Changes are saved within the data file, ensuring they’re retained, and you can update default arrangements to apply to future weeks.
