@@ -43,6 +43,7 @@
     - [Setup - Congregations](<msa-congdb-report-viewer-setup>)
     - [Setup - Public Talks](<msa-talkdb-report-viewer-setup>)
   - [Options](<msa-database-options>)
+  - [Find Entries](<msa-database-find>)
 - [Options Menu](<msa-options-menu>)
   - [Custom Assignments](<msa-options-custom-assign>)
   - [Settings](<msa-options-overview>)
