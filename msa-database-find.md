@@ -14,16 +14,14 @@ This window allows you to search for specific entries based on text, numbers, or
 
 ### **Search Criteria**
 
-* ### &nbsp;
-
-- **Find this text:**\
+* **Find this text:**\
 Enable this option to search for a text string across all fields. Enter the desired text in the input box.
-- **Find this number:**\
+* **Find this number:**\
 Enable this option to search for a number in numerical fields only. Enter the desired number in the input box.
-- **Find this date:**\
+* **Find this date:**\
 Enable this option to search for a specific date in date fields only. Use the calendar control or type the date manually.
 
-  - When this option is selected, the *Match* dropdown is automatically set to "Whole Field" and disabled.
+  * When this option is selected, the *Match* dropdown is automatically set to "Whole Field" and disabled.
 
 ### **Match Options**
 
