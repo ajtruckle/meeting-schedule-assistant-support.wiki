@@ -113,3 +113,11 @@ The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows y
 * **Field Ministry Assignments Template**: Another new template allows you to display Field Ministry arrangements in a clear, visually appealing report format.
 
 Feel free to explore the reports and templates available in the Report Viewer.
+
+## Search — Find
+
+The **Find** option allows you to search by text or date within the congregation database. When searching for a date, it specifically targets the *Last Invited* field. This feature helps you efficiently locate relevant information quickly and accurately.
+
+## Search — Find Next
+
+The **Find Next** option, or pressing the **F3** key, continues the search from the current position. The search will continuously wrap around, meaning it will restart from the beginning if necessary, unless no matches are found. This ensures you don't miss any relevant information during your search.
