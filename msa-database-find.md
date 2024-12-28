@@ -25,7 +25,7 @@ Enable this option to search for a specific date in date fields only. Use the ca
 
 ### **Match Options**
 
-The *Match* dropdown is enabled for text and number searches. Select how the search should match entries:
+Select how the search should match entries:
 
 * **Whole Field**: Matches the entire field.
 * **Any Part of Field**: Matches if the search term appears anywhere in the field.
