@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.2.0 - 2025 Edition (01.01.2025)
+
+* ![Image](<lib/IMG\_New.png>) [Find Entries](<msa-database-find>): A new Find feature has been added to the Congregation Manager, allowing you to search for relevant information by text or date for quicker and more efficient access. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/102>))
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.1.0 - 2025 Edition (17.12.2024)
 
 * ![Image](<lib/IMG\_New.png>) [Field Ministry Manager](<msa-field-ministry-manager>): A new tool for organizing and managing field ministry meetings. Schedule multiple meetings across different days, specify times and locations, and assign conductors directly in the app. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/116> "target=\"\_blank\""))
