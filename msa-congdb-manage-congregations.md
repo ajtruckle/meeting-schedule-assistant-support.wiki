@@ -116,7 +116,7 @@ Feel free to explore the reports and templates available in the Report Viewer.
 
 ## Search — Find
 
-The **Find** option allows you to search by text or date within the congregation database. When searching for a date, it specifically targets the *Last Invited* field. This feature helps you efficiently locate relevant information quickly and accurately.
+The [Find](<msa-database-find>) option allows you to search by text or date within the congregation database. When searching for a date, it specifically targets the *Last Invited* field. This feature helps you efficiently locate relevant information quickly and accurately.
 
 ## Search — Find Next
 
