@@ -21,7 +21,7 @@ Enable this option to search for a number in numerical fields only. Enter the de
 * **Find this date:**\
 Enable this option to search for a specific date in date fields only. Use the calendar control or type the date manually.
 
-  * When this option is selected, the *Match* dropdown is automatically set to "Whole Field" and disabled.
+  * When this option is selected, the *Match* dropdown displays the date match options, with the default being "Exact Date".
 
 ### **Match Options**
 
@@ -30,6 +30,9 @@ The *Match* dropdown is enabled for text and number searches. Select how the sea
 * **Whole Field**: Matches the entire field.
 * **Any Part of Field**: Matches if the search term appears anywhere in the field.
 * **Start of Field**: Matches if the search term appears at the beginning of the field.
+* **Exact Date:** Matches the exact date entered.
+* **Before Date:** Matches any date before the entered date.
+* **After Date:** Matches any date after the entered date.
 
 ### **Performing the Search**
 
