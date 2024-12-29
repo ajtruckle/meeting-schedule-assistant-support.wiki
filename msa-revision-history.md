@@ -3,6 +3,7 @@
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.2.0 - 2025 Edition (01.01.2025)
 
 * ![Image](<lib/IMG\_New.png>) [Find Entries](<msa-database-find>): A new Find feature has been added to the Congregation Manager, allowing you to search for relevant information by text or date for quicker and more efficient access. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/102>))
+* Internal: Updated **MSA Tools** NuGet Packages.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.1.0 - 2025 Edition (17.12.2024)
 
