@@ -83,6 +83,10 @@ favourite public talk
 * **Unchecked**\
 not assigned
 
+### Jump To
+
+Use the **Jump To** edit box at the top to quickly find talks in the list. As you type, the list automatically highlights the first matching talk. You can use the spinner control to move to the next or previous match in the list.
+
 ### Update List
 
 You can type the available talk numbers directly into the text box for convenience. Alternatively, you may copy and paste a comma-separated list into the text box, but make sure it adheres to the specified syntax rules.
