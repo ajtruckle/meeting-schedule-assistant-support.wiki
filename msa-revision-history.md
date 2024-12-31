@@ -5,6 +5,7 @@
 * ![Image](<lib/IMG\_New.png>) [Find Entries](<msa-database-find>): A new Find feature has been added to the Congregation Manager, allowing you to search for relevant information by text or date for quicker and more efficient access. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/102>))
 * ![Image](<lib/IMG\_New.png>) [Jump To](<msa-congdb-manage-speakers#JUMP\_TO>): A new Jump To feature has been added to the Speaker window. This allows you to quickly locate talks in the list. As you type in the edit box, the list automatically highlights the first matching talk. Use the spinner control to navigate to the next or previous match in the list. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/117>))
 * ![Image](<lib/IMG\_Bug.png>) **Default Availability**: When adding new publishers or speakers, the lists of dates for their availability now default to checked, indicating that they are available.
+* ![Image](<lib/IMG\_Bug.png>)**Reset Button**: The "Clear All Dates" button in the Speaker window has been renamed to "Reset." Clicking it now selects all dates, indicating full availability.&nbsp; (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/119>))
 * Internal: Updated **MSA Tools** NuGet Packages.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.1.0 - 2025 Edition (17.12.2024)

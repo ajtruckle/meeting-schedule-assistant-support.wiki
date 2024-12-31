@@ -68,9 +68,9 @@ You can also click **Not available at all**. This will make the speaker temporar
 
 Sometimes, you may need to adjust dates across several weeks. To help with this, use the **Date Range** button. It opens a window where you can select the start and end dates, specifying when the someone is available or unavailable.
 
-### Clear All Dates
+### Reset
 
-Resets the list of dates so that no date is checked.
+Marks all dates in the list as checked, indicating the speaker's full availability.
 
 ## Section 3
 
