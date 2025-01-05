@@ -2,7 +2,7 @@
 
 *Meeting Schedule Assistant* supports **Our Christian Life and Ministry** (OCLM) meeting scheduling, the easy way to create fully formatted, detailed, accurate, eye catching reports that can be printed and exported for the Notice Board and servant body of the congregation. Also you can create and print **worksheets** for the chairmen/auxiliary class counsellors and **assignment slips** for students.
 
-*Meeting Schedule Assistant* especially is helpful with its **drop-down lists** of commonly used material such as various **Themes** and **Methods** used during OCLM Meeting program parts. Timing of assignments is calculated automatically, and song titles are generated automatically. **Special events** are easily catered for, such as during the circuit overseer visit or when there is an assembly/convention.
+*Meeting Schedule Assistant* especially is helpful with its **dropdown lists** of commonly used material such as various **Themes** and **Methods** used during OCLM Meeting program parts. Timing of assignments is calculated automatically, and song titles are generated automatically. **Special events** are easily catered for, such as during the circuit overseer visit or when there is an assembly/convention.
 
 ![Note Icon](<lib/IMG\_Note.png>)The Meeting Editor has an **automatic assignment** feature (see: [Auto Assign Menu](<mwb-editor-auto-assign-menu>)) but this **does not** include **Student** assignments. However, it does have an assignment history facility which, if used properly, should assist you in making balanced selections for student items.
 

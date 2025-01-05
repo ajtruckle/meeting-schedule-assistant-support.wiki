@@ -8,7 +8,7 @@ At the top of the view you will see these additional settings:
 
 ## Style
 
-Use the drop-down list to select the report **style** that you want to use. Several styles are included with the application and a few more have been made available on the [website](<https://www.publictalksoftware.co.uk/custom-workbook-scripts/> "target=\"\_blank\"").
+Use the dropdown list to select the report **style** that you want to use. Several styles are included with the application and a few more have been made available on the [website](<https://www.publictalksoftware.co.uk/custom-workbook-scripts/> "target=\"\_blank\"").
 
 ## ![Import Template Icon](<lib/IMG\_ImportStyle.png>)Import Template
 
@@ -22,7 +22,7 @@ The spanner button is only enabled when you are in the **slips** view mode. Here
 
 ![Slip Settings](<lib/DLG\_AssignSlipsSettings.png>)
 
-| Number of slips on the page You should be able to fit 4 slips on a A4 or LETTER page in PORTRAIT format. You might have to adjust the margins. | ![Image](<lib/DLG\_MWBEditor\_StatusBar\_SlipsPerPage.png>) ![Notes Icon](<lib/IMG\_Note.png>)Did you know that you can also adjust the number of slips per page from the **status bar**? All you need to do is select a predefined setting from the drop-down list. |
+| Number of slips on the page You should be able to fit 4 slips on a A4 or LETTER page in PORTRAIT format. You might have to adjust the margins. | ![Image](<lib/DLG\_MWBEditor\_StatusBar\_SlipsPerPage.png>) ![Notes Icon](<lib/IMG\_Note.png>)Did you know that you can also adjust the number of slips per page from the **status bar**? All you need to do is select a predefined setting from the dropdown list. |
 | --- |
  Include You can choose which assignments you want to create slips for. Choose from: Opening / Closing Prayer Congregation Bible Study Reader Student Assignments Date Format The **date format**. Several predefined formats are available in the list or you can [*customize*](<msa-options-settings#DATE\_FORMAT>) your own date format. Study Number The S-89 assignment slips all vary (each language) in the amount of space allowed for the point of counsel. Therefore you can **customize** the information that is displayed. Several predefined options are provided or you can customize your own. Common options: **%b** represents the **brochure** (*th* or *lmd*) **%d** represents the counsel point **description** (eg: *Accurate Reading*) **Teaching** (*th*) brochure options: **%c** represents the counsel point **number** (eg: *1*) **Love People** (*lmd*) brochure has these additional options: **%l** represents the *lesson number* **%p** represents the *paragraph number* |
 | --- |
@@ -30,7 +30,7 @@ The spanner button is only enabled when you are in the **slips** view mode. Here
 
 ## Viewing Selected Slips
 
-![Assignment Slips Selection Combo](<lib/DLG\_AssignSlips\_Select1.png>)This drop-down list is only enabled when you are in the **slips** view mode and the [Current Week](<mwb-editor-file-print#CURRENT\_WEEK>) option is checked.
+![Assignment Slips Selection Combo](<lib/DLG\_AssignSlips\_Select1.png>)This dropdown list is only enabled when you are in the **slips** view mode and the [Current Week](<mwb-editor-file-print#CURRENT\_WEEK>) option is checked.
 
 The default setting is **All** which means that all of the assignment slips are displayed in the editor.
 

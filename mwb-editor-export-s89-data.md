@@ -14,7 +14,7 @@ Follow these steps to export the S-89 Data:
 
 1. Select [Export](<mwb-editor-file-menu#EXPORT>) on the **File** menu (or **Context Menu**).
 1. Select either **S-89 x1\|x4 Data** from sub menu.
-1. Choose the **type** of export you want to create from the drop-down list.
+1. Choose the **type** of export you want to create from the dropdown list.
 1. Specify the file name and choose where to save it.
 1. Click **Save**.
 
@@ -49,7 +49,7 @@ Click the button to select your **S-89 PDF template** file.
 
 ### Step 2
 
-Select the **semi-colon** ( ; ) delimiter from the drop-down list.
+Select the **semi-colon** ( ; ) delimiter from the dropdown list.
 
 ![Notes Icon](<lib/IMG\_Note.png>)Please make sure that you select the right delimiter **before** you proceed to step 3.
 
@@ -91,7 +91,7 @@ Click the button to specify the **folder** that you want to use for the created 
 
 ### Step 7
 
-You can customize what the output assignment slip PDF filenames will be by using [Macros](<https://help.tracker-software.com/pdfxe9/index.html?macros\_ed.html> "target=\"\_blank\""). The easiest thing to do is click on the drop-down arrow and select **Row Data By Column ...** (at the top of the menu). This will display a small window for you to select one of the fields in the **S-89 Data** to use as part of the filename. Also, you can have more than one of these fields as part of the filename.
+You can customize what the output assignment slip PDF filenames will be by using [Macros](<https://help.tracker-software.com/pdfxe9/index.html?macros\_ed.html> "target=\"\_blank\""). The easiest thing to do is click on the dropdown arrow and select **Row Data By Column ...** (at the top of the menu). This will display a small window for you to select one of the fields in the **S-89 Data** to use as part of the filename. Also, you can have more than one of these fields as part of the filename.
 
 ![PDF-XChange Editor - Filename - Macro Row Data](<lib/S89Data\_PDFXChange\_PopulateForms06.jpg>)
 

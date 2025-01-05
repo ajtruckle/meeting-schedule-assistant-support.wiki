@@ -23,7 +23,7 @@
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Zoom Attendant** assignment has been added to the **Weekend Meeting** [Swap Assignments](<mwb-editor-weekend-meeting-swap>) context menu.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Zoom Attendant** assignment has been added to the **Weekend Meeting** [Worksheet](<mwb-editor-weekend-meeting-sheet>).
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Customize **Zoom Attendant** label text on the [Labels](<mwb-editor-options-menu#LABELS>) window.&nbsp;
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Host** / **Co-Host** drop-down lists on the [Weekend Meeting](<mwb-editor-weekend-meeting#VIDEO\_CONFERCENCING>) window now displays the names from the **Publishers Database**. *They are no longer dynamic drop-down lists*.
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Host** / **Co-Host** dropdown lists on the [Weekend Meeting](<mwb-editor-weekend-meeting#VIDEO\_CONFERCENCING>) window now displays the names from the **Publishers Database**. *They are no longer dynamic dropdown lists*.
   * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated **Hindi** song titles (all titles are now translated).
   * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated **Punjabi** song titles (#44, #73, #85, #109, #116, #124, #128, #132, #143).
   * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated **Arabic** public talk titles (#73, #88, #89, #129).

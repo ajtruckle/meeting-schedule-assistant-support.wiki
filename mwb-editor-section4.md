@@ -14,9 +14,9 @@ The ![Edit discussion with video assignments](<lib/DLG\_MWBEditor\_BTN\_DISCUSSI
 
 ### Making Manual Assignments
 
-Use the drop-down lists on the **left hand side** of this window to manually select who will handle the **Discussion with Video** assignment in each location. The brothers listed here are those who have the [Treasures](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) assignment in the **Publishers Database**. Also note that the **Auxiliary Classroom** controls will only be enabled if the [classroom](<mwb-editor-section3#AUX\_CLASSROOM>) options have been set in the editor.
+Use the dropdown lists on the **left hand side** of this window to manually select who will handle the **Discussion with Video** assignment in each location. The brothers listed here are those who have the [Treasures](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) assignment in the **Publishers Database**. Also note that the **Auxiliary Classroom** controls will only be enabled if the [classroom](<mwb-editor-section3#AUX\_CLASSROOM>) options have been set in the editor.
 
-![Note Icon](<lib/IMG\_Note.png>)You are not limited to the names in the drop-down list. Did you now that you can also **type** in a name if you want to?
+![Note Icon](<lib/IMG\_Note.png>)You are not limited to the names in the dropdown list. Did you now that you can also **type** in a name if you want to?
 
 ### Using the Assignment History Information
 
@@ -24,7 +24,7 @@ You can also use the **Assignment History** list on the **right hand side** to s
 
 There are two ways to use this feature:
 
-| ![Making manual assignments](<lib/DLG\_DiscussionVideo\_Assign\_Tabs.png>) The **first** tab limits the display to the **specified audience setting**. The heading of this tab changes when you click in to each drop-down list. The **second** tab displays all available history information. |
+| ![Making manual assignments](<lib/DLG\_DiscussionVideo\_Assign\_Tabs.png>) The **first** tab limits the display to the **specified audience setting**. The heading of this tab changes when you click in to each dropdown list. The **second** tab displays all available history information. |
 | --- |
 
 

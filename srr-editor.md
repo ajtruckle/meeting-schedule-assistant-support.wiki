@@ -71,7 +71,7 @@ Use this dropdown list to **select a brother** to highlight all his assignments.
 
 ## Highlight Brother
 
-| ![Highlight Brother](<lib/DLG\_SRREditor\_Highlight.png>)Someone might supply you with their own SRR file and the names they used may not match those that you have held in *Meeting Schedule Assistant*. Or, you may have assigned one or two individuals manually on the schedule (for whatever reason). In these situations you can click the **Refresh** symbol to update the drop-down list. It will examine the active schedule and update the list to include all of the assigned names |
+| ![Highlight Brother](<lib/DLG\_SRREditor\_Highlight.png>)Someone might supply you with their own SRR file and the names they used may not match those that you have held in *Meeting Schedule Assistant*. Or, you may have assigned one or two individuals manually on the schedule (for whatever reason). In these situations you can click the **Refresh** symbol to update the dropdown list. It will examine the active schedule and update the list to include all of the assigned names |
 | --- |
 
 
@@ -110,9 +110,9 @@ This list of publishers changes as you click on each row in the schedule.
 
 The editor uses this order of precedence to decide who should be included in this list:
 
-1. Any name in the [Select a brother](<srr-editor#SELECT>) drop-down list that is not found in any cell drop-down list of names.
-1. Any name in the cell drop-down lists that is set to be excluded by default.
-1. Any name in the cell drop-down lists that has a Midweek Meeting assignment (see [below](<srr-editor#MIDWEEK\_MEETING\_ASSIGNMENTS>)).
+1. Any name in the [Select a brother](<srr-editor#SELECT>) dropdown list that is not found in any cell dropdown list of names.
+1. Any name in the cell dropdown lists that is set to be excluded by default.
+1. Any name in the cell dropdown lists that has a Midweek Meeting assignment (see [below](<srr-editor#MIDWEEK\_MEETING\_ASSIGNMENTS>)).
 
 ### Midweek Meeting Assignments
 

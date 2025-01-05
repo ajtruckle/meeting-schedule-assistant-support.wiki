@@ -15,7 +15,7 @@ You can also configure the software to **automatically check** for new versions.
 
 ## Check automatically when application starts
 
-The drop-down list is enabled when you use this option. You can choose from every:
+The dropdown list is enabled when you use this option. You can choose from every:
 
 * Day
 * Week

@@ -13,7 +13,7 @@ When creating schedules using the **Meeting Editor**, you can include [Duty Assi
 
 ## Section One: Configuring Duty Assignment History
 
-1. **Schedule Type**: If you use [Schedule Types](<msa-options-settings#SCHEDULE\_TYPES>) in the **Assignments Editor**, select the appropriate type from the drop-down list. This ensures that the **Script Builder** uses the correct duty history. If you don't use schedule types, leave it as *Default*.
+1. **Schedule Type**: If you use [Schedule Types](<msa-options-settings#SCHEDULE\_TYPES>) in the **Assignments Editor**, select the appropriate type from the dropdown list. This ensures that the **Script Builder** uses the correct duty history. If you don't use schedule types, leave it as *Default*.
 1. **Duty History Mode**: Choose the right mode based on the [Report Mode](<msa-options-settings#REPORT\_MODE>) for the selected schedule type:
 - &nbsp;
 

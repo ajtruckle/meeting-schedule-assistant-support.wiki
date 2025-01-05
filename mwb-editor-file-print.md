@@ -46,7 +46,7 @@ Clicking the button will display this small pop-up window with the list of meeti
 
 ### Current Week
 
-Clicking the drop-down arrow will display a small menu and you can then toggle the **Current Week** mode:
+Clicking the dropdown arrow will display a small menu and you can then toggle the **Current Week** mode:
 
 ![Current Week menu item](<lib/DLG\_MWBEditor\_WeeksToInclude\_CurrentWeek.png>)
 

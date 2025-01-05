@@ -32,7 +32,7 @@ The **Meeting Date** is determined automatically from the [Congregation Database
 
 ## Assignments
 
-At the very least you should use the drop-down lists to specify the **Chairman**.
+At the very least you should use the dropdown lists to specify the **Chairman**.
 
 ![Assignments](<lib/DLG\_Weekend\_Assignments.png>)
 
@@ -48,7 +48,7 @@ You can **link** both the **Chairman** and **Opening Prayer** assignments togeth
 
 ![Link Chairman and Opening Prayer](<lib/DLG\_Weekend\_LinkChairmanOpeningPrayer.png>)
 
-The **Opening Prayer** assignment will automatically stay in sync as you select a name from the Chairman drop-down list or key-in a new name.
+The **Opening Prayer** assignment will automatically stay in sync as you select a name from the Chairman dropdown list or key-in a new name.
 
 The link setting is remembered and becomes the default for scheduling future weeks.
 
@@ -217,7 +217,7 @@ Press the **Notes and Images** button to display the [Notes and Images](<mwb-edi
 
 ## Video Conferencing
 
-Use these drop-down lists to specify who will be the **Host**, **Co-host** and **Zoom Attendant** for your hybrid meetings.
+Use these dropdown lists to specify who will be the **Host**, **Co-host** and **Zoom Attendant** for your hybrid meetings.
 
 ![Video Conferencing](<lib/DLG\_Weekend\_Video\_Conferencing.png>)
 
@@ -235,7 +235,7 @@ From here you can add / edit / delete congregations and their associated speaker
 
 ## Database Menu — Publishers
 
-Do you need to make some changes to the [Publishers Database](<msa-database-publishers>)? This is now possible from inside the Weekend Meeting Editor. The editor will automatically update all the various drop-down lists when you close the Publisher Database window.
+Do you need to make some changes to the [Publishers Database](<msa-database-publishers>)? This is now possible from inside the Weekend Meeting Editor. The editor will automatically update all the various dropdown lists when you close the Publisher Database window.
 
 ## Edit Menu — Duty Assignments
 

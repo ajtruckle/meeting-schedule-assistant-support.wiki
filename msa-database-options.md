@@ -34,7 +34,7 @@ There are several locations in the application where text is displayed in a diff
 | --- | --- |
 | Assigned | Use this to select the colour that you would like speakers' **assigned talks** to be highlighted in when assigning home and away talks. This aids you in not selecting a talk that a brother doesn't give. |
 | Favourite | Similar to above, but it indicates the speakers **favourite talks** instead. So if you use two different colours, you can easily see which talks a speaker prefers to give. |
-| Ministerial Servant | Use this to select the colour that you would like speakers who are appointed as **Ministerial Servant's** to show as in the speaker drop-down lists when assigning home and away talks. |
+| Ministerial Servant | Use this to select the colour that you would like speakers who are appointed as **Ministerial Servant's** to show as in the speaker dropdown lists when assigning home and away talks. |
 
 
 Use the drop-down arrow to display a choice of colours.
@@ -83,7 +83,7 @@ Automatically check the **confirmed status** for one or more upcoming public tal
 | **Setting** | **Description** |
 | --- | --- |
 | Check | Determines if the **Confirmed Status** check should be performed. Options include: Yes No Default setting: No |
-| Number of Meetings | Use the drop-down list to indicate **how many meetings** to check. Options include: 1 2 3 4 Default setting: 1 Note: The **Check** setting must be be activated for this option to be available. |
+| Number of Meetings | Use the dropdown list to indicate **how many meetings** to check. Options include: 1 2 3 4 Default setting: 1 Note: The **Check** setting must be be activated for this option to be available. |
 
 
 Sample pop-up message:

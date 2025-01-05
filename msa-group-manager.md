@@ -44,7 +44,7 @@ Opens a popup window where you can enter the name for the new group.
 
 ### Edit Group
 
-To enable the **Edit Group** button, choose a group from the left-hand drop-down list:
+To enable the **Edit Group** button, choose a group from the left-hand dropdown list:
 
 ![Selected Field Service Group](<lib/DLG\_GroupManager\_EditGroup\_Select.png>)
 
@@ -54,7 +54,7 @@ Clicking the button opens a popup window where you can modify the group’s name
 
 ### Delete Group
 
-To enable the **Delete Group** button, choose a group from the left-hand drop-down list:
+To enable the **Delete Group** button, choose a group from the left-hand dropdown list:
 
 ![Selected Field Service Group](<lib/DLG\_GroupManager\_EditGroup\_Select.png>)
 

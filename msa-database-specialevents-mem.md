@@ -51,7 +51,7 @@ There are several things that you can specify for the Memorial event:
 
 | **Speaker** | Enter the name of the brother who will be handling the Memorial commemoration. |
 | :---: | --- |
-| **Theme** | Select the theme of the Memorial outline from the drop-down list or type in the text. ![Notes Icon](<lib/IMG\_Note.png>)The theme in the drop-down list should be selected automatically by default. This is taken from the S-31 outline. |
+| **Theme** | Select the theme of the Memorial outline from the dropdown list or type in the text. ![Notes Icon](<lib/IMG\_Note.png>)The theme in the dropdown list should be selected automatically by default. This is taken from the S-31 outline. |
 | **Opening Song** | Use the dropdown list to specify the **opening song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100. ![Notes Icon](<lib/IMG\_Note.png>)Song #25 is selected automatically by default. This is based on the songs specified on the S-31 outline. |
 | **Closing Song** | Use the dropdown list to specify the **closing song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100. ![Notes Icon](<lib/IMG\_Note.png>)Song #18 is selected automatically by default. This is based on the songs specified on the S-31 outline. |
 

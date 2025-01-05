@@ -22,7 +22,7 @@ Hover the mouse over the **Calendar to use** status bar pane to see which calend
 
 ## Customize Lists
 
-There are a variety of **drop-down lists** used within the editor and they all have a default set of options to choose from. But you are not restricted to the predefined set of choices. By using the **Customize Lists** feature you can add / edit / remove your own text values. For example, you might find that the student assignment has a different setting than normal, in which case it might be best to add it as a new predefined choice.
+There are a variety of **dropdown lists** used within the editor and they all have a default set of options to choose from. But you are not restricted to the predefined set of choices. By using the **Customize Lists** feature you can add / edit / remove your own text values. For example, you might find that the student assignment has a different setting than normal, in which case it might be best to add it as a new predefined choice.
 
 ## Labels
 
@@ -35,7 +35,7 @@ You can customize the descriptions used for several of the assignments. For exam
 
 ![Notes Icon](<lib/IMG\_Note.png>)This window is **Foreign-Language Group** aware, so you can set the default text differently for each language.
 
-| ![Reset Button / Menu](<lib/DLG\_CustomizeLabels\_Reset.jpg>)Click the **Reset** button to revert all text back to the defaults. Or, click the drop-down arrow and select which group of labels you would like to reset. |
+| ![Reset Button / Menu](<lib/DLG\_CustomizeLabels\_Reset.jpg>)Click the **Reset** button to revert all text back to the defaults. Or, click the dropdown arrow and select which group of labels you would like to reset. |
 | --- |
 
 
@@ -47,7 +47,7 @@ There a several **page break** settings to choose from (default is **2 weeks**):
 
 This setting affects the **schedule printout** and determines when to insert **page breaks**. Given the amount of information on the schedule you would probably not be able to include 3 or 4 weeks of information on the same page.
 
-| ![Page Breaks Status Bar Pane](<lib/DLG\_MWBEditor\_StatusBar\_PageBreaks.png>)Did you know that you can also adjust the page breaks from the **status bar**? All you need to do is select a predefined setting from the drop-down list. |
+| ![Page Breaks Status Bar Pane](<lib/DLG\_MWBEditor\_StatusBar\_PageBreaks.png>)Did you know that you can also adjust the page breaks from the **status bar**? All you need to do is select a predefined setting from the dropdown list. |
 | --- |
 
 
@@ -78,7 +78,7 @@ The editor will automatically close down and restart for the change to take effe
 1. Various parts of the editor show the information in the chosen language.
 1. The **Download Schedule Information** works with the chosen language (if there is a volunteer providing monthly data).
 1. The **S-89 Slips** are displayed in the chosen language (if the templates are installed).
-1. The drop-down lists of **Names** are adjusted to display only those who have been *assigned* to the [Foreign-Language Group](<msa-database-publishers#PUBLISHER\_DETAILS>).
+1. The dropdown lists of **Names** are adjusted to display only those who have been *assigned* to the [Foreign-Language Group](<msa-database-publishers#PUBLISHER\_DETAILS>).
 1. The **Assignment History** is adjusted to use the correct database.
 1. Any **Special Events** that are added to the schedule are limited to those for the Foreign-Language Group.
 

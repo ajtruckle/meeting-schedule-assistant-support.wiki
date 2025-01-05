@@ -38,9 +38,9 @@ The **Field Ministry Manager** window allows you to organize and manage field mi
 
 1. **Conductor**
 
-   * A drop-down list that allows you to:
+   * A dropdown list that allows you to:
 
-     * Select a conductor from the drop-down list.
+     * Select a conductor from the dropdown list.
      * Or type custom text as needed.
 
 1. **Location Map**
@@ -76,5 +76,5 @@ If enabled, the current meeting settings will be saved as the default configurat
 1. Use the **+** button to add a new meeting. Each meeting will appear as a new tab with a sequential number.
 1. To switch between meetings, click on the respective tab (e.g., *Meeting 1* or *Meeting 2*).
 1. Adjust the settings (e.g., **Day of Week**, **Time of Day**, **Location**, **Conductor**) for each tab as needed.
-1. Use the **Conductor** field to either select from the drop-down list or type custom text.
+1. Use the **Conductor** field to either select from the dropdown list or type custom text.
 1. Use the **-** button to remove unwanted meetings.

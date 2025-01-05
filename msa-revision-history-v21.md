@@ -278,7 +278,7 @@ NLog.Schema.4.7.8 -\> NLog.Schema.4.7.10
 
 * &nbsp;
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added the **public talk** theme (in **Sesotho**) for **outline #24**. This is the special talk for 2021.
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Refined the [Assignment History](<mwb-editor-section6>) window. **Active Assignment** mode will only include history for those in the drop-down list. **Full History** mode will also include **anyone else** who previously had this assignment. In addition, all future assignments are listed in **bold text**.
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Refined the [Assignment History](<mwb-editor-section6>) window. **Active Assignment** mode will only include history for those in the dropdown list. **Full History** mode will also include **anyone else** who previously had this assignment. In addition, all future assignments are listed in **bold text**.
   * Internal: Updated **Outlook Calendar Interface** Nuget Packages:\
 \
 Microsoft.Graph.3.21.0 -\> Microsoft.Graph.3.27.0\
@@ -311,7 +311,7 @@ NLog.Schema.4.7.6 -\> NLog.Schema.4.7.8
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **A Quick Select** feature has been added to the popup list of meeting dates (see [Quick Summary of Assignments ](<mwb-editor-view-menu#QUICK\_SUMMARY>) and [Print Preview](<mwb-editor-file-menu#PRINT\_PREVIEW>) for more details.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Quick Summary of Assignments](<mwb-editor-view-menu#QUICK\_SUMMARY>) feature now displays a popup window for you to select which weeks from the schedule to include in the summary.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Submit download workbook statistics](<mwb-editor-options-menu#SUBMIT\_DOWNLOAD\_MWB\_STATS>) now also submits the version of the software (e.g. 21.0.8).
-  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed a bug with the [Weekend Meeting](<mwb-editor-weekend-meeting#VIDEO\_CONFERCENCING>) window. The **Co-host** drop-down list was not remembering the list of names correctly.
+  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed a bug with the [Weekend Meeting](<mwb-editor-weekend-meeting#VIDEO\_CONFERCENCING>) window. The **Co-host** dropdown list was not remembering the list of names correctly.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed a bug with the **Workbook-S-140-PublicTalk-WatchtowerStudy-ServiceTalk-Videoconference** template. It was not displaying the **Host** / **Co-host** for the weekend meeting during the visit of the **Circuit Overseer**.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Updated the **public talk** theme (in **English**) for **outline #24**. This is the special talk for 2021 and it still had the old theme.
 
@@ -382,7 +382,7 @@ NLog.Schema.4.7.6 -\> NLog.Schema.4.7.8
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) **Weekend Meeting** assignment history column headings were always showing in English.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Discussion with Video** assignment now supports [Assignment History](<mwb-editor-section4#DISCUSSION\_VIDEO\_ASSIGN\_HISTORY>) (support forum [topic](<https://www.publictalksoftware.co.uk/support-forums/topic/discussion-with-video-item-and-assignment-history/> "target=\"\_blank\"")).
   * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Public Talk outlines updated in **Arabic** (#24).
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Simplified the drop-down list of [Student Assignment Types](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) on the **Material Assignments** window. They now list (in this order):
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Simplified the dropdown list of [Student Assignment Types](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) on the **Material Assignments** window. They now list (in this order):
 
     * Initial Call Video
     * Return Visit Video
@@ -405,7 +405,7 @@ Any [Custom](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) Student Assignment Type
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Make the **location** of the meeting related to the **language group** (support forum [topic](<https://www.publictalksoftware.co.uk/support-forums/topic/filter-publishers-when-planning-a-meeting-for-a-foreign-language-group/> "target=\"\_blank\"")).
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The **Meeting Editor** was not correctly detecting when the **S-89 11/20** **Templates** had been installed.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) There is a 1 minute delay sometimes on the schedule (support forum [topic](<https://www.publictalksoftware.co.uk/support-forums/topic/i-can-see-a-1mn-delay-what-item-do-i-need-to-change-in-the-xsl-doc/> "target=\"\_blank\"")).
-  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The **Foreign-Language Group** mode was not resetting the Methods drop-down list.
+  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The **Foreign-Language Group** mode was not resetting the Methods dropdown list.
   * Internal: Updated internal libraries (**Boost** version 1.75.0).
 
 ***

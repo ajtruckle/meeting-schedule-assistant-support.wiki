@@ -8,7 +8,7 @@
 
 ## Middle Song
 
-Use the drop-down list to specify the **middle song**.
+Use the dropdown list to specify the **middle song**.
 
 ![Middle song](<lib/DLG\_MWBEditor\_SongMiddle.png>)
 
@@ -113,7 +113,7 @@ They may have a **Public Talk** and a **Service Talk** during the Weekend Meetin
 
 ## Closing Song
 
-Use the drop-down list to specify the **closing song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100.
+Use the dropdown list to specify the **closing song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100.
 
 ![Image](<lib/DLG\_MWBEditor\_SongClose.png>)
 

@@ -26,7 +26,7 @@ Click the *Full History* tab (see below) if you would like to see the *full assi
 
 ![Full History](<lib/DLG\_AssignHistory\_Full.png>)
 
-![Note Icon](<lib/IMG\_Note.png>)The **Active Assignment** mode will only list information for those listed in the drop-down list in the editor. But the **Full History** mode will include anyone who has previously given this assignment in the past.
+![Note Icon](<lib/IMG\_Note.png>)The **Active Assignment** mode will only list information for those listed in the dropdown list in the editor. But the **Full History** mode will include anyone who has previously given this assignment in the past.
 
 ## Filtering
 

@@ -41,9 +41,9 @@ Select how the search should match entries.
 * **Must Be**: Matches numbers that are exactly equal to the specified value.
 * **Must Not Be**: Excludes numbers that are exactly equal to the specified value.
 * **Must Be Less Than**: Matches numbers that are less than the specified value.
-* **Must Be, Or Be Less Than**: Matches numbers that are equal to or less than the specified value.
+* **Must Be, or Be Less Than**: Matches numbers that are equal to or less than the specified value.
 * **Must Be More Than**: Matches numbers that are greater than the specified value.
-* **Must Be, Or Be More Than**: Matches numbers that are equal to or greater than the specified value.
+* **Must Be, or Be More Than**: Matches numbers that are equal to or greater than the specified value.
 * **Must Be Multiple Of**: Matches numbers that are exact multiples of the specified value.
 
 #### **Date Matching Options**

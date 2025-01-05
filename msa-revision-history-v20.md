@@ -135,9 +135,9 @@
 ![New Version Icon](<lib/IMG\_NewVersion.png>)**Version 20.2.2 - 2020 Edition** (15th July 2020)
 
 * &nbsp;
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Host** / **Co-host** assignments have been added to the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) window. This affects the drop-down lists on the **Midweek Meeting Editor**. Please update your database as required. (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/how-do-you-define-the-host-or-co-host-roles-brother-list/> "target=\"\_blank\""))
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Host** / **Co-host** assignments have been added to the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) window. This affects the dropdown lists on the **Midweek Meeting Editor**. Please update your database as required. (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/how-do-you-define-the-host-or-co-host-roles-brother-list/> "target=\"\_blank\""))
 
-![Note Icon](<lib/IMG\_Note.png>)Please note the **Host** / **Co-host** assignments on the [Weekend Meeting Editor](<mwb-editor-weekend-meeting>) are still **dynamic drop-down lists** for now.
+![Note Icon](<lib/IMG\_Note.png>)Please note the **Host** / **Co-host** assignments on the [Weekend Meeting Editor](<mwb-editor-weekend-meeting>) are still **dynamic dropdown lists** for now.
 
 ***
 
@@ -148,7 +148,7 @@
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_Language.png>) Fixed typo error with the partial translation **Lingala**.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed default **Workbook** scripts. They were not highlighting the **Host** / **Co-host** as **duplicates** in the **Meeting Editor**.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Bug in [Weekend Meeting Editor](<mwb-editor-weekend-meeting>) window (support forum [topic](<https://www.publictalksoftware.co.uk/support-forums/topic/bug-in-weekend-meeting-editor-windows/> "target=\"\_blank\"")).
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now enter up to 50 characters in all of the drop-down list edit boxes on the [Weekend Meeting Editor](<mwb-editor-weekend-meeting>) window.
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now enter up to 50 characters in all of the dropdown list edit boxes on the [Weekend Meeting Editor](<mwb-editor-weekend-meeting>) window.
 
 ***
 
@@ -194,7 +194,7 @@
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Public Talk outline titles in **Swahili**.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Public Talk outline titles in **Twi** (revised).
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Public Talk outline titles in **Zulu**.
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Away Speaker** assignments on the [Weekend Meeting](<mwb-editor-weekend-meeting>).window are now **dynamic** drop-down lists.
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Away Speaker** assignments on the [Weekend Meeting](<mwb-editor-weekend-meeting>).window are now **dynamic** dropdown lists.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Weekend Meeting](<mwb-editor-weekend-meeting>).window now includes the **week date** (as a memory aid) in the **caption title**.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Weekend Meeting](<mwb-editor-weekend-meeting>).window now has an [Assignment History](<mwb-editor-weekend-meeting#ASSIGNMENT\_HISTORY>) feature. Click on a assignment to update the list and then you can click on anyone in this list to select them.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **assignment history** now includes the **Away Speaker**, **Bible Verses Reader** and **Interpreter** assignments ([Weekend Meeting](<mwb-editor-weekend-meeting>)).
@@ -230,7 +230,7 @@
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now press **ALT + SHIFT + W** to display the **Working Data** folder in **File Explorer**.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now specify the **Open Prayer** and **Close Prayer** assignments on the [Weekend Meeting](<mwb-editor-weekend-meeting>) window. These assignments are also included when [synchronising](<msa-options-calendars>) with your online calendars.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Host** and **Co-host** assignments can now be used with the [Assignment History](<mwb-editor-section6>) window.
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Home Talk** theme control on the [Weekend Meeting](<mwb-editor-weekend-meeting>) window is now a drop-down list showing all available **Public Talk themes**.
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Home Talk** theme control on the [Weekend Meeting](<mwb-editor-weekend-meeting>) window is now a dropdown list showing all available **Public Talk themes**.
   * ![Image](<lib/IMG\_New.png>) Added **Backup Settings** and **Restore Settings** to the main [toolbar](<msa#TOOLBAR>)&nbsp;
   * ![Image](<lib/IMG\_New.png>) You can now update the [File Type Associations](<msa-options-settings#SET\_FILE\_ASSOCIATIONS>) on the **Settings** window. Once these have been set you will be able to open **Meeting Workbook** (MWB) and **Assignments Rota** (SRR) data files by double-clicking in **File Explorer**.
 
@@ -242,8 +242,8 @@
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_SRR.png>) [Synchronize Exclusions](<srr-editor-brother-exclude-sync>) now caters for **Host**, **Co-host** and **Watchtower Conductor**.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now [Import Templates](<mwb-editor-section8#IMPORT\_TEMPLATE>) by selecting a **ZIP Archive** file.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) I have adjusted the [Student Material Reset](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL\_RESET>) feature for **week 3**, **week 4** and **week 5**.
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) I have added the new term **Return Visits Video** to the [Student Material](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) drop-down list.
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) I have added the new term **Return Visit** to the student item [Student Material](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) drop-down list.
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) I have added the new term **Return Visits Video** to the [Student Material](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) dropdown list.
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) I have added the new term **Return Visit** to the student item [Student Material](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) dropdown list.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated song titles in **Tamil**: 10, 37, 50, 62, 82, 90, 101, 109.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated song titles in **Punjabi** (for old song book): 132.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_Language.png>) Fixes to **Armenian** translation.
@@ -262,7 +262,7 @@
 
     * ![Image](<lib/IMG\_Info.png>) Menu item **icons** are now displayed in the status bar panes.
     * ![Image](<lib/IMG\_Info.png>) The [Zoom Factor](<srr-editor-preview-tab#ZOOM>) pane has been moved to the left. Consistent with **Meeting Editor**.
-    * ![Image](<lib/IMG\_Info.png>) The [Zoom Factor](<srr-editor-preview-tab#ZOOM\_STATUS\_BAR>) status bar pane is now a **drop-down list**. So you can now change the zoom directly from the status bar\!
+    * ![Image](<lib/IMG\_Info.png>) The [Zoom Factor](<srr-editor-preview-tab#ZOOM\_STATUS\_BAR>) status bar pane is now a **dropdown list**. So you can now change the zoom directly from the status bar\!
     * ![Image](<lib/IMG\_Info.png>) The "Date:" prefix has been removed from the **Date of Meeting** status bar pane.
     * ![Image](<lib/IMG\_Info.png>) It now includes the same [Calendars to Use](<srr-editor#CALENDAR\_TO\_USE>) pane. Consistent with **Meeting Editor**.
 
@@ -282,7 +282,7 @@
     * ![Image](<lib/IMG\_Info.png>) Menu item **icons** are now displayed in the status bar panes.
     * ![Image](<lib/IMG\_Info.png>) **Week of Meeting** and **Zoom Factor** status bar panes have been widened.
     * ![Image](<lib/IMG\_Info.png>) The "Week:" prefix has been removed from the **Week of Meeting** status bar pane.
-    * ![Image](<lib/IMG\_Info.png>) The [Zoom Factor](<mwb-editor-view-menu#ZOOM\_STATUS\_BAR>), [Page Breaks](<mwb-editor-options-menu#PAGE\_BREAKS\_STATUS\_BAR>) and [Slips per Page](<mwb-editor-section8#SLIPS\_PER\_PAGE\_STATUS\_BAR>) status bar panes are now **drop-down lists**. So you can now change these settings directly from the status bar\!
+    * ![Image](<lib/IMG\_Info.png>) The [Zoom Factor](<mwb-editor-view-menu#ZOOM\_STATUS\_BAR>), [Page Breaks](<mwb-editor-options-menu#PAGE\_BREAKS\_STATUS\_BAR>) and [Slips per Page](<mwb-editor-section8#SLIPS\_PER\_PAGE\_STATUS\_BAR>) status bar panes are now**dropdown list** **s**. So you can now change these settings directly from the status bar\!
     * ![Image](<lib/IMG\_Info.png>) The [Foreign Language Group](<mwb-editor-foreign-lg#FOREIGN\_LANGUAGE\_GROUP\_STATUS\_BAR>) pane now displays the active language as a **tool tip**. Hover the mouse over the status bar pane to see the current setting.
 
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_XML.png>) ![Image](<lib/IMG\_MWB.png>) You can now display **student item** durations as "x min." on the schedules.
@@ -332,7 +332,7 @@
   * Update: All **default XSL script templates** have been adjusted so that the editors will use the **latest installed Internet Explorer** browser on your computer. This resolves issues with printing in languages such as **Hindi**, **Gujarati** and **Punjabi** (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/gujarati-characters-missing/> "target=\"\_blank\""))
   * Bug: The **default XSL script templates** have been updated to include the HTML **lang** / **dir** attributes. They also take into account the active **Foreign Language Group** settings. This resolves issues with the **Chairman's Worksheet** in languages like **Hindi**.
   * Bug: The S-89 XSL script templates were not setting the HTML **lang** / **dir** attributes correctly. They also take into account the active **Foreign Language Group** settings. You will need to request the templates again if this affects you or you can make the modifications to your existing template files.
-  * Bug: The **Meeting Editor** was accidentally still displaying **Workbook** script templates in the drop-down list. This was an oversight on my part because we **only support** the **Workbook-S-1**40 templates since version **20.0.7**.
+  * Bug: The **Meeting Editor** was accidentally still displaying **Workbook** script templates in the dropdown list. This was an oversight on my part because we **only support** the **Workbook-S-1**40 templates since version **20.0.7**.
   * Bug: The **Meeting Editor** was not working correctly for **Sesotho (South Africa)** in **Foreign Language Group** mode.
   * Bug: The **Meeting Editor** was not updating the display when you selected **Sesotho (South Africa)** from the **Foreign Language Group** fly-out menu.
   * Bug: The **default Workbook-S-140 RTL** script template had some styling issues.

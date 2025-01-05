@@ -14,7 +14,7 @@ If you are creating a **new** away talk assignment, then all fields will be **em
 
 ## Congregation
 
-Use the drop-down list to select the **congregation** that the talk is being **given** in.
+Use the dropdown list to select the **congregation** that the talk is being **given** in.
 
 ![Notes Icon](<lib/IMG\_Note.png>)Is the congregation you want to select not in the list? Then you must add it using the [Congregations Database](<mwb-editor-weekend-meeting#CONGREGATIONS\_DATABASE>) manager. This means that you need to temporarily close this window.
 
@@ -30,7 +30,7 @@ Unconfirmed assignments can be highlighted in a separate text colour on some of 
 
 ## Speaker
 
-Use the drop-down list to select the brother who will be giving this public talk. Is the brother you want to select not displayed in the list? In this case you must add him to the **Congregations Database**. Use the [Manage](<mwb-editor-weekend-manage-away#MANAGE>) menu button to add, edit or delete speakers as required.
+Use the dropdown list to select the brother who will be giving this public talk. Is the brother you want to select not displayed in the list? In this case you must add him to the **Congregations Database**. Use the [Manage](<mwb-editor-weekend-manage-away#MANAGE>) menu button to add, edit or delete speakers as required.
 
 ![Notes Icon](<lib/IMG\_Note.png>)Brothers who are appointed as **Ministerial Servants** will be shown in your **chosen colour** (see [Options](<msa-database-options#TEXT\_COLOURS>)).
 
@@ -71,7 +71,7 @@ There are a few circumstances (for example, the visit of the **Circuit Overseer*
 
 ## Talk Number and Theme
 
-Use the drop-down list to select the assigned talk number. The **theme** gets displayed automatically.
+Use the dropdown list to select the assigned talk number. The **theme** gets displayed automatically.
 
 ![Notes Icon](<lib/IMG\_Note.png>)Is the public talk outline number you want to use not in the list? Use the [Submit Update](<msa-talkdb-manage-public-talks#SUBMIT\_UPDATE>) feature on the **Public Talks** database manager window to let us know.
 

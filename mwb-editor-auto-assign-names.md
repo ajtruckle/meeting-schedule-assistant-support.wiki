@@ -19,13 +19,13 @@ There are two reasons for using this feature:
 1. It enables you to continue populating the schedule *relative* to the last schedule.
 1. It can assist in *avoid conflicts* of assignment.
 
-![Note Icon](<lib/IMG\_Note.png>)The tool will automatically select a *random name* from the drop-down list when this option is *switched off*.
+![Note Icon](<lib/IMG\_Note.png>)The tool will automatically select a *random name* from the dropdown list when this option is *switched off*.
 
 ## Left Panel
 
 | **Assignment** | All *assignments* that have the [Auto Assign](<mwb-editor-auto-assign-settings#AUTO\_ASSIGN>) option switched on in the settings will be displayed in this list. ![Note Icon](<lib/IMG\_Note.png>)They are listed in [order of priority](<mwb-editor-auto-assign-settings#PRIORITY>). |
 | --- | --- |
-| **Starting Name** | Use the drop-down list to *select* the starting name for that assignment on the schedule. ![Note Icon](<lib/IMG\_Note.png>)You can also use the [right-panel](<mwb-editor-auto-assign-names#NAME>) to select the name to use. |
+| **Starting Name** | Use the dropdown list to *select* the starting name for that assignment on the schedule. ![Note Icon](<lib/IMG\_Note.png>)You can also use the [right-panel](<mwb-editor-auto-assign-names#NAME>) to select the name to use. |
 
 
 ## Right Panel

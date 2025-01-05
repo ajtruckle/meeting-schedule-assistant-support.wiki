@@ -84,7 +84,7 @@ Or, you can click the drop-down arrow, to display a list of **recently opened** 
 
 ### Foreign-Language Group
 
-This drop-down list is disabled when your congregation does not sponsor a **Foreign-Language Group**. Please read the [Overview of Foreign-Language Group mode](<mwb-editor-foreign-lg>) help topic to learn how to use this feature correctly. The following prompt is displayed for you to confirm your actions:
+This dropdown list is disabled when your congregation does not sponsor a **Foreign-Language Group**. Please read the [Overview of Foreign-Language Group mode](<mwb-editor-foreign-lg>) help topic to learn how to use this feature correctly. The following prompt is displayed for you to confirm your actions:
 
 ![Foreign-Language Group Popup Window](<lib/DLG\_MSA\_FLG\_Popup.jpg>)
 
@@ -114,7 +114,7 @@ Or, you can click the drop-down arrow, to display a list of **recently opened** 
 
 [Schedule Types](<msa-options-settings#SCHEDULE\_TYPES>) hold their own copy of the **programs settings**. They are designed to help you to quickly customise how *Meeting Schedule Assistant* behaves. These are also included when you perform a [Backup](<msa-backup-settings>) or [Restore](<msa-restore-settings>) of the *Meeting Schedule Assistant* settings.
 
-Select the schedule type you would like to use from those available in the drop-down list. **Schedule Types** can be managed from the [Settings](<msa-options-settings#SCHEDULE\_TYPES>) window.
+Select the schedule type you would like to use from those available in the dropdown list. **Schedule Types** can be managed from the [Settings](<msa-options-settings#SCHEDULE\_TYPES>) window.
 
 ## Section 6 — Status Bar
 

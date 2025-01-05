@@ -14,7 +14,7 @@ The **Report Viewer** is automatically resized to fit your monitor when it is di
 
 ## Style
 
-Use the drop-down list to select the report **style** (template) that you want to use.
+Use the dropdown list to select the report **style** (template) that you want to use.
 
 * **CongDB**\
 prefixed templates are designed to display information from the [Congregations](<msa-database-congregations#REPORT\_VIEWER>) database.

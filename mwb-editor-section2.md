@@ -22,7 +22,7 @@ You can **link** both the **Chairman** and **Opening Prayer** assignments togeth
 
 ![Linking Chairman and Opening Prayer](<lib/DLG\_MWBEditor\_LinkChairmanOpeningPrayer.png>)
 
-The **Opening Prayer** assignment will automatically stay in sync as you select a name from the Chairman drop-down list or key-in a new name.
+The **Opening Prayer** assignment will automatically stay in sync as you select a name from the Chairman dropdown list or key-in a new name.
 
 The link setting is remembered and becomes the default for scheduling future weeks.
 

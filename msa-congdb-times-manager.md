@@ -28,7 +28,7 @@ Check this option if a congregation **no longer** changes their meeting times. T
 
 ## Number of time changes
 
-Use this drop-down list to select **how often** this congregation alters the meeting time. The default value is 2, but you can choose from 2 to 5 time changes. As you change this setting, the remaining controls will get enabled accordingly.
+Use this dropdown list to select **how often** this congregation alters the meeting time. The default value is 2, but you can choose from 2 to 5 time changes. As you change this setting, the remaining controls will get enabled accordingly.
 
 For example, if this congregation meets at 10 AM this year, and then 2 PM next year, that means there are two time changes.
 

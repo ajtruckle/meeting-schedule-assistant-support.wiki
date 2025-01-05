@@ -20,7 +20,7 @@ Start **CLM Explorer** and use the **Export to Excel** tool in the **File** menu
 
 ## Step 2
 
-Make sure that **Students** is selected in the drop-down list and that all fields are ticked as per the screenshot below:
+Make sure that **Students** is selected in the dropdown list and that all fields are ticked as per the screenshot below:
 
 ![CLM Explorer - Export window](<lib/DLG\_Import\_From\_CLM\_Explorer\_02.png>)
 
@@ -32,7 +32,7 @@ Now press **Export** and select the location to save the CSV file on your comput
 
 If you want to **transfer the assignment history**, please read this [help topic](<msa-pub-db-import-date-format>) first.
 
-Once the correct date is set, repeat **Steps 1 to 3** again. Make sure that **Calendar** is selected in the drop-down list and that all fields are ticked as per the screenshot below:
+Once the correct date is set, repeat **Steps 1 to 3** again. Make sure that **Calendar** is selected in the dropdown list and that all fields are ticked as per the screenshot below:
 
 ![CLM Explorer - Export window - Calendar](<lib/DLG\_Import\_From\_CLM\_Explorer\_04.png>)
 

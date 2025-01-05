@@ -70,7 +70,7 @@ The software automatically refreshes the **Count** and **Last given** details wh
 
 | **Exclude from** | This setting is to be used in conjunction with the **Exclude talk** option. Normally, you will be informed of the date from which you need to start excluding the talk. |
 | --- | --- |
-| **Exclude talk** | Sometimes, you might be instructed to temporarily **remove** a talk outline from **circulation**. Enabling this option will remove the talk number from the drop-down lists when managing your talk exchange. |
+| **Exclude talk** | Sometimes, you might be instructed to temporarily **remove** a talk outline from **circulation**. Enabling this option will remove the talk number from the dropdown lists when managing your talk exchange. |
 
 
 ## Talk History

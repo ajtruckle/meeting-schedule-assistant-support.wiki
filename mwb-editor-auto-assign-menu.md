@@ -10,7 +10,7 @@ Overview of the Meeting Editor **Auto Assign** menu:
 
 Let’s explore its essential features:
 
-The Meeting Editor displays the **Assignment History** to help you prepare your schedules. But it is still a manual process of selecting everyone, either from the drop-down lists, or by clicking on their name in the history lists.
+The Meeting Editor displays the **Assignment History** to help you prepare your schedules. But it is still a manual process of selecting everyone, either from the dropdown lists, or by clicking on their name in the history lists.
 
 The **Auto Assign** tool has been implemented to simplify this process and reduce the amount of time involved in making schedules.
 

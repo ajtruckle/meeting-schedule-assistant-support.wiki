@@ -33,13 +33,13 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.13.0 - 2024 Edition (11.10.2024)
 
-* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The **Initial Prayer** drop-down list was not disabled when the week was **locked**.
+* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The **Initial Prayer** dropdown list was not disabled when the week was **locked**.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Import [CSV — Duties](<mwb-import-history-csv-duties>) with the Meeting Editor.
 * ![Image](<lib/IMG\_Bug.png>) Fixed an issue where excluding a publisher by selecting an unavailable date did not allow changes to be applied, requiring the use of the date range option instead
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.12.3 - 2024 Edition (24.09.2024)
 
-* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue in the Meeting Editor where month names were not displaying correctly in some drop-down lists when using partial translations.
+* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue in the Meeting Editor where month names were not displaying correctly in some dropdown lists when using partial translations.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.12.2 - 2024 Edition (16.09.2024)
 
@@ -89,10 +89,10 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.0 - 2024 Edition (16.07.2024)
 
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Assignment History](<mwb-editor-weekend-meeting#ASSIGNMENT\_HISTORY>) panel now has full support for the **Home Congregation** and **Home Speaker** drop-down lists. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/4> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Assignment History](<mwb-editor-weekend-meeting#ASSIGNMENT\_HISTORY>) panel now has full support for the **Home Congregation** and **Home Speaker** dropdown lists. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/4> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated "Sing Out Joyfully" to Jehovah (#152) for Afrikaans. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/60> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated "Sing Out Joyfully" to Jehovah (#152, #155) for Maltese. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/60> "target=\"\_blank\""))
-* ![Image](<lib/IMG\_New.png>) The [Appointed As](<msa-database-publishers#PUBLISHER\_DETAILS>) drop-down list in the **Publishers Database** window is now disabled when the publisher is a sister. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/93> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) The [Appointed As](<msa-database-publishers#PUBLISHER\_DETAILS>) dropdown list in the **Publishers Database** window is now disabled when the publisher is a sister. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/93> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) Added [Clear Filter](<msa-database-publishers#EXTRA\_PUBLISHER\_FILTER>) button to the **Publishers Database** window. So now you can easily reset the current filter by clicking this button. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/92> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) **Brother** and **Sister** have been added to the [Extended Publisher Filters](<msa-database-publishers#EXTRA\_PUBLISHER\_FILTER>) menu. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/92> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) Added the ability to [Import](<msa-congdb-congregation-import>) and [Export](<msa-congdb-congregation-export>) data from the Congregation Database. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/5> "target=\"\_blank\""))
@@ -133,7 +133,7 @@
 * ![Image](<lib/IMG\_Bug.png>) The highlighted text occasionally becomes unreadable due to the low contrast between the text colour and the highlight colour when using the **Find**/**Find Next** feature in the [Script Editor](<msa-advanced-editor-menu-search#FIND>). (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/74> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) The **current line** in the [Script Editor](<msa-advanced-editor>) is now highlighted with a **light grey** background. Additionally, the colours used for **selected text** have been improved. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/74> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) Redesigned the **Public Talks** window to display the [category](<msa-talkdb-manage-public-talks#CATEGORY>) for each outline. It now includes a [category filter](<msa-talkdb-manage-public-talks#CATEGORY\_FILTER>), allowing you to limit the displayed list of outlines to a specific category. And you can now indicate changes to a public talk outline **category** using the [Submit Update](<msa-talkdb-manage-public-talks#SUBMIT\_UPDATE>) tool. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/66> "target=\"\_blank\""))
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated the **Weekend Meeting Editor** to display the **category** for each outline. And it now includes a **category filter**, allowing you to limit the displayed drop-down list of outlines to a specific category. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/66> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated the **Weekend Meeting Editor** to display the **category** for each outline. And it now includes a **category filter**, allowing you to limit the displayed dropdown list of outlines to a specific category. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/66> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated "Sing Out Joyfully" to Jehovah (#152 - #158) for Setswana and Zulu. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/60> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Implement **Public Talks** database in **Gujarati**.
 * ![Image](<lib/IMG\_Bug.png>) The **Database Report Viewer** was not updating the display when a different template was selected from the list. This bug affected both the [Congregation](<msa-congdb-report-viewer>) and [Public Talk](<msa-congdb-report-viewer>) database viewers.
@@ -207,7 +207,7 @@
 * ![Image](<lib/IMG\_New.png>) [Settings](<msa-options-overview>) window has a new look n' feel. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/discussions/49> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) Midweek Meeting day / time have been moved to the [Congregations](<msa-congdb-manage-congregations>) window. *It is important that you update this information in the **Congregation Database** for your own congregation*. The [Meeting Workbook Transfer](<mwb-editor-workbook-transfer>) data file format has also been updated and only files created with 24.4.0 or higher are supported.
 * ![Image](<lib/IMG\_New.png>) Now you can quickly access the [Custom Assignments](<msa-database-publishers#CUSTOM\_ASSIGNMENTS>) from the **Publishers Database** window. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/discussions/46> "target=\"\_blank\""))
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Now you can indicate whether a publisher has the **Auxiliary Classroom Counsellor** assignment role in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) window. Only publishers *with this assignment role* will appear in the [Meeting Editor](<mwb-editor-section1#HOST\_COHOST\_CHAIRMAN\_COUNSELLOR\_PRAYER>) drop-down lists. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/discussions/48> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Now you can indicate whether a publisher has the **Auxiliary Classroom Counsellor** assignment role in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) window. Only publishers *with this assignment role* will appear in the [Meeting Editor](<mwb-editor-section1#HOST\_COHOST\_CHAIRMAN\_COUNSELLOR\_PRAYER>) dropdown lists. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/discussions/48> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) Updated menu item icons and other minor GUI improvements.
 * ![Image](<lib/IMG\_Bug.png>) Minor bug fixes.
 
@@ -353,7 +353,7 @@
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.0.1 - 2024 Edition (28.08.2023)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) New [Add to list of assigned talks](<mwb-editor-weekend-meeting#ADD\_TALK\_TO\_LIST>) popup menu added to the **Weekend Meeting Editor** window. This is a quick way to add the selected talk number to the speakers list of assigned talk. It saves you having to go to through the [Congregations Database](<msa-database-congregations>) menu navigation to do it.
-* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed a bug in the **Weekend Meeting Editor**. Some of the drop-down lists weren't updating correctly when you used the [Import](<mwb-editor-weekend-meeting#IMPORT>) tool.
+* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed a bug in the **Weekend Meeting Editor**. Some of the dropdown lists weren't updating correctly when you used the [Import](<mwb-editor-weekend-meeting#IMPORT>) tool.
 * ![Image](<lib/IMG\_Bug.png>) The main application window needed to be made wider because one of the [toolbar](<msa#TOOLBAR>) icons was being cropped off.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.0.0 - 2024 Edition (26.08.2023)
@@ -368,7 +368,7 @@
 * ![Image](<lib/IMG\_New.png>) You can now select how many [Cleaning](<msa-options-settings#NUMBER\_OF\_USERS>) assignments include on your **assignment schedules**. Available options are 0, 1 and 2. The default is 1. Make sure you have set up all the **field service groups**.
 * ![Image](<lib/IMG\_New.png>) You can now customize the [headings](<msa-options-headings>) for the new **cleaning** assignments.The default headings are *Cleaning 1* and *Cleaning 2*. Possible headings could be *Spot Clean* and *Hall Clean*.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_SRR.png>) **Abort** button added to the [Select Starting Names](<srr-editor-auto-assign-settings#STARTING\_NAMES>) window. This allows you to abort the automatic assigning process.
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_SRR.png>) Updated the [Select Starting Names](<mwb-editor-auto-assign-names>) window. Clicking a name in the history list will now get select in the associated drop-down list (unless the publish is not in the drop-down list).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_SRR.png>) Updated the [Select Starting Names](<mwb-editor-auto-assign-names>) window. Clicking a name in the history list will now get select in the associated dropdown list (unless the publish is not in the dropdown list).
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) Fixed a bug with the [Single Column](<srr-editor-assign-single-column>) tool. It was using the wrong names for some assignments. This issue was introduced when we added support for **sorted columns**.
 * Internal: Updated **Boost** to version 1.82.0
 * Internal: Updated **WebView2** NuGet Package.

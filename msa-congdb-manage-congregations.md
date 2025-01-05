@@ -40,7 +40,7 @@ Enter the name of the Public Talk Coordinator here.
 
 ### Meeting Day and Time
 
-Use the drop-down lists to choose which **days** of the week the meetings are held on for the congregation and the **start times**. You can use the **spin buttons** to alter the hours and minutes or you can enter the values manually. The time is expressed in **24 hour** format.
+Use the dropdown lists to choose which **days** of the week the meetings are held on for the congregation and the **start times**. You can use the **spin buttons** to alter the hours and minutes or you can enter the values manually. The time is expressed in **24 hour** format.
 
 ![Note Icon](<lib/IMG\_Note.png>)**Weekend Meeting**: Use the [Time Changes Manager](<msa-congdb-times-manager>) if the congregation does not always meet at the same time. The weekend meeting time control will be **disabled** if you decide to use the **Time Changes Manager**.
 

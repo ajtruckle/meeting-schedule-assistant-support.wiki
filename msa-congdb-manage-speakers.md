@@ -44,7 +44,7 @@ Use the left hand side to maintain the **contact details** for the speaker. Thes
 
 ### Ministerial Servant
 
-Set the **Ministerial Servant** option if the brother is serving in this appointed capacity. His name will be displayed in the drop-down lists using the specified text colour. See the [Options](<msa-database-options>) help topic for more information.
+Set the **Ministerial Servant** option if the brother is serving in this appointed capacity. His name will be displayed in the dropdown lists using the specified text colour. See the [Options](<msa-database-options>) help topic for more information.
 
 ## Section 2
 
@@ -56,7 +56,7 @@ You can set the **availability** for any speaker in any congregation. However, t
 
 You can make note of their circumstances in the Congregations Database using this feature. This feature will make sure you avoid making talk assignments for brothers when they are not available. Simply check the dates as required.
 
-Speakers who are not available on a given date will be displayed in the drop-down lists using the specified text colour. See the [Options](<msa-database-options>) help topic for more information.
+Speakers who are not available on a given date will be displayed in the dropdown lists using the specified text colour. See the [Options](<msa-database-options>) help topic for more information.
 
 ![Note Icon](<lib/IMG\_Note.png>)The **Not Available** text colour will supersede the **Ministerial Servant** text colour.
 

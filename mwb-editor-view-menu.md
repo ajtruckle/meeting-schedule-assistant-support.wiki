@@ -33,7 +33,7 @@ Use this to update the schedule preview on the right **on demand**.
 
 | ![Zoom Menu](<lib/MNU\_MWBEditor\_ViewZoom.png>)You can **enlarge** or **reduce** the view of the schedule. You can zoom in from **25%** to **500%**, with the default being 100%. The setting is automatically remembered and used again the next time the editor is displayed. |
 | --- |
-| ![Zoom Status Bar Pane](<lib/DLG\_MWBEditor\_StatusBar\_Zoom.png>)Did you know that you can also adjust the zoom factor from the **status bar**? You can either: Select a predefined setting from the drop-down list. Click the very top item (shown with a red rectangle) to specify a custom setting (from **10%** to **1000%**). |
+| ![Zoom Status Bar Pane](<lib/DLG\_MWBEditor\_StatusBar\_Zoom.png>)Did you know that you can also adjust the zoom factor from the **status bar**? You can either: Select a predefined setting from the dropdown list. Click the very top item (shown with a red rectangle) to specify a custom setting (from **10%** to **1000%**). |
 
 
 ![Notes Icon](<lib/IMG\_Note.png>)Changing the zoom does **not** affect the printing output. Use the [scale](<mwb-editor-options-menu#PRINT\_PREVIEW\_SCALE>) option on the **Print Preview** toolbar to do that.

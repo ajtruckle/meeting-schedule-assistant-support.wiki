@@ -8,7 +8,7 @@
 \- **Page Breaks** setting\
 \- **Slips per Page** setting\
 &nbsp;
-  * Update: The **Styles** information has been removed from the **status bar** as it is already displayed on the drop-down list on the Editor.
+  * Update: The **Styles** information has been removed from the **status bar** as it is already displayed on the dropdown list on the Editor.
   * Update: *Sing Out Joyfully To Jehovah* in **Saramaccan** (next phase).
   * Update: *Sing Out Joyfully To Jehovah* in **Tamil** (next phase):\
 \#2, #7, #48, #102

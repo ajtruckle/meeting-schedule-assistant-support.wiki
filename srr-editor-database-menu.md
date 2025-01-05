@@ -12,4 +12,4 @@ Let’s explore its essential features:
 
 ## Publishers
 
-Do you need to make some changes to the [Publishers Database](<msa-database-publishers>)? This is now possible from inside the Assignments Editor. The editor will automatically update all the various drop-down lists when you close the Publisher Database window.
+Do you need to make some changes to the [Publishers Database](<msa-database-publishers>)? This is now possible from inside the Assignments Editor. The editor will automatically update all the various dropdown lists when you close the Publisher Database window.

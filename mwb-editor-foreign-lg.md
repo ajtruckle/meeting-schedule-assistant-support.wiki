@@ -26,7 +26,7 @@ The following changes are made to the Editor:
 * **Song titles**, **methods** and **themes** are displayed in the chosen language.
 * The list of **publishers** is changed to those **assigned** to the group (or congregation).
 
-![Note Icon](<lib/IMG\_Note.png>)So if you can't see a name in the drop-down list or the Student Selector window it will be because he has not been correctly [assigned](<msa-database-publishers#ASSIGNED\_TO>) to the group (or congregation).
+![Note Icon](<lib/IMG\_Note.png>)So if you can't see a name in the dropdown list or the Student Selector window it will be because he has not been correctly [assigned](<msa-database-publishers#ASSIGNED\_TO>) to the group (or congregation).
 
 * **Assignment History** is re-displayed using the correct history database.
 

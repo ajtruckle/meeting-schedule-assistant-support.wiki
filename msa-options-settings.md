@@ -74,13 +74,13 @@ If you **never** have to deal with the **Platform** or **Platform Mike** assignm
 | --- |
 
 
-You can exclude these assignments from any of the meetings on the schedule by using the drop-down list.
+You can exclude these assignments from any of the meetings on the schedule by using the dropdown list.
 
 ![Exclude from](<lib/DLG\_Options\_Exclude.png>)
 
 ## Number of users / assignments
 
-Use these drop-down lists to select how many **microphone** users, **sound** users, **attendant** users and **cleaning** assignments you need.
+Use these dropdown lists to select how many **microphone** users, **sound** users, **attendant** users and **cleaning** assignments you need.
 
 ![Number of Users](<lib/DLG\_Options\_NumUsers.png>)
 

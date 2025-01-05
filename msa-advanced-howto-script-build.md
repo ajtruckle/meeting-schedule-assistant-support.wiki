@@ -39,7 +39,7 @@ In this tutorial you will see how to add a Duty Assignments list to an existing 
 
 You should now see some sample CSS / XSL code on the right-hand side.
 
-![Notes Icon](<lib/IMG\_Note.png>)In this tutorial the *Report Mode* is *Meeting* and we are only interested in the **Midweek** duty assignments. So we selected **Midweek** in the drop-down list. So go ahead and select the mode you want to use.
+![Notes Icon](<lib/IMG\_Note.png>)In this tutorial the *Report Mode* is *Meeting* and we are only interested in the **Midweek** duty assignments. So we selected **Midweek** in the dropdown list. So go ahead and select the mode you want to use.
 
 ### Step 3
 
@@ -112,7 +112,7 @@ Copy the **actual function** and paste it towards the bottom of the XSL file:
 ## Updating the Display
 
 1. **Close** the Script Builder.
-1. **Select** the new Duty template from the drop-down list.
+1. **Select** the new Duty template from the dropdown list.
 
 ![Final example showing duty assignments](<lib/IMG\_ScriptBuilder\_Tutorial\_FinalExample.png>)
 

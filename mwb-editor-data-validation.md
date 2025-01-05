@@ -30,7 +30,7 @@ Pressing **Yes** will cause the editor to export the information again (**withou
 | Closing song number | The closing song number is still set to the default value of 1 - **This might be OK** |
 | Closing song text has not been specified | The closing song is supposed to be custom text but it has not been provided. |
 | Treasures 1 | The first Treasures From God's Word theme has not been specified |
-| Teaching Video Study Point | No study lesson has been selected from the drop-down list for the Teaching item. |
+| Teaching Video Study Point | No study lesson has been selected from the dropdown list for the Teaching item. |
 | Discussion with Video theme | No theme has been provided for the Discussion with Video item. |
 | Discussion with Video material | No material has been provided for the Discussion with Video item. |
 | Student Bible Reading | The student's Bible reading material has not been specified |

@@ -16,7 +16,7 @@ Here’s how to use it:
 
 ![Image](<lib/DLG\_Weekend\_Assign\_Hist\_Lookup.png>)
 
-* **Select from History**: Clicking on a name that you would like to use from in the history panel list to automatically select them in the associated drop-down list.
+* **Select from History**: Clicking on a name that you would like to use from in the history panel list to automatically select them in the associated dropdown list.
 
 ![Image](<lib/DLG\_Weekend\_Assign\_Hist\_Select\_Name.png>)
 

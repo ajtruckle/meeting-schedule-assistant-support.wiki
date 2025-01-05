@@ -32,7 +32,7 @@ You will see each assignment type listed on the left and dropdown lists for you 
 
 This history is extracted from the [Duty Assignment History](<msa-advanced-srr-duty-hist>) file. By taking note of the history provided you will be able to select an appropriate starting name. This is a good way to avoid using the same brothers at the end of one schedule and the start of another.
 
-Clicking on a name in the history will automatically select it in the drop-down list.
+Clicking on a name in the history will automatically select it in the dropdown list.
 
 * **OK**\
 Populate the report using your chosen starting names.

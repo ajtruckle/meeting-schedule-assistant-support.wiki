@@ -15,7 +15,7 @@ It is possible to see what your schedule will look like in the **Assignments Edi
 A few additional tools become available when you are using the **Preview** mode.
 
 * **Style**\
-Use the drop-down list to select a different **schedule template**. This feature works exactly the same as as described in the [Report Settings](<srr-editor-settings-overview#STYLE\_SHEET>) help topic.
+Use the dropdown list to select a different **schedule template**. This feature works exactly the same as as described in the [Report Settings](<srr-editor-settings-overview#STYLE\_SHEET>) help topic.
 * **Import Style**\
 This displays a window for you to select and import existing XSL / CSS schedule template files.
 * **Report Settings**\
@@ -41,7 +41,7 @@ Displays the [Availability Report](<srr-editor-availability-report>) in a **pop-
 
 | ![Zoom Menu](<lib/MNU\_MWBEditor\_ViewZoom.png>)You can **enlarge** or **reduce** the view of the schedule. You can zoom in from **25%** to **500%**, with the default being 100%. The setting is automatically remembered and used again the next time the editor is displayed. |
 | --- |
-| ![Status Bar Zoom Pane](<lib/DLG\_SRREditor\_PreviewMode\_StatusBar\_Zoom.png>)Did you know that you can also adjust the zoom factor from the **status bar**? You can either: Select a predefined setting from the drop-down list. Click the very top item (shown with a red rectangle) to specify a custom setting (from **10%** to **1000%**). |
+| ![Status Bar Zoom Pane](<lib/DLG\_SRREditor\_PreviewMode\_StatusBar\_Zoom.png>)Did you know that you can also adjust the zoom factor from the **status bar**? You can either: Select a predefined setting from the dropdown list. Click the very top item (shown with a red rectangle) to specify a custom setting (from **10%** to **1000%**). |
 
 
 ![Notes Icon](<lib/IMG\_Note.png>)Changing the zoom does **not** affect the printing output. The control on the status bar is only enabled when you are in **Preview** mode.

@@ -23,7 +23,7 @@ Open any existing schedule and follow the instructions below.
 
 ### Step 2
 
-Now select **Custom--S-140--Student-Assignments** from the drop-down list of styles:
+Now select **Custom--S-140--Student-Assignments** from the dropdown list of styles:
 
 ![Styles Drop-down List](<lib/S89\_SendByEmail02.jpg>)
 
@@ -69,7 +69,7 @@ It is possible to change how the **Date** and **Lesson** information is displaye
 
 ## Copying the Slip
 
-You will find it even easier to copy the assignment slip to the clipboard if you select **Custom--S-140--Student-Assignments-Button**&nbsp; from the drop-down list of styles:
+You will find it even easier to copy the assignment slip to the clipboard if you select **Custom--S-140--Student-Assignments-Button**&nbsp; from the dropdown list of styles:
 
 ![Styles Drop-down List](<lib/S89\_SendByEmail08.jpg>)
 

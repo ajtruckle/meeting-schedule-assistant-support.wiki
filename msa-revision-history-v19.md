@@ -74,7 +74,7 @@ Note: [Monthly Volunteers](<mwb-editor-data-volunteering>) who use GMail will ne
       1) **Manually** email me the monthly data.
 * &nbsp;
 
-  * Update: [Treasures 1](<mwb-editor-section3#TREASURES\_ITEMS>) item **Meeting Editor** now has "Talk with Videos" in the drop-down list of methods.
+  * Update: [Treasures 1](<mwb-editor-section3#TREASURES\_ITEMS>) item **Meeting Editor** now has "Talk with Videos" in the dropdown list of methods.
   * Bug: Brother's Names still listed in [Auto Assign Single Column](<srr-editor-assign-single-column>) feature despite being removed from an assignment (MantisBT: 0000830).
   * Bug: Incorrect material when the student item is a video (MantisBT: 0000833).
   * Bug: The student material [Reset](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL\_RESET>) feature was incorrectly setting the student item **times** (MantisBT: 0000835).
@@ -309,7 +309,7 @@ Example:In Polish **nominative** for January is "styczeń" but to express a date
 ![Polish dates](<lib/DLG\_MWBEditor\_DatesPolish.png>)
 
 * &nbsp;
-  * Update: [Week of meeting](<mwb-editor-section1#WEEK\_OF\_MEETING>) drop-down list is now resized to display all information. Example:
+  * Update: [Week of meeting](<mwb-editor-section1#WEEK\_OF\_MEETING>) dropdown list is now resized to display all information. Example:
 
 ![Drop-down dates list](<lib/DLG\_MWBEditor\_DatesDropDownWidth.png>)
 

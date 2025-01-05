@@ -208,7 +208,7 @@
   - ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_SRR.png>) The **Assignments Editor** now has a new [Preview in Browser](<srr-editor-file-menu#PREVIEW\_IN\_BROWSER>) feature. This has been implemented for those of you who use **Ultra HD** (also known as **4K**) monitor.
   - ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added **Meeting Date** to the [Insert Date](<msa-options-headings#TITLE\_VARIABLES>) window. It uses these new variables: **$MG**, **$MGA**, **$MGC\[...\]**.
   - ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added a **Help** button to the [Customize Lists](<mwb-editor-customize-lists>) window and the help topic has been rewritten.
-  - ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Spiritual Gems** drop-down list ([Method](<mwb-editor-section3>)) is no longer disabled. Sometimes the method text can get lost during beta testing. Now you can easily restore the method by selecting it again from the list.
+  - ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Spiritual Gems** dropdown list ([Method](<mwb-editor-section3>)) is no longer disabled. Sometimes the method text can get lost during beta testing. Now you can easily restore the method by selecting it again from the list.
   - ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now subscribe to the [Newsletter](<msa-help-menu#SUBSCRIBE\_NEWSLETTER>) from the main application **Help** menu.
   - ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now write and submit a [User Review](<msa-help-menu#SUBMIT\_REVIEW>) from the main application **Help** menu.
   - ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated **Italian** public talk titles (#68, #95, #100).
@@ -279,10 +279,10 @@
   * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated **Danish** public talk titles (#73, #77, #81, #86, #88, #89, #129).
   * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated **English** public talk titles (#34, #68, #93, #95, #100, #101, #129).
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue with syncing [Memorial](<msa-database-specialevents-mem>) special events to online calendars.
-  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The [Edit Duty Assignments](<mwb-editor-edit-duty-assign#MEETING\_DATE>) tool did not include the last meeting date in the drop-down list.
+  * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The [Edit Duty Assignments](<mwb-editor-edit-duty-assign#MEETING\_DATE>) tool did not include the last meeting date in the dropdown list.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The [Preview in Browser](<mwb-editor-file-menu#PREVIEW\_IN\_BROWSER>) sub-menu was not populated with the available browsers. This bug was caused when we adjusted the **File** menu for the new **Transfer** feature.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now [Link the Chairman and Opening Prayer](<mwb-editor-section1#LINK\_CHAIRMAN\_OPENING\_PRAYER>) assignments on the **Meeting Editor** (just like you can on the **Weekend Meeting Editor**).
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Memorial Invitation Video** has been added to the drop-down list on the [Materials](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) window in the **Meeting Editor**. This behaves like the **Initial Call Video** / **Return Visit Video** items.
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Memorial Invitation Video** has been added to the dropdown list on the [Materials](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) window in the **Meeting Editor**. This behaves like the **Initial Call Video** / **Return Visit Video** items.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now customize the text for some additional assignments on the [Labels](<mwb-editor-options-menu#LABELS>) window in the **Meeting Editor**.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now select which group of labels to [reset](<mwb-editor-options-menu#LABELS\_RESET>) on the Labels window.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Labels](<mwb-editor-options-menu#LABELS>) window can now be managed in the **Weekend Meeting Editor**.
@@ -336,7 +336,7 @@
   * ![Image](<lib/IMG\_Language.png>) Updated **Gun** translations.
   * ![Image](<lib/IMG\_New.png>) Added [AnyDesk](<msa-help-menu#ANYDESK>) menu item to the **Help** menu.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Import](<mwb-editor-weekend-meeting#IMPORT>) button on the **Weekend Meeting Editor** window now disabled if the meeting date is in the past.
-  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Import](<mwb-editor-weekend-meeting#IMPORT>) feature on the **Weekend Meeting Editor** window now automatically selects the correct talk assignments in the drop-down lists.&nbsp;
+  * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Import](<mwb-editor-weekend-meeting#IMPORT>) feature on the **Weekend Meeting Editor** window now automatically selects the correct talk assignments in the dropdown lists.&nbsp;
   * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated **Italian** public talk titles (#89, #129).
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Resolved some issues with the **Auto Assign** (see [Select Starting Names](<mwb-editor-auto-assign-names>)) feature.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Resolved an issue with the [Swap Assignment](<mwb-editor-weekend-meeting-swap>) feature on the **Weekend Meeting** editor.
