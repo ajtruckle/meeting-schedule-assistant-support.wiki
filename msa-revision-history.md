@@ -5,6 +5,8 @@
 * ![Image](<lib/IMG\_New.png>) [Find Entries](<msa-database-find#MATCH>): Finding by number now includes its own dedicated set of matching criteria options, such as 'Must Be,' 'Must Be Greater Than,' and more.
 * ![Image](<lib/IMG\_New.png>) [Find by Number](<msa-congdb-manage-congregations#FIIND>): The Congregation Manager’s search functionality has been enhanced to include the "Find by Number" option. This new feature allows you to search specifically for talk numbers associated with each speaker.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) [Date Range](<mwb-editor-edit-menu#DATE\_RANGE>): The schedule's date range can now be adjusted up to 52 weeks into the future, an increase from the previous limit of 10 weeks. Please note that extending the range to include a large number of weeks may impact performance while using the editor.
+* Internal: Updated internal libraries ([Boost](<https://www.boost.org/> "target=\"\_blank\"") version 1.87.0).
+* Internal: Updated internal libraries ([Chilkat](<https://www.chilkatsoft.com/> "target=\"\_blank\"") version 10.1.0).
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.2.2 - 2025 Edition (03.01.2025)
 
