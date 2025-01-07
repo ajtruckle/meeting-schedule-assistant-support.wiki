@@ -102,3 +102,29 @@ The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows y
 * **Field Ministry Assignments Template**: Another new template allows you to display Field Ministry arrangements in a clear, visually appealing report format.
 
 Feel free to explore the reports and templates available in the Report Viewer.
+
+## Search — Find
+
+The [Find](<msa-database-find>) option allows you to search by number, text or date within the public talk database. The following fields are supported:
+
+* Number
+
+  * Talk number
+  * Count
+
+* Text
+
+  * Theme
+  * Notes
+
+* Date
+
+  * Outline
+  * Last given
+  * Exclude from
+
+&nbsp;This feature helps you efficiently locate relevant information quickly and accurately.
+
+## Search — Find Next
+
+The **Find Next** option, or pressing the **F3** key, continues the search from the current position. The search will continuously wrap around, meaning it will restart from the beginning if necessary, unless no matches are found. This ensures you don't miss any relevant information during your search.
