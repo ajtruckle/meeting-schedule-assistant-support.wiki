@@ -2,10 +2,11 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.3.0 - 2025 Edition (xx.02.2025)
 
-* ![Image](<lib/IMG\_New.png>) **Find Entries**: The Find feature feature has now been added to the [Public Talks Manager](<msa-talkdb-manage-public-talks#FIND>), allowing you to search for relevant information for quicker and more efficient access. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/118>))
+* ![Image](<lib/IMG\_New.png>) **Find Entries**: The Find feature feature has now been added to the [Public Talks Manager](<msa-talkdb-manage-public-talks#FIND>), allowing you to search for relevant information for quicker and more efficient access. (Based GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/118>))
 * ![Image](<lib/IMG\_New.png>) [Find Entries](<msa-database-find#MATCH>): Finding by number now includes its own dedicated set of matching criteria options, such as 'Must Be,' 'Must Be Greater Than,' and more.
 * ![Image](<lib/IMG\_New.png>) [Find by Number](<msa-congdb-manage-congregations#FIIND>): The Congregation Manager’s search functionality has been enhanced to include the "Find by Number" option. This new feature allows you to search specifically for talk numbers associated with each speaker.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) [Date Range](<mwb-editor-edit-menu#DATE\_RANGE>): The schedule's date range can now be adjusted up to 52 weeks into the future, an increase from the previous limit of 10 weeks. Please note that extending the range to include a large number of weeks may impact performance while using the editor.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 160 now available in many languages. (Based GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/121>))
 * Internal: Updated internal libraries ([Guideline Support Library](<https://github.com/microsoft/GSL?tab=readme-ov-file#readme> "target=\"\_blank\"") version 4.1.0).
 * Internal: Updated internal libraries ([Boost](<https://www.boost.org/> "target=\"\_blank\"") version 1.87.0).
 * Internal: Updated internal libraries ([Chilkat](<https://www.chilkatsoft.com/> "target=\"\_blank\"") version 10.1.0).
