@@ -12,12 +12,12 @@ This window allows you to search for specific entries based on text, numbers, or
 
 ## ![Image](<lib/DLG\_Find.png>)
 
-### **Search Criteria**
+### Search Criteria
 
 * **Find this text:**\
 Enable this option to search for a text string across all fields. Enter the desired text in the input box.
 * **Find this number:**\
-Enable this option to search for a number in numerical fields only. Enter the desired number in the input box.
+Enable this option to search for a number in numerical fields only. Use the spinner to select or input the desired number.
 
   * When this option is selected, the *Match* dropdown displays the number match options, with the default being "Must Be".
 
@@ -26,17 +26,23 @@ Enable this option to search for a specific date in date fields only. Use the ca
 
   * When this option is selected, the *Match* dropdown displays the date match options, with the default being "Exact Date".
 
-### **Match Options**
+### Buttons
+
+* **Find Next**: Searches for the next occurrence based on the criteria provided.
+* **Close**: Closes the dialog box.
+* **Help**: Opens this help guide for additional information.
+
+### Match Options
 
 Select how the search should match entries.
 
-#### **Text Matching Options**
+#### Text Matching Options
 
-* **Whole Field**: Matches the entire field.
+* **Whole Field**: Matches the entire field.&nbsp;
 * **Any Part of Field**: Matches if the search term appears anywhere in the field.
 * **Start of Field**: Matches if the search term appears at the beginning of the field.
 
-#### **Number Matching Options**
+#### Number Matching Options
 
 * **Must Be**: Matches numbers that are exactly equal to the specified value.
 * **Must Not Be**: Excludes numbers that are exactly equal to the specified value.
@@ -52,12 +58,12 @@ Select how the search should match entries.
 * **Before Date:** Matches any date before the entered date.
 * **After Date:** Matches any date after the entered date.
 
-### **Performing the Search**
+### Performing the Search
 
-1. Set your search criteria and options.
-1. Click **Find** to locate the first matching record.
+1. Choose the type of data to find (text, number, or date).
+1. Enter the value in the corresponding field.
+1. Adjust the match criteria if needed.
+1. Click Find Next to begin the search.
 
-   * If the input is invalid (e.g., an empty string), you’ll hear a beep.
-   * If a match is found, it will be displayed.
-
-1. To find additional matches, use **Find Next** on the Search menu (or the F3 hotkey).
+   * If the input is invalid (e.g., an empty string), a beep will sound, and feedback will be displayed in the status bar.
+   * If a match is found, it will be highlighted or displayed accordingly.
