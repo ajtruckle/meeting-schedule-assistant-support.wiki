@@ -8,7 +8,7 @@ Open the **Find** window from the **Search** menu or by pressing **Ctrl+F**.
 
 ## Overview
 
-This window allows you to search for specific entries based on text, numbers, or dates. The available options and their functions are:
+Use this Find window to search for specific information within the currently open window, such as the Congregation Manager or Public Talks Manager. Enter text, numbers, or dates to locate the desired details quickly and efficiently.
 
 ## ![Image](<lib/DLG\_Find.png>)
 
