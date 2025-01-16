@@ -136,6 +136,7 @@
     - [Menus](<msa-advanced-editor-menus>)
       - [File](<msa-advanced-editor-menu-file>)
       - [Edit](<msa-advanced-editor-menu-edit>)
+        - [Indentation Settings](<msa-adv-menu-edit-indent>)
       - [Search](<msa-advanced-editor-menu-search>)
       - [View](<msa-advanced-editor-menu-view>)
   - [Assignments Editor](<msa-advanced-srr>)

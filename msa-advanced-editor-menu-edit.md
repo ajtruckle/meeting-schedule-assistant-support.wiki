@@ -62,6 +62,10 @@ Moves the selected line or paragraph to the left, reducing the level of indentat
 
 Shortcut: Shift+Tab
 
+### Indentation Settings
+
+The [Indentation Settings](<msa-adv-menu-edit-indent>) **Settings** window allows you to customize the formatting of your code in terms of tab and indentation styles.
+
 ## Set Read-Only
 
 Sets the Windows Operating System (OS) read-only attribute on the current document. This prevents further editing until the read-only flag is cleared. This is useful for protecting the file from accidental modification.
