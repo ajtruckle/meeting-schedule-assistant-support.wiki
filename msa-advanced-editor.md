@@ -46,7 +46,7 @@ By leveraging the Script Editor's functionalities, you can streamline your devel
 
 * Quickly [find](<msa-advanced-editor-menu-search#FIND>) and [replace](<msa-advanced-editor-menu-search#REPLACE>) text within your template files.
 
-#### Autocomplete List:
+#### Autocomplete Lists
 
 * Displays a dropdown list of suggested functions.
 * Helps speed up coding by reducing the need to type entire words manually.
@@ -55,11 +55,11 @@ By leveraging the Script Editor's functionalities, you can streamline your devel
 
 ![Image](<lib/DLG\_ScriptEditor\_Autocomplete.png>)
 
-#### Call Tips:
+#### Call Tips
 
 * Provides context-specific information, such as parameter details, in a small popup near the cursor.
 * Assists in understanding function usage without needing to refer to external documentation.
-* Updates dynamically as you navigate between function parameters.
+* Updates dynamically as you navigate between functions.
 
 The following features are available:
 
