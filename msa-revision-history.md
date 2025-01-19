@@ -2,7 +2,7 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.3.0 - 2025 Edition (xx.02.2025)
 
-* ![Image](<lib/IMG\_New.png>) **Auto-complete support added**: The Script Editor now supports [auto-complete lists](<msa-advanced-editor#AUTOCOMPLETE\_LIST>), providing relevant suggestions as you type. (Based GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/76>))
+* ![Image](<lib/IMG\_New.png>) [**Auto-complete**](<msa-advanced-editor#AUTOCOMPLETE\_LIST>) **support added**: The Script Editor now supports auto-complete lists, providing relevant suggestions as you type. (Based GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/76>))
 * ![Image](<lib/IMG\_New.png>) [**Call tip**](<msa-advanced-editor#CALL\_TIPS>) **functionality introduced**: When hovering over a function name, the Script Editor displays the function’s parameters for better context. (Based GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/77>))
 * ![Image](<lib/IMG\_New.png>) [Indentation Settings](<msa-adv-menu-edit-indent>): The Script Editor now allows customization of tab and indentation settings, giving you greater control over code formatting. (Based GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/75>))
 * ![Image](<lib/IMG\_New.png>) **Find Entries**: The Find feature feature has now been added to the [Public Talks Manager](<msa-talkdb-manage-public-talks#FIND>), allowing you to search for relevant information for quicker and more efficient access. (Based GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/118>))
