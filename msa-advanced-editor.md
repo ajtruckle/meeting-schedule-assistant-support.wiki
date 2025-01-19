@@ -38,13 +38,13 @@ Specific functionalities for each file type
 
 ### Additional Features
 
-* **Search and Replace:** Quickly [find](<msa-advanced-editor-menu-search#FIND>) and [replace](<msa-advanced-editor-menu-search#REPLACE>) text within your template files.
+The **Autocomplete List** and **Call Tips** features in the Script Editor are tools designed to enhance productivity and reduce coding errors by providing helpful suggestions and context-aware information as you type.
 
 By leveraging the Script Editor's functionalities, you can streamline your development process for projects involving CSS, XML, and XSL.
 
-### Autocomplete List and Call Tips in Scintilla Editor
+#### **Search and Replace**
 
-The **Autocomplete List** and **Call Tips** features in the Script Editor are tools designed to enhance productivity and reduce coding errors by providing helpful suggestions and context-aware information as you type.
+* Quickly [find](<msa-advanced-editor-menu-search#FIND>) and [replace](<msa-advanced-editor-menu-search#REPLACE>) text within your template files.
 
 #### Autocomplete List:
 
