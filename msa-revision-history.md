@@ -2,6 +2,7 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.3.0 - 2025 Edition (xx.02.2025)
 
+* ![Image](<lib/IMG\_New.png>) **Automatic Indent**: Improved Script Editor to apply indentation based on the previous line. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/123>))
 * ![Image](<lib/IMG\_New.png>) [**Auto-complete**](<msa-advanced-editor#AUTOCOMPLETE\_LIST>) **support added**: The Script Editor now supports auto-complete lists, providing relevant suggestions as you type. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/76>))
 * ![Image](<lib/IMG\_New.png>) [**Call tip**](<msa-advanced-editor#CALL\_TIPS>) **functionality introduced**: When hovering over a function name, the Script Editor displays the function’s parameters for better context. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/77>))
 * ![Image](<lib/IMG\_New.png>) [Indentation Settings](<msa-adv-menu-edit-indent>): The Script Editor now allows customization of tab and indentation settings, giving you greater control over code formatting. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/75>))
