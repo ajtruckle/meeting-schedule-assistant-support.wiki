@@ -64,7 +64,7 @@ Shortcut: Shift+Tab
 
 ### Indentation Settings
 
-The [Indentation Settings](<msa-adv-menu-edit-indent>) **Settings** window allows you to customize the formatting of your code in terms of tab and indentation styles.
+The [Indentation Settings](<msa-adv-menu-edit-indent>) window allows you to customize the formatting of your code in terms of tab and indentation styles.
 
 ## Set Read-Only
 
