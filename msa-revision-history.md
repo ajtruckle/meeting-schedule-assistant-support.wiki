@@ -1,5 +1,10 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.3.1 - 2025 Edition (26.01.2025)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 160 now available in Arabic and Twi. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/121>))
+* Internal: Updated **WebView2** NuGet Package.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.3.0 - 2025 Edition (21.01.2025)
 
 * ![Image](<lib/IMG\_New.png>) **Automatic Indent**: Improved Script Editor to apply indentation based on the previous line. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/123>))
