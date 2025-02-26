@@ -164,6 +164,8 @@ Here’s a breakdown of its components:
      * **Chairman**: Brother chairing the event.
      * **PrayerOpen**: Brother delivering the opening prayer.
      * **PrayerClose**: Brother delivering the closing prayer.
+     * **PrayerBread**: Brother delivering the prayer over the Bread emblem
+     * **PrayerWine**: Brother delivering the prayer over the Wine emblem
 
 1. ### Media:
 
