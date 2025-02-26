@@ -71,19 +71,17 @@ There are several things that you can specify for the Memorial event:
 ### Step 2 — Memorial
 
 * **Speaker:** Enter the name of the brother who will be handling the Memorial commemoration.
-* **Theme:** Select the theme of the Memorial outline from the dropdown list or type in the text.
-* Prayer (Bread): Enter the name of the brother who is assigned to give the prayer over the Bread emblem.
-* Prayer (Wine): Enter the name of the brother who is assigned to give the prayer over the Wine emblem
-* **Opening Song:** Use the dropdown list to specify the **opening song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100.
-* **Closing Song:** Use the dropdown list to specify the **closing song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100.
+* **Theme:** Select the Memorial outline theme from the dropdown list or enter it manually.
+* Prayer (Bread): Enter the name of the brother assigned to say the prayer over the Bread emblem.
+* Prayer (Wine): Enter the name of the brother assigned to say the prayer over the Wine emblem.
+* **Opening Song:** Select the opening song from the dropdown list. You can also type the first three digits of the song number to quickly locate it (e.g., 001, 010, 100).
+* **Closing Song:** Select the closing song from the dropdown list. You can also type the first three digits of the song number to quickly locate it (e.g., 001, 010, 100).
 
-Notes:
+#### Notes:
 
-The theme in the dropdown list should be selected automatically by default. This is taken from the S-31 outline.
-
-Opening Song #25 is selected automatically by default. This is based on the songs specified on the S-31 outline.
-
-Closing Song #18 is selected automatically by default. This is based on the songs specified on the S-31 outline.
+* The theme is automatically selected by default based on the S-31 outline.
+* Opening Song #25 is preselected according to the S-31 outline.
+* Closing Song #18 is preselected according to the S-31 outline.
 
 ### Step 3 — Text Before Image
 
