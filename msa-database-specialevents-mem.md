@@ -49,8 +49,8 @@ There are several things that you can specify for the Memorial event:
 
 * **Speaker:** Enter the name of the brother who will be handling the Memorial commemoration.
 * **Theme:** Select the Memorial outline theme from the dropdown list or enter it manually.
-* Prayer (Bread): Enter the name of the brother assigned to say the prayer over the Bread emblem.
-* Prayer (Wine): Enter the name of the brother assigned to say the prayer over the Wine emblem.
+* **Prayer (Bread)**: Enter the name of the brother assigned to say the prayer over the Bread emblem.
+* **Prayer (Wine)**: Enter the name of the brother assigned to say the prayer over the Wine emblem.
 * **Opening Song:** Select the opening song from the dropdown list. You can also type the first three digits of the song number to quickly locate it (e.g., 001, 010, 100).
 * **Closing Song:** Select the closing song from the dropdown list. You can also type the first three digits of the song number to quickly locate it (e.g., 001, 010, 100).
 
