@@ -38,23 +38,52 @@ There are several things that you can specify for the Memorial event:
 
 ### Step 1 — Assignments
 
-| **Chairman** | Select who is to be assigned at the **Chairman** for this special event. The list will include all the same names as the **Chairman** assignment on the [Managing Weekend Meeting Information](<mwb-editor-weekend-meeting#ASSIGNMENTS>) window. See the note below about **dynamic** lists. |
-| :---: | --- |
-| **Opening Prayer** | Select who is to be assigned at the **Opening Prayer** for this special event. The list will include all the same names as the **Opening Prayer** assignment on the [Managing Weekend Meeting Information](<mwb-editor-weekend-meeting#ASSIGNMENTS>) window. See the note below about **dynamic** lists. |
-| **Closing Prayer** | Select who is to be assigned at the **Closing Prayer** for this special event. The list will include all the same names as the **Closing Prayer** assignment on the [Managing Weekend Meeting Information](<mwb-editor-weekend-meeting#ASSIGNMENTS>) window. See the note below about **dynamic** lists. |
-| **Host** | Select who is to be assigned as the **Host** for this special event. The list will include all those with the **Host** assignment in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>). |
-| **Co-host** | Select who is to be assigned as the **Co-host** for this special event. The list will include all those with the **Co-host** assignment in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>). |
-| **&nbsp;Zoom Attendant** | Select who is to be assigned as the **Zoom Attendant** for this special event. The list will include all those with the **Zoom Attendant** assignment in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>). |
+* **Chairman**
 
+  * Select who is to be assigned at the **Chairman** for this special event.
+  * The list will include all the same names as the **Chairman** assignment on the [Managing Weekend Meeting Information](<mwb-editor-weekend-meeting#ASSIGNMENTS>) window. See the note below about **dynamic** lists.
+
+* **Opening Prayer**
+
+  * Select who is to be assigned at the **Opening Prayer** for this special event.
+  * The list will include all the same names as the **Opening Prayer** assignment on the [Managing Weekend Meeting Information](<mwb-editor-weekend-meeting#ASSIGNMENTS>) window. See the note below about **dynamic** lists.
+
+* **Closing Prayer**
+
+  * Select who is to be assigned at the **Closing Prayer** for this special event.
+  * The list will include all the same names as the **Closing Prayer** assignment on the [Managing Weekend Meeting Information](<mwb-editor-weekend-meeting#ASSIGNMENTS>) window. See the note below about **dynamic** lists.
+
+* **Host**
+
+  * Select who is to be assigned as the **Host** for this special event.
+  * The list will include all those with the **Host** assignment in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>).
+
+* **Co-host**
+
+  * Select who is to be assigned as the **Co-host** for this special event.
+  * The list will include all those with the **Co-host** assignment in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>).
+
+* **Zoom Attendant**
+
+  * Select who is to be assigned as the **Zoom Attendant** for this special event.
+  * The list will include all those with the **Zoom Attendant** assignment in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>).
 
 ### Step 2 — Memorial
 
-| **Speaker** | Enter the name of the brother who will be handling the Memorial commemoration. |
-| :---: | --- |
-| **Theme** | Select the theme of the Memorial outline from the dropdown list or type in the text. ![Notes Icon](<lib/IMG\_Note.png>)The theme in the dropdown list should be selected automatically by default. This is taken from the S-31 outline. |
-| **Opening Song** | Use the dropdown list to specify the **opening song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100. ![Notes Icon](<lib/IMG\_Note.png>)Song #25 is selected automatically by default. This is based on the songs specified on the S-31 outline. |
-| **Closing Song** | Use the dropdown list to specify the **closing song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100. ![Notes Icon](<lib/IMG\_Note.png>)Song #18 is selected automatically by default. This is based on the songs specified on the S-31 outline. |
+* **Speaker:** Enter the name of the brother who will be handling the Memorial commemoration.
+* **Theme:** Select the theme of the Memorial outline from the dropdown list or type in the text.
+* Prayer (Bread): Enter the name of the brother who is assigned to give the prayer over the Bread emblem.
+* Prayer (Wine): Enter the name of the brother who is assigned to give the prayer over the Wine emblem
+* **Opening Song:** Use the dropdown list to specify the **opening song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100.
+* **Closing Song:** Use the dropdown list to specify the **closing song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100.
 
+Notes:
+
+The theme in the dropdown list should be selected automatically by default. This is taken from the S-31 outline.
+
+Opening Song #25 is selected automatically by default. This is based on the songs specified on the S-31 outline.
+
+Closing Song #18 is selected automatically by default. This is based on the songs specified on the S-31 outline.
 
 ### Step 3 — Text Before Image
 
