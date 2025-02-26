@@ -38,35 +38,12 @@ There are several things that you can specify for the Memorial event:
 
 ### Step 1 — Assignments
 
-* **Chairman**
-
-  * Select who is to be assigned at the **Chairman** for this special event.
-  * The list will include all the same names as the **Chairman** assignment on the [Managing Weekend Meeting Information](<mwb-editor-weekend-meeting#ASSIGNMENTS>) window. See the note below about **dynamic** lists.
-
-* **Opening Prayer**
-
-  * Select who is to be assigned at the **Opening Prayer** for this special event.
-  * The list will include all the same names as the **Opening Prayer** assignment on the [Managing Weekend Meeting Information](<mwb-editor-weekend-meeting#ASSIGNMENTS>) window. See the note below about **dynamic** lists.
-
-* **Closing Prayer**
-
-  * Select who is to be assigned at the **Closing Prayer** for this special event.
-  * The list will include all the same names as the **Closing Prayer** assignment on the [Managing Weekend Meeting Information](<mwb-editor-weekend-meeting#ASSIGNMENTS>) window. See the note below about **dynamic** lists.
-
-* **Host**
-
-  * Select who is to be assigned as the **Host** for this special event.
-  * The list will include all those with the **Host** assignment in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>).
-
-* **Co-host**
-
-  * Select who is to be assigned as the **Co-host** for this special event.
-  * The list will include all those with the **Co-host** assignment in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>).
-
-* **Zoom Attendant**
-
-  * Select who is to be assigned as the **Zoom Attendant** for this special event.
-  * The list will include all those with the **Zoom Attendant** assignment in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>).
+* **Chairman:** Select the brother assigned as Chairman for this special event.
+* **Opening Prayer:** Select the brother assigned to offer the Opening Prayer for this special event.
+* **Closing Prayer:** Select the brother assigned to offer the Closing Prayer for this special event.
+* **Host:** Select the brother assigned as Host for this special event.
+* **Co-host:** Select the brother assigned as Co-host for this special event.
+* **Zoom Attendant:** Select the brother assigned as Zoom Attendant for this special event.
 
 ### Step 2 — Memorial
 
