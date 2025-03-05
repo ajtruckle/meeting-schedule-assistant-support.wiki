@@ -2,10 +2,12 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.0 - 2025 Edition (xx.03.2025)
 
+* ![Image](<lib/IMG\_New.png>) [Appearance](<msa-options-menu#APPEARANCE>): Added support for light, dark, and automatic color modes.
 * ![Image](<lib/IMG\_New.png>) [Memorial Event](<msa-database-specialevents-mem>): You can now assign the brothers to offer prayers over the Memorial emblems. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/128>))
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 160 now available in many languages. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/121>))
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) **Meeting Times**: Updating the Special Events database caused meeting times to display incorrectly in the Meeting Editor. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/127>))
 * ![Image](<lib/IMG\_Bug.png>) [Schedule Types](<msa-options-settings#SCHEDULE\_TYPES>): Fix critical bug with deleting a Schedule Type.
+* Internal: Updated **WebView2** NuGet Package.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.3.1 - 2025 Edition (26.01.2025)
 
