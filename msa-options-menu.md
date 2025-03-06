@@ -42,13 +42,8 @@ Scrollbars are enabled by default in both the **Meeting Editor** and **Weekend M
 
 Windows offers two primary colour modes — light and dark — that can help reduce eye strain and enhance readability based on your environment. The available options are:
 
-&nbsp;
-
 * **Automatic**: Adopts the colour mode specified in your Windows settings.
 * **Light**: Provides a bright, clean appearance, ideal for well-lit environments.
 * **Dark**: Features a darker interface that is easier on the eyes in low-light conditions.
 
-&nbsp;
-
 Light mode is the default setting. Note that system windows (such as file dialogs) always display using the operating system’s colour mode.
-
