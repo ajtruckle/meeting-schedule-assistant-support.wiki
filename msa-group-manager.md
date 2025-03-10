@@ -20,7 +20,7 @@ At the top of the interface (on the left), you’ll find a drop-down menu labell
 
 Click the drop-down arrow on the right to display a drop-down **group**&nbsp; menu to fine tune which publishers are displayed.
 
-![Filter by Group](<lib/DLG\_PublisherDB\_GroupFilter.png>)
+![Image](<lib/DLG\_GroupManager\_GroupFilter.png>)
 
 You can filter by:
 
