@@ -14,7 +14,19 @@ The **Field Service Group Manager** is a powerful tool designed to efficiently m
 
 ## Assign Publishers to Groups
 
-At the top of the interface (on the left), you’ll find a drop-down menu labelled **“Field Service Group”**. Choose an existing group from the list (if required).
+At the top of the interface (on the left), you’ll find a drop-down menu labelled **“Field Service Group”**.
+
+### Filter by Group
+
+Click the drop-down arrow on the right to display a drop-down **group**&nbsp; menu to fine tune which publishers are displayed.
+
+![Filter by Group](<lib/DLG\_PublisherDB\_GroupFilter.png>)
+
+You can filter by:
+
+* The **empty** option at the top will **include** **everyone** in the publishers database (apart from those already assigned to the group on the right-hand side).
+* The **Unassigned** option at the bottom will include those who are **not assigned** to any field service group.
+* All other options will only include publishers for the respective field service group.
 
 ### Adding Publishers to the Group
 
