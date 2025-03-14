@@ -1,5 +1,15 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.1 - 2025 Edition (14.03.2025)
+
+* ![Image](<lib/IMG\_Bug.png>) **Publishers Assignment Report**: Several assignment headings were missing from this built-in report. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/129>))
+* ![Image](<lib/IMG\_Bug.png>) [Field Service Group Manager](<msa-group-manager>): In some cases, specifically when removing one or more publishers from all groups, the changes were not saved. This issue has been fixed. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/130>))
+* ![Image](<lib/IMG\_Bug.png>) Minor improvements for dark mode theme.
+* Internal: Updated **Google Calendar Interface** NuGet Packages.
+* Internal: Updated **MSA Tools** NuGet Packages.
+* Internal: Updated **MSA Tools Library** NuGet Packages.
+* Internal: Updated **WebView2** NuGet Package.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.0 - 2025 Edition (06.03.2025)
 
 * ![Image](<lib/IMG\_New.png>) [Appearance](<msa-options-menu#APPEARANCE>): Added support for light, dark, and automatic colour modes.
