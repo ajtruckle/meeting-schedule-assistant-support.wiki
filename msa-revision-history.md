@@ -1,5 +1,13 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.2 - 2025 Edition (18.03.2025)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 160 now available in Sesotho (South Africa). (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/121>))
+* ![Image](<lib/IMG\_Bug.png>) Minor improvements for dark mode theme.
+* Internal: Updated internal libraries ([Chilkat](<https://www.chilkatsoft.com/> "target=\"\_blank\"") version 10.1.3).
+* Internal: Updated internal libraries ([Scintilla](<https://www.scintilla.org/> "target=\"\_blank\"") version 5.5.5).
+* Internal: Updated internal libraries ([Lexilla](<https://www.scintilla.org/Lexilla.html> "target=\"\_blank\"") version 5.4.3).
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.1 - 2025 Edition (14.03.2025)
 
 * ![Image](<lib/IMG\_Bug.png>) **Publishers Assignment Report**: Several assignment headings were missing from this built-in report. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/129>))
