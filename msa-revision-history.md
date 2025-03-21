@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.3 - 2025 Edition (19.03.2025)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 161 now available in many languages. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/132>))
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.2 - 2025 Edition (18.03.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 160 now available in Sesotho (South Africa). (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/121>))
