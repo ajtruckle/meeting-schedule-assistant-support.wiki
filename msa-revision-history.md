@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.4 - 2025 Edition (xx.03.2025)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.4 - 2025 Edition (29.03.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 160 now available in Sranatongo, Tsonga and Zulu. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/121>))
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 161 now available in French, Hindi, Lingala, Maltese, Punjabi, and Sranatongo. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/132>))
