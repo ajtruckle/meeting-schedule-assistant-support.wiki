@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.5 - 2025 Edition (03.04.2025)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 161 now available in Aukan, Gun, Malagasy and Tamil. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/132>))
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.4 - 2025 Edition (29.03.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 160 now available in Sranatongo, Tsonga and Zulu. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/121>))
