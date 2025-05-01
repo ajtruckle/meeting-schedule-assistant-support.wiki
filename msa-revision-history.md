@@ -1,5 +1,12 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.7 - 2025 Edition (01.05.2025)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 161 now available in Saramaccan. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/132>))
+* Internal: Updated **Google Calendar Interface** NuGet Packages.
+* Internal: Updated **MSA Tools** NuGet Packages.
+* Internal: Updated **MSA Tools Library** NuGet Packages.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.6 - 2025 Edition (11.04.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 161 now available in Haitian Creole. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/132>))
