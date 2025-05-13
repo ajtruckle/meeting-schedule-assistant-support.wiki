@@ -1,8 +1,19 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.8 - 2025 Edition (13.05.2025)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Add the "Last as a student" column to the [Student Selector Window](<mwb-editor-selecting-students>) for Bible Reading and Talk. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/138> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **Arabic** outlines 83, 99, 115, 134, 147.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **Danish** outlines 83, 99, 115, 134, 147, 182.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **Gujarati** outlines 107. 108, 121, 132, 166.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **Italian** outlines 83, 99, 115, 134, 147, 182.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **Portuguese Brazil** outlines 83, 99, 115, 134, 147, 182.
+* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Colour of icons on WebView2 context menu on Light mode. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/136> "target=\"\_blank\""))
+* Internal: Updated **WebView2** NuGet Package.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.7 - 2025 Edition (01.05.2025)
 
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 161 now available in Saramaccan. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/132>))
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 161 now available in Saramaccan. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/132> "target=\"\_blank\""))
 * Internal: Updated **Google Calendar Interface** NuGet Packages.
 * Internal: Updated **MSA Tools** NuGet Packages.
 * Internal: Updated **MSA Tools Library** NuGet Packages.
