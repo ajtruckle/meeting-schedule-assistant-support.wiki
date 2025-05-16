@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.9 - 2025 Edition (xx.05.2025)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **English** outlines 83, 99, 115, 134, 147, 182.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.8 - 2025 Edition (13.05.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Add the "Last as a student" column to the [Student Selector Window](<mwb-editor-selecting-students>) for Bible Reading and Talk. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/138> "target=\"\_blank\""))
