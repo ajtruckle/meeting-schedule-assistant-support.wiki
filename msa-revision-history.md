@@ -1,8 +1,12 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.9 - 2025 Edition (xx.05.2025)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.9 - 2025 Edition (01.06.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **English** outlines 83, 99, 115, 134, 147, 182.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **Romanian** outlines 83, 99, 115, 134, 147.
+* Internal: Updated **Google Calendar Interface** NuGet Packages.
+* Internal: Updated **MSA Tools** NuGet Packages.
+* Internal: Updated security tokens
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.8 - 2025 Edition (13.05.2025)
 
