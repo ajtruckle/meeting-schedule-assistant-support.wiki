@@ -38,9 +38,17 @@ The brothers listed here are those who have the [Living](<msa-database-publisher
 
 Under normal circumstances you will not have to specify the **theme** or **method** since the volunteers who provide the monthly data will fill it in for you. However, if you are using a language that doesn't have a volunteer, or if you are preparing your schedule in advance of the volunteer then you will need to specify this information.
 
-The application comes with a predefined set of **methods** which are based on those used in the workbooks. Use the [Customize Lists](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) feature to add any others that you need.
+### Customizing the Lists
 
-![Notes Icon](<lib/IMG\_Note.png>)You can type in a different name if you need to, or you can use the **assignment history** feature to make your selection.
+You can personalize the **Theme** and **Method** drop-downs to match the wording used in your Meeting Workbook. This ensures consistency.
+
+To update the list:
+
+* Click the **Pencil** shortcut next to the relevant field
+* Choose **Add to list** to save the current text to the drop-down
+* Select **Edit list** to open the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) window and manage your saved entries
+
+![Image](<lib/DLG\_MWB\_Editor\_LACItems\_CustomizeLists.png>)
 
 ### Overriding Times
 
