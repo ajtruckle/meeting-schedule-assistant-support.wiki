@@ -1,49 +1,69 @@
 # Section 6: Assignment History
 
-While the preview pane is a good way to keep track of who you have already assigned for previous weeks on the schedule, there is also a pop-up type dialogue box that will show a list of who has been used for the various assignments over the course of time.
+The **Assignment History** feature provides a comprehensive way to track who has previously been assigned to various roles / meeting items. While the **Preview Pane** is useful for viewing recent assignments, this feature offers a more detailed, pop-up dialog showing assignment records over time.
 
 ![Assignment History](<lib/DLG\_AssignHistory.png>)
 
-***
+## Purpose and Benefits
 
-The assignment counts can be useful when assignments need to be allocated on a **rotational** basis. For example, this applies to assignments for the *Congregation Bible Study* and *closing in prayer*. Using the counts you can evenly share out these assignments.
-
-Using this feature will also assist to prevent **back to back** assignments. Each name can be expanded to show the dates when they were previously assigned:
+* **Rotational Assignments**: The history includes assignment counts, which help ensure fair and balanced distribution. This is particularly useful for recurring roles such as the **Congregation Bible Study** and **Closing Prayer**.
+* **Avoid Back-to-Back Assignments**: Expanding a name displays the specific dates of past assignments, helping to prevent overuse of the same individual.
+* **Vary Assignments**: Viewing historical data allows you to give individuals a broader variety of assignments.
 
 ![Assignment history - showing extra details](<lib/DLG\_AssignHistory\_Detailed.png>)
 
-This is very useful as it can help you vary a brother's assignments.
+## Accessing the Assignment History
 
-## Displaying the Assignment History window
+To display the [Assignment History](<mwb-editor-view-menu#ASSIGNMENT\_HISTORY>) window:
 
-| ![View menu - Assignment History](<lib/MNU\_MWBEditor\_View2.png>)You can toggle the dialogue on or off by clicking [Assignment History](<mwb-editor-view-menu#ASSIGNMENT\_HISTORY>) on the **View** **menu**. This setting is remembered by the software and stays in affect until you alter it. This is **not** designed to be used as some kind of automatic assignment facility but will aid with balanced rotation in your selection of brothers. Assignment history is retained for 5 years; any data held which is older than this will is automatically purged when the editor is displayed. This keeps the file to a manageable size. |
-| --- |
+* Go to the **View** menu and select **Assignment History**.
+* The setting is remembered by the software and remains active until you manually change it.
+* This tool is **not** an automatic assignment feature. It is intended to assist with balanced rotation during manual scheduling.
 
+![View menu - Assignment History](<lib/MNU\_MWBEditor\_View2.png>)
 
-## Full History
+**Note**: Assignment history is retained for **five years**. Any data older than that is automatically purged when the editor is opened, keeping the file size manageable.
 
-Click the *Full History* tab (see below) if you would like to see the *full assignment history* for the brother. It can be useful to look at this information because it can further help you in giving a brother varied assignments.
+## Full History Tab
+
+Click the **Full History** tab to see the complete assignment record for a person.
+
+* **Active Assignment Mode**: Displays assignment data only for names in the current dropdown list in the editor.
+* **Full History Mode**: Includes all individuals who have ever held the assignment, even if they no longer appear in the dropdown list.
+
+This broader view helps you provide varied and balanced responsibilities, especially when reviewing a brother's overall history.
 
 ![Full History](<lib/DLG\_AssignHistory\_Full.png>)
 
-![Note Icon](<lib/IMG\_Note.png>)The **Active Assignment** mode will only list information for those listed in the dropdown list in the editor. But the **Full History** mode will include anyone who has previously given this assignment in the past.
+## Filtering Options
 
-## Filtering
+Use the **filtering** feature to narrow down the displayed assignments:
 
-Use the filtering facility to limit the details displayed. For example, you could limit the list to show only **discussions**. The drop list is initially empty but you can [customize](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) it.
+* For example, you can filter the list to show only **discussion assignments**.
+* The filter drop-down is initially empty, but it can be [customized](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) to suit your needs.
 
-There is one additional benefit in using the assignment history feature\! It displays all names that have previously been used within the last **5 years** (unless they are not available on the chosen date). These names will include those that you **manually** typed in. For example, you may have assigned an exemplary brother to close the meeting in prayer by typing his name into the edit box. Such a name will never show in the drop list but will show in subsequent assignment history for re-use.
+You can click the **Pencil** shortcut next to the filter drop-down to display a context menu for updating the list. Select **Add to list** to add the current text to the drop-down list, or choose **Edit list** to open the **Customize List** window. From there, you can manage the list by adding, editing, or deleting entries as needed.
 
-When you save a Christian Life and Ministry schedule you will be prompted to **update** the Assignment History feature. This history is utilized by a floating dialogue. You can resize the dialogue to make it fit anywhere suitable on the editing screen. The contents displayed will change as you click on different parts of the editor to display the most recent dates for each brother.
+*See screengrab below.*
 
-This feature will be become more useful as the history of each list is built. Clicking on any name will cause them to be selected for that assignment in the editor. You may continue to use the normal dropdown lists on the editor if you so desire.
+![Screen grab showing the Customize List popup menu](<lib/DLG\_AssignHistory\_Customize\_Filter\_List.png>)
 
-## Delete from assignment history
+## Additional Notes
 
-Right-click any name on the assignment history window to delete it from the list:
+* **Manual Entries Are Tracked**: If you manually enter a name for an assignment (e.g., typing in a brother's name for closing prayer), it won’t appear in dropdown lists but will appear in the assignment history for future reference.
+* **History Prompt**: When saving a Christian Life and Ministry schedule, you will be prompted to update the assignment history.
+* **Resizable Window**: The floating dialog can be resized and repositioned as needed. Its contents automatically update as you navigate different parts of the editor.
+* **Click to Select**: Clicking a name in the history dialog selects that person for the corresponding assignment. You can still use the normal dropdown lists if preferred.
+
+## Delete from Assignment History
+
+To delete an entry:
+
+1. Right-click a name in the assignment history window.
+1. Choose **Delete** from the context menu.
 
 ![Delete from assignment history popup menu](<lib/DLG\_AssignHistory\_MNU\_DELETE.png>)
 
-![Note Icon](<lib/IMG\_Note.png>)It gets deleted from the history data file and the operation **cannot be reversed**.
+**Note**: This action is permanent. The name is removed from the history data file and cannot be undone.
 
-Under normal circumstances you would not need to remove a name from the list. The assignment history gets purged from time to time anyway so names that have not been used for a while would eventually go. But there are occasions when you might want to remove them (like if someone leaves the congregation).
+Normally, deletion isn't necessary—names not used recently will be automatically purged over time. However, you may want to remove a name manually if, for example, someone has moved away or is no longer available.
