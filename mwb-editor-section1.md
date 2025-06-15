@@ -2,15 +2,15 @@
 
 ![Week of Meeting](<lib/MAP\_DLG\_MWBEditor\_Section1.png>)
 
-![Note Icon](<lib/IMG\_Note.png>)Learn more about **section one** by looking through the rest of this help topic. Or, as an alternative, click on the menu item you are interested in on the screenshot above.
-
-***
+Figure 1: Section 1: Week of meeting
 
 ## Week of Meeting
 
 Use the dropdown list to select each **meeting** for the current schedule. The dates are automatically worked out from the start / end weeks that you specified for you displayed the editor. Use the left/right arrows to quickly move from one meeting to the next.
 
 ![Week of meeting](<lib/DLG\_MWBEditor\_WeekOfMeeting.png>)
+
+Figure 2: Select week of meeting
 
 ## Padlock
 
@@ -22,11 +22,15 @@ The **bible reading for the week** should be automatically filled in when you [d
 
 ![Bible reading for week](<lib/DLG\_MWBEditor\_WeeklyBibleReading.png>)
 
+Figure 3
+
 ## Special Events
 
 Clicking the **calendar** button displays this pop-up menu:
 
 ![Special events context menu](<lib/DLG\_MWBEditor\_MNU\_SpecialEvents.png>)
+
+Figure 4: Special Event context menu
 
 * **Set Special Event**\
 Displays the [Special Event](<msa-database-special-events#ADDEVENT>) window where you can set things as required.
@@ -49,8 +53,12 @@ The **Start Time** is determined automatically from the [Congregation Database](
 
 ## Note
 
-Use the dropdown list to select a predefined **note** or type in your own text. You can use the [Customize Lists](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) feature to add your own default notes into the dropdown list. The note field is automatically filled in when the meeting date is associated with a **special event**.
+You can click the **Pencil** shortcut next to the Note drop-down to display a context menu for updating the list. Select **Add to list** to add the current text to the drop-down list, or choose **Edit list** to open the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) window. From there, you can manage the list by adding, editing, or deleting entries as needed.
 
-![Note](<lib/DLG\_MWBEditor\_Notes.png>)
+*See screengrab below.*
 
-![Notes Icon](<lib/IMG\_Note.png>)The **notes** control is not very wide when the editor is at the minimum size. Consider **maximizing** the editor so you can see more of the note\! The dropdown list will still show the full wording either way.
+![Image](<lib/DLG\_MWBEditor\_Notes.png>)
+
+Figure 5: Notes drop-list: showing Customize List context menu.
+
+Note: The note field is automatically filled in when the meeting date is associated with a **special event**.
