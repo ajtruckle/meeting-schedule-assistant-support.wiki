@@ -1,5 +1,13 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.5.0 - 2025 Edition (xx.xx.2025)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **Arabic**.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **Sesotho (South Africa)** outline 58.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added a shortcut to customize the [filter](<mwb-editor-section6#FILTERING>) drop-down list in the **Assignment History** window.
+* ![Image](<lib/IMG\_Bug.png>) Fix bug with [updating](<msa-database-publictalks#UPDATE>) public talk outlines. This issue only affected a handful of languages.
+* Internal: Updated **WebView2** NuGet Package.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.9 - 2025 Edition (03.06.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **English** outlines 83, 99, 115, 134, 147, 182.
