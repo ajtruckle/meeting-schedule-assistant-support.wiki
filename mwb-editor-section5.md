@@ -49,7 +49,7 @@ Usually, these are filled in by data volunteers. If not:
 * Use the pencil icon to:
 
   * Add to list – Save current entry.
-  * Edit list – Manage saved entries in the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>)ist window.
+  * Edit list – Manage saved entries in the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) window.
 
 ![Image](<lib/DLG\_MWB\_Editor\_LACItems\_CustomizeLists.png>)
 
