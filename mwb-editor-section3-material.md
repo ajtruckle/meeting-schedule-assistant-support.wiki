@@ -70,7 +70,7 @@ Note: The brochure selection determines the available study references.
 
 Figure 4: Brochure study reference drop-lists
 
-### Customizing the List
+### Customizing the Lists
 
 You can personalize the **assignment type** and **material description** drop-downs to match the wording used in your Meeting Workbook. This ensures consistency.
 
@@ -79,8 +79,6 @@ To update the list:
 * Click the **Pencil** shortcut next to the description field
 * Choose **Add to list** to save the current text to the drop-down
 * Select **Edit list** to open the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) window and manage your saved entries
-
-*See screengrab below.*
 
 ![Image](<lib/DLG\_AssignTypeMaterial\_Customize\_Lists.png>)
 
