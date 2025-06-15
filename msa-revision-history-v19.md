@@ -100,7 +100,7 @@ Note: [Monthly Volunteers](<mwb-editor-data-volunteering>) who use GMail will ne
 ![Nuget Package Updates](<lib/RevisionGooglepackages9.jpg>)
   * Internal: Updated internal libraries (**Boost** version 1.69.0).
   * Update: The Student Material window now has a [Reset](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL\_RESET>) feature:\
-![Reset to Week](<lib/DLG\_AssignTypeMaterial\_Reset.jpg>)
+![Reset Week floyout menu](<lib/DLG\_AssignTypeMaterial\_Reset.jpg>)
   * Update: The Living As Christian section **defaults** to **one item** as follows:\
 ![Default LAC Item](<lib/Revision\_LAC\_Default.jpg>)\
 This has been done for the benefit of [Monthly Volunteers](<mwb-editor-data-volunteering>) and for those who use *Meeting Schedule Assistant* in a language that **does not** have a Monthly Volunteer.

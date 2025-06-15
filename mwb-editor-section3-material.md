@@ -8,80 +8,107 @@ Click the **Edit assignments material** button on the Meeting Editor to display 
 
 ![Edit assignment material](<lib/DLG\_AssignTypeMaterial.png>)
 
-Use the **Assignments Material** window to provide all the key information for the *Apply Yourself to the Field Ministry* section of the midweek meeting.
+## Overview
 
-Under normal circumstances you will not have to display this window, since the volunteers who provide the monthly data will fill it in for you. However, if you are using a language that doesn't have a volunteer, or if you are preparing your schedule in advance of the volunteer then you will need to specify this information.
+Use the **Assignments Material** window to provide all the key information for the **Apply Yourself to the Field Ministry** section of the midweek meeting.
 
-The Assignments Material window has 4 main sections:
+Under normal circumstances, you will not need to display this window, as the monthly data is typically provided by volunteers. However, if:
 
-* Section 1 — Discussion Items
-* Section 2 — Student Items
-* [Section 3 — Reset](<mwb-editor-section3-material#SECTION4\_RESET>)
+* You are using a language without a volunteer, or
+* You are preparing your schedule before the volunteer data is available,
 
-![Note Icon](<lib/IMG\_Note.png>)Did you know that you can use **CTRL + I** and **CTRL + B** to automatically add the **italic** / **bold** tags to the selected text?
+…then you will need to enter the information manually.
+
+The **Assignments Material** window is divided into three main sections:
+
+1. Discussion Items
+1. Student Items
+1. Reset
+
+Tip: Use **CTRL + I** and **CTRL + B** to quickly add italic or bold tags to selected text.
 
 ## Section 1 — Discussion Items
 
 ![Material - Discussion Items](<lib/DLG\_AssignTypeMaterial\_03.png>)
 
-**Discussion** (with Video) items are assigned to an *Elder* or *Ministerial Servant*. Input the information as provided in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"").
+Figure 1: Discussion with Video section: Set the Theme, Material and Duration
 
-* Set the **check-box** to activate the controls.
+**Discussion (with Video)** items are assigned to an Elder or Ministerial Servant. Enter the details as shown in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"").
+
+To enable this section:
+
+* Check the box to activate the controls.
 * Enter the **theme** and **material**.
-* Select the **duration** (in *minutes*) from the drop-list or type in a new value.
-
-![Notes Icon](<lib/IMG\_Note.png>)Select the brothers who will be giving these items by clicking the **Edit discussion with video assignments** button on the *Meeting Editor*.
+* Select or enter the **duration** (in minutes).
+* Click the **Edit Discussion with Video Assignments** button on the Meeting Editor to choose the speakers.
 
 ## Section 2 — Student Items
 
 ![Material - Student Assignments](<lib/DLG\_AssignTypeMaterial\_02.png>)
 
-The *Meeting Editor* can include up to **four** student assignments in the *Apply Yourself to the Field Ministry* section of the meeting. Input the information as provided in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"").
+Figure 2: Student assignments section: Set the&nbsp; Type, Material, Study Reference and Duration
 
-* Set the **check-box** to activate the controls for each student item.
-* Select the *type* of **student assignment** from those in the drop-list.
-* Enter the **material** information (can be pasted from the *Meeting Workbook*).
-* Select the correct **brochure** for the *study reference*. Choose from:
+You can include up to four student assignments in this section. Input the information as outlined in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"").
 
-  * **th** — *Teaching* brochure.
-  * **lmd** — *Love People* brochure.
+For each student item:
 
-![Study Reference drop-lists](<lib/Snap9.png>)
+1. Enable controls by checking the box.
+1. Select **assignment type** from the drop-down list.
+1. Enter the **material** (you can paste text from the Meeting Workbook).
+1. Choose the **brochure** used for the study reference:
 
-The *brochure* setting affects the available list of *study references*.
+   * **th** — Teaching Brochure
+   * **lmd** — Love People Brochure
 
-* Select the **duration** (in *minutes*) from the drop-list.
+1. Select the duration (in minutes) from the drop-down list.
+
+Note: The brochure selection determines the available study references.
+
+![Study Reference drop-lists](<lib/DLG\_AssignTypeMaterial\_Study\_References.png>)
+
+Figure 3: Brochure study reference drop-lists
 
 ### Customizing the List
 
-You can customize the **student assignment descriptions** and **material descriptions** to match the wording used in the meeting workbooks:
+You can personalize the **assignment type** and **material description** drop-downs to match the wording used in your Meeting Workbook. This ensures consistency.
 
-For example, you may want the descriptions to reflect the exact phrasing found in the workbook for clarity and consistency.
+To update the list:
 
-* The **drop-down list** for each description is initially empty
-* It can be tailored to include the **specific phrases** from your meeting workbooks
-* This ensures the terminology remains **accurate and familiar**
-
-To update the available options:
-
-* Click the ✏️ **Pencil** shortcut next to the description field
+* Click the **Pencil** shortcut next to the description field
 * Choose **Add to list** to save the current text to the drop-down
-* Select **Edit list** to open the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) window
-* From there, you can **add**, **edit**, or **delete** entries as needed
+* Select **Edit list** to open the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) window and manage your saved entries
 
 *See screengrab below.*
 
-![Image](<lib/NewItem 1.png>)
+![Image](<lib/DLG\_AssignTypeMaterial\_Customize\_Lists.png>)
+
+Figure 4: Customize the Student Assignment and Material lists by using the popup menu
 
 ## Section 3 — Reset
 
-| ![Reset to Week](<lib/DLG\_AssignTypeMaterial\_Reset.jpg>)There is a handy **Reset Week** feature down on the bottom left of the window. This is useful if: You are a monthly volunteer. You are using a language that does not have a monthly volunteer. A small pop-up window is displayed when you press the button where you can select how you would like to reset to. The controls will then update to an agreed set of default values. |
-| --- |
+At the bottom-left of the window, the **Reset Week** feature helps you quickly populate default settings. This is especially useful if:
+
+* You’re a monthly volunteer.
+* You’re working with a language without a monthly volunteer.
+
+Clicking **Reset Week** opens a pop-up where you can select from predefined modes. The controls will update with the appropriate default values.
+
+**Example Default Modes:**
+
+![Reset Week flyout menu](<lib/DLG\_AssignTypeMaterial\_Reset.jpg>)
+
+Figure 5: Reset Week flyout menu
+
+| **Mode** | **First Student Item** | **Second Student Item** | **Third Student Item** |
+| --- | --- | --- | --- |
+| **Default** | Initial Call – 3 min *Begin with the sample conversation. Overcome a common objection.* | Return Visit – 4 min *Use the sample conversation.* | Bible Study – 5 min *No default description.* |
+| **Initial Call Video** | Initial Call Video – 5 min *Play and discuss the video.* | Initial Call – 3 min *Use the sample conversation.* | Initial Call – 5 min *Begin with the sample conversation. Overcome a common objection.* |
+| **Return Visit Video** | Return Visit Video – 5 min *Play and discuss the video.* | Return Visit – 3 min *Use the sample conversation.* | Return Visit – 5 min *Begin with the sample conversation. Overcome a common objection.* |
+| **Other Video (Before)** | Discussion with Video – 10 min *Mode set to Other Video (before Student Item)* | Bible Study – 5 min *No default description.* |  |
+| **Other Video (After)** | Discussion with Video – 10 min *Mode set to Other Video (after Student Item)* | Bible Study – 5 min *No default description.* |  |
 
 
-| | Default First student item: **Initial Call** 3 minutes *Begin with the sample conversation. Overcome a common objection.* Second student item: **Return Visit** 4 minutes *Use the sample conversation.* Third student item: **Bible Study** Visit 5 minutes *No default description.* Initial Call Video First student item: **Initial Call Video** 5 minutes *Play and discuss the video.* Second student item: **Initial Call** 3 minutes *Use the sample conversation.* Third student item: **Initial Call** 5 minutes *Begin with the sample conversation. Overcome a common objection.* Return Visit Video First student item: **Return Visit Video** 5 minutes *Play and discuss the video.* Second student item: **Return Visit** 3 minutes *Use the sample conversation.* Third student item: **Return Visit** 5 minutes *Begin with the sample conversation. Overcome a common objection.* | Other Video (before Student Item) **Discussion with Video** 10 minutes *Mode set to Other Video (before Student Item)* First student item: **Bible Study** 5 minutes *No default description.* Other Video (after Student Item) **Discussion with Video** 10 minutes *Mode set to Other Video (after Student Item)* First student item: **Bible Study** 5 minutes *No default description.* ![Note Icon](<lib/IMG\_Note.png>)Note that this is also the **default** option. You can simply click the button (rather than the arrow) to choose this reset option. |
-| --- | --- |
- ![Note Icon](<lib/IMG\_Note.png>)These are only **default settings**. At the very least you will have to change the **study numbers** once the reset has completed. In addition, you should have a quick glance over all the controls as you might need to fine tune the results to match the workbook for any given week. |
-| --- |
+These are just **default templates**. You will still need to:
 
-
+* Update the study numbers after resetting.
+* Review and fine-tune the content to align with the Meeting Workbook for that week.
