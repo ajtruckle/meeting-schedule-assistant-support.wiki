@@ -2,63 +2,66 @@
 
 ![Week of Meeting](<lib/MAP\_DLG\_MWBEditor\_Section1.png>)
 
-Figure 1: Section 1: Week of meeting
+Figure 1: Week of Meeting section
 
 ## Week of Meeting
 
-Use the dropdown list to select each **meeting** for the current schedule. The dates are automatically worked out from the start / end weeks that you specified for you displayed the editor. Use the left/right arrows to quickly move from one meeting to the next.
+The meeting dates are automatically calculated based on the start and end weeks you specified when opening the editor. Use the left/right arrows to quickly move between weeks.
 
 ![Week of meeting](<lib/DLG\_MWBEditor\_WeekOfMeeting.png>)
 
-Figure 2: Select week of meeting
+Figure 2: Selecting a week from the dropdown
 
-## Padlock
+## Padlock Icon
 
-Clicking the padlock symbol **locks the editor** for the **selected week**. This prevents you from accidentally making any changes to the assignments. Click it again to unlock. The state of the padlock is saved with the MWB data file for each week.
+Click the **padlock icon** to lock the editor for the selected week. This prevents accidental changes to assignments. Click it again to unlock. The lock status is saved in the MWB data file for each week.
 
-## Bible reading for the week
+## Bible Reading
 
-The **bible reading for the week** should be automatically filled in when you [download](<mwb-editor-file-menu#DOWNLOAD\_SCHEDULE\_INFORMATION>) the schedule information. It is specified in your meeting workbook.
+The **Bible reading** for the week is filled in automatically when you [download](<mwb-editor-file-menu#DOWNLOAD\_SCHEDULE\_INFORMATION>) the schedule data. It is based on the information published in your meeting workbook.
 
 ![Bible reading for week](<lib/DLG\_MWBEditor\_WeeklyBibleReading.png>)
 
-Figure 3
+Figure 3: Bible Reading field
 
 ## Special Events
 
-Clicking the **calendar** button displays this pop-up menu:
+Click the **calendar icon** to open the special events menu:
 
 ![Special events context menu](<lib/DLG\_MWBEditor\_MNU\_SpecialEvents.png>)
 
 Figure 4: Special Event context menu
 
-* **Set Special Event**\
-Displays the [Special Event](<msa-database-special-events#ADDEVENT>) window where you can set things as required.
-* **Remove Special Event**\
-Removes the special event from the application and reverts things back to a normal meeting.
-* **Edit Videoconferencing Info**\
-Displays the [Videoconferencing Info](<msa-database-specialevents-vconf>) window where you can amend the information as required.
-* **Edit Bethel Speaker Service Talk Info**\
-Displays the [Bethel Speaker Service Talk Info](<msa-database-specialevents-bspkr>) window where you can amend the information as required.
-* **Edit Memorial Info**\
-Displays the [Memorial Info](<msa-database-specialevents-mem>) window where you can amend the information as required.
+### Menu Options:
 
-![Notes Icon](<lib/IMG\_Note.png>)Special events are indicated with a small **alarm** symbol.
+* **Set Special Event**\
+Opens the [Special Event](<msa-database-special-events#ADDEVENT>) window where you can configure the event details.
+* **Remove Special Event**\
+Removes the special event and restores the normal meeting schedule.
+* **Edit Videoconferencing Info**\
+Opens a window to modify [videoconferencing](<msa-database-specialevents-vconf>) details for the week.
+* **Edit Bethel Speaker Service Talk Info**\
+Opens a window to modify [Bethel Speaker](<msa-database-specialevents-bspkr>) talk information.
+* **Edit Memorial Info**\
+Opens a window to edit details for the [Memorial](<msa-database-specialevents-mem>) event.
+
+**Note**: Special events are indicated with a small alarm icon next to the week.
 
 ## Start Time
 
-The **Start Time** is determined automatically from the [Congregation Database](<msa-congdb-manage-congregations#MEETING\_DAY\_AND\_TIME>). It is specified in 24 hour format. All the timings are calculated from this time.
+The **Start Time** is determined automatically from your [Congregation Database](<msa-congdb-manage-congregations#MEETING\_DAY\_AND\_TIME>) and is shown in 24-hour format. All subsequent timings for the meeting are calculated from this value.
 
 ![Start Time](<lib/DLG\_MWBEditor\_StartTime.png>)
 
-## Note
+## Notes
 
-You can click the **Pencil** shortcut next to the Note drop-down to display a context menu for updating the list. Select **Add to list** to add the current text to the drop-down list, or choose **Edit list** to open the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) window. From there, you can manage the list by adding, editing, or deleting entries as needed.
+You can click the **pencil icon** next to the Notes dropdown to display a context menu:
 
-*See screengrab below.*
+* **Add to list** – Adds the current note text to the dropdown list.
+* **Edit list** – Opens the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) window, where you can add, edit, or remove entries.
 
 ![Image](<lib/DLG\_MWBEditor\_Notes.png>)
 
-Figure 5: Notes drop-list: showing Customize List context menu.
+Figure 5: Notes dropdown with Customize List menu
 
-Note: The note field is automatically filled in when the meeting date is associated with a **special event**.
+Note: The note field is also filled in automatically if the meeting date is associated with a special event.
