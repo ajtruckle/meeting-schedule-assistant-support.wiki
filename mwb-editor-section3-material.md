@@ -52,7 +52,26 @@ The *brochure* setting affects the available list of *study references*.
 
 * Select the **duration** (in *minutes*) from the drop-list.
 
-![Notes Icon](<lib/IMG\_Note.png>)You can add your own **student assignment** descriptions if required. Use the [Customize Lists](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) feature in the *Meeting Editor* to do this.
+### Customizing the List
+
+You can customize the **student assignment descriptions** and **material descriptions** to match the wording used in the meeting workbooks:
+
+For example, you may want the descriptions to reflect the exact phrasing found in the workbook for clarity and consistency.
+
+* The **drop-down list** for each description is initially empty
+* It can be tailored to include the **specific phrases** from your meeting workbooks
+* This ensures the terminology remains **accurate and familiar**
+
+To update the available options:
+
+* Click the ✏️ **Pencil** shortcut next to the description field
+* Choose **Add to list** to save the current text to the drop-down
+* Select **Edit list** to open the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) window
+* From there, you can **add**, **edit**, or **delete** entries as needed
+
+*See screengrab below.*
+
+![Image](<lib/NewItem 1.png>)
 
 ## Section 3 — Reset
 
