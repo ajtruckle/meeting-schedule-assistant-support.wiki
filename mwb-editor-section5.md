@@ -2,149 +2,172 @@
 
 ![Living as Christians section](<lib/MAP\_DLG\_MWBEditor\_LAC.png>)
 
-![Note Icon](<lib/IMG\_Note.png>)Learn more about **section four** by looking through the rest of this help topic. Or, as an alternative, click on the menu item you are interested in on the screenshot above.
-
-***
+This section explains how to configure the “Living as Christians” portion of the meeting, including songs, assignments, timings, and customization options.
 
 ## Middle Song
 
-Use the dropdown list to specify the **middle song**.
+### Selecting the Song
+
+* Use the dropdown list to select the middle song.
+* 💡 **Tip**: Type the first three digits (e.g., 001, 010, 100) to jump quickly to a song.
 
 ![Middle song](<lib/DLG\_MWBEditor\_SongMiddle.png>)
 
-Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100.
+### Customizing the Middle Song
 
-### Customizing the middle song text
+If you need to use a song not in the songbook:
 
-Sometimes you may need to play a song that isn't in the songbook yet. You can override the middle song with custom text.
+1. Click the ✏️ **Pencil** icon next to the middle song field.
+1. In the pop-up, enter the custom song text.
+1. Click **OK** to save.
 
 ![Middle Song — Custom Text](<lib/DLG\_MWBEditor\_SongMiddleCustom.png>)
 
-Press the **Pencil** button to display a pop-up window and enter the text you want to use and press the **OK** button.
-
-The current text will be displayed in a tooltip if you hover the mouse over the pencil. And your custom text will be saved to the MWB data file and displayed on the schedule automatically.
+* Hover over the pencil icon to preview the current custom text.
+* Custom text is saved to the MWB data file and appears on the schedule.
 
 ![Custom song title - tooltip](<lib/DLG\_MWBEditor\_SongMiddleCustom\_Tooltip.png>)
 
-![Notes Icon](<lib/IMG\_Note.png>)The default templates were updated to display this custom text (beginning version 24.2.9). Are you using older custom templates? Then you will need to update them in the same way.
+📝 **Note**: Default templates support custom song text starting from **version 24.2.9**. Update older custom templates accordingly.
 
-## Living Items
+## Living as Christian Items
 
-You can have up to three Living as Christian assignments. Set the checkboxes as required.The combined time for all these items should add up to 15 minutes.
+You can assign up to **three parts** for the “Living as Christians” section. These usually total **15 minutes** combined.
+
+### Assignments
+
+* Tick the checkboxes to enable up to three items.
+* Brothers listed here are pulled from the **Publishers Database** with a "Living" assignment.
 
 ![Living as Christians items](<lib/DLG\_MWB\_Editor\_LACItems.png>)
 
-The brothers listed here are those who have the [Living](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) assignment in the **Publishers Database**.
+### Themes and Methods
 
-Under normal circumstances you will not have to specify the **theme** or **method** since the volunteers who provide the monthly data will fill it in for you. However, if you are using a language that doesn't have a volunteer, or if you are preparing your schedule in advance of the volunteer then you will need to specify this information.
+Usually, these are filled in by data volunteers. If not:
 
-### Customizing the Lists
+* Enter the **Theme** and **Method** manually.
+* Use the pencil icon to:
 
-You can personalize the **Theme** and **Method** drop-downs to match the wording used in your Meeting Workbook. This ensures consistency.
-
-To update the list:
-
-* Click the **Pencil** shortcut next to the relevant field
-* Choose **Add to list** to save the current text to the drop-down
-* Select **Edit list** to open the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) window and manage your saved entries
+  * Add to list – Save current entry.
+  * Edit list – Manage saved entries in the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>)ist window.
 
 ![Image](<lib/DLG\_MWB\_Editor\_LACItems\_CustomizeLists.png>)
 
-### Overriding Times
+### Overriding Assignment Times
 
-As previously mentioned, you don't normally have to adjust the timings here. However, for the benefit of volunteers who input the information, or if you are required to enter the details yourself, then you will find the following tips useful.
+By default, the combined time is 15 minutes. Here's how you can override this:
 
-1. It will automatically set the duration of the first item to 15 minutes If you set the number of assignments to 1.
-1. When there are **two items**, and you change the duration using the dropdown lists of one of the items, the other will **automatically adjust** so that the total is 15 minutes.
-1. You can also type in a different value and override the defaults. Changing the durations like this won't automatically alter the other item duration. This means that you can extend the combined timing of these items to more than 15 minutes. You might need to do this if you have had to alter the meeting in any way For example:
+### Automatic Adjustments
+
+* **If only 1** item is selected → it’s automatically set to 15 minutes.
+* **If 2** items are selected:
+
+  * Adjusting one item’s time via the dropdown will auto-adjust the other to keep the total at 15 minutes.
+
+### Manual Adjustments
+
+You can manually enter times:
+
+* This disables the auto-adjustment, allowing for more or less than 15 minutes combined.
+* Use this if you've modified the meeting format.
+
+#### Example:
+
+* Set 2 items.
+* First item: 10 mins (dropdown).
+* Second item: 10 mins (typed manually).
+* Total = 20 minutes → Reduce Congregation Bible Study by 5 minutes (to 25 mins).
 
 ![Override Times](<lib/DLG\_MWBEditor\_OverrideTimes.png>)
 
-In the above scenario I have done the following:
+### Extending Closing Comments
 
-* Set the number of **items** to **2**.
-* **Reduced** the **time** of the first item to **10 minutes** using the dropdown list.
-* **Specified** the custom **theme** and **method** for the additional item.
-* **Manually** **typed** in a duration of **10 minutes** (I did it this way because using the dropdown list would cause the other items timing to change and I don't want that).
+You can also extend the closing comments section:
 
-As you can see, the total duration for both of these items is now 20 minutes and not 15. Therefore, we now need to reduce the **Congregation Bible Study** by 5 minutes and make it **25 minutes**.
-
-***
-
-It is also possible to extend the duration of the **closing comments** (normally 3 minutes). You do this by reducing the duration of the Congregation Bible Study or one of the previous items. Let us continue with the example above, and reduce the Bible Study another 5 minutes, bringing it down to **20 minutes**. The schedule would look like:
+* Reduce Congregation Bible Study or one of the earlier items.
+* E.g., reduce Bible Study to **20 mins** → closing comments can be **8 mins** instead of 3.
 
 ![Image](<lib/DLG\_MWBEditor\_ClosingComments.png>)
 
-As you can see, the closing comments section is now extended to **8 minutes**.
+💡 Tip: These adjustments help with special cases such as talks, student presentations, or scheduling needs.
 
-It is hoped that this extra functionality will permit you to make any required adjustments that may occasionally come up.
+## Final Item Options
 
-## Final Item
-
-There are three different types of final item to choose from for the meeting:
+There are three options for the final item of the meeting:
 
 ![Image](<lib/DLG\_MWBEditor\_FinalItemType.png>)
 
-### Option1: Congregation Bible Study
-
-This is the default choice. Specify who has been assigned as the **Conductor** and **Reader** for the Congregation Bible Study. Under normal circumstances it is 30 minutes but you can reduce this time if you need to. The extra time will be added to the concluding comments part.
+### &#49;: Congregation Bible Study (Default)
 
 ![Congregation Bible Study](<lib/DLG\_MWBEditor\_CBS1.png>)
 
-The brothers listed here are those who have the [CBS Conductor](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) / [CBS Reader](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) assignments in the **Publishers Database**.
+* Assign a [CBS Conductor](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) / [CBS Reader](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>)&nbsp; from the Publishers Database.
+* Default time is **30 minutes**, but you can reduce it as needed.
+* Time saved here is added to **Closing Comments**.
 
-![Notes Icon](<lib/IMG\_Note.png>)You can type in a different name if you need to, or you can use the **assignment history** feature to make your selection.
+📝 You can also type a name manually or use assignment history to select.
 
-### Option 2: Circuit Visit Service Talk
-
-Set this option when you have the **Circuit Overseer** visit. The controls will adjust as indicated.&nbsp;
+### &#50;: Circuit Visit - Service Talk
 
 ![Circuit Overseer Service Talk mode](<lib/DLG\_MWBEditor\_COVisit.png>)
 
-In addition, the schedule will adjust so that the chairman gives his final comments *before* inviting the Circuit Overseer on to the platform.
+* Select this when the **Circuit Overseer** visits.
+* Editor adjusts automatically:
 
-The **Notes and Images** button is displayed in this mode. Press it to display the [Notes and Images](<mwb-editor-notes-images>) pop-up window. Use this window to provide details about the required notes and images for the service talk.
+  * Chairman gives final comments before introducing the Overseer.
+  * New [Notes and Images](<mwb-editor-notes-images>) button appears.
 
-![Note Icon](<lib/IMG\_Note.png>)Consider using the [Special Events](<msa-database-special-events>) manager to specify your circuit visits. If you set the options correctly then the editor will **automatically detect** your visit when you create your new schedule.
+Use the Notes and Images pop-up to:
 
-The Circuit Overseer will choose the closing song. You should have sufficient time to **contact him** and request this information so that your schedule can be complete.
+* Provide visual or reference material needed for the talk.
 
-### Option 3: Congregation Bible Study (Group Circuit Visit)
+📝 Use the [Special Events Manager](<msa-database-special-events>) to flag circuit visits so the schedule detects them automatically.
 
-Things can be slightly different when a Circuit Overseer visits the **Foreign Language Group**.
+🎵 The Circuit Overseer selects the **Closing Song**. Be sure to contact him for the song number before finalizing the schedule.
+
+### &#51;: Group Circuit Visit – Congregation Bible Study
+
+When a **Circuit Overseer visits a Foreign Language Group**, the format may include:
+
+* A **Public Talk** and a **Service Talk** during the **Weekend Meeting**.
+
+📝 This applies when the Circuit Overseer visits the Group, not the entire Congregation.
 
 ![Image](<lib/DLG\_MWBEditor\_COVisit\_Group.png>)
 
-They may have a **Public Talk** and a **Service Talk** during the Weekend Meeting.
-
-![Note Icon](<lib/IMG\_Note.png>)To clarify, this applies when the **Circuit Overseer** visits the **Group** and **not** the **Congregation**.
-
 ## Closing Song
 
-Use the dropdown list to specify the **closing song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100.
+### Selecting the Song
 
 ![Image](<lib/DLG\_MWBEditor\_SongClose.png>)
 
-### Customizing the closing song text
+* Use the dropdown list to select the closing song.
+* 💡 Quick select: Type the first three digits (e.g., 001, 010).
 
-Sometimes you may need to play a song that isn't in the songbook yet. You can override the closing song with custom text.
+### Customizing the Closing Song
+
+To use a custom song:
+
+1. Click the ✏️ **Pencil** icon.
+1. Enter custom text in the popup.
+1. Click **OK**.
 
 ![Closing Song — Custom Text](<lib/DLG\_MWBEditor\_SongCloseCustom.png>)
 
-Press the **Pencil** button to display a pop-up window and enter the text you want to use and press the **OK** button
-
-The current text will be displayed in a tooltip if you hover the mouse over the pencil. And your custom text will be saved to the MWB data file and displayed on the schedule automatically.
+* The custom title shows as a tooltip when hovering over the pencil.
+* It will appear on the schedule and be saved to the data file.
 
 ![Custom closing song - tooltip](<lib/DLG\_MWBEditor\_SongCloseCustom\_Tooltip.png>)
 
-![Notes Icon](<lib/IMG\_Note.png>)The default templates were updated to display this custom text (beginning version 22.0.3). Are you using older custom templates? Then you will need to update them in the same way.
+📝 **Supported since version 22.0.3**. Update your templates if needed.
 
 ## Closing Prayer
 
-Use the dropdown lists to specify who is going to close the meeting in **prayer**.
-
 ![Closing Prayer](<lib/DLG\_MWBEditor\_ClosePrayer.png>)
 
-The brothers listed here are those who have the [Midweek Prayer](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) assignment in the **Publishers Database**.
+* Use the dropdowns to assign who will say the final prayer.
+* Brothers listed are from the **Publishers Database** ([Midweek Prayer](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) assignment).
+* You may:
 
-![Notes Icon](<lib/IMG\_Note.png>)You can type in a different name if you need to, or you can use the **assignment history** feature to make your selection.
+  * Type a name manually.
+  * Use assignment history to choose someone previously assigned.
