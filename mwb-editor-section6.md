@@ -52,8 +52,6 @@ Use the **filtering** feature to narrow down the displayed assignments:
 
 You can click the **Pencil** shortcut next to the filter drop-down to display a context menu for updating the list. Select **Add to list** to add the current text to the drop-down list, or choose **Edit list** to open the **Customize List** window. From there, you can manage the list by adding, editing, or deleting entries as needed.
 
-*See screengrab below.*
-
 ![Screen grab showing the Customize List popup menu](<lib/DLG\_AssignHistory\_Customize\_Filter\_List.png>)
 
 Figure 5: Screen grab showing the Customize List popup menu
