@@ -4,6 +4,8 @@ The **Assignment History** feature provides a comprehensive way to track who has
 
 ![Assignment History](<lib/DLG\_AssignHistory.png>)
 
+Figure 1
+
 ## Purpose and Benefits
 
 * **Rotational Assignments**: The history includes assignment counts, which help ensure fair and balanced distribution. This is particularly useful for recurring roles such as the **Congregation Bible Study** and **Closing Prayer**.
@@ -11,6 +13,8 @@ The **Assignment History** feature provides a comprehensive way to track who has
 * **Vary Assignments**: Viewing historical data allows you to give individuals a broader variety of assignments.
 
 ![Assignment history - showing extra details](<lib/DLG\_AssignHistory\_Detailed.png>)
+
+Figure 2
 
 ## Accessing the Assignment History
 
@@ -21,6 +25,8 @@ To display the [Assignment History](<mwb-editor-view-menu#ASSIGNMENT\_HISTORY>) 
 * This tool is **not** an automatic assignment feature. It is intended to assist with balanced rotation during manual scheduling.
 
 ![View menu - Assignment History](<lib/MNU\_MWBEditor\_View2.png>)
+
+Figure 3
 
 **Note**: Assignment history is retained for **five years**. Any data older than that is automatically purged when the editor is opened, keeping the file size manageable.
 
@@ -35,6 +41,8 @@ This broader view helps you provide varied and balanced responsibilities, especi
 
 ![Full History](<lib/DLG\_AssignHistory\_Full.png>)
 
+Figure 4
+
 ## Filtering Options
 
 Use the **filtering** feature to narrow down the displayed assignments:
@@ -47,6 +55,8 @@ You can click the **Pencil** shortcut next to the filter drop-down to display a 
 *See screengrab below.*
 
 ![Screen grab showing the Customize List popup menu](<lib/DLG\_AssignHistory\_Customize\_Filter\_List.png>)
+
+Figure 5
 
 ## Additional Notes
 
@@ -63,6 +73,8 @@ To delete an entry:
 1. Choose **Delete** from the context menu.
 
 ![Delete from assignment history popup menu](<lib/DLG\_AssignHistory\_MNU\_DELETE.png>)
+
+Figure 6
 
 **Note**: This action is permanent. The name is removed from the history data file and cannot be undone.
 
