@@ -2,11 +2,13 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.5.0 - 2025 Edition (xx.xx.2025)
 
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **Arabic**.
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **Sesotho (South Africa)** outline 58.
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added a shortcut to customize the [filter](<mwb-editor-section6#FILTERING>) drop-down list in the **Assignment History** window.
-* ![Image](<lib/IMG\_Bug.png>) Fix bug with [updating](<msa-database-publictalks#UPDATE>) public talk outlines. This issue only affected a handful of languages.
-* Internal: Updated **WebView2** NuGet Package.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Updated Arabic translation.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Updated Sesotho (South Africa) — Outline 58.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Assignment History**: Added a shortcut to customize the [filter](<mwb-editor-section6#FILTERING>) drop-down list.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Meeting Editor**: Added a shortcut to customize the [note](<mwb-editor-section1#NOTE>) drop-down list.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Student Material**: Added shortcuts to customize the [assignment type](<mwb-editor-section3-material>) and [material](<mwb-editor-section3-material>) drop-down lists.
+* ![Image](<lib/IMG\_Bug.png>) **Bug Fix**: Resolved an issue affecting [updates](<msa-database-publictalks#UPDATE>) to public talk outlines in a few specific languages.
+* Internal: Updated **WebView2** NuGet package.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.4.9 - 2025 Edition (03.06.2025)
 
