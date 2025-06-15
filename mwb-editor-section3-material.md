@@ -8,6 +8,8 @@ Click the **Edit assignments material** button on the Meeting Editor to display 
 
 ![Edit assignment material](<lib/DLG\_AssignTypeMaterial.png>)
 
+Figure 1: Assignments Material window
+
 ## Overview
 
 Use the **Assignments Material** window to provide all the key information for the **Apply Yourself to the Field Ministry** section of the midweek meeting.
@@ -31,7 +33,7 @@ Tip: Use **CTRL + I** and **CTRL + B** to quickly add italic or bold tags to sel
 
 ![Material - Discussion Items](<lib/DLG\_AssignTypeMaterial\_03.png>)
 
-Figure 1: Discussion with Video section: Set the Theme, Material and Duration
+Figure 2: Discussion with Video section: Set the Theme, Material and Duration
 
 **Discussion (with Video)** items are assigned to an Elder or Ministerial Servant. Enter the details as shown in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"").
 
@@ -46,7 +48,7 @@ To enable this section:
 
 ![Material - Student Assignments](<lib/DLG\_AssignTypeMaterial\_02.png>)
 
-Figure 2: Student assignments section: Set the&nbsp; Type, Material, Study Reference and Duration
+Figure 3: Student assignments section: Set the&nbsp; Type, Material, Study Reference and Duration
 
 You can include up to four student assignments in this section. Input the information as outlined in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"").
 
@@ -66,7 +68,7 @@ Note: The brochure selection determines the available study references.
 
 ![Study Reference drop-lists](<lib/DLG\_AssignTypeMaterial\_Study\_References.png>)
 
-Figure 3: Brochure study reference drop-lists
+Figure 4: Brochure study reference drop-lists
 
 ### Customizing the List
 
@@ -82,7 +84,7 @@ To update the list:
 
 ![Image](<lib/DLG\_AssignTypeMaterial\_Customize\_Lists.png>)
 
-Figure 4: Customize the Student Assignment and Material lists by using the popup menu
+Figure 5: Customize the Student Assignment and Material lists by using the popup menu
 
 ## Section 3 — Reset
 
@@ -97,7 +99,7 @@ Clicking **Reset Week** opens a pop-up where you can select from predefined mode
 
 ![Reset Week flyout menu](<lib/DLG\_AssignTypeMaterial\_Reset.jpg>)
 
-Figure 5: Reset Week flyout menu
+Figure 6: Reset Week flyout menu
 
 | **Mode** | **First Student Item** | **Second Student Item** | **Third Student Item** |
 | --- | --- | --- | --- |
@@ -108,7 +110,3 @@ Figure 5: Reset Week flyout menu
 | **Other Video (After)** | Discussion with Video – 10 min *Mode set to Other Video (after Student Item)* | Bible Study – 5 min *No default description.* |  |
 
 
-These are just **default templates**. You will still need to:
-
-* Update the study numbers after resetting.
-* Review and fine-tune the content to align with the Meeting Workbook for that week.
