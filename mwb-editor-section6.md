@@ -4,7 +4,7 @@ The **Assignment History** feature provides a comprehensive way to track who has
 
 ![Assignment History](<lib/DLG\_AssignHistory.png>)
 
-Figure 1
+Figure 1: Assignment History window
 
 ## Purpose and Benefits
 
@@ -14,7 +14,7 @@ Figure 1
 
 ![Assignment history - showing extra details](<lib/DLG\_AssignHistory\_Detailed.png>)
 
-Figure 2
+Figure 2: Assignment history window: showing extra details
 
 ## Accessing the Assignment History
 
@@ -26,7 +26,7 @@ To display the [Assignment History](<mwb-editor-view-menu#ASSIGNMENT\_HISTORY>) 
 
 ![View menu - Assignment History](<lib/MNU\_MWBEditor\_View2.png>)
 
-Figure 3
+Figure 3: View menu: Assignments History
 
 **Note**: Assignment history is retained for **five years**. Any data older than that is automatically purged when the editor is opened, keeping the file size manageable.
 
@@ -41,7 +41,7 @@ This broader view helps you provide varied and balanced responsibilities, especi
 
 ![Full History](<lib/DLG\_AssignHistory\_Full.png>)
 
-Figure 4
+Figure 4: Displaying the full history (future items in bold)
 
 ## Filtering Options
 
@@ -56,7 +56,7 @@ You can click the **Pencil** shortcut next to the filter drop-down to display a 
 
 ![Screen grab showing the Customize List popup menu](<lib/DLG\_AssignHistory\_Customize\_Filter\_List.png>)
 
-Figure 5
+Figure 5: Screen grab showing the Customize List popup menu
 
 ## Additional Notes
 
@@ -74,7 +74,7 @@ To delete an entry:
 
 ![Delete from assignment history popup menu](<lib/DLG\_AssignHistory\_MNU\_DELETE.png>)
 
-Figure 6
+Figure 6: Delete popup menu
 
 **Note**: This action is permanent. The name is removed from the history data file and cannot be undone.
 
