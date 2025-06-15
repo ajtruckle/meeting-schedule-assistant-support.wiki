@@ -42,7 +42,7 @@ To enable this section:
 * Check the box to activate the controls.
 * Enter the **theme** and **material**.
 * Select or enter the **duration** (in minutes).
-* Click the **Edit Discussion with Video Assignments** button on the Meeting Editor to choose the speakers.
+* Click the [Edit Discussion with Video Assignments](<mwb-editor-section4#EDIT\_DISCUSSION\_VIDEO\_ASSIGNMENTS>) button on the Meeting Editor to choose the speakers.
 
 ## Section 2 — Student Items
 
@@ -103,10 +103,10 @@ Figure 6: Reset Week flyout menu
 
 | **Mode** | **First Student Item** | **Second Student Item** | **Third Student Item** |
 | --- | --- | --- | --- |
-| **Default** | Initial Call – 3 min *Begin with the sample conversation. Overcome a common objection.* | Return Visit – 4 min *Use the sample conversation.* | Bible Study – 5 min *No default description.* |
-| **Initial Call Video** | Initial Call Video – 5 min *Play and discuss the video.* | Initial Call – 3 min *Use the sample conversation.* | Initial Call – 5 min *Begin with the sample conversation. Overcome a common objection.* |
-| **Return Visit Video** | Return Visit Video – 5 min *Play and discuss the video.* | Return Visit – 3 min *Use the sample conversation.* | Return Visit – 5 min *Begin with the sample conversation. Overcome a common objection.* |
-| **Other Video (Before)** | Discussion with Video – 10 min *Mode set to Other Video (before Student Item)* | Bible Study – 5 min *No default description.* |  |
-| **Other Video (After)** | Discussion with Video – 10 min *Mode set to Other Video (after Student Item)* | Bible Study – 5 min *No default description.* |  |
+| **Default** | Initial Call – 3 min | Return Visit – 4 min | Bible Study – 5 min |
+| **Initial Call Video** | Initial Call Video – 5 min | Initial Call – 3 min | Initial Call – 5 min |
+| **Return Visit Video** | Return Visit Video – 5 min | Return Visit – 3 min | Return Visit – 5 min |
+| **Other Video (Before)** | Discussion with Video – 10 min | Bible Study – 5 min |  |
+| **Other Video (After)** | Discussion with Video – 10 min | Bible Study – 5 min |  |
 
 
