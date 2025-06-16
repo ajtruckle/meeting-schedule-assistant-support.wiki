@@ -33,7 +33,7 @@ Tip: Use **CTRL + I** and **CTRL + B** to quickly add italic or bold tags to sel
 
 ![Material - Discussion Items](<lib/DLG\_AssignTypeMaterial\_03.png>)
 
-**Figure 2: Discussion with Video section: Set the Theme, Material and Duration**
+Figure 2: Discussion with Video section: Set the Theme, Material and Duration
 
 **Discussion (with Video)** items are assigned to an Elder or Ministerial Servant. Enter the details as shown in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"").
 
