@@ -57,7 +57,7 @@ Found under the **View** sub-menu:
 
 ### Other Tools
 
-* ### 🔎 [Find](<mwb-editor-edit-menu#FIND>) – Quickly search for specific words or phrases within the schedule.
+* 🔎 [Find](<mwb-editor-edit-menu#FIND>) – Quickly search for specific words or phrases within the schedule.
 * 📁 **Open File Location** – Opens the working data folder and highlights the active schedule template file.
 * 🛠️ [Inspect](<https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/css/inspect> "target=\"\_blank\"") – Analyse the structure and content of the schedule for deeper insight.
 
