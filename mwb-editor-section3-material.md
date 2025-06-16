@@ -8,7 +8,7 @@ Click the [Edit assignments material](<mwb-editor-section4#EDIT\_STUDENT\_MATERI
 
 ![Edit assignment material](<lib/DLG\_AssignTypeMaterial.png>)
 
-Figure 1: Assignments Material window
+*Figure 1: Assignments Material window*
 
 ## Overview
 
@@ -31,7 +31,7 @@ The window contains three main sections:
 
 ![Material - Discussion Items](<lib/DLG\_AssignTypeMaterial\_03.png>)
 
-Figure 2: Discussion with Video section - Set the Theme, Material and Duration
+*Figure 2: Discussion with Video section - Set the Theme, Material and Duration*
 
 These items are assigned to an **Elder** or **Ministerial Servant**. Input the details exactly as shown in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"").
 
@@ -46,7 +46,7 @@ To use this section:
 
 ![Material - Student Assignments](<lib/DLG\_AssignTypeMaterial\_02.png>)
 
-Figure 3: Student assignments section - Set the&nbsp; Type, Material, Study Reference and Duration
+*Figure 3: Student assignments section - Set the&nbsp; Type, Material, Study Reference and Duration*
 
 You can assign up to **four student parts** in this section. Use the information from the **Meeting Workbook**.
 
@@ -66,7 +66,7 @@ For each item:
 
 ![Study Reference drop-lists](<lib/DLG\_AssignTypeMaterial\_Study\_References.png>)
 
-Figure 4: Brochure study reference drop-lists
+*Figure 4: Brochure study reference drop-lists*
 
 ### Customizing the Lists
 
@@ -80,7 +80,7 @@ To update:
 
 ![Image](<lib/DLG\_AssignTypeMaterial\_Customize\_Lists.png>)
 
-Figure 5: Customize the Student Assignment and Material lists by using the popup menu
+*Figure 5: Customize the Student Assignment and Material lists by using the popup menu*
 
 ## Section 3 — Reset
 
@@ -95,7 +95,7 @@ Clicking it opens a pop-up where you can choose from several predefined **defaul
 
 ![Reset Week flyout menu](<lib/DLG\_AssignTypeMaterial\_Reset.jpg>)
 
-Figure 6: Reset Week flyout menu
+*Figure 6: Reset Week flyout menu*
 
 | **Mode** | **First Student Item** | **Second Student Item** | **Third Student Item** |
 | --- | --- | --- | --- |
