@@ -20,5 +20,8 @@ This help topic provides details about the Living as Christians section of the M
 - [Section 6: Assignment History ](<mwb-editor-section6>)\
 This help topic provides information about the Assignment History feature and how to get the best use out of it with the Meeting Editor.
 
-* [Section 8: Styles and other settings ](<mwb-editor-section8>)\
+* [Section 7: Preview Mode ](<mwb-editor-section7>)\
+This help topic provides brief information about each of the preview modes that are available in the Meeting Editor.
+
+- [Section 8: Styles and other settings ](<mwb-editor-section8>)\
 This help topic shows you how to change the schedule style and explains how to adjust the details included on the S-89 Assignment Slips.
