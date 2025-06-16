@@ -1,6 +1,6 @@
 # Edit Assignment Material
 
-Click the **Edit assignments material** button on the Meeting Editor to display this window.
+Click the [Edit assignments material](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) button on the Meeting Editor to display this window.
 
 ![Edit assignment material button](<lib/DLG\_AssignTypeMaterial\_01.png>)
 
@@ -14,57 +14,55 @@ Figure 1: Assignments Material window
 
 Use the **Assignments Material** window to provide all the key information for the **Apply Yourself to the Field Ministry** section of the midweek meeting.
 
-Under normal circumstances, you will not need to display this window, as the monthly data is typically provided by volunteers. However, if:
+In most cases, this window will already be filled in by volunteers who provide the monthly data. However, you may need to enter the information manually if:
 
-* You are using a language without a volunteer, or
-* You are preparing your schedule before the volunteer data is available,
+* 🌐 You're using a language without a volunteer.
+* 🕒 You're preparing your schedule before the volunteer data becomes available.
 
-…then you will need to enter the information manually.
+The window contains three main sections:
 
-The **Assignments Material** window is divided into three main sections:
+1. 🗣️ **Discussion Items**
+1. 🎓 **Student Items**
+1. 🔄 **Reset**
 
-1. Discussion Items
-1. Student Items
-1. Reset
-
-Tip: Use **CTRL + I** and **CTRL + B** to quickly add italic or bold tags to selected text.
+💡 **Tip:** Use CTRL + I and CTRL + B to add *italic* or **bold** tags to selected text automatically.
 
 ## Section 1 — Discussion Items
 
 ![Material - Discussion Items](<lib/DLG\_AssignTypeMaterial\_03.png>)
 
-Figure 2: Discussion with Video section: Set the Theme, Material and Duration
+Figure 2: Discussion with Video section - Set the Theme, Material and Duration
 
-**Discussion (with Video)** items are assigned to an Elder or Ministerial Servant. Enter the details as shown in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"").
+These items are assigned to an **Elder** or **Ministerial Servant**. Input the details exactly as shown in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"").
 
-To enable this section:
+To use this section:
 
-* Check the box to activate the controls.
-* Enter the **theme** and **material**.
-* Select or enter the **duration** (in minutes).
-* Click the [Edit Discussion with Video Assignments](<mwb-editor-section4#EDIT\_DISCUSSION\_VIDEO\_ASSIGNMENTS>) button on the Meeting Editor to choose the speakers.
+* ☑️ Check the box to activate the controls.
+* 📝 Enter the **theme** and **material**.
+* ⏱️ Select or enter the **duration** in minutes.
+* 👥 Click the [Edit Discussion with Video Assignments](<mwb-editor-section4#EDIT\_DISCUSSION\_VIDEO\_ASSIGNMENTS>) button (in the Meeting Editor) to assign speakers.
 
 ## Section 2 — Student Items
 
 ![Material - Student Assignments](<lib/DLG\_AssignTypeMaterial\_02.png>)
 
-Figure 3: Student assignments section: Set the&nbsp; Type, Material, Study Reference and Duration
+Figure 3: Student assignments section - Set the&nbsp; Type, Material, Study Reference and Duration
 
-You can include up to four student assignments in this section. Input the information as outlined in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"").
+You can assign up to **four student parts** in this section. Use the information from the **Meeting Workbook**.
 
-For each student item:
+For each item:
 
-1. Enable controls by checking the box.
-1. Select **assignment type** from the drop-down list.
-1. Enter the **material** (you can paste text from the Meeting Workbook).
-1. Choose the **brochure** used for the study reference:
+* ☑️ Enable the controls by checking the box.
+* 📘 Select the **assignment type** from the drop-down.
+* 📋 Paste or type in the **material**.
+* 📖 Choose the **brochure** used for the study reference:
 
-   * **th** — Teaching Brochure
-   * **lmd** — Love People Brochure
+  * th — Teaching Brochure
+  * lmd — Love People Brochure
 
-1. Select the duration (in minutes) from the drop-down list.
+* ⏱️ Select the **duration** in minutes.
 
-Note: The brochure selection determines the available study references.
+📌 **Note:** The brochure selection affects the available list of study references.
 
 ![Study Reference drop-lists](<lib/DLG\_AssignTypeMaterial\_Study\_References.png>)
 
@@ -72,13 +70,13 @@ Figure 4: Brochure study reference drop-lists
 
 ### Customizing the Lists
 
-You can personalize the **assignment type** and **material description** drop-downs to match the wording used in your Meeting Workbook. This ensures consistency.
+To match the Meeting Workbook wording exactly, you can **personalize** the assignment type and material drop-downs.
 
-To update the list:
+To update:
 
-* Click the **Pencil** shortcut next to the description field
-* Choose **Add to list** to save the current text to the drop-down
-* Select **Edit list** to open the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) window and manage your saved entries
+* Click the ✏️ **Pencil** icon next to the description field.
+* Select ✅ **Add to list** to save the current text.
+* Choose 🛠️ **Edit list** to open the [Customize Lists](<mwb-editor-customize-lists>) window, where you can add, edit, or delete entries.
 
 ![Image](<lib/DLG\_AssignTypeMaterial\_Customize\_Lists.png>)
 
@@ -86,12 +84,12 @@ Figure 5: Customize the Student Assignment and Material lists by using the popup
 
 ## Section 3 — Reset
 
-At the bottom-left of the window, the **Reset Week** feature helps you quickly populate default settings. This is especially useful if:
+At the bottom-left of the window is the **Reset Week** button — useful for:
 
-* You’re a monthly volunteer.
-* You’re working with a language without a monthly volunteer.
+* 🗓️ Monthly volunteers
+* 🌐 Languages without monthly data
 
-Clicking **Reset Week** opens a pop-up where you can select from predefined modes. The controls will update with the appropriate default values.
+Clicking it opens a pop-up where you can choose from several predefined **default modes**. The controls will update automatically.
 
 **Example Default Modes:**
 
