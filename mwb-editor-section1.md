@@ -52,7 +52,7 @@ The **Start Time** is determined automatically from your [Congregation Database]
 You can click the ✏️ pencil icon next to the Notes dropdown to display a context menu:
 
 * ➕ **Add to list** – Adds the current note text to the dropdown list.
-* 🛠️ **Edit list** – Opens the [Customize List](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) window, where you can add, edit, or remove entries.
+* 🛠️ **Edit list** – Opens the [Customize List](<mwb-editor-customize-lists>) window, where you can add, edit, or remove entries.
 
 ![Image](<lib/DLG\_MWBEditor\_Notes.png>)
 
