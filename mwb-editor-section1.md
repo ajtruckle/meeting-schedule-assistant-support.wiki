@@ -2,7 +2,7 @@
 
 ![Week of Meeting](<lib/MAP\_DLG\_MWBEditor\_Section1.png>)
 
-Figure 1: Week of Meeting section
+*Figure 1: Week of Meeting section*
 
 ## Week of Meeting
 
@@ -10,7 +10,7 @@ The meeting dates are automatically calculated based on the start and end weeks 
 
 ![Week of meeting](<lib/DLG\_MWBEditor\_WeekOfMeeting.png>)
 
-Figure 2: Selecting a week from the dropdown
+*Figure 2: Selecting a week from the dropdown*
 
 ## Padlock Icon
 
@@ -20,17 +20,13 @@ Click the **padlock icon** to lock the editor for the selected week. This preven
 
 The **Bible reading** for the week is filled in automatically when you [download](<mwb-editor-file-menu#DOWNLOAD\_SCHEDULE\_INFORMATION>) the schedule data. It is based on the information published in your meeting workbook.
 
-![Bible reading for week](<lib/DLG\_MWBEditor\_WeeklyBibleReading.png>)
-
-Figure 3: Bible Reading field
-
 ## Special Events
 
 Click the **calendar icon** to open the special events menu:
 
 ![Special events context menu](<lib/DLG\_MWBEditor\_MNU\_SpecialEvents.png>)
 
-Figure 4: Special Event context menu
+*Figure 3: Special Event context menu*
 
 ### Menu Options:
 
@@ -51,8 +47,6 @@ Opens a window to edit details for the [Memorial](<msa-database-specialevents-me
 
 The **Start Time** is determined automatically from your [Congregation Database](<msa-congdb-manage-congregations#MEETING\_DAY\_AND\_TIME>) and is shown in 24-hour format. All subsequent timings for the meeting are calculated from this value.
 
-![Start Time](<lib/DLG\_MWBEditor\_StartTime.png>)
-
 ## Notes
 
 You can click the **pencil icon** next to the Notes dropdown to display a context menu:
@@ -62,6 +56,6 @@ You can click the **pencil icon** next to the Notes dropdown to display a contex
 
 ![Image](<lib/DLG\_MWBEditor\_Notes.png>)
 
-Figure 5: Notes dropdown with Customize List menu
+*Figure 4: Notes dropdown with Customize List menu*
 
 Note: The note field is also filled in automatically if the meeting date is associated with a special event.
