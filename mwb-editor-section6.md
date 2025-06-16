@@ -1,6 +1,6 @@
 # Section 6: Assignment History
 
-The **Assignment History** feature provides a comprehensive way to track who has previously been assigned to various roles / meeting items. While the **Preview Pane** is useful for viewing recent assignments, this feature offers a more detailed, pop-up dialog showing assignment records over time.
+The **Assignment History** feature provides a comprehensive way to track who has previously been assigned to various roles and meeting items. While the **Preview Pane** offers a quick look at recent assignments, this tool opens a more detailed window with long-term history.
 
 ![Assignment History](<lib/DLG\_AssignHistory.png>)
 
@@ -8,9 +8,12 @@ Figure 1: Assignment History window
 
 ## Purpose and Benefits
 
-* **Rotational Assignments**: The history includes assignment counts, which help ensure fair and balanced distribution. This is particularly useful for recurring roles such as the **Congregation Bible Study** and **Closing Prayer**.
-* **Avoid Back-to-Back Assignments**: Expanding a name displays the specific dates of past assignments, helping to prevent overuse of the same individual.
-* **Vary Assignments**: Viewing historical data allows you to give individuals a broader variety of assignments.
+* 🔁**Rotational Assignments**\
+Helps ensure fair and balanced distribution using assignment counts. Especially useful for recurring roles like the **Congregation Bible Study** or **Closing Prayer**.
+* ⏳**Avoid Back-to-Back Assignments**\
+Expand a name to view specific dates and prevent overuse of the same individual.
+* 🔄**Vary Assignments**\
+See historical data to diversify assignments and responsibilities for each person.
 
 ![Assignment history - showing extra details](<lib/DLG\_AssignHistory\_Detailed.png>)
 
@@ -18,26 +21,30 @@ Figure 2: Assignment history window: showing extra details
 
 ## Accessing the Assignment History
 
-To display the [Assignment History](<mwb-editor-view-menu#ASSIGNMENT\_HISTORY>) window:
+To open the [Assignment History](<mwb-editor-view-menu#ASSIGNMENT\_HISTORY>) window:
 
-* Go to the **View** menu and select **Assignment History**.
-* The setting is remembered by the software and remains active until you manually change it.
-* This tool is **not** an automatic assignment feature. It is intended to assist with balanced rotation during manual scheduling.
+1. Go to the **View** menu.
+1. Select **Assignment History** from the dropdown.
+1. The window remains open and active until manually closed.
 
 ![View menu - Assignment History](<lib/MNU\_MWBEditor\_View2.png>)
 
 Figure 3: View menu: Assignments History
 
-**Note**: Assignment history is retained for **five years**. Any data older than that is automatically purged when the editor is opened, keeping the file size manageable.
+⚠️Note: This tool is not used to automatically assign roles. It assists with manual scheduling for balanced rotation.
+
+🗃️ Retention Policy: Assignment history is stored for 5 years. Older data is automatically purged when the editor is opened to help keep file sizes manageable.
 
 ## Full History Tab
 
-Click the **Full History** tab to see the complete assignment record for a person.
+Click the **Full History** tab to view complete assignment records for each individual.
 
-* **Active Assignment Mode**: Displays assignment data only for names in the current dropdown list in the editor.
-* **Full History Mode**: Includes all individuals who have ever held the assignment, even if they no longer appear in the dropdown list.
+* 🎯 **Active Assignment Mode**\
+Shows data only for names currently available in the editor’s dropdown list.
+* 🌐 **Full History Mode**\
+Shows **all** individuals who have ever held the assignment, even if they are no longer in the dropdown.
 
-This broader view helps you provide varied and balanced responsibilities, especially when reviewing a brother's overall history.
+This broader view is helpful for maintaining balanced responsibilities and reviewing long-term participation.
 
 ![Full History](<lib/DLG\_AssignHistory\_Full.png>)
 
@@ -45,12 +52,13 @@ Figure 4: Displaying the full history (future items in bold)
 
 ## Filtering Options
 
-Use the **filtering** feature to narrow down the displayed assignments:
+You can filter the assignment list to show specific types of assignments (e.g., only discussion items).
 
-* For example, you can filter the list to show only **discussion assignments**.
-* The filter drop-down is initially empty, but it can be [customized](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) to suit your needs.
+* The **filter drop-down** starts empty.
+* Click the ✏️ **Pencil** icon next to the filter drop-down to manage options:
 
-You can click the **Pencil** shortcut next to the filter drop-down to display a context menu for updating the list. Select **Add to list** to add the current text to the drop-down list, or choose **Edit list** to open the **Customize List** window. From there, you can manage the list by adding, editing, or deleting entries as needed.
+  * ✅ **Add to list** – Save the current text to the list.
+  * 🛠️ **Edit list** – Open the [Customize List](<mwb-editor-customize-lists>) window to add, edit, or delete entries.
 
 ![Screen grab showing the Customize List popup menu](<lib/DLG\_AssignHistory\_Customize\_Filter\_List.png>)
 
@@ -58,22 +66,22 @@ Figure 5: Screen grab showing the Customize List popup menu
 
 ## Additional Notes
 
-* **Manual Entries Are Tracked**: If you manually enter a name for an assignment (e.g., typing in a brother's name for closing prayer), it won’t appear in dropdown lists but will appear in the assignment history for future reference.
-* **History Prompt**: When saving a Christian Life and Ministry schedule, you will be prompted to update the assignment history.
-* **Resizable Window**: The floating dialog can be resized and repositioned as needed. Its contents automatically update as you navigate different parts of the editor.
-* **Click to Select**: Clicking a name in the history dialog selects that person for the corresponding assignment. You can still use the normal dropdown lists if preferred.
+* ✍️ **Manual Entries Are Tracked**\
+Even if you manually type in a name (e.g., for closing prayer), it will still appear in the history—though not in the dropdown list.
+* 💾 **History Prompt on Save**\
+When saving a Christian Life and Ministry schedule, you’ll be prompted to update the assignment history.
+* 🪟 **Resizable and Floating**\
+The dialog window can be resized and moved. It updates automatically as you work in different parts of the editor.
+* 👆 **Click to Select**\
+Click a name in the history to quickly assign them. You can also use the standard dropdowns if you prefer.
 
 ## Delete from Assignment History
 
-To delete an entry:
+To remove an entry from the history:
 
-1. Right-click a name in the assignment history window.
-1. Choose **Delete** from the context menu.
+1. Right-click the name in the history window.
+1. Select **Delete** from the context menu.
 
-![Delete from assignment history popup menu](<lib/DLG\_AssignHistory\_MNU\_DELETE.png>)
+⚠️ **Warning**: This action is permanent. The name is completely removed from the history file and cannot be undone.
 
-Figure 6: Delete popup menu
-
-**Note**: This action is permanent. The name is removed from the history data file and cannot be undone.
-
-Normally, deletion isn't necessary—names not used recently will be automatically purged over time. However, you may want to remove a name manually if, for example, someone has moved away or is no longer available.
+Normally, manual deletion isn't necessary. Inactive names are automatically purged over time. However, it can be useful if someone has moved away or is no longer eligible for assignments.
