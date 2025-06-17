@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.5.0 - 2025 Edition (xx.xx.2025)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.5.0 - 2025 Edition (17.06.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Updated Arabic translation.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Updated Sesotho (South Africa) — Outline 58.
