@@ -47,6 +47,7 @@
       - [Help](<msa-report-viewer-menu-help>)
     - [Setup - Congregations](<msa-congdb-report-viewer-setup>)
     - [Setup - Public Talks](<msa-talkdb-report-viewer-setup>)
+    - [Setup - Publishers](<msa-pubdb-report-viewer-setup>)
   - [Options](<msa-database-options>)
   - [Find Entries](<msa-database-find>)
 - [Options Menu](<msa-options-menu>)
