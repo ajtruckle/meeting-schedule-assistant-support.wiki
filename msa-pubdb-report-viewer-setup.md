@@ -2,67 +2,68 @@
 
 ![Image](<lib/MAP\_DLG\_PublisherDB\_Setup.png>)
 
-This dialog allows you to configure how the **Publisher - Full History (Midweek Meeting)** report is generated. The options you choose here determine which publishers are included and how information is displayed.
+This dialog allows you to configure how the **Publisher - Full History (Midweek Meeting)** report is generated. The options you select determine which publishers are included and how information is displayed.
 
-## Gender
+## Gender Filter
 
-Used to filter publishers by gender:
+Use this section to include publishers based on gender:
 
 * **Brother**
 * **Sister**
 
-If neither option is ticked, **all publishers are included** regardless of gender.\
-If one or both options are ticked, only those selected will be included in the report.
+If neither is selected, all publishers are included. Selecting one or both limits the report to those chosen.
 
-## Serving As
+📌 Note: Leaving both unticked includes everyone by default
 
-Used to filter publishers by their current service status:
+## Serving As Filter
+
+Filter publishers by their current service status:
 
 * **Unbaptised Publisher**
 * **Publisher**
 * **Regular Pioneer**
 * **Other**
 
-If none are ticked, all are included.\
-Ticking one or more will limit the report to publishers serving in those roles only.
+**If none are selected, all are included.**
 
-## Appointed As
+**🎯 Note: Use this to tailor reports to specific roles when needed**
 
-Filter by appointed roles (only available when **Brother** is ticked):
+## Appointed As Filter
+
+This filter is only available when Brother is selected. Choose from:
 
 * **Ministerial Servant**
 * **Elder**
 
-Leave both unchecked to include all brothers, regardless of appointments.
+Leave both unchecked to include all brothers.
+
+⚙️ Note: This helps highlight appointed brothers without affecting sisters’ data
 
 ## Other Options
 
 * **Field Service Group**\
-Select the field service group to filter publishers by congregation group.
+Filter publishers by their assigned congregation group.
 * **Highlight Future Dates**\
-When enabled, any upcoming assignments in the report will be visually emphasized.
+Emphasizes any upcoming assignments.
 * **Include School in Parenthesis**\
-Indicates where each student item was given—such as **Main Hall**, **Class 1**, or **Class 2**—by showing the location in parentheses next to the assignment.
+Displays the location of each student item (e.g., *Main Hall*, *Class 1* or *Class 2*) in parentheses next to the assignment.
+
+🔍 Note: Useful for quickly spotting where each item took place or is scheduled
 
 ## Date Format
 
-Customize the way dates are displayed in the report.
+Customize how dates appear in the report:
 
-* **Use Custom Date**\
-Enable this to define a specific date format.
-* **Sample**\
-Displays a live preview of the selected date format.
-* **User Defined**\
-Becomes active when custom format is used. Enter your preferred format here using date codes.
+* **Use Custom Date** – Enable this to define a specific date format.
+* **Sample** – Shows a live preview.
+* **User Defined** – Becomes active when custom formatting is enabled.
 
-&nbsp;
-
-You can find out more about customizing the [date format](<msa-options-settings#DATE\_FORMAT>) concept in the application **Settings** help topic.
-
-***
+📅 Note: Learn more about [date formating](<msa-options-settings#DATE\_FORMAT>) options in the **Settings** help topic
 
 ## Buttons
 
-* **OK** – Save your filter and formatting choices and return to the Report Viewer.
-* **Cancel** – Close the dialog without saving any changes.
+* **OK** – Save and return.
+* **Cancel** – Exit without saving.
 * **Help** – Opens this help topic.
+
+✅ Note: Your selections will only apply if you click OK.
