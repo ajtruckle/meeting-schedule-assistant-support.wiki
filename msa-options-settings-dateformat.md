@@ -20,6 +20,8 @@ There are **two sets of supported format codes**, depending on language and vers
 
 ### &#49;. Standard Format Codes (All Languages)
 
+These **percent-based (%) format codes** can be used with *all languages*.
+
 | **Code** | **Description** |
 | --- | --- |
 | %a | Abbreviated day of the week |
@@ -33,9 +35,9 @@ There are **two sets of supported format codes**, depending on language and vers
 | %#d, %#m, %#y | Same as above but **without** leading zeros |
 
 
-💡 **Note:** These codes are used for all languages unless listed below under exceptions.
+### &#50;. Extended Format Codes
 
-### &#50;. Extended Format Codes (Since Version 19.0.4)
+The following **non-percent format codes** are supported starting in version 19.0.4. They provide a more intuitive formatting style similar to other common date formats.
 
 | **Code** | **Description** |
 | --- | --- |
@@ -52,8 +54,18 @@ There are **two sets of supported format codes**, depending on language and vers
 | yyyy | Full four-digit year |
 
 
-⚠️ **Important:** The following languages **must** use the original %-based format codes only:\
-*Amharic, Arabic, Aukan, Chinese Simplified, Gun, Haitian Creole, Saramaccan, Sranantongo.*
+### Exceptions — Languages That Must Use Standard % Codes Only
+
+The extended format codes are **not** supported in the following languages. These languages must continue using the standard % codes:
+
+* Amharic
+* Arabic
+* Aukan
+* Chinese Simplified
+* Gun
+* Haitian Creole
+* Saramaccan
+* Sranantongo
 
 ## Displaying Literal Text
 
