@@ -24,47 +24,7 @@ The days of the week listed are determined from the [language](<msa-options-lang
 
 ## Date Format
 
-Dates are normally displayed on the report using the **short date** format (this is managed by your computers **Regional settings**). But you have full control over how you want the dates to be displayed.
-
-![Custom date format](<lib/DLG\_DateFormat.png>)
-
-In order to use custom dates you must set the **Use Custom Date** option. This will enable the edit box and dropdown list. Use the edit box to specify the format string that you want to use or use the dropdown list to choose from 11 predefined date formats. You may alter a predefined format string after you have selected it from the dropdown list. If you do this, the dropdown list will automatically change to say **User Defined**. If the days of the week and months of the year format codes are used, they will show in the same [language](<msa-options-languages>) as the program interface. The format string can contain any number of special characters to represent parts of the date. Any other text simply gets displayed in the date.
-
-Here is a list of the **special characters**:
-
-| **%a** | Abbreviated day of the week. |
-| :---: | --- |
-| **%A** | Day of the week. |
-| **%b** | Abbreviated month. |
-| **%B** | Month. |
-| **%d** | Day of the month as digits with leading zeros for single-digit days (01 - 31). |
-| **%m** | Month as digits with leading zeros for single-digit months (01 - 12). |
-| **%y** | Year represented only by the last two digits. A leading zero is added for single-digit years (00 - 99). |
-| **%Y** | Year with century. |
-| **%#d** **%#m** **%#y** | If the # character precedes these formatting codes then leading zeroes will be removed (if any). |
-
-
-Since version 19.0.4 you can also use the following formatting codes.
-
-![Note Icon](<lib/IMG\_Note.png>)The following languages should continue to use **the aforementioned** formatting codes instead: *Amharic*, *Arabic*, *Aukan*, *Chinese Simplified*, *Gun*, *Haitian Creole*, *Saramaccan* and *Sranantongo*.
-
-&nbsp;
-
-| **d** | Day of the month as digits without leading zeros for single-digit days (1 - 31). |
-| :---: | --- |
-| **dd** | Day of the month as digits with leading zeros for single-digit days (01 - 31). |
-| **ddd** | Abbreviated day of the week. |
-| **dddd** | Day of the week. |
-| **M** | Month as digits without leading zeros for single-digit months (1 - 12). |
-| **MM** | Month as digits with leading zeros for single-digit months (01 - 12). |
-| **MMM** | Abbreviated month. |
-| **MMMM** | Month. |
-| **y** | Year represented only by the last digit (0 - 9). |
-| **yy** | Year represented only by the last two digits. A leading zero is added for single-digit years&nbsp; (00 - 99). |
-| **yyyy** | Year represented by a full four digits. |
-
-
-![Note Icon](<lib/IMG\_Note.png>)The application uses **single quotation marks** to mark characters to display **exactly as specified**. If the application must display a single quotation mark, it should place two single quotation marks in a row. For example, 'abc''bar', is displayed as "abc'bar".
+You can personalize how dates appear throughout the application by customizing the format settings. For a complete list of formatting options and examples, see the [Custom Date Formats](<msa-options-settings-dateformat>) help topic.
 
 ## Report Columns
 

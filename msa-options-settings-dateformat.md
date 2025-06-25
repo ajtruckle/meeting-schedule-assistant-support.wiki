@@ -2,6 +2,8 @@
 
 Dates in reports are normally displayed using your computer’s **short date format**, as set in the **Regional settings**. However, you have full control over how dates appear by using custom formatting.
 
+![Custom date format](<lib/DLG\_DateFormat.png>)
+
 ## Enabling Custom Dates
 
 To use a custom date format:
