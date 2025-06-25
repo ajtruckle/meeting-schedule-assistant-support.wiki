@@ -58,7 +58,7 @@ Customize how dates appear in the report:
 * **Sample** – Shows a live preview.
 * **User Defined** – Becomes active when custom formatting is enabled.
 
-📅 Note: Learn more about [date formating](<msa-options-settings#DATE\_FORMAT>) options in the **Settings** help topic
+📅 Note: For more information on date formatting options, see the [**Custom Date Formats**](<msa-options-settings-dateformat>) help topic.
 
 ## Buttons
 

@@ -54,6 +54,7 @@
   - [Custom Assignments](<msa-options-custom-assign>)
   - [Settings](<msa-options-overview>)
     - [General](<msa-options-settings>)
+      - [Custom Date Formats](<msa-options-settings-dateformat>)
     - [Email](<msa-options-email>)
       - [Google Email Authorization](<msa-options-email-google>)
     - [Monthly Workbook Data](<msa-options-monthly-data>)
