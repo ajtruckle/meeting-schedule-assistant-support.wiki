@@ -61,10 +61,13 @@ The extended format codes are **not** supported in the following languages. Thes
 * Amharic
 * Arabic
 * Aukan
+* Cebuano
 * Chinese Simplified
+* Cibemba
 * Gun
 * Haitian Creole
 * Saramaccan
+* Sesotho (South Africa)
 * Sranantongo
 
 ## Displaying Literal Text
