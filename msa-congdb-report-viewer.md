@@ -4,9 +4,13 @@
 
 ![Database menu - Report Viewer](<lib/MNU\_ReportViewer.png>)
 
+*Figure 1: Database menu - Report Viewer*
+
 ***
 
 ![Report Viewer window](<lib/MAP\_DLG\_ReportViewer.png>)
+
+*Figure 2: Screengrab of the Report Viewer, with the Congregations tab selected.*
 
 The **Report Viewer** is automatically resized to fit your monitor when it is displayed to give you the best user experience.
 
@@ -37,7 +41,7 @@ Click this button to display a **file selection** window. You can then select **
 Use this window to specify the type of report to create and what information to include. The window that gets displayed depends upon which report view mode you are using:
 
 * **Congregations**: Displays the **Congregations** [Setup](<msa-congdb-report-viewer-setup>) window.&nbsp;
-* **Publishers**: The Setup button is disabled.
+* **Publishers**: Displays the **Publishers** [Setup](<msa-pubdb-report-viewer-setup>) window.
 * **Public Talks**: Displays the **Public Talks** [Setup](<msa-talkdb-report-viewer-setup>) window.&nbsp;
 
 ## Print
