@@ -43,6 +43,9 @@ Leave both unchecked to include all brothers.
 
 * **Field Service Group**\
 Filter publishers by their assigned congregation group.
+
+![Image](<lib/MAP\_DLG\_PublisherDB\_Setup\_SelectGroup.png>)
+
 * **Highlight Future Dates**\
 Emphasizes any upcoming assignments.
 * **Include School in Parenthesis**\
