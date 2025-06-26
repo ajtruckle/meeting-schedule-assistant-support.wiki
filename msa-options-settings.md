@@ -24,7 +24,13 @@ The days of the week listed are determined from the [language](<msa-options-lang
 
 ## Date Format
 
-You can personalize how dates appear throughout the application by customizing the format settings. For a complete list of formatting options and examples, see the [Custom Date Formats](<msa-options-settings-dateformat>) help topic.
+Customize how dates appear in the report:
+
+* **Use Custom Date** – Enable this to define a specific date format.
+* **Sample** – Shows a live preview.
+* **User Defined** – Becomes active when custom formatting is enabled.
+
+📅 Note: For more information on date formatting options, see the [**Custom Date Formats**](<msa-options-settings-dateformat>) help topic.
 
 ## Report Columns
 

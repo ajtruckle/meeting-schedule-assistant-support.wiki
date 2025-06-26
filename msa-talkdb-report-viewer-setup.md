@@ -69,7 +69,10 @@ The report has been designed for two main reasons:
 
 ## Date Format
 
-| Dates are normally displayed on the report using the **short date** format (this is managed by your computers **Regional settings**).  But you have full control over how you want the dates to be displayed. ![Congregation database report setup - date format](<lib/DLG\_CongDB\_Setup\_DateFormat.png>) You can find out more about customizing the [date format](<msa-options-settings#DATE\_FORMAT>) concept in the application **Settings** help topic. |
-| --- |
+Customize how dates appear in the report:
 
+* **Use Custom Date** – Enable this to define a specific date format.
+* **Sample** – Shows a live preview.
+* **User Defined** – Becomes active when custom formatting is enabled.
 
+📅 Note: For more information on date formatting options, see the [**Custom Date Formats**](<msa-options-settings-dateformat>) help topic.
