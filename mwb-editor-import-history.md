@@ -101,7 +101,7 @@ There are some rules that you need to keep in mind about the structure of the CS
 
 ## Detect
 
-![Image](<lib/NewItem 4.png>)
+![Image](<lib/Assign\_ImportHistory\_Detect\_MenuButton.png>)
 
 * **Select CSV File**: Displays file selection window for you to choose the CSV file to import.
 * **Load Mappings**: Displays file selection window for you to choose the JSON mappings file to load.
