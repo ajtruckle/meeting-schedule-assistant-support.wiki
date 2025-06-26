@@ -2,7 +2,7 @@
 
 The **View** menu allows you to refresh the current display and adjust the zoom level for on-screen readability. These features help tailor the viewing experience without affecting how information prints.
 
-![Image](<lib/NewItem 3.png>)
+![Image](<lib/ViewMenu.png>)
 
 ## Refresh
 
@@ -13,6 +13,8 @@ Use the **Refresh** option to reload the visible data and ensure you're viewing 
 ## Zoom
 
 The **Zoom** submenu lets you adjust the display scale of the application interface. This can help you fit more data on the screen or make text and controls easier to read.
+
+![Image](<lib/ViewMenu\_Zoom.png>)
 
 🖨 **Important:** Zoom affects only how content appears on screen — it does **not** influence how anything is printed.
 
@@ -32,7 +34,7 @@ Choose from predefined zoom levels ranging from **50% to 400%**. The currently a
 * **Custom...**\
 Opens the Custom Zoom dialog, where you can enter an exact zoom percentage using either the text box or the up/down arrows.
 
-![Image](<lib/NewItem 5.png>)
+![Image](<lib/ViewMenu\_Zoom\_Custom.png>)
 
 The allowed range is **10% to 500%**. If you enter a value outside this range, it will be automatically corrected to stay within valid limits.
 
