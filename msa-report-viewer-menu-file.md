@@ -6,28 +6,39 @@
 
 ## Export
 
-You can export the schedule from the File menu or by right-clicking the schedule and selecting Export from the context menu.
+You can export the schedule using two methods:
+
+* From the **File** menu
+* By right-clicking the schedule and choosing **Export** from the context menu
 
 ![Ex](<lib/FileMenu\_Export.png>)
 
 *Figure 2: Export submenu*
 
-The schedule can be exported in the following formats:
+### Available Export Formats
 
-* **HTML**\
-All built-in schedule templates can be directly exported to **HTML**. If you are using a customized or personal template, additional steps may be required. See the [Exporting to HTML](<msa-advance-mwb-export-html>) help topic in the *Advanced Customization* section for more information.
-* **PDF**\
-Exports the schedule as a **PDF file**. Use the **PDF Settings** window to customize how the PDF files are saved.
+#### HTML
 
-💡 You can also print the schedule as a PDF file. This allows you to preview the document and adjust settings before saving.
+* All built-in schedule templates can be exported directly to HTML.
+* If you're using a custom or personalized template, additional steps may be needed.\
+➤ See the [Exporting to HTML](<msa-advance-mwb-export-html>) topic in the *Advanced Customization* section for detailed instructions.
+
+#### PDF
+
+* Exports the schedule as a PDF file.
+* Use the **PDF Settings** window to customize how your PDF looks and is saved.
+
+💡 **Tip:** You can also **print** the schedule to a PDF. This allows for preview and fine-tuning before saving.
 
 ### PDF Settings
 
-In the **PDF Settings** window, you can customize the appearance of the PDF document:
+The **PDF Settings** window lets you control the appearance and layout of your exported PDF:
 
 ![PDF Settings window](<lib/MNU\_Item\_Export\_Pdf\_Settings.png>)
 
 *Figure 3: PDF Settings window*
+
+Options include:
 
 * Layout
 * Paper size
@@ -35,13 +46,13 @@ In the **PDF Settings** window, you can customize the appearance of the PDF docu
 * Margins
 * Background graphics
 
-Clicking the **Export** button from this window is the same as selecting **PDF** from the **Export** submenu.
+Clicking **Export** in this window has the same effect as selecting **PDF** from the Export submenu.
 
-💡 PDF Settings only apply when exporting to PDF from the Export menu.
+&nbsp;ℹ️ **Note:** PDF settings are only applied when exporting to PDF from the **Export** menu, not when printing.
 
 ## Preview in Browser
 
-This will display a list of installed Internet Browsers. At the moment the following are supported:
+You can preview the schedule in your web browser before exporting or printing. Supported browsers include:
 
 * Firefox
 * Google Chrome
@@ -49,8 +60,9 @@ This will display a list of installed Internet Browsers. At the moment the follo
 * Microsoft Edge
 * Opera
 
-![Note Icon](<lib/IMG\_Note.png>)Each browser might handle the **page break** syntax differently. So you might have to make a customized XSL template to work with your specific browser. Please [contact](<contact-form>) me if you need help.
+📝 **Note:** Each browser handles **page breaks** differently. If you're experiencing formatting issues, you may need a customized XSL template.\
+Please [contact](<contact-form>) me for assistance with this.
 
 ## Print
 
-Displays the **Print** window with a preview.
+Select **Print** to open the print dialog with a live preview of the schedule. This option is ideal for quickly checking the layout or printing to PDF.
