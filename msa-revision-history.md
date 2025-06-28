@@ -1,5 +1,14 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.0 - 2025 Edition (xx.076.2025)
+
+* ![Image](<lib/IMG\_New.png>) Added [File](<msa-report-viewer-menu-file>) menu to the Report Viewer with options to export to HTML/PDF, preview in a browser, or print the report.
+* ![Image](<lib/IMG\_New.png>) Added [Edit](<msa-report-viewer-menu-edit>) menu with clipboard actions and a Find feature for easier content navigation.
+* ![Image](<lib/IMG\_New.png>) Added [View](<msa-report-viewer-menu-view>) menu to control zoom level and refresh the displayed report.
+* ![Image](<lib/IMG\_New.png>) Added [Help](<msa-report-viewer-menu-help>) menu with a convenient shortcut to online sample templates.
+* ![Image](<lib/IMG\_New.png>) Added built-in **Publisher History (Midweek Meeting)** template to the Report Viewer, including a new [setup](<msa-pubdb-report-viewer-setup>) window to customize the report’s look and feel.
+* ![Image](<lib/IMG\_Bug.png>) Fixed an issue in the **Publisher Assignment History** template where column headings did not display correctly in right-to-left languages.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.5.0 - 2025 Edition (17.06.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Updated Arabic translation.
