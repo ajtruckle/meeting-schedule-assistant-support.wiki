@@ -1,7 +1,8 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.0 - 2025 Edition (xx.076.2025)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.0 - 2025 Edition (xx.07.2025)
 
+* ![Image](<lib/IMG\_Language.png>) Implemented partial **Cinyanja** translations, a language used by many congregations in Zambia. Grateful thanks to our brother who reached out to provide and maintain this new translation.
 * ![Image](<lib/IMG\_New.png>) Added [File](<msa-report-viewer-menu-file>) menu to the Report Viewer with options to export to HTML/PDF, preview in a browser, or print the report.
 * ![Image](<lib/IMG\_New.png>) Added [Edit](<msa-report-viewer-menu-edit>) menu with clipboard actions and a Find feature for easier content navigation.
 * ![Image](<lib/IMG\_New.png>) Added [View](<msa-report-viewer-menu-view>) menu to control zoom level and refresh the displayed report.
