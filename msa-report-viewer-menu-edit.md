@@ -1,4 +1,4 @@
-# Edit
+# Edit Menu
 
 The **Edit** menu offers essential tools for interacting with text and content efficiently.
 
