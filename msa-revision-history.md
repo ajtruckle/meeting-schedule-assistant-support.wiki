@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.0 - 2025 Edition (xx.07.2025)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.0 - 2025 Edition (01.07.2025)
 
 * ![Image](<lib/IMG\_Language.png>) Implemented partial **Cinyanja** translations, a language used by many congregations in Zambia. Grateful thanks to our brother who reached out to provide and maintain this new translation.
 * ![Image](<lib/IMG\_New.png>) Added [File](<msa-report-viewer-menu-file>) menu to the Report Viewer with options to export to HTML/PDF, preview in a browser, or print the report.
@@ -13,6 +13,7 @@
 * ![Image](<lib/IMG\_Bug.png>) **Fixed:** **Speaker** dropdown in the **Congregation** dialog now refreshes correctly when "Apply \& Add" is used in the [Speakers](<msa-congdb-manage-speakers>) window, even if the subsequent addition is cancelled.
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) **Fixed:** Custom colour setting for [Ministerial Servants](<msa-database-options#TEXT\_COLOURS>) was being ignored and overridden by the default blue. The selected colour from **Database Options** is now correctly applied throughout the application.
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) **Fixed:** Resolved an issue where the [Talk History](<mwb-editor-weekend-meeting#TALK\_HISTORY>) grid was not updating when a **speaker** was selected via the **Assignment History** grid in the **Weekend Meeting Editor**. It now refreshes correctly to show the speaker's past talks.
+* ![Image](<lib/IMG\_MWB.png>) The provision of monthly data for the Meeting Editor has been suspended.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.5.0 - 2025 Edition (17.06.2025)
 
