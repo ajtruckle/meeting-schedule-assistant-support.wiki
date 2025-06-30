@@ -15,10 +15,6 @@ The **About** window provides essential details, including version information a
 * **Acknowledgements** - select this tab to find additional information about some of the icons and supporting tools used in the software.
 * **System Info** - select this tab to display details about your computer's hardware, operating system, and WebView2 runtime. You can conveniently copy this information to the clipboard, which may prove helpful in troubleshooting any issues you encounter.
 
-## Check for Latest Schedule Information
-
-The *Christian Life and Ministry* editor has a feature for [downloading](<mwb-editor-file-menu#DOWNLOAD\_SCHEDULE\_INFORMATION>) the **Meeting Workbook** content for you automatically. This information is provided kindly by volunteers on a monthly basis. Many languages are supported. This is a handy feature to allow you to see how far the data goes up to so that you will know if you can start to prepare your schedule.
-
 ## Check for Update
 
 This is an easy way to see if there is a **new version** of *Meeting Schedule Assistant* available (in the current interface [language](<msa-options-languages>)). Your computer will need to be connected to the Internet to use this feature. It will download the update and start the installation process automatically.

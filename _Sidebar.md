@@ -136,8 +136,6 @@
   - [Sending S-89 Student Slips by Email](<mwb-editor-send-s89-email>)
   - [Student Selector Window](<mwb-editor-selecting-students>)
   - [Swapping Assignments and Referencing Schedules](<mwb-editor-swapassign-references>)
-  - [Monthly Workbook Data - Volunteering](<mwb-editor-data-volunteering>)
-  - [Monthly Workbook Data - Validation](<mwb-editor-data-validation>)
 - [Advanced Customization](<msa-advanced>)
   - [Script Editor](<msa-advanced-editor>)
     - [Menus](<msa-advanced-editor-menus>)

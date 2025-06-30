@@ -10,20 +10,6 @@ Overview of the Meeting Editor **File** menu:
 
 Let’s explore its essential features:
 
-## Download Schedule Information
-
-Many of the languages have support for downloading monthly schedule information. This information is provided by willing volunteers.
-
-It will display **English** if your language is not yet supported. If this happens in your case and you would like to become a willing [volunteer](<mwb-editor-data-volunteering>) then please contact me to see what is involved.
-
-You are presented with the following options when you use this feature:
-
-![Download Schedule Info Options](<lib/DLG\_MWBEditor\_DownloadScheduleInfo.png>)
-
-The last option will download the data for the selected week and all the remaining weeks that are on the schedule. This setting is useful if you have changed the [Date Range](<mwb-editor-edit-menu#DATE\_RANGE>) and want to download the missing information.
-
-![Note Icon](<lib/IMG\_Note.png>)Use the [Check for Latest Schedule information](<msa-help-menu#CHECK\_LATEST\_INFORMATION>) feature to find out if the schedule you are trying to prepare is available.
-
 ### Note about Upgrading
 
 Changes are made to the format of the monthly data XML data file from time to time. So the software will check to see if you have the minimum support version. You will see this message if you are using an older version of the software:

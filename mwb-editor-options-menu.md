@@ -122,24 +122,3 @@ You can:
 
 By default, scrollbars are enabled to assist users with smaller screens. You can disable them permanently by toggling the **Scrollbars** option. Please note that you will need to close and reopen the **Meeting Editor** for the changes to take effect.
 
-## Submit download workbook statistics
-
-Set this option if you are happy to automatically submit anonymous data whenever you download the meeting workbook data.
-
-Leaving this option unchecked (the default) will cause a popup window to be displayed asking you for permission to submit the data:
-
-![Popup window - Submit workbook download statistics](<lib/DLG\_MWBEditor\_SubmitData.jpg>)
-
-* Click **Find out more** to see some additional information about submitting data.
-* Set the option **Stop displaying this message** if you don't want to see this popup again.
-
-![Notes Icons](<lib/IMG\_Note.png>)**What information is submitted?**&nbsp;
-
-The following information is submitted if you opt-in:
-
-* Date and time when the download was done.
-* Foreign-Language Group mode setting.
-* Language of the application.
-* Language of the workbook.
-* Version of the application.
-
