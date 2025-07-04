@@ -14,6 +14,8 @@
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) **Fixed:** Custom colour setting for [Ministerial Servants](<msa-database-options#TEXT\_COLOURS>) was being ignored and overridden by the default blue. The selected colour from **Database Options** is now correctly applied throughout the application.
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) **Fixed:** Resolved an issue where the [Talk History](<mwb-editor-weekend-meeting#TALK\_HISTORY>) grid was not updating when a **speaker** was selected via the **Assignment History** grid in the **Weekend Meeting Editor**. It now refreshes correctly to show the speaker's past talks.
 * ![Image](<lib/IMG\_MWB.png>) The provision of monthly data for the Meeting Editor has been suspended.
+* Internal: Updated internal libraries ([Scintilla](<https://www.scintilla.org/> "target=\"\_blank\"") version 5.5.7).
+* Internal: Updated internal libraries ([Lexilla](<https://www.scintilla.org/Lexilla.html> "target=\"\_blank\"") version 5.4.5).
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.5.0 - 2025 Edition (17.06.2025)
 
