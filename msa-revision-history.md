@@ -2,7 +2,7 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.1 - 2025 Edition (04.07.2025)
 
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 20, 22, 34, 36, 52, 54, 74, 93, 97, 121and 140 are now available in Gujarati.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 20, 22, 34, 36, 52, 54, 74, 93, 97, 121 and 140 are now available in Gujarati.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.0 - 2025 Edition (01.07.2025)
 
