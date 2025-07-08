@@ -4,9 +4,13 @@ Access the [Field Service Group Manager](<msa-database-menu#GROUP\_MANAGER>) by 
 
 ![Field Service Group Manager menu item](<lib/DLG\_CongDb\_GroupManager\_MenuItem.png>)
 
+*Figure 1: Display the manager from the Database menu*
+
 ***
 
 ![Field Service Group Manager](<lib/DLG\_GroupManager.png>)
+
+*Figure 2: Field Service Group Manager window*
 
 The **Field Service Group Manager** is a powerful tool designed to efficiently manage and organize your field service groups. Whether you’re assigning publishers to specific groups or creating new ones, this feature streamlines the process.
 
@@ -21,6 +25,8 @@ At the top of the interface (on the left), you’ll find a drop-down menu labell
 Click the drop-down arrow on the right to display a drop-down **group**&nbsp; menu to fine tune which publishers are displayed.
 
 ![Image](<lib/DLG\_GroupManager\_GroupFilter.png>)
+
+*Figure 3: Filter by Group*
 
 You can filter by:
 
@@ -41,6 +47,29 @@ In the right panel, you’ll find the members assigned to the currently selected
 
 * Select one or multiple members by clicking on their names.
 * Click the **“\<\< Remove”** button to move them back to the selected group on the left.
+
+### Assigning a Group Overseer and Assistant
+
+Each Field Service Group can have a designated **Group Overseer** and **Group Assistant**. These roles help organize and manage group responsibilities.
+
+* **Group Overseer**: This is typically the brother responsible for shepherding the group and coordinating its activities. Use the dropdown menu to assign an overseer from the current group members.
+* **Group Assistant**: You can assign another group member as an assistant..
+
+To assign either role:
+
+1. Select a Field Service Group from the dropdown.
+1. Choose a name from the respective drop-downs under “Group Overseer” and “Group Assistant”.
+1. Only appointed brothers who are already added to the group will appear in these dropdown lists.
+
+💡 Tip: If you don’t see the desired name, make sure the person has been added to the group list first (use the **Add \>\>** button to include them).
+
+If no Group Overseer / Assistant is selected, the field will be highlighted with a red border as a visual warning. This indicates that the selection is mandatory and must be completed before saving the group. Ensure you choose an overseer from the list to proceed.
+
+![Visual warning - Missing overseer](<lib/DLG\_GroupManager\_VisualWarning.png>)
+
+*Figure 4: Visual warning - Missing overseer*
+
+Changes to overseers and assistants are saved when you click **OK**.
 
 ## Creating, Editing, and Deleting Groups
 
