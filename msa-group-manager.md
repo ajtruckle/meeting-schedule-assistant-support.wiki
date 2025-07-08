@@ -61,7 +61,7 @@ To assign either role:
 1. Choose a name from the respective drop-downs under “Group Overseer” and “Group Assistant”.
 1. Only appointed brothers who are already added to the group will appear in these dropdown lists.
 
-💡 Tip: If you don’t see the desired name, make sure the person has been added to the group list first (use the **Add \>\>** button to include them).
+💡 Tip: If you don’t see the desired name, make sure the person has been added to the group list first (use the **“Add \>\>”** button to include them).
 
 If no Group Overseer / Assistant is selected, the field will be highlighted with a red border as a visual warning. This indicates that the selection is mandatory and must be completed before saving the group. Ensure you choose an overseer from the list to proceed.
 
