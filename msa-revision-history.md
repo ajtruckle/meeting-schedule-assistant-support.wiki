@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.2 - 2025 Edition (xx.xx.2025)
+
+* Added **Group Overseer** and **Group Assistant** dropdowns to the [Field Service Group Manager](<msa-group-manager#GROUP\_OVERSEER\_AND\_ASSISTANT>), allowing assignment of responsible brothers for each group. A red border highlights if either field is left unassigned.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.1 - 2025 Edition (04.07.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 20, 22, 34, 36, 52, 54, 74, 93, 97, 121 and 140 are now available in Gujarati.
