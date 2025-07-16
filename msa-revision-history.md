@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.3 - 2025 Edition (xx.xx.2025)
+
+* Added **Public Talk** report samples shortcut to Report Viewer [Help](<msa-report-viewer-menu-help>) menu&nbsp;
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.2 - 2025 Edition (10.07.2025)
 
 * Added **Group Overseer** and **Group Assistant** drop-downs to the [Field Service Group Manager](<msa-group-manager#GROUP\_OVERSEER\_AND\_ASSISTANT>), allowing assignment of responsible brothers for each group. A red border highlights if either field is left unassigned.
