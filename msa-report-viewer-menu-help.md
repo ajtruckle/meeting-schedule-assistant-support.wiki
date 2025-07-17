@@ -14,7 +14,11 @@ Opens this help documentation to assist you with navigating and using the Report
 
 ## Sample Scripts
 
+![Image](<lib/MAP\_SRREditor\_MNU\_Help\_SampleScripts.png>)
+
+*Figure 2: Sample Scripts sub-menu*
+
 Access additional report templates available online. These scripts can be downloaded and installed to extend the Report Viewer’s functionality:
 
-* [Publisher](<https://github.com/ajtruckle/meeting-schedule-assistant-support/discussions/categories/publisher> "target=\"\_blank\"")
+* [Publishers](<https://github.com/ajtruckle/meeting-schedule-assistant-support/discussions/categories/publisher> "target=\"\_blank\"")
 * [Public Talks](<https://github.com/ajtruckle/meeting-schedule-assistant-support/discussions/categories/public-talk> "target=\"\_blank\"")
