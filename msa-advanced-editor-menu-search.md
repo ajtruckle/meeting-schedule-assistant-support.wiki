@@ -66,3 +66,23 @@ Click **Find Next** to move through each occurrence one by one, deciding whether
 | --- |
 
 
+## Go to Line
+
+Jump directly to a specific line number in your document.
+
+Press **Ctrl+G** or choose **Go to Line** from the **Search** menu to open the dialog.
+
+![Go to Line window](<lib/DLG\_ScriptEditor\_GoToLine.png>)
+
+This is useful when working with large documents or when a tool or error message refers to a specific line number.
+
+Here’s how to use it:
+
+* **Your are here:**\
+Displays the current line number where your cursor is located.
+* **You want to go to:**\
+Enter the line number you want to navigate to.
+* **You can’t go further than:**\
+Indicates the maximum number of lines in the current document.
+
+Click **Go to** to jump directly to the specified line, or **Cancel** to close the dialog without making changes.
