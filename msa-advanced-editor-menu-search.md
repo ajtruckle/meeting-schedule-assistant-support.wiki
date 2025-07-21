@@ -62,9 +62,19 @@ Use this option for complex replacements involving patterns.
 
 Click **Find Next** to move through each occurrence one by one, deciding whether to replace it or not, or **Replace All** to substitute every occurrence throughout the document.
 
-| What are Regular Expressions? A regular expression, often shortened to regex, is a special kind of search string. Instead of looking for an exact word or phrase, it can find any text that follows a certain pattern. Imagine you're looking for all your emails that mention a specific product. You could search for the exact product name, but what if there are typos or different variations? A regex can find all emails that include any version of the product name, like "ph0ne" or "super-phone1000." Here are some key things about regex: **Looks for patterns:** It doesn't just search for exact matches. **Flexible:** It can find variations of a pattern. **Common uses:** Used in searching text, validating data (like checking email formats), and replacing text. Regex can seem complex at first, but there are tools online to help you build and test them before using them for real. |
-| --- |
+### What are Regular Expressions?
 
+A regular expression, often shortened to regex, is a special kind of search string. Instead of looking for an exact word or phrase, it can find any text that follows a certain pattern.
+
+Imagine you're looking for all your emails that mention a specific product. You could search for the exact product name, but what if there are typos or different variations? A regex can find all emails that include any version of the product name, like "ph0ne" or "super-phone1000."
+
+Here are some key things about regex:
+
+* **Looks for patterns:** It doesn't just search for exact matches.
+* **Flexible:** It can find variations of a pattern.
+* **Common uses:** Used in searching text, validating data (like checking email formats), and replacing text.
+
+Regex can seem complex at first, but there are tools online to help you build and test them before using them for real.
 
 ## Go to Line
 
