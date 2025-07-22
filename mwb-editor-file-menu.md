@@ -10,14 +10,6 @@ Overview of the Meeting Editor **File** menu:
 
 Let’s explore its essential features:
 
-### Note about Upgrading
-
-Changes are made to the format of the monthly data XML data file from time to time. So the software will check to see if you have the minimum support version. You will see this message if you are using an older version of the software:
-
-![Note about need to upgrade](<lib/DLG\_MWBEditor\_DownloadScheduleInfo\_Upgrade.png>)
-
-![Note Icon](<lib/IMG\_Note.png>)If this message is displayed, then you will not be able to use this feature, until you upgrade the software as instructed.
-
 ## Meeting Workbook Transfer
 
 The **Life and Ministry Meeting Overseer** is responsible for making the assignments for the **Midweek Meeting**. This also includes the **Student** assignments. But brothers (maybe the **Coordinator of the Body of Elders**) might have oversight for the **Weekend Meeting** and/or **Audio-Visual Team**. The [Meeting Workbook Transfer](<mwb-editor-workbook-transfer>) tool has been designed to make transferring the relevant information between each other as simple as possible.

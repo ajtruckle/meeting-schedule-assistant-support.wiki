@@ -121,4 +121,3 @@ You can:
 ## Scrollbars
 
 By default, scrollbars are enabled to assist users with smaller screens. You can disable them permanently by toggling the **Scrollbars** option. Please note that you will need to close and reopen the **Meeting Editor** for the changes to take effect.
-
