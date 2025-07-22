@@ -4,11 +4,10 @@
 
 * Added **Public Talk** report samples shortcut to Report Viewer [Help](<msa-report-viewer-menu-help>) menu&nbsp;
 * Added [Go to Line](<msa-advanced-editor-menu-search>) feature to the Script Editor.
-
-- Internal: Updated **Google Calendar Interface** NuGet Packages.
-- Internal: Updated **MSA Tools** NuGet Packages.
-- Internal: Updated **MSA Tools Library** NuGet Packages.
-- Internal: Updated **WebView2** NuGet package.
+* Internal: Updated **Google Calendar Interface** NuGet Packages.
+* Internal: Updated **MSA Tools** NuGet Packages.
+* Internal: Updated **MSA Tools Library** NuGet Packages.
+* Internal: Updated **WebView2** NuGet package.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.2 - 2025 Edition (10.07.2025)
 
