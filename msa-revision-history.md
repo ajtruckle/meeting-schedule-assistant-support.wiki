@@ -2,7 +2,9 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.4 - 2025 Edition (25.07.2025)
 
-* ![Image](<lib/IMG\_Bug.png>) Fixed an issue with the [Google Email Authorization](<msa-options-email-google>) feature.
+* ![Image](<lib/IMG\_Bug.png>) Fixed an issue with the [Google Email Authorization](<msa-options-email-google>) functionality.
+
+- ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added [Import Schedule Information](<mwb-editor-file-menu#IMPORT\_SCHEDULE\_INFO>) option to the **File** menu in the Meeting Editor.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.3 - 2025 Edition (22.07.2025)
 
