@@ -1,9 +1,13 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.4 - 2025 Edition (25.07.2025)
+
+* ![Image](<lib/IMG\_Bug.png>) Fixed an issue with the [Google Email Authorization](<msa-options-email-google>) feature.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.3 - 2025 Edition (22.07.2025)
 
-* Added **Public Talk** report samples shortcut to Report Viewer [Help](<msa-report-viewer-menu-help>) menu&nbsp;
-* Added [Go to Line](<msa-advanced-editor-menu-search>) feature to the Script Editor.
+* ![Image](<lib/IMG\_New.png>) Added **Public Talk** report samples shortcut to Report Viewer [Help](<msa-report-viewer-menu-help>) menu&nbsp;
+* ![Image](<lib/IMG\_New.png>) Added [Go to Line](<msa-advanced-editor-menu-search>) feature to the Script Editor.
 * Internal: Updated **Google Calendar Interface** NuGet Packages.
 * Internal: Updated **MSA Tools** NuGet Packages.
 * Internal: Updated **MSA Tools Library** NuGet Packages.
