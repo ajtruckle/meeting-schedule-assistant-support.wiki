@@ -10,6 +10,20 @@ Overview of the Meeting Editor **File** menu:
 
 Let’s explore its essential features:
 
+## Import Schedule Information
+
+Many of the languages have support for importing monthly schedule information. This data is provided by willing volunteers.
+
+It will display in **English** if your language is not yet supported. If this happens in your case and you would like to help, see [Monthly Workbook Data - Volunteering](<mwb-editor-data-volunteering>) to find out how you can contribute.
+
+When you use this feature, you will first be prompted to select the zip archive file (which you should have received via email) using a file dialog.
+
+After selecting the file, a popup window will guide you through the options for how to import the data:
+
+![Image](<lib/DLG\_MWBEditor\_ImportScheduleInfo.png>)
+
+The last option will import the data for the selected week and all the remaining weeks that are on the schedule. This setting is useful if you have changed the [Date Range](<mwb-editor-edit-menu#DATE\_RANGE>) and want to import the missing information.
+
 ## Meeting Workbook Transfer
 
 The **Life and Ministry Meeting Overseer** is responsible for making the assignments for the **Midweek Meeting**. This also includes the **Student** assignments. But brothers (maybe the **Coordinator of the Body of Elders**) might have oversight for the **Weekend Meeting** and/or **Audio-Visual Team**. The [Meeting Workbook Transfer](<mwb-editor-workbook-transfer>) tool has been designed to make transferring the relevant information between each other as simple as possible.
