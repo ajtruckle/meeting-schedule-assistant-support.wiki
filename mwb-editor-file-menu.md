@@ -16,6 +16,10 @@ Many of the languages have support for importing monthly schedule information. T
 
 It will display in **English** if your language is not yet supported. If this happens in your case and you would like to help, see [Monthly Workbook Data - Volunteering](<mwb-editor-data-volunteering>) to find out how you can contribute.
 
+🔄 You can also use the [Check for Latest Schedule Information](<msa-help-menu#CHECK\_FOR\_MWB\_DATA>) option from the main application's Help menu to see which month’s data is currently available. If newer data is available, you can automatically send an email request from within the software.
+
+&nbsp;
+
 When you use this feature, you will first be prompted to select the zip archive file (which you should have received via email) using a file dialog.
 
 After selecting the file, a popup window will guide you through the options for how to import the data:
