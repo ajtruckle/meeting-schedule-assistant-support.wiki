@@ -4,6 +4,7 @@
 
 * ![Image](<lib/IMG\_Bug.png>) Fixed an issue with the [Google Email Authorization](<msa-options-email-google>) functionality.
 
+- ![Image](<lib/IMG\_New.png>) Added [Check for Latest Schedule Information](<msa-help-menu#CHECK\_FOR\_MWB\_DATA>) option to the Help menu, with support for requesting data automatically via email.
 - ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added [Import Schedule Information](<mwb-editor-file-menu#IMPORT\_SCHEDULE\_INFO>) option to the **File** menu in the Meeting Editor.
 - ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update **Spanish** outlines 83, 99, 115, 134, 147.
 
