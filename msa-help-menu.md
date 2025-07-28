@@ -23,7 +23,7 @@ When you open this feature, the software checks a small online data file to see 
 
 ![Image](<lib/DLG\_Check\_For\_MWB\_Data.png>)
 
-📧 Before using the **Request Data** feature, make sure your [email settings](<msa-options-email>) are correctly configured in the software.
+📧 Before using the **Request Data** feature, make sure your [email settings](<msa-options-email>) are correctly configured in the software. Please note that this ZIP file is provided for your **personal use** only and **should not be made available on the internet**.
 
 In some cases, a software update is required before new data can be used. When that happens, the window will display an **Upgrade Software** button instead. Clicking this will start the [Check for Update](<msa-help-menu#CHECK\_FOR\_UPDATE>) process.
 
