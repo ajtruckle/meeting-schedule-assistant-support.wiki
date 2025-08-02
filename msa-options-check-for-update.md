@@ -64,4 +64,4 @@ If you opt to submit workbook request statistics, the following anonymous inform
 * Foreign-Language Group mode setting.
 * Application language.
 * Workbook language.
-* Application.
+* Application version.
