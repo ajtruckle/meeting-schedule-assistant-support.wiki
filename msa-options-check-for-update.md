@@ -10,7 +10,7 @@
 
 In addition, you can configure the software to automatically check for new versions. The default setting is **Do not check for updates**.
 
-![Notes Icon](<lib/IMG\_Note.png>)Tip: You can also [Check For Update](<msa-help-menu#CHECK\_FOR\_UPDATE>) manually from the **Help** menu?
+![Notes Icon](<lib/IMG\_Note.png>)Tip: You can also [Check For Update](<msa-help-menu#CHECK\_FOR\_UPDATE>) manually from the **Help** menu
 
 ## Automatic Update Options
 
