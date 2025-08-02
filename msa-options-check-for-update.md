@@ -49,8 +49,6 @@ This setting controls whether anonymous usage data is submitted when you request
 * The **Submit Workbook Request Statistics** checkbox is only enabled when **Check for Latest Schedule Information** is checked.
 * **Default setting:** Unchecked.
 
-&nbsp;
-
 If you leave this option unchecked, a popup window will appear each time you submit a workbook request, asking for permission to submit anonymous statistics:
 
 ![Dialog prompt asking you to confirm that you want to submit anonymous statistics whenever you submit a request for workbook data.](<lib/DLG\_MWB\_SubmitData.png>)
