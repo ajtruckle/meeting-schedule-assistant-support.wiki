@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.5 - 2025 Edition (xx.08.2025)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added new hotkey (Shift + F6) to import English [schedule Information](<mwb-editor-file-menu#IMPORT\_SCHEDULE\_INFO>) in the Meeting Editor.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.4 - 2025 Edition (28.07.2025)
 
 * ![Image](<lib/IMG\_Bug.png>) Fixed an issue with the [Google Email Authorization](<msa-options-email-google>) functionality.

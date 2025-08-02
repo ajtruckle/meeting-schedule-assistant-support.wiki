@@ -26,6 +26,8 @@ After selecting the file, a popup window will guide you through the options for 
 
 The last option will import the data for the selected week and all the remaining weeks that are on the schedule. This setting is useful if you have changed the [Date Range](<mwb-editor-edit-menu#DATE\_RANGE>) and want to import the missing information.
 
+👉 **Note:** You can also press **Shift + F6** in the Meeting Editor to quickly access the *Import Schedule Information* feature, specifically in English. This is useful if you wish to override the default behaviour.
+
 ## Meeting Workbook Transfer
 
 The **Life and Ministry Meeting Overseer** is responsible for making the assignments for the **Midweek Meeting**. This also includes the **Student** assignments. But brothers (maybe the **Coordinator of the Body of Elders**) might have oversight for the **Weekend Meeting** and/or **Audio-Visual Team**. The [Meeting Workbook Transfer](<mwb-editor-workbook-transfer>) tool has been designed to make transferring the relevant information between each other as simple as possible.

@@ -63,4 +63,4 @@ You would then adjust the choose logic if your template uses two style sheets. E
 
 You only need to make the above changes if you are using a **customized script**. If you are not sure then please [contact](<contact-form>) me.
 
-![Note Icon](<lib/IMG\_Note.png>)In addition, you need to make sure that you **include the path** to the CSS file so that it can be found. This is **important** if the HTML file is in a different folder. The same principle applies for **Assignment Slips** where they use **images**.
+In addition, you need to make sure that you **include the path** to the CSS file so that it can be found. This is **important** if the HTML file is in a different folder. The same principle applies for **Assignment Slips** where they use **images**.

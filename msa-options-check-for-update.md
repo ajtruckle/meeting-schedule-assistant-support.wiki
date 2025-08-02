@@ -27,3 +27,28 @@ The software will ask you to confirm that you want to check for an update before
 ## Do not check for updates
 
 Use this option if you do not want to automatically check for updates.
+
+## Check for Latest Schedule Information
+
+&nbsp;
+
+## Submit workbook request statistics
+
+Set this option if you are happy to automatically submit anonymous data whenever you submit a request for the meeting workbook data.
+
+Leaving this option unchecked (the default) will cause a popup window to be displayed asking you for permission to submit the data:
+
+![Dialog prompt asking you to confirm that you want to submit anonymous statistics whenever you submit a request for workbook data.](<lib/DLG\_MWB\_SubmitData.png>)
+
+* Click **Find out more** to see some additional information about submitting data.
+* Set the option **Stop displaying this message** if you don't want to see this popup again.
+
+### What information is submitted?
+
+The following information is submitted if you opt-in:
+
+* Date and time when the download was done.
+* Foreign-Language Group mode setting.
+* Language of the application.
+* Language of the workbook.
+* Version of the application.
