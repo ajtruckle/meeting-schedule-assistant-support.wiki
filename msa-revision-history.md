@@ -2,7 +2,9 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.5 - 2025 Edition (xx.08.2025)
 
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added new hotkey (Shift + F6) to import English [schedule Information](<mwb-editor-file-menu#IMPORT\_SCHEDULE\_INFO>) in the Meeting Editor.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added new hotkey (Shift + F6) to import English [schedule Information](<mwb-editor-file-menu#IMPORT\_SCHEDULE\_INFO>) in the Meeting Editor, regardless of the active language.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) New option to automatically detect when updated schedule information is available for your selected language. Configure this in [Check for Update](<msa-options-check-for-update>) settings (internet connection required).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Anonymous statistics can now be submitted again when requesting monthly workbook data. This replaces the recently removed feature. Submitting data is optional, can be toggled in Check for Updates settings, and requires an internet connection.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.4 - 2025 Edition (28.07.2025)
 
