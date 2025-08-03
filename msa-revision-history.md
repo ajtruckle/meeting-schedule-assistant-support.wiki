@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.5 - 2025 Edition (xx.08.2025)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.5 - 2025 Edition (03.08.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added new hotkey (Shift + F6) to import English [schedule Information](<mwb-editor-file-menu#IMPORT\_SCHEDULE\_INFO>) in the Meeting Editor, regardless of the active language.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) New option to automatically detect when updated schedule information is available for your selected language. Configure this in [Check for Update](<msa-options-check-for-update>) settings (internet connection required).
