@@ -1,5 +1,10 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.6 - 2025 Edition (07.08.2025)
+
+* ![Image](<lib/IMG\_New.png>) Added a new **social icons panel** to the main application window, giving quick access to various application resources. [Learn more](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/159> "target=\"\_blank\"").
+* ![Image](<lib/IMG\_Bug.png>) Fixed an issue affecting **32-bit users** where email and Outlook calendar features required the .NET 8 64-bit runtime. These features now work as expected. [Details here](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/160> "target=\"\_blank\"").
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.5 - 2025 Edition (03.08.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added new hotkey (Shift + F6) to import English [schedule Information](<mwb-editor-file-menu#IMPORT\_SCHEDULE\_INFO>) in the Meeting Editor, regardless of the active language.
