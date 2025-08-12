@@ -1,5 +1,11 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.7 - 2025 Edition (xx.08.2025)
+
+* ![Image](<lib/IMG\_New.png>) Added a [View Log](<msa-help-menu#ABOUT>) menu button to the About window, providing quick access to recent error and installation logs, as well as their folders in File Explorer.
+
+- Internal: Updated **WebView2** NuGet package.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.6 - 2025 Edition (07.08.2025)
 
 * ![Image](<lib/IMG\_New.png>) Added a new **social icons panel** to the main application window, giving quick access to various application resources. [Learn more](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/159> "target=\"\_blank\"").
