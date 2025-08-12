@@ -13,7 +13,8 @@ Let’s explore its essential features:
 The **About** window provides essential details, including version information and a collection of useful hyperlinks.
 
 * **Acknowledgements** - select this tab to find additional information about some of the icons and supporting tools used in the software.
-* **System Info** - select this tab to display details about your computer's hardware, operating system, and WebView2 runtime. You can conveniently copy this information to the clipboard, which may prove helpful in troubleshooting any issues you encounter.
+* **System Info** - click the **System Info** button to display details about your computer's hardware, operating system, and WebView2 runtime. You can conveniently copy this information to the clipboard, which may prove helpful in troubleshooting any issues you encounter.
+* **View Log** - the **View Log** menu button lets you quickly check error and installation logs: *Application*, *Google Calendar*, and *Google Mail and Outlook Calendar* (these are only enabled if relevant error logs are available). You can also *Browse logs…* or *Browse installation logs…* to open their folders in File Explorer, or select *View latest installation log* to open it directly.
 
 ## Check for Latest Schedule Information
 
