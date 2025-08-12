@@ -23,7 +23,7 @@ You can create several different types of report. Each is referred to as a **rep
 * **Hospitality List**\
 This displays a list of visiting speakers to your congregation for the chosen date range and indicates who is providing hospitality.
 * **Report by congregation**\
-This displays a list of congregations (including the summary information from the simple report) along with its speakers and their talk outline numbers. It also shows which ones are each speaker's favourite.
+This displays a list of congregations (including the summary information from the simple report) along with its speakers and their talk outline numbers. It also shows which ones are each speaker's favourite.
 * **Report by talk number**\
 This displays a list of speakers within each congregation who give the talk numbers you have selected.
 * **Simple report**\

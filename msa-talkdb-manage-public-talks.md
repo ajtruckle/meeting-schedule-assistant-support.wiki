@@ -18,7 +18,7 @@ This is a list of all of available public talk outlines. Select an outline in th
 
 | **Outline date** | Each outline has an **issue date** in the lower left corner (e.g.: **04/18** for **April 2018**). |
 | --- | --- |
-| **Category** | This is the **category** of the outline as indicated on the official S-99a document. |
+| **Category** | This is the **category** of the outline as indicated on the official S-99a document. |
 | **Has multimedia** | Some public talk outlines have official images or videos to be used. |
 
 

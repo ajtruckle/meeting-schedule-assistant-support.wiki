@@ -37,7 +37,7 @@ The first thing you must do is **grant permission** for my utilities to access y
 
 You should then you should see a list of **available calendars** once you are connected.
 
-At any time in the future you can click on **Sign Out** or **Revoke** to disconnect from your account.
+At any time in the future you can click on **Sign Out** or **Revoke** to disconnect from your account.
 
 ![Note Icon](<lib/IMG\_Note.png>)However, please understand that this will **not** remove my application from your online profile. Should you ever want to do that you must manually log into your Google account and remove it.
 

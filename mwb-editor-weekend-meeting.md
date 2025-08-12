@@ -103,7 +103,7 @@ This is a list of all the available talk numbers and the date they were last hea
 
 ![Talk History](<lib/DLG\_Weekend\_Talk History.jpg>)
 
-The default sort order is ascending date order. This means the talks which have not been heard for the longest amount of time are listed first. You can sort with either column by clicking on the headings.
+The default sort order is ascending date order. This means the talks which have not been heard for the longest amount of time are listed first. You can sort with either column by clicking on the headings.
 
 As you select a speaker to give the home talk, his **favourite and assigned talk numbers** get highlighted in this list.&nbsp; His talks are grouped together and listed first to make it easier to see which of his talks can be heard next.
 
