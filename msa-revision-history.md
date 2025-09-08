@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.8 - 2025 Edition (08.09.2025)
+
+* ![Image](<lib/IMG\_Language.png>) Implemented partial **Thai** translation. Grateful thanks to our brother who reached out to provide and maintain this new translation.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.7 - 2025 Edition (14.08.2025)
 
 * ![Image](<lib/IMG\_New.png>) Added a [View Log](<msa-help-menu#ABOUT>) menu button to the About window, providing quick access to recent error and installation logs, as well as their folders in File Explorer.
@@ -44,7 +48,7 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.0 - 2025 Edition (01.07.2025)
 
-* ![Image](<lib/IMG\_Language.png>) Implemented partial **Cinyanja** translations, a language used by many congregations in Zambia. Grateful thanks to our brother who reached out to provide and maintain this new translation.
+* ![Image](<lib/IMG\_Language.png>) Implemented partial **Cinyanja** translation, a language used by many congregations in Zambia. Grateful thanks to our brother who reached out to provide and maintain this new translation.
 * ![Image](<lib/IMG\_New.png>) Added [File](<msa-report-viewer-menu-file>) menu to the Report Viewer with options to export to HTML/PDF, preview in a browser, or print the report.
 * ![Image](<lib/IMG\_New.png>) Added [Edit](<msa-report-viewer-menu-edit>) menu with clipboard actions and a Find feature for easier content navigation.
 * ![Image](<lib/IMG\_New.png>) Added [View](<msa-report-viewer-menu-view>) menu to control zoom level and refresh the displayed report.
