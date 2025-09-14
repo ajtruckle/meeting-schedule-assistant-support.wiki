@@ -2,8 +2,6 @@
 
 **Thank you for your dedication to supporting the congregation\!** If you're responsible for preparing the Christian Life and Ministry schedule in your language and are interested in volunteering to assist with providing monthly data, you might find that it doesn't require much additional effort.
 
-Note that we no longer support the ability for users to download schedule F6. This has been removed since version 25.6.3. This decision is to avoid breach of JW.ORG terms of use. Guidance was requested about this feature and it was deemed inappropriate. As volunteers you will be able to validate your data using the tools provided. But, there after you will need to email me the empty schedule MWB data file (YYYY-MM-LANG.MWB). Users can personally request a copy of this file via email.
-
 ## Volunteer Requirements
 
 To ensure a smooth workflow, volunteers should be able to allocate time to provide the necessary details on a monthly basis without compromising other commitments.
