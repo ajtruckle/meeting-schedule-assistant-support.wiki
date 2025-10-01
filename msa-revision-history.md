@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.9 - 2025 Edition (xx.09.2025)
+
+* Internal: Updated **WebView2** NuGet package.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.8 - 2025 Edition (08.09.2025)
 
 * ![Image](<lib/IMG\_Language.png>) Implemented partial **Thai** translation. Grateful thanks to our brother who reached out to provide and maintain this new translation.
