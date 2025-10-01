@@ -1,7 +1,5 @@
 # Importing Data from Deckhand
 
-# Import from Deckhand
-
 The **Import from Deckhand** tool allows you to import publishers from a Deckhand database (CSV format) into your current database.
 
 ![Image](<lib/DLG\_Import\_From\_Deckhand.png>)
