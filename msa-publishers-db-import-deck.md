@@ -6,17 +6,9 @@ In the **Publishers Database** window, select **Deckhand** from the **Import** f
 
 ***
 
-&nbsp;
-
 **This** tool allows you to import publishers from a Deckhand database (CSV format) into your current database.
 
 ![Screengrab of the Import from Deckhand window](<lib/DLG\_Import\_From\_Deckhand.png>)
-
-&nbsp;
-
-| ![Warning Icon](<lib/IMG\_Warning.png>) | Please perform a complete backup before undertaking the steps below as this operation cannot be undone. |
-| :---: | --- |
-
 
 ## How to Use
 
@@ -41,6 +33,10 @@ In the **Publishers Database** window, select **Deckhand** from the **Import** f
    * Click **OK** to begin the import.
    * A log dialog will show any errors or warnings (e.g., duplicate publishers).
    * After a successful import, the database is automatically saved.
+
+| ![Warning Icon](<lib/IMG\_Warning.png>) | Please perform a complete backup before undertaking the steps below as this operation cannot be undone. |
+| :---: | --- |
+
 
 ## 📋 CSV Import Guide — What’s Supported
 
