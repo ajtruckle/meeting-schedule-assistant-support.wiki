@@ -30,67 +30,93 @@ The **Import from Deckhand** tool allows you to import publishers from a Deckhan
 
 ⚠️ **Important:** Always back up your database before importing, as this operation cannot be undone.
 
-## Field Mappings
+## 📋 CSV Import Guide — What’s Supported
 
-### Standing
+### ✅ Field Mappings
 
-| **CSV Value** | **Result in Application** | **Notes** |
-| --- | --- | --- |
-| UP | Unbaptized Publisher | Overrides all other values. |
-| E | Elder | Sets **Appointed = Elder**. |
-| MS | Ministerial Servant | Sets **Appointed = MS**. |
-| *(other values)* | **Not supported** | Ignored. |
+#### **Standing**
 
+Only these values are supported:
 
-### Publisher Type
+* UP → Unbaptized Publisher *(overrides all other values)*
+* E → Elder *(sets Appointed = Elder)*
+* MS → Ministerial Servant *(sets Appointed = MS)*
 
-| **CSV Value** | **Result in Application** | **Notes** |
-| --- | --- | --- |
-| P | Publisher | Only set if Standing ≠ UP. |
-| RP | Regular Pioneer | Only set if Standing ≠ UP. |
-| *(other values: IN, CA, SP, BS, M, CS, RPI, A, G)* | **Not supported** | Ignored. |
+All other values are ignored.
 
+#### **Publisher Type**
 
-### Gender
+Only applied if Standing ≠ UP:
 
-| **CSV Value (Title)** | **Result in Application** |
-| --- | --- |
-| Sister | Female |
-| *(any other)* | Male |
+* P → Publisher
+* RP → Regular Pioneer
 
+All other types are ignored.
+
+#### **Gender**
+
+Based on the **Title** column:
+
+* Sister → Female
+* Any other value → Male
+
+#### **Notes**
+
+* Only one column can be mapped to Notes (selected in the dialog).
+* Complex or multi-field notes are not supported.
 
 ***
 
-### Notes
+## 🚫 Unsupported Values
 
-* Only **one column** can be imported as Notes (selected in the dialog).
-* Complex or multi-field notes are not supported.
+### **Standing**
 
-## Limitations / Unsupported Features
+These values are not supported and will be ignored:
 
-* **Partial imports** are not supported — the whole CSV is processed.
-* **Duplicate publishers** are skipped (existing records are not updated).
-* **Groups**: New groups are created if missing; name clashes are not resolved.
-* **Assignments**: Only the defaults shown in the dialog are imported.
-* **Other Deckhand fields** are ignored (no advanced mappings).
-* **Invalid or unexpected values** may be silently skipped.
+* P → Publisher *(redundant if not paired with Publisher Type)*
+* A → Associate
 
-✅ After import, you can manually update publisher details or adjust assignments if needed.
+### **Publisher Type**
 
-## Supported vs Not Supported
+These values are not supported and will be ignored:
+
+* IN → Inactive
+* CA → Continuous Auxiliary Pioneer
+* SP → Special Pioneer
+* BS → Bethel Servant
+* M → Missionary
+* CS → Construction Servant
+* RPI → Regular Pioneer Infirm
+* A → Associate
+* G → Guest
+
+***
+
+## ⚠️ Limitations
+
+* Partial imports not supported — entire CSV is processed.
+* Duplicate publishers are skipped (existing records not updated).
+* New groups are created if missing; name clashes are not resolved.
+* Assignments are limited to defaults shown in the dialog.
+* Advanced Deckhand fields are ignored.
+* Invalid or unexpected values may be silently skipped.
+
+***
+
+## ✅ Summary of Supported Features
 
 | **Feature** | **Supported?** | **Notes** |
 | --- | --- | --- |
-| **CSV Encoding** | ✅ Yes | Must be UTF-8 with column headers. |
-| **Groups** | ✅ Yes | New groups are created automatically. Existing ones reused. |
-| **Duplicate Publishers** | 🚫 No | Existing records are not updated — duplicates are skipped. |
-| **Standing** | ✅ Partial | Only UP, E, MS are supported. Others ignored. |
-| **Publisher Type** | ✅ Partial | Only P and RP are supported. Others ignored. |
-| **Gender Detection** | ✅ Yes | Based on Title = Sister → Female, otherwise Male. |
-| **Assignments** | ✅ Yes | Limited to defaults shown in the dialog (Bible Reading, Talk, Discussion, Assistant). |
-| **Notes Import** | ✅ Partial | Only one column can be mapped to Notes. |
-| **Partial Import** | 🚫 No | Entire CSV is processed. |
-| **Advanced Deckhand Fields** | 🚫 No | Not imported. |
-| **Error Logging** | ✅ Yes | Shown in the log dialog after import. |
+| CSV Encoding | ✅ Yes | Must be UTF-8 with column headers |
+| Groups | ✅ Yes | New groups created automatically; existing reused |
+| Duplicate Publishers | 🚫 No | Existing records not updated — duplicates skipped |
+| Standing | ✅ Partial | Only UP, E, MS supported |
+| Publisher Type | ✅ Partial | Only P, RP supported |
+| Gender Detection | ✅ Yes | Title = Sister → Female; otherwise Male |
+| Assignments | ✅ Yes | Limited to defaults shown in the dialog |
+| Notes Import | ✅ Partial | Only one column can be mapped to Notes |
+| Partial Import | 🚫 No | Entire CSV is processed |
+| Advanced Fields | 🚫 No | Not imported |
+| Error Logging | ✅ Yes | Shown in the log dialog after import |
 
 
