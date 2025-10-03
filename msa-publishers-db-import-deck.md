@@ -1,10 +1,22 @@
 # Importing Data from Deckhand
 
-The **Import from Deckhand** tool allows you to import publishers from a Deckhand database (CSV format) into your current database.
+In the **Publishers Database** window, select **Deckhand** from the **Import** fly-out menu on the **Database** menu.
 
-![Image](<lib/DLG\_Import\_From\_Deckhand.png>)
+![Image](<lib/DLG\_Import\_From\_Deckhand\_Menu.png>)
 
-⚠️ **Important:** Always back up your database before importing, as this operation cannot be undone.
+***
+
+&nbsp;
+
+**This** tool allows you to import publishers from a Deckhand database (CSV format) into your current database.
+
+![Screengrab of the Import from Deckhand window](<lib/DLG\_Import\_From\_Deckhand.png>)
+
+&nbsp;
+
+| ![Warning Icon](<lib/IMG\_Warning.png>) | Please perform a complete backup before undertaking the steps below as this operation cannot be undone. |
+| :---: | --- |
+
 
 ## How to Use
 
