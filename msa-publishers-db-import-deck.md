@@ -4,6 +4,8 @@ The **Import from Deckhand** tool allows you to import publishers from a Deckhan
 
 ![Image](<lib/DLG\_Import\_From\_Deckhand.png>)
 
+⚠️ **Important:** Always back up your database before importing, as this operation cannot be undone.
+
 ## How to Use
 
 1. **Select the Deckhand CSV file**
@@ -27,8 +29,6 @@ The **Import from Deckhand** tool allows you to import publishers from a Deckhan
    * Click **OK** to begin the import.
    * A log dialog will show any errors or warnings (e.g., duplicate publishers).
    * After a successful import, the database is automatically saved.
-
-⚠️ **Important:** Always back up your database before importing, as this operation cannot be undone.
 
 ## 📋 CSV Import Guide — What’s Supported
 
