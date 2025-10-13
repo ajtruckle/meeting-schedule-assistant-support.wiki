@@ -9,8 +9,9 @@ This is the main (resizeable) application window and can be broken down into 7 s
 * Section 3 — [Calendar](<msa#CALENDARS>)
 * Section 4 — [Meeting Schedules](<msa#MEETING\_SCHEDULES>)
 * Section 5 — [Assignment Schedules](<msa#ASSIGNMENT\_SCHEDULES>)
-* Section 6 — [Status Bar](<msa#STATUS\_BAR>)
+* Section 6 — [Social Icons / News and Articles Feed](<msa#SOCIAL\_ICON\_NEWS\_FEED>)
 * Section 7 — [Week Overview](<msa#WEEK\_OVERVIEW>)
+* Section 8 — [Status Bar](<msa#STATUS\_BAR>)
 
 Please see the [Contacting Me](<contact-form>) help page if you want to contact me about anything concerning this program. Please see the [Revision History](<msa-revision-history-v19>) to see what the latest features and changes are.
 
@@ -116,7 +117,29 @@ Or, you can click the drop-down arrow, to display a list of **recently opened** 
 
 Select the schedule type you would like to use from those available in the dropdown list. **Schedule Types** can be managed from the [Settings](<msa-options-settings#SCHEDULE\_TYPES>) window.
 
-## Section 6 — Status Bar
+## Section 6 — Social Icons / News and Articles Feed
+
+![Image](<lib/DLG\_MSA\_NewsAndArticlesFeed.png>)
+
+The Social Icons panel offers quick access to essential online resources that help you stay connected and informed about Meeting Schedule Assistant. Each icon links to a different platform or service, making it easy to explore tutorials, receive updates, and engage with the community.
+
+* Visit the official website for comprehensive information and downloads
+* Browse archived newsletters via MailChimp for past announcements and tips
+* Join the WhatsApp channel to receive real-time updates and alerts
+* Watch video tutorials on YouTube to learn how to use features effectively
+* Access the RSS feed to stay current with the latest news and articles
+
+The **News and Articles** feed provides timely updates and insights related to *Meeting Schedule Assistant*, requiring an active internet connection to stay current. It showcases the latest announcements—including new version releases, feature enhancements, and notices about updated workbook availability—ensuring users are always informed about important changes. Some key articles are pinned at the top for quick access, making it easy to catch up on essential updates or revisit helpful resources. This feed is an invaluable tool for staying aligned with ongoing developments and maximizing the software’s capabilities.
+
+## Section 7 — Week Overview
+
+The Week Overview changes as you click different dates from week to week. You can make the summary panel larger by resizing the window as needed.
+
+![Summary Panel](<lib/DLG\_MSA\_SummaryPanel.png>)
+
+![Notes Icon](<lib/IMG\_Note.png>)The information that is displayed in this summary panel is obtained from the **Assignment History** database.
+
+## Section 8 — Status Bar
 
 ![Status Bar](<lib/DLG\_MSA\_StatusBar.png>)
 
@@ -126,10 +149,20 @@ The **status bar** provides information as it performs certain actions and it ha
 * Middle — Generic information (e.g. file names)
 * Right — [Local](<msa-congdb-manage-congregations#LOCAL>) Congregation Name
 
-## Section 7 — Week Overview
+## Grippers
 
-The Week Overview changes as you click different dates from week to week. You can make the summary panel larger by resizing the window as needed.
+Grippers are small draggable handles that let you resize different parts of the main window. Meeting Schedule Assistant uses two grippers so that you can adjust the layout to suit your preferences.
 
-![Summary Panel](<lib/DLG\_MSA\_SummaryPanel.png>)
+* **Vertical Gripper** — Located between the **Calendar** and the **News and Articles** panel.\
+Use this to adjust how much space is given to the calendar section compared to the news area.
+* **Horizontal Gripper** — Located between the **News and Articles** panel and the **Week Overview** section.\
+Use this to control the height of the Week Overview summary panel.
 
-![Notes Icon](<lib/IMG\_Note.png>)The information that is displayed in this summary panel is obtained from the **Assignment History** database.
+### How to use
+
+1. Move your mouse pointer over the gripper until it changes to a resize cursor (↔ or ↕).
+1. Hold down the left mouse button.
+1. Drag the gripper in the desired direction.
+1. Release the mouse button when the panels are the size you prefer.
+
+Your layout adjustments are remembered automatically the next time you open the application.
