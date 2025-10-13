@@ -56,12 +56,6 @@ Displays the [Importing Students from CLM Explorer](<msa-publishers-db-import-cl
 
 ![Menu - Import from CLM Explorer](<lib/DLG\_Import\_From\_CLM\_Explorer\_Menu.png>)
 
-## Import from Deckhand
-
-Displays the [Importing Data from Deckhand](<msa-publishers-db-import-deck>) window which allows you to automatically populate the database from the [Deckhand](<https://deckhand.org.au/About> "target=\"\_blank\"") software. Click the link to find out more.
-
-![Image](<lib/DLG\_Import\_From\_Deckhand\_Menu.png>)
-
 ## Report Viewer
 
 The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. Here’s what you can do with it:
