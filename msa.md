@@ -133,3 +133,21 @@ The Week Overview changes as you click different dates from week to week. You ca
 ![Summary Panel](<lib/DLG\_MSA\_SummaryPanel.png>)
 
 ![Notes Icon](<lib/IMG\_Note.png>)The information that is displayed in this summary panel is obtained from the **Assignment History** database.
+
+## Grippers
+
+Grippers are small draggable handles that let you resize different parts of the main window. Meeting Schedule Assistant uses two grippers so that you can adjust the layout to suit your preferences.
+
+* **Vertical Gripper** — Located between the **Calendar** and the **News and Articles** panel.\
+Use this to adjust how much space is given to the calendar section compared to the news area.
+* **Horizontal Gripper** — Located between the **News and Articles** panel and the **Week Overview** section.\
+Use this to control the height of the Week Overview summary panel.
+
+### How to use
+
+1. Move your mouse pointer over the gripper until it changes to a resize cursor (↔ or ↕).
+1. Hold down the left mouse button.
+1. Drag the gripper in the desired direction.
+1. Release the mouse button when the panels are the size you prefer.
+
+Your layout adjustments are remembered automatically the next time you open the application.
