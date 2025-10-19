@@ -1,6 +1,6 @@
 # Reset Meeting Assignments
 
-You can open the **Reset** window by choosing [Reset](<mwb-editor-edit-menu#RESET>) from the **Edit** menu in the *Meeting Editor*.
+You can open the **Reset Meeting Assignments** window by choosing [Reset Meeting Assignments ](<mwb-editor-edit-reset>) from the **Edit** menu in the *Meeting Editor*.
 
 ![Image](<lib/MNU\_Item\_Reset.png>)
 
@@ -13,8 +13,8 @@ Use it when you want to start over with scheduling or remove assignments that ar
 
 ## How to Use
 
-1. **Open the Reset window**\
-Choose **Edit ▸ Reset** from the menu in the *Christian Life and Ministry* editor.
+1. **Open the Reset Meeting Assignments window**\
+Choose **Edit ▸ Reset Meeting Assignments** from the menu in the *Meeting Editor*.
 1. **Choose which weeks to reset**
 
    * The list on the left shows all available meeting weeks.
