@@ -1,6 +1,6 @@
 # Reset Meeting Assignments
 
-You can open the **Reset** window by choosing **Edit ▸ [**Reset](<mwb-editor-edit-menu#RESET>) in the *Meeting Editor*.
+You can open the **Reset** window by choosing [Reset](<mwb-editor-edit-menu#RESET>) from the **Edit** menu in the *Meeting Editor*.
 
 ![Image](<lib/MNU\_Item\_Reset.png>)
 
