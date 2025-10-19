@@ -6,7 +6,7 @@ You can open the **Reset** window by choosing [Reset](<mwb-editor-edit-menu#RESE
 
 ***
 
-The **Reset** feature lets you quickly clear selected meeting assignments for one or more weeks.\
+This feature lets you quickly clear selected meeting assignments for one or more weeks.\
 Use it when you want to start over with scheduling or remove assignments that are no longer current.
 
 ![Image](<lib/DLG\_ResetMeetingAssignments.png>)
@@ -14,7 +14,7 @@ Use it when you want to start over with scheduling or remove assignments that ar
 ## How to Use
 
 1. **Open the Reset window**\
-Choose **Edit ▸ [**Reset](<mwb-editor-edit-menu#RESET>) from the menu in the *Meeting Editor*.
+Choose **Edit ▸ Reset** from the menu in the *Christian Life and Ministry* editor.
 1. **Choose which weeks to reset**
 
    * The list on the left shows all available meeting weeks.
@@ -24,16 +24,30 @@ Choose **Edit ▸ [**Reset](<mwb-editor-edit-menu#RESET>) from the menu in the *
 1. **Choose what to reset**
 
    * Select **All** to clear every type of assignment for the chosen weeks.
-   * Or choose **Select** and tick only the parts you want to reset — for example:\
-*Chairman*, *Prayer*, *Students*, *Treasures*, *Spiritual Gems*, or *Weekend Meeting*.
-   * Each checkbox corresponds to an assignment in your meeting schedule.
+   * Or choose **Select** and tick only the parts you want to reset.
+   * Each checkbox corresponds to a specific part of the meeting, as shown below.
 
-1. **Confirm your choice**
+## What Each Option Resets
 
-   * Click **OK** to apply the reset.
-   * Click **Cancel** to close the window without making changes.
+| **Option** | **What It Clears** |
+| --- | --- |
+| **Chairman** | The chairman assignment. |
+| **Counsellor** | Both Auxiliary Counsellor 1 and 2. |
+| **Prayer** | The opening and closing prayer assignments. |
+| **Treasures** | All *Treasures from God’s Word* assignments. |
+| **Spiritual Gems** | The *Spiritual Gems* assignment. |
+| **Discussion with Video** | All brothers assigned for discussion videos (main hall and both classes). |
+| **Students** | All student and assistant names for every part in all schools (main hall, class 1, class 2). |
+| **Living** | All *Living as Christians* parts. |
+| **Congregation Bible Study** | The CBS conductor and reader. |
+| **Audio / Visual Team** | All video host, co-host, and Zoom attendant roles. |
+| **Weekend Meeting** | All weekend meeting assignments, including chairman, prayers, congregation, talk details, speaker, hospitality, and Watchtower Study roles. |
 
-***
+
+## Confirming Your Changes
+
+* Click **OK** to apply the reset.
+* Click **Cancel** to close the window without making changes.
 
 ## What Happens
 
