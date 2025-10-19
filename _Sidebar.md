@@ -104,6 +104,7 @@
     - [Edit Menu](<mwb-editor-edit-menu>)
       - [Chairman's Worksheet Notes](<mwb-editor-chairman-notes>)
       - [Edit Duty Assignments](<mwb-editor-edit-duty-assign>)
+      - [Reset Meeting Assignments](<mwb-editor-edit-reset>)
     - [View Menu](<mwb-editor-view-menu>)
     - [Options Menu](<mwb-editor-options-menu>)
       - [Customize Lists](<mwb-editor-customize-lists>)
