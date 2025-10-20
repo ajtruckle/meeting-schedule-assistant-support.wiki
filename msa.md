@@ -124,12 +124,13 @@ Select the schedule type you would like to use from those available in the dropd
 The Social Icons panel offers quick access to essential online resources that help you stay connected and informed about Meeting Schedule Assistant. Each icon links to a different platform or service, making it easy to explore tutorials, receive updates, and engage with the community.
 
 * Visit the official website for comprehensive information and downloads
+* Visit the Support Forum to follow updates and share feedback.
 * Browse archived newsletters via MailChimp for past announcements and tips
 * Join the WhatsApp channel to receive real-time updates and alerts
 * Watch video tutorials on YouTube to learn how to use features effectively
 * Access the RSS feed to stay current with the latest news and articles
 
-The **News and Articles** feed provides timely updates and insights related to *Meeting Schedule Assistant*, requiring an active internet connection to stay current. It showcases the latest announcements—including new version releases, feature enhancements, and notices about updated workbook availability—ensuring users are always informed about important changes. Some key articles are pinned at the top for quick access, making it easy to catch up on essential updates or revisit helpful resources. This feed is an invaluable tool for staying aligned with ongoing developments and maximizing the software’s capabilities.
+The **News and Articles** feed provides timely updates and insights related to *Meeting Schedule Assistant*, requiring an active internet connection to stay current. It showcases the latest announcements — including new version releases, feature enhancements, and notices about updated workbook availability — ensuring users are always informed about important changes. Some key articles are pinned at the top for quick access, making it easy to catch up on essential updates or revisit helpful resources. This feed is an invaluable tool for staying aligned with ongoing developments and maximizing the software’s capabilities.
 
 ## Section 7 — Week Overview
 
