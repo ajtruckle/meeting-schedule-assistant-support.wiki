@@ -4,8 +4,7 @@
 
 * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) **Hebrew Support for S-89 (11/23 Edition):** The S-89 template (November 2023 edition) is now available in Hebrew. To access it, please request the new template through the usual process.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **New Feature – Reset Meeting Assignments:** A new option, **Reset Meeting Assignments**, has been added to the [Edit](<mwb-editor-edit-menu#RESET>) menu in the **Meeting Editor**. This allows you to clear selected meeting assignments for one or more weeks — ideal for removing outdated or incorrect entries before rescheduling. For step-by-step guidance, refer to the&nbsp; [Reset Meeting Assignments](<mwb-editor-edit-reset>) instructions.
-
-- ![Image](<lib/IMG\_Bug.png>) Minor improvements for dark mode theme.
+* ![Image](<lib/IMG\_Bug.png>) Minor improvements for dark mode theme.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.0 - 2026 Edition (13.10.2025)
 
