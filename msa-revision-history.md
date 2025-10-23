@@ -13,8 +13,7 @@
 * ![Image](<lib/IMG\_New.png>) The main application window now features two [grippers](<msa#GRIPPERS>), giving you greater control over how the window is arranged. You can adjust the layout more flexibly to suit your preferences.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 162 now available in Saramaccan. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/169> "target=\"\_blank\""))
 * Internal: Updated internal libraries. ([Guideline Support Library](<https://github.com/microsoft/GSL?tab=readme-ov-file#readme> "target=\"\_blank\"") version 4.2.0)
-
-- Internal: Updated library. ([Boost](<https://www.boost.org/> "target=\"\_blank\"") version 1.89.0)
+* Internal: Updated library. ([Boost](<https://www.boost.org/> "target=\"\_blank\"") version 1.89.0)
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.0.0 - 2026 Edition (05.10.2025)
 
