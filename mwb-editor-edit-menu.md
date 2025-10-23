@@ -62,8 +62,8 @@ Additional **notes** can be displayed on the **Chairman's Worksheet** by using t
 
 Do you include information from the [Assignments Editor](<srr-editor>) on your schedules by using the [Duty Assignment History](<msa-advanced-srr-duty-hist>) ? Now it is possible to make changes to those assignments by using the [Edit Duty Assignments](<mwb-editor-edit-duty-assign>) tool.
 
-## Reset
+## Reset Meeting Assignments
 
-Opens the **Reset** window, where you can clear selected meeting assignments for one or more weeks.\
+Opens the **Reset Meeting Assignments** window, where you can clear selected meeting assignments for one or more weeks.\
 This is useful when you want to remove outdated or incorrect information before rescheduling.\
 For detailed instructions, see [Reset Meeting Assignments](<mwb-editor-edit-reset>).
