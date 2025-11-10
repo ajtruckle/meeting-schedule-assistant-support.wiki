@@ -1,12 +1,12 @@
 # Common Settings
 
-**Common** calendar settings are found on the Calendar Options window:
+The Common calendar settings are available in the Calendar Options window.
 
-![Screenshot of selecting the Common calendar settings property sheet ](<lib/DLG\_Calendar\_Common\_Settings\_Feature.png>)
+![Screenshot: Selecting the “Common calendar settings” property sheet](<lib/DLG\_Calendar\_Common\_Settings\_Feature.png>)
 
 ***
 
-![Screenshot of the Calendar Options - Common property page](<lib/DLG\_Calendar\_Common\_Settings.png>)
+![Screenshot: Calendar Options – Common property page](<lib/DLG\_Calendar\_Common\_Settings.png>)
 
 These settings are common to all of the supported calendar tools:
 
@@ -16,45 +16,54 @@ These settings are common to all of the supported calendar tools:
 
 ## Default Location
 
-A default location can be specified for each calendar event. This will usually be the address of your Kingdom Hall. More details are provided [here](<msa-database-special-events#LOCATION>) about the benefits of specifying locations.
+You can specify a default location for each calendar event. This will typically be the address of your Kingdom Hall.\
+Learn more about the benefits of specifying locations [here](<msa-database-special-events#LOCATION>)..
 
-![Image](<lib/DLG\_CalendarOptions\_Location.png>)
-
-![Note Icon](<lib/IMG\_Note.png>)The **Congregation** and **Foreign-Language Group** environments both have their own **Default Location**.
+![Note Icon](<lib/IMG\_Note.png>)Note: The **Congregation** and **Foreign-Language Group** environments each have their own **Default Location**.
 
 ## Reminders
 
 You can set **reminder alerts** for the events that are added to your calendar.
 
-![Reminders](<lib/DLG\_CalendarOptions\_Remiinders.png>)
+![Image](<lib/DLG\_CalendarOptions\_Remiinders.png>)
 
-![Note Icon](<lib/IMG\_Note.png>)Note that *Meeting Schedule Assistant* does not currently support all of the functionality available for reminder alerts.
+![Note Icon](<lib/IMG\_Note.png>)Note: *Meeting Schedule Assistant* does not currently support all reminder alert features available in some calendar systems.
 
-First, set the **interval** to either *Minutes*, *Hours*, *Days* or *Weeks*. Next, **select** the required interval or **type** in your own value. The OK button will be disabled if you enter a value that is too large.
+1. Choose the time unit: **Minutes**, **Hours**, **Days**, or **Weeks**.
+1. Set or type your desired reminder interval.
+- &nbsp;
 
-![Reminders](<lib/DLG\_CalendarOptions\_Reminders\_Google.gif>)
+  - The **OK** button will be disabled if the entered value is too large.
 
-If you are using **Outlook** it will look like this:
+![Screenshot: Google reminder example](<lib/DLG\_CalendarOptions\_Reminders\_Google.gif>)
 
-![Reminders](<lib/DLG\_CalendarOptions\_Reminders\_Outlook.gif>)
+If you are using **Outlook**, reminders will appear like this:
 
-If you are using another calendar system (eg Thunderbird, via ICS file):\
+![Screenshot: Outlook reminder example](<lib/DLG\_CalendarOptions\_Reminders\_Outlook.gif>)
+
+If you are using another calendar system (e.g., **Thunderbird** via ICS file):
+
 ![Image](<lib/DLG\_CalendarOptions\_Reminders\_Thunderbird.png>)
 
 ## Event Descriptions
 
-![Note Icon](<lib/IMG\_Note.png>)Please be aware that the event descriptions for **Sound Rota assignments** are [schedule type](<msa-options-settings#SCHEDULE\_TYPES>) specific.
+![Note Icon](<lib/IMG\_Note.png>)**Note:** Event descriptions for **Sound Rota assignments** are specific to each [schedule type](<msa-options-settings#SCHEDULE\_TYPES>).
 
-You can customize how the events added to your calendar are **described**:
+You can customize how events are described when added to your calendar.
 
 ![calendar snapshot](<lib/DLG\_CalendarOptions\_EventDescriptions2.gif>)
 
-| **Screenshot** | **Information** |
+## Options
+
+![Screenshot: Event descriptions window](<lib/DLG\_CalendarOptions\_EventDescriptions1.png>)
+
+| Setting | Description |
 | --- | --- |
-| ![Event descriptions window](<lib/DLG\_CalendarOptions\_EventDescriptions1.png>) | **Do not include special events** Settings are also provided to **exclude** any special events from your calendar. For example, you might *include* special events when synchronizing your **MWB** schedule, but you might *exclude* special events when synchronizing your **SRR** schedule. **Create Weekend Meeting calendar events** Set this option if you want your **MWB** *Weekend Meeting* information to be included on your calendar. This will include information about the *Public Talk* and *Watchtower Study*. |
-| ![Create individual events for each assignment](<lib/DLG\_CalendarOptions\_EventDescriptions\_Google.png>) | **Create individual events for each assignment** *(Google Calendar only)* This is an advanced option and should only be used if you are familiar with setting up **filters** in **Google Calendar**. ![Note Icon](<lib/IMG\_Note.png>)It is beyond the scope of this help topic to provide further details. However, a **video** has been provided here that explains what it is and how it is used: **Video**: [Setting up filters in Google Calendar](<https://www.dropbox.com/s/7qr8itm33ngc8xb/adding-filters-in-gmail.mp4?dl=0>) |
+| Do not include special events | Choose whether to exclude special events from your calendar. For example, you may include special events in your MWB schedule but exclude them from your SRR schedule. |
+| Create Weekend Meeting calendar events | Adds your MWB Weekend Meeting details to your calendar, including information about the Public Talk and Watchtower Study. |
+| Create individual events for each assignment&nbsp; | *(Google Calendar only)* Creates separate events for each assignment. This is an advanced option for users familiar with Google Calendar filters. ![Note Icon](<lib/IMG\_Note.png>)**Video**: [Setting up filters in Google Calendar](<https://www.dropbox.com/s/7qr8itm33ngc8xb/adding-filters-in-gmail.mp4?dl=0>) |
 
 
-## OK
+## Saving Your Changes
 
-You must close the window with the **OK** button for your changes to be saved.
+You must click **OK** to save any changes made in this window.
