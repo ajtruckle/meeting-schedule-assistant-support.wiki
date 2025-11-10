@@ -49,14 +49,11 @@ You can customize how the events added to your calendar are **described**:
 
 ![calendar snapshot](<lib/DLG\_CalendarOptions\_EventDescriptions2.gif>)
 
-| **Screenshot** |  **Information** |
+| **Screenshot** | **Information** |
 | --- | --- |
 | ![Event descriptions window](<lib/DLG\_CalendarOptions\_EventDescriptions1.png>) | **Do not include special events** Settings are also provided to **exclude** any special events from your calendar. For example, you might *include* special events when synchronizing your **MWB** schedule, but you might *exclude* special events when synchronizing your **SRR** schedule. **Create Weekend Meeting calendar events** Set this option if you want your **MWB** *Weekend Meeting* information to be included on your calendar. This will include information about the *Public Talk* and *Watchtower Study*. |
-| ![Create individual events for each assignment](<lib/DLG\_CalendarOptions\_EventDescriptions\_Google.png>) | **Create individual events for each assignment** *(Google Calendar only)* This is an advanced option and should only be used if you are familiar with setting up **filters** in **Google Calendar**. |
-| ![Note Icon](<lib/IMG\_Note.png>)It is beyond the scope of this help topic to provide further details. However, a **video** has been provided here that explains what it is and how it is used: **Video**: [Setting up filters in Google Calendar](<https://www.dropbox.com/s/7qr8itm33ngc8xb/adding-filters-in-gmail.mp4?dl=0>) |  |
+| ![Create individual events for each assignment](<lib/DLG\_CalendarOptions\_EventDescriptions\_Google.png>) | **Create individual events for each assignment** *(Google Calendar only)* This is an advanced option and should only be used if you are familiar with setting up **filters** in **Google Calendar**. ![Note Icon](<lib/IMG\_Note.png>)It is beyond the scope of this help topic to provide further details. However, a **video** has been provided here that explains what it is and how it is used: **Video**: [Setting up filters in Google Calendar](<https://www.dropbox.com/s/7qr8itm33ngc8xb/adding-filters-in-gmail.mp4?dl=0>) |
 
-
-**Video - Calendars - Create individua events**
 
 ## OK
 
