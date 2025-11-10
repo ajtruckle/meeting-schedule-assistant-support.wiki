@@ -31,9 +31,8 @@ You can set **reminder alerts** for the events that are added to your calendar.
 
 1. Choose the time unit: **Minutes**, **Hours**, **Days**, or **Weeks**.
 1. Set or type your desired reminder interval.
-- &nbsp;
 
-  - The **OK** button will be disabled if the entered value is too large.
+   * The **OK** button will be disabled if the entered value is too large.
 
 ![Screenshot: Google reminder example](<lib/DLG\_CalendarOptions\_Reminders\_Google.gif>)
 
