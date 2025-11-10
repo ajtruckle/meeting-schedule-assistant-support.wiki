@@ -1,6 +1,6 @@
 # Common Settings
 
-The Common calendar settings are available in the Calendar Options window.
+The **Common** calendar settings are available in the **Calendar Options** window.
 
 ![Screenshot: Selecting the “Common calendar settings” property sheet](<lib/DLG\_Calendar\_Common\_Settings\_Feature.png>)
 
