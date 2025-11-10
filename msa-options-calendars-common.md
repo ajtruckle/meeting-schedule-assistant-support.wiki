@@ -17,7 +17,7 @@ These settings are common to all of the supported calendar tools:
 ## Default Location
 
 You can specify a default location for each calendar event. This will typically be the address of your Kingdom Hall.\
-Learn more about the benefits of specifying locations [here](<msa-database-special-events#LOCATION>)..
+Learn more about the benefits of specifying locations [here](<msa-database-special-events#LOCATION>).
 
 ![Note Icon](<lib/IMG\_Note.png>)Note: The **Congregation** and **Foreign-Language Group** environments each have their own **Default Location**.
 
@@ -33,6 +33,8 @@ You can set **reminder alerts** for the events that are added to your calendar.
 1. Set or type your desired reminder interval.
 
    * The **OK** button will be disabled if the entered value is too large.
+
+If you are using **Google**, reminders will appear like this:
 
 ![Screenshot: Google reminder example](<lib/DLG\_CalendarOptions\_Reminders\_Google.gif>)
 
