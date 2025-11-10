@@ -64,6 +64,7 @@
   - [Headings](<msa-options-headings>)
   - [Reminders](<msa-options-reminders>)
   - [Calendar Options](<msa-options-calendars>)
+    - [Common Settings](<msa-options-calendars-common>)
     - [Google Calendar Authorization](<msa-calendars-google-auth>)
     - [Outlook Calendar Authorization](<msa-calendars-outlook-auth>)
   - [Languages](<msa-options-languages>)
