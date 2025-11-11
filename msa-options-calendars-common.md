@@ -10,8 +10,8 @@ The **Common** calendar settings are available in the **Calendar Options** windo
 
 These settings are common to all of the supported calendar tools:
 
-* Google Calendar Sync
-* Outlook Calendar Sync
+* Google Sync
+* Outlook Sync
 * [iCalendar](<https://icalendar.org/> "target=\"\_blank\"") Export (ICS file format)
 
 ## Default Location
