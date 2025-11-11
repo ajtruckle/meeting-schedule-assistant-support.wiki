@@ -2,11 +2,11 @@
 
 **Calendar** **Options** is available from the **Options** menu.
 
-![Options - Calendar Options](<lib/MNU\_Options\_Calendar\_Options.png>)
+![Image](<lib/NewItem 13.png>)
 
 ***
 
-![Calendar Options](<lib/MAP\_DLG\_CalendarOptions.png>)
+![Image](<lib/NewItem 11.png>)
 
 ![Note Icon](<lib/IMG\_Note.png>)Learn more about the **Calendar** **Options** by looking through the rest of this help topic. Or, as an alternative, click on the option you are interested in on the screenshot above.
 

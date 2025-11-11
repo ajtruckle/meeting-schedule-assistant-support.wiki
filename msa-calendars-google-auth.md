@@ -18,7 +18,7 @@ The way Google has set up synchronizing to your calendars requires **authorizati
 
 Press the **Authorise** button to begin the process:
 
-![Google Calendar Options](<lib/Google\_OAuth\_01.png>)
+&nbsp;
 
 ## Step 2
 
