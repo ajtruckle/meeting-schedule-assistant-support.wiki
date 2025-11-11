@@ -1,6 +1,6 @@
 # Calendar Options
 
-**Calendar** **Options** is available from the **Options** menu.
+To open this window, go to **Options** \> **Calendar Options**
 
 ![Options - Calendar Options](<lib/MNU\_Options\_Calendar\_Options.png>)
 
@@ -12,7 +12,9 @@ You can synchronize your assignments with a **Google** or **Outlook** calendar. 
 
 **Note:** You must already have an active Google or Outlook.com (or similar) account to use this feature.
 
-You can also export an **iCalendar (ICS)** file from both editors. iCalendar files can be imported into most calendar applications.
+You can also export an **iCalendar (ICS)** file from both the [Meeting Editor](<mwb-editor>) and [Assignments Editor](<srr-editor>). iCalendar files can be imported into most calendar applications.
+
+The Calendar Options window contains several sections that let you control how synchronization and exports work.
 
 ## Overview
 
