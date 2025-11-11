@@ -17,9 +17,9 @@ Here are some points to remember about **Google** or **Outlook** calendar:
 
 The first thing you must do is **grant permission** for my utilities to access your account.
 
-| ![Connect to Outlook](<lib/DLG\_CalendarOptions\_SignOut.png>)Click on the **Sign In** button. This will show a **pop-up window** for you to sign into your Microsoft account. There is a dedicated help topic providing an overview about the [authentication process](<msa-calendars-outlook-auth>). Please familiarize yourself with it. |
-| --- |
+Click on the **Sign In** button. This will show a **pop-up window** for you to sign into your Microsoft account. There is a dedicated help topic providing an overview about the [authentication process](<msa-calendars-outlook-auth>). Please familiarize yourself with it.
 
+![Image](<lib/DLG\_CalendarOptions\_SignOut.png>)
 
 You should then you should see a list of **available calendars** once you are connected.
 
