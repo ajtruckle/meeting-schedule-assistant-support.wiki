@@ -57,8 +57,6 @@ This setting affects the **visibility** of the events when they are added into y
 
 ![Image](<lib/DLG\_CalendarOptions\_Sensitivity.png>)
 
-![Note Icon](<lib/IMG\_Note.png>)There are times when it will be set to **Calendar default**. Don't be alarmed if it is set to that. It means that your calendar **is** private. Also, this setting will need to be unchecked if you wish to share the calendar with other brothers, otherwise it will simply show "busy" when they try to view your calendar.
-
 If you are using **Outlook.com**, it would look like this:
 
 ![Outlook privacy](<lib/DLG\_CalendarOptions\_Visibility\_Outlook.gif>)
