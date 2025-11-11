@@ -8,51 +8,48 @@
 
 ![Image](<lib/NewItem 12.png>)
 
-Here are some points to remember about **Google** or **Outlook** calendar:
+## General Notes
 
-* Don't make changes in Outlook thinking they will also be made in *Meeting Schedule Assistant*, because it doesn't update that way.
-* You can still have your calendar set as **Private** in the **General Settings** but if the individual events are set to **public** they can be viewed by those you choose to share it with. That way your calendar won't show up in Google search result on the web.
+When using **Google** or **Outlook** calendars, please keep the following in mind:
 
-## Connect to Outlook
+* **Do not make changes directly in Google or Outlook** expecting them to sync with **Meeting Schedule Assistant** — synchronization does not work that way.
+* You can keep your **calendar private** in General Settings. However, if you set individual events to **public**, they can be viewed by those you choose to share the link with.\
+This ensures your calendar remains hidden from public Google search results while still being shareable.
 
-The first thing you must do is **grant permission** for my utilities to access your account.
+## Connecting to Outlook
 
-Click on the **Sign In** button. This will show a **pop-up window** for you to sign into your Microsoft account. There is a dedicated help topic providing an overview about the [authentication process](<msa-calendars-outlook-auth>). Please familiarize yourself with it.
+Before you can sync your schedule, you must **grant permission** for the utilities to access your Microsoft account.
 
-![Image](<lib/DLG\_CalendarOptions\_SignOut.png>)
+1. Click **Sign In**.\
+![Image](<lib/DLG\_CalendarOptions\_SignOut.png>)\
+A pop-up window will appear for you to sign in to your Microsoft account.\
+*(See the dedicated help topic for more details about the [authentication process*](<msa-calendars-outlook-auth>)*.)*
+1. Once connected, a **list of available calendars** will appear.
+1. You can disconnect at any time by clicking **Sign Out**.
 
-You should then you should see a list of **available calendars** once you are connected.
-
-At any time in the future you can click on **Sign Out** to disconnect from your account.
-
-![Note Icon](<lib/IMG\_Note.png>)However, please understand that this will **not** remove my application from your online profile. Should you ever want to do that you must manually log into your Google account and remove it.
+**Note:** Signing out does **not** remove the application from your online profile.\
+To fully remove access, you must manually log in to your Google or Microsoft account and revoke the permission.
 
 ## Synchronization mode
 
-There are three settings to choose from:
+There are three synchronization modes available:
 
 ![Sync Mode](<lib/DLG\_CalendarOptions\_SyncMode.png>)
 
 * **None**\
-Choose this setting to switch off synchronization completely.
+Turns off synchronization completely.
 * **Automatic**\
-Select this setting if you would like Meeting Schedule Assistant to keep your calendar up to date automatically.\
-This will affect the following operations:
-
-  * [Saving](<srr-editor-menus#SAVE>) a Sound Rota Report (SRR)
-  * [Saving](<mwb-editor-file-menu#SAVE>) a Meeting Workbook (MWB) schedule
-
+Keeps your calendar automatically up to date whenever you save a **Sound Rota Report (SRR)** or a **Meeting Workbook (MWB)** schedule.
 * **Prompt**\
-Select this setting if you prefer to choose when to send data to your calendar.\
-You will be prompted each time you save your reports.
+Asks you each time you save a report whether to send updates to your calendar.
 
-## Calendar to use
+## Selecting a Calendar
 
-Once you have connected to your account you should see a list of **available calendars** to use.
+Once signed in, you’ll see a list of available calendars.
 
 ![Image](<lib/DLG\_CalendarOptions\_CalendarToUse.png>)
 
-Select the **calendar** that you would like to use with *Meeting Schedule Assistant.* All events will be maintained using this calendar.
+Choose the one you want **Meeting Schedule Assistant** to use — all scheduled events will be added to this calendar.
 
 ## Set sensitivity to private
 
