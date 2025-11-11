@@ -36,11 +36,11 @@ You can set **reminder alerts** for the events that are added to your calendar.
 
 If you are using **Google**, reminders will appear like this:
 
-![Screenshot: Google reminder example](<lib/DLG\_CalendarOptions\_Reminders\_Google.gif>)
+![Screenshot: Google reminder example](<lib/DLG\_CalendarOptions\_Reminders\_Google.png>)
 
 If you are using **Outlook**, reminders will appear like this:
 
-![Screenshot: Outlook reminder example](<lib/DLG\_CalendarOptions\_Reminders\_Outlook.gif>)
+![Screenshot: Outlook reminder example](<lib/DLG\_CalendarOptions\_Reminders\_Outlook.png>)
 
 If you are using another calendar system (e.g., **Thunderbird** via ICS file):
 
@@ -52,7 +52,7 @@ If you are using another calendar system (e.g., **Thunderbird** via ICS file):
 
 | Setting | Description |
 | --- | --- |
-| Event Descriptions | You can customize how events are described when added to your calendar. **Note:** Event descriptions for **Sound Rota assignments** are specific to each [schedule type](<msa-options-settings#SCHEDULE\_TYPES>). |
+| Event Descriptions | You can customize how events are described when added to your calendar. **Note:** Event descriptions for Duty assignments are unique to each [schedule type](<msa-options-settings#SCHEDULE\_TYPES>). Adjusting them in one schedule type will not affect others. |
 | Do not include special events | Choose whether to exclude special events from your calendar. For example, you may include special events in your MWB schedule but exclude them from your SRR schedule. |
 | Create Weekend Meeting calendar events | *(Outlook Calendar and ICS Export only)* Adds your MWB Weekend Meeting details to your calendar, including information about the Public Talk and Watchtower Study. |
 | Create individual events for each assignment&nbsp; | *(Google Calendar only)* Creates separate events for each assignment. This is an advanced option for users familiar with Google Calendar filters. Video: [Setting up filters in Google Calendar](<https://www.dropbox.com/s/7qr8itm33ngc8xb/adding-filters-in-gmail.mp4?dl=0>) |
