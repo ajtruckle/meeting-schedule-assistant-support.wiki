@@ -29,12 +29,21 @@ Exports the schedule as a **PDF** file. Use the **PDF Settings** window to custo
 
 ![Notes Icon](<lib/IMG\_Note.png>)You can also [print](<mwb-editor-file-menu#PRINT\_PREVIEW>) the schedule as a PDF file. With this method you will be able to see a **preview** of what the PDF document will look like and can make adjustments to the settings as required.
 
-&nbsp;
+### PDF Settings
 
-| PDF Settings ![PDF Settings window](<lib/MNU\_Item\_Export\_Pdf\_Settings.png>) You can change the look and feel of the PDF document: *Layout* *Paper size* *Scale* *Margins* *Background graphics* Clicking the **Export** button from here is like choosing **PDF** on the Export sub-menu. |
-| --- |
-| ![Notes Icon](<lib/IMG\_Note.png>)The **PDF Settings** are only used when you are exporting to PDF from the **Export** menu. |
+![PDF Settings window](<lib/MNU\_Item\_Export\_Pdf\_Settings.png>)
 
+You can change the look and feel of the PDF document:
+
+* *Layout*
+* *Paper size*
+* *Scale*
+* *Margins*
+* *Background graphics*
+
+Clicking the **Export** button from here is like choosing **PDF** on the Export sub-menu.
+
+![Notes Icon](<lib/IMG\_Note.png>)The **PDF Settings** are only used when you are exporting to PDF from the **Export** menu.
 
 ## S-89 Data
 
