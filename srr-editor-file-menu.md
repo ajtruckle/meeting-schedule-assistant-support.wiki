@@ -81,4 +81,4 @@ Please also be aware that each browser might handle the **page break** syntax di
 
 Displays the **Print** window with a preview. Find out more about printing in the [Printing Schedules](<mwb-editor-file-print>) (Meeting Editor) help topic.
 
-![Note Icon](<lib/IMG\_Note.png>)Printing can only be done when the the [Preview Tab](<srr-editor-preview-tab>) active.
+![Note Icon](<lib/IMG\_Note.png>)Printing can only be done when the [Preview Tab](<srr-editor-preview-tab>) is active.
