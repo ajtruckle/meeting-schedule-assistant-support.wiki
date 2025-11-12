@@ -1,4 +1,4 @@
-# Google Calendar Authorization
+# Authorization
 
 To utilize the **Google Calendar** feature, you’ll need an existing valid **Google account**. Afterwards, you’ll **authorize** my application to access your calendars. Typically, this authorization process only needs to be completed **once**.&nbsp;
 
