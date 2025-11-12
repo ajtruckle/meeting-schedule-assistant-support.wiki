@@ -1,4 +1,4 @@
-# Outlook Calendar Authorization
+# Authorization
 
 To utilize the **Outlook Calendar** feature, you’ll need an existing valid **Outlook / Hotmail account**. Afterwards, you’ll **authorize** my application to access your calendars. Typically, this authorization process only needs to be completed **once**.&nbsp;
 
