@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.4 - 2026 Edition (xx.11.2025)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 51, 72, 85 and 88 are now available in Gujarati.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.3 - 2026 Edition (13.10.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **New Feature – Reset Meeting Assignments:** A new option, **Reset Meeting Assignments**, has been added to the [Edit](<mwb-editor-edit-menu#RESET>) menu in the **Meeting Editor**. This allows you to clear selected meeting assignments for one or more weeks — ideal for removing outdated or incorrect entries before rescheduling. For step-by-step guidance, refer to the&nbsp; [Reset Meeting Assignments](<mwb-editor-edit-reset>) instructions.
