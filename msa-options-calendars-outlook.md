@@ -8,15 +8,7 @@
 
 ![Image](<lib/NewItem 12.png>)
 
-## General Notes
-
-When using **Google** or **Outlook** calendars, please keep the following in mind:
-
-* **Do not make changes directly in Google or Outlook** expecting them to sync with **Meeting Schedule Assistant** — synchronization does not work that way.
-* You can keep your **calendar private** in General Settings. However, if you set individual events to **public**, they can be viewed by those you choose to share the link with.\
-This ensures your calendar remains hidden from public Google search results while still being shareable.
-
-## Connecting to Outlook
+## Connect to Outlook
 
 Before you can sync your schedule, you must **grant permission** for the utilities to access your Microsoft account.
 
@@ -43,7 +35,7 @@ Keeps your calendar automatically up to date whenever you save a **Sound Rota Re
 * **Prompt**\
 Asks you each time you save a report whether to send updates to your calendar.
 
-## Selecting a Calendar
+## Calendar to Use
 
 Once signed in, you’ll see a list of available calendars.
 
