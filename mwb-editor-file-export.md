@@ -8,11 +8,16 @@
 
 The schedule can be exported in several different formats:
 
+* [ICS](<mwb-editor-file-export#ICS>)
 * [HTML](<mwb-editor-file-export#HTML>)
-* [PDF](<mwb-editor-file-export#PDF>)&nbsp;
-* [S89 Data](<mwb-editor-file-export#S89\_DATA>)&nbsp;
+* [PDF](<mwb-editor-file-export#PDF>)
+* [S89 Data](<mwb-editor-file-export#S89\_DATA>)
 
 ![Notes Icon](<lib/IMG\_Note.png>)S-89 x1\|x4 Data: Use these export formats if you want to use third-party software (e.g. [PDF-XChange Editor](<https://www.tracker-software.com/product/pdf-xchange-editor> "target=\"\_blank\"")) to create individual S-89 slips in bulk. See the help topic [S-89 Assignment Slip Data](<mwb-editor-export-s89-data>) for more information about exporting slip data.&nbsp;
+
+## iCalendar (ICS)
+
+Exports one or more meeting dates to an **iCalendar** (ICS) file. These files can be imported into many calendar applications (e.g. Thunderbird, Google Calendar, Outlook or Yahoo) because the format is a universal standard.
 
 ## HTML
 
