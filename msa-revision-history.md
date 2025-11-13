@@ -4,6 +4,7 @@
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 51, 72, 85 and 88 are now available in Gujarati.
 * ![Image](<lib/IMG\_New.png>) You can now export data to the **iCalendar (ICS) file format** directly from both the [Meeting Editor](<mwb-editor-file-menu#EXPORT>) and [Assignment Editor](<srr-editor-file-menu#EXPORT>), making it easier to share schedules with external calendar applications.
+* ![Image](<lib/IMG\_New.png>) The **Calendar Options** window has been improved. A new [Common Settings](<msa-options-calendars-common>) page has been added and is shared by all calendar features (such as Outlook, Google, and iCalendar).
 
 - ![Image](<lib/IMG\_Bug.png>) Resolved a bug that occurred during startup when reading the special event database. The "All Day" setting was not being processed correctly, which led the Meeting Editor to incorrectly indicate that special events had been updated.
 
