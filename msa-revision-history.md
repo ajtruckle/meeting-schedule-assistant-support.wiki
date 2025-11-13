@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.4 - 2026 Edition (xx.11.2025)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.4 - 2026 Edition (13.11.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 51, 72, 85 and 88 are now available in Gujarati.
 * ![Image](<lib/IMG\_New.png>) You can now export data to the **iCalendar (ICS) file format** directly from both the [Meeting Editor](<mwb-editor-file-menu#EXPORT>) and [Assignment Editor](<srr-editor-file-menu#EXPORT>), making it easier to share schedules with external calendar applications.
