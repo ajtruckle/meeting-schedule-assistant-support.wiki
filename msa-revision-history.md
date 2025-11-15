@@ -1,5 +1,11 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.5 - 2026 Edition (15.11.2025)
+
+* ![Image](<lib/IMG\_Bug.png>) Fixed: Resolved an issue where dark mode users were getting a dark background on printed output. This was caused by enabling WebView2’s “default background colour” feature to prevent the initial flash before the viewer initialized, which inadvertently made the dark background part of the printed content. The change has now been reverted — although the viewer may momentarily flash again, printed pages will display correctly.
+
+- Internal: Updated **WebView2** NuGet package.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.4 - 2026 Edition (13.11.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 51, 72, 85 and 88 are now available in Gujarati.
@@ -8,7 +14,7 @@
 
 - ![Image](<lib/IMG\_Bug.png>) Resolved a bug that occurred during startup when reading the special event database. The "All Day" setting was not being processed correctly, which led the Meeting Editor to incorrectly indicate that special events had been updated.
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.3 - 2026 Edition (13.10.2025)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.3 - 2026 Edition (23.10.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **New Feature – Reset Meeting Assignments:** A new option, **Reset Meeting Assignments**, has been added to the [Edit](<mwb-editor-edit-menu#RESET>) menu in the **Meeting Editor**. This allows you to clear selected meeting assignments for one or more weeks — ideal for removing outdated or incorrect entries before rescheduling. For step-by-step guidance, refer to the&nbsp; [Reset Meeting Assignments](<mwb-editor-edit-reset>) instructions.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **New Feature – Check for Latest Schedule Info:** You can now access the[ Check for Latest Schedule Information](<mwb-editor-help-menu#CHECK\_FOR\_MWB\_DATA>) feature directly from the Help menu inside the **Meeting Editor**. This makes it easier to verify whether newer Meeting Workbook data is available to request — without switching back to the main window.
