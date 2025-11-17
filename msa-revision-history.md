@@ -1,5 +1,12 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.6 - 2026 Edition (xx.11.2025)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 162 now available in Cinyanja. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/169> "target=\"\_blank\""))
+
+- Internal: Updated internal libraries ([Scintilla](<https://www.scintilla.org/> "target=\"\_blank\"") version 5.5.8).
+- Internal: Updated internal libraries ([Lexilla](<https://www.scintilla.org/Lexilla.html> "target=\"\_blank\"") version 5.4.6).
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.5 - 2026 Edition (15.11.2025)
 
 * ![Image](<lib/IMG\_Bug.png>) Fixed: Resolved an issue where dark mode users were getting a dark background on printed output. This was caused by enabling WebView2’s “default background colour” feature to prevent the initial flash before the viewer initialized, which inadvertently made the dark background part of the printed content. The change has now been reverted — although the viewer may momentarily flash again, printed pages will display correctly.

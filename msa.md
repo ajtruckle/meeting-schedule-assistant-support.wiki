@@ -136,6 +136,8 @@ The **News and Articles** feed provides timely updates and insights related to *
 
 The Week Overview changes as you click different dates from week to week. You can make the summary panel larger by resizing the window as needed.
 
+Use the ◀️ / ▶️ arrows to quickly move between weeks.
+
 ![Summary Panel](<lib/DLG\_MSA\_SummaryPanel.png>)
 
 ![Notes Icon](<lib/IMG\_Note.png>)The information that is displayed in this summary panel is obtained from the **Assignment History** database.
