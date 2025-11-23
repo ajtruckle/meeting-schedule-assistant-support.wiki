@@ -1,11 +1,13 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.6 - 2026 Edition (xx.11.2025)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.6 - 2026 Edition (23.11.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 162 now available in Cinyanja. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/169> "target=\"\_blank\""))
-
-- Internal: Updated internal libraries ([Scintilla](<https://www.scintilla.org/> "target=\"\_blank\"") version 5.5.8).
-- Internal: Updated internal libraries ([Lexilla](<https://www.scintilla.org/Lexilla.html> "target=\"\_blank\"") version 5.4.6).
+* ![Image](<lib/IMG\_New.png>) It is now possible to [navigate](<msa#WEEK\_OVERVIEW>) between history weeks on the main application window.
+* Internal: Updated internal libraries ([Scintilla](<https://www.scintilla.org/> "target=\"\_blank\"") version 5.5.8).
+* Internal: Updated internal libraries ([Lexilla](<https://www.scintilla.org/Lexilla.html> "target=\"\_blank\"") version 5.4.6).
+* Internal: Updated **Google Calendar Interface** NuGet Packages.
+* Internal: Updated **MSA Tools** NuGet Packages.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.5 - 2026 Edition (15.11.2025)
 
