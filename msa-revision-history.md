@@ -1,5 +1,14 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.8 - 2026 Edition (01.01.2026)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 162 now available in Haitian Creole. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/169> "target=\"\_blank\""))
+* Internal: Updated **WebView2** NuGet package.
+
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.7 - 2026 Edition (01.12.2025)
+
+* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) Better dark mode handling when [showing assignment conflicts](<srr-editor-auto-assign-menu#CONFLICTS>) in the **Assignments Editor**, improving clarity and readability.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.6 - 2026 Edition (23.11.2025)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 162 now available in Cinyanja. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/169> "target=\"\_blank\""))

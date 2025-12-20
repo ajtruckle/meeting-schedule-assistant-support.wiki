@@ -34,6 +34,7 @@
     - [Importing Data from Deckhand](<msa-publishers-db-import-deck>)
   - [Field Ministry Manager](<msa-field-ministry-manager>)
   - [Field Service Group Manager](<msa-group-manager>)
+  - [Meeting Attendance](<msa-meeting-attendance>)
   - [Public Talks](<msa-database-publictalks>)
     - [Manage](<msa-talkdb-manage-public-talks>)
   - [Special Events](<msa-database-special-events>)
