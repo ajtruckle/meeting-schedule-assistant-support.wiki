@@ -26,6 +26,8 @@ prefixed templates are designed to display information from the [Congregations](
 prefixed templates are designed to display information from the [Publishers](<msa-database-publishers#REPORT\_VIEWER>) database.
 * **TalkDB**\
 prefixed templates are designed to display information from the [Public Talks](<msa-database-publishers#REPORT\_VIEWER>) database.
+* AttendDB\
+prefixed templates are designed to display **Meeting Attendance** information.
 
 ## Import
 
@@ -43,6 +45,7 @@ Use this window to specify the type of report to create and what information to 
 * **Congregations**: Displays the **Congregations** [Setup](<msa-congdb-report-viewer-setup>) window.&nbsp;
 * **Publishers**: Displays the **Publishers** [Setup](<msa-pubdb-report-viewer-setup>) window.
 * **Public Talks**: Displays the **Public Talks** [Setup](<msa-talkdb-report-viewer-setup>) window.&nbsp;
+* **Meeting Attendance**: Displays the **Meeting Attendance** Setup window.
 
 ## Print
 
