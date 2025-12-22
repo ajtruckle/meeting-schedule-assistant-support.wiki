@@ -1,8 +1,8 @@
 # Meeting Attendance XML Sample
 
-&nbsp;
+Here is a sample Meeting Attendance XML file: This is used in the Report Viewer when the Meeting Attendance tab is selected.
 
 &nbsp;
 
-Meeting Attendance Sample XML
+[Sample Meeting Attendance XML](<https://gist.github.com/ajtruckle/2f04c4149c845b54eaa87058cb9756d5> "target=\"\_blank\"")
 
