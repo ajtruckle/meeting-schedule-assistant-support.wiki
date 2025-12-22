@@ -161,6 +161,8 @@
     - [Chairman's Worksheet](<msa-advance-mwb-chairman>)
     - [Weekend Meeting Worksheet](<msa-advance-mwb-weekend>)
     - [Exporting to HTML](<msa-advance-mwb-export-html>)
+  - [Report Viewer](<msa-advanced-report-viewer>)
+    - [Meeting Attendance XML Sample](<msa-advanced-report-view-attend>)
   - [Special Events](<msa-advanced-events>)
     - [Cascade Style Sheets](<msa-advanced-events-css>)
   - [Labels Database](<msa-advanced-labelsinfo>)
