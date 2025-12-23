@@ -1,22 +1,55 @@
-# Meeting Attendance XML Sample
+# Meeting Attendance XML Structure
 
-This is a great idea. Reducing the XML to a structural skeleton makes it much easier for developers or users to understand the hierarchy without getting lost in the numbers.
+The actual meeting attendance data is held within the **Congregations** database. However, the **Report Viewer** makes this data available in a friendlier XML format for generating reports. Having a good understanding of this XML structure is useful if you want to customize the built-in reports or write your own using XSLT.
 
-## &#49;. Reduced XML Structural Sample
+## &#49;. The Main Container
 
-This sample retains the namespace, attributes, and nested hierarchy while removing redundant monthly and meeting-level entries.
+Everything is housed inside a master record called **MeetingAttendance**. Think of this as the digital "folder" that holds all the settings and data for your specific report.
+
+## &#50;. Report Settings
+
+The **Settings** section tells the software how to behave. It includes:
+
+* **Language \& Direction:** Ensures the text reads correctly (e.g., English, Left-to-Right).
+* **Current Date:** A specific "Today" marker used to tell the report when it was generated.
+
+## &#51;. The Reporting Timeframe
+
+The **Period** section is the most important part of the data. It defines the "Window of Time" the report covers.
+
+* **Averages for the Whole Period:** At the top of this section, you will find the calculated average for the *entire* duration (usually 12 months).
+* **Monthly Groups:** Inside the Period, data is broken down into **Month** containers.
+
+## &#52;. How Monthly Data is Organized
+
+Each **Month** container acts as a sub-folder. It includes:
+
+* **Monthly Averages:** The software calculates a specific average for just that month's Midweek and Weekend meetings.
+* **Individual Meeting Records:** Every single meeting is listed here as a **Meeting** entry.
+
+## &#53;. Anatomy of a Meeting Entry
+
+Each meeting entry contains the specific "raw numbers" for that day:
+
+* **Meeting Type:** Labelled as either "Midweek" or "Weekend" so the software knows which average to update.
+* **Attendance Splits:** It tracks **In-Person**, **Online**, and the **Total** (the sum of both).
+* **Detailed Date Labels:** To make the report look nice, the data includes "friendly" date labels, such as the full name of the day (e.g., "Thursday") and its short version (e.g., "Thu").
+
+***
+
+## Data Structure Sample
+
+Below is a simplified example of how this looks "under the hood." It shows one month with two different meeting types to illustrate the pattern.
+
+&nbsp;
 
 \<?xml version="1.0" encoding="UTF-8"?\>
-
-\<?xml-stylesheet type="text/xsl" href="AttendDB--AveragesByMonth.xsl"?\>
 
 \<MeetingAttendance xmlns="http://www.publictalksoftware.co.uk/msa"\>
 
 &nbsp; &nbsp; \<Settings\>
 
 &nbsp; &nbsp; &nbsp; &nbsp; \<LanguageCode\>en\</LanguageCode\>
-
-&nbsp; &nbsp; &nbsp; &nbsp; \<Direction\>ltr\</Direction\>
 
 &nbsp; &nbsp; &nbsp; &nbsp; \<Today Day="22" Month="12" Year="2025"\>22/12/2025\</Today\>
 
@@ -28,21 +61,17 @@ This sample retains the namespace, attributes, and nested hierarchy while removi
 
 &nbsp; &nbsp; &nbsp; &nbsp; \<Average\>
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Midweek\>111.42\</Midweek\>
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Weekend\>113.04\</Weekend\>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Midweek\>111.42\</Midweek\> \<Weekend\>113.04\</Weekend\>
 
 &nbsp; &nbsp; &nbsp; &nbsp; \</Average\>
 
 &nbsp;
 
-&nbsp; &nbsp; &nbsp; &nbsp; \<Month value="9" year="2024" name="September" short="Sep"\>
+&nbsp; &nbsp; &nbsp; &nbsp; \<Month value="9" year="2024" name="September"\>
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Average\>
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Midweek\>114.75\</Midweek\>
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Weekend\>116.00\</Weekend\>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Midweek\>114.75\</Midweek\> \<Weekend\>116.00\</Weekend\>
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</Average\>
 
@@ -56,7 +85,7 @@ This sample retains the namespace, attributes, and nested hierarchy while removi
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Total\>106\</Total\>
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Date Day="5" DayShort="Thu" DayFull="Thursday" Month="9" Year="2024"\>Thu, Sep 05\</Date\>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Date DayFull="Thursday"\>Thu, Sep 05\</Date\>
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</Meeting\>
 
@@ -70,7 +99,7 @@ This sample retains the namespace, attributes, and nested hierarchy while removi
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Total\>117\</Total\>
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Date Day="1" DayShort="Sun" DayFull="Sunday" Month="9" Year="2024"\>Sun, Sep 01\</Date\>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Date DayFull="Sunday"\>Sun, Sep 01\</Date\>
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</Meeting\>
 
@@ -80,55 +109,3 @@ This sample retains the namespace, attributes, and nested hierarchy while removi
 
 \</MeetingAttendance\>
 
-&nbsp;
-
-***
-
-## &#50;. Advanced Help Topic: XML Structure Overview
-
-### Overview
-
-The **Meeting Attendance XML** format is designed to store and report on congregation attendance metrics over a defined period. It utilizes a hierarchical structure that segregates metadata (Settings) from raw and calculated data (Period).
-
-### Schema Hierarchy
-
-| **Element** | **Level** | **Description** |
-| --- | --- | --- |
-| \<MeetingAttendance\> | Root | The primary container. Includes the xmlns namespace. |
-| \<Settings\> | &#49; | Contains UI and localization metadata like language and report date. |
-| \<Period\> | &#49; | Defines the data scope using startYear, startMonth, and months duration. |
-| \<Month\> | &#50; | A logical grouping of meetings. Contains attributes for sorting and display. |
-| \<Meeting\> | &#51; | The granular data point for a specific service or event. |
-
-
-### Component Details
-
-#### &#49;. The Period Element
-
-The \<Period\> element acts as a wrapper for all statistical data.
-
-* **Attributes:** It defines the chronological start and the span of the report.
-* **Global Averages:** The first \<Average\> child of \<Period\> represents the calculated mean for the *entire* duration defined in the attributes.
-
-#### &#50;. The Month Element
-
-Each \<Month\> node acts as a sub-total container.
-
-* **Calculation Scope:** The \<Average\> within a \<Month\> represents only the meetings contained inside that specific node.
-* **Attributes:** Includes value (numerical month) and name (string) for flexible XSLT transformations.
-
-#### &#51;. The Meeting Entry
-
-This is the lowest level of data.
-
-* **Type Attribute:** Differentiates between Midweek and Weekend services, which allows for separate averaging logic.
-* **Data Points:** Contains \<InPerson\>, \<Online\>, and \<Total\> counts.
-* **Date Node:** While the parent \<Meeting\> has a Day attribute, the child \<Date\> element provides a rich set of attributes (DayShort, DayFull, etc.) to support diverse localized formatting in XSLT stylesheets without requiring external logic.
-
-### Formatting \& Stylesheets
-
-The XML header includes a processing instruction for AttendDB--AveragesByMonth.xsl. This suggests that the XML is designed to be viewed directly in a web browser or processed via an XSLT engine to generate a visual report.
-
-> **Note:** When modifying values, ensure that the \<Total\> value equals the sum of \<InPerson\> and \<Online\> to maintain data integrity across reports.
-
-Would you like me to create an XSLT template that could transform this XML into a clean HTML table?
