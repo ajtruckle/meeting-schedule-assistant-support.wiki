@@ -61,7 +61,9 @@ Below is a simplified example of how this looks "under the hood." It shows one m
 
 &nbsp; &nbsp; &nbsp; &nbsp; \<Average\>
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Midweek\>111.42\</Midweek\> \<Weekend\>113.04\</Weekend\>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Midweek\>111.42\</Midweek\>
+
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<Weekend\>113.04\</Weekend\>
 
 &nbsp; &nbsp; &nbsp; &nbsp; \</Average\>
 
