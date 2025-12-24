@@ -107,6 +107,10 @@ Represents a single meeting's attendance data.
 
 ## Example Usage
 
+For a complete, working example of this XML structure with actual data, see the [MeetingAttendance XML Sample Document](<msa-advanced-attend-xml-sample>).
+
+Basic structure overview:
+
 \<?xml version="1.0" encoding="UTF-8"?\>
 
 \<?xml-stylesheet type="text/xsl" href="AttendDB--AveragesByMonth.xsl"?\>
