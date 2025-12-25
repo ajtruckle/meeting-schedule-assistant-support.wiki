@@ -162,6 +162,7 @@
     - [Weekend Meeting Worksheet](<msa-advance-mwb-weekend>)
     - [Exporting to HTML](<msa-advance-mwb-export-html>)
   - [Report Viewer](<msa-advanced-report-viewer>)
+    - [Public Talk XML Schema Documentation](<msa-advanced-talk-xml-schema>)
     - [Meeting Attendance XML Schema Documentation](<msa-advanced-attend-xml-schema>)
       - [Sample](<msa-advanced-attend-xml-sample>)
   - [Special Events](<msa-advanced-events>)
