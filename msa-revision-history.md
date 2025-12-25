@@ -2,10 +2,13 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.2.0 - 2026 Edition (01.01.2026)
 
-* ![Image](<lib/IMG\_New.png>) [Meeting Attendance](<msa-meeting-attendance>) window with calendar-based date selection, automatic totals and averages, and report generation via the **Database Report Viewer**.
-* ![Image](<lib/IMG\_New.png>) **Database Report Viewer** updated to support Meeting Attendance data, including a new **tab**, a new [setup](<msa-attend-report-viewer-setup>) window, and two built-in reports (**Averages by Month** and **Averages by Period**).
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Song 162 now available in Haitian Creole. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/169> "target=\"\_blank\""))
-* Internal: Updated **WebView2** NuGet package.
+* ![Image](<lib/IMG\_New.png>) [Meeting Attendance](<msa-meeting-attendance>): Added a new window featuring calendar-based date selection, automatic totals/averages, and integration with the **Database Report Viewer**.
+* ![Image](<lib/IMG\_New.png>) **Database Report Viewer**: Updated to support Meeting Attendance data, including a new dedicated tab, [setup](<msa-attend-report-viewer-setup>) window, and two built-in reports (*Averages by Month* and *Averages by Period*).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Added Song 162 in Haitian Creole.. (Based on GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/169> "target=\"\_blank\""))
+
+- ![Image](<lib/IMG\_Bug.png>) UI: Resolved an issue in dark mode where the focus rectangle was misaligned with the text labels.
+
+* **Internal**: Updated WebView2 NuGet package to the latest version.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.1.7 - 2026 Edition (01.12.2025)
 
