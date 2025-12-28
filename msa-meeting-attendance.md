@@ -11,7 +11,7 @@ You can open this window in either of the following ways:
 * From the **Database** menu, select **Meeting Attendance**
 * Click the **Meeting Attendance** toolbar icon
 
-> 📌 **Important:**\
+📌 **Important:**\
 You must have already added your **local congregation** to the Congregation Database for this feature to work.\
 If no local congregation is found, a popup message will appear with a convenient shortcut to open the **Congregation Manager**.
 
