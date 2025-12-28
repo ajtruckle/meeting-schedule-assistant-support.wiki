@@ -60,6 +60,9 @@ This produces dates such as:
 
 Sun, Dec 21
 
+📌 Tip\
+Find out more about [Custom Date Formats](<msa-options-settings-dateformat>).
+
 ### Date Preview
 
 Below the format field, a preview drop-down shows how dates will appear using the selected format.
