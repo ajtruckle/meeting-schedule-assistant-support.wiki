@@ -26,8 +26,8 @@ prefixed templates are designed to display information from the [Congregations](
 prefixed templates are designed to display information from the [Publishers](<msa-database-publishers#REPORT\_VIEWER>) database.
 * **TalkDB**\
 prefixed templates are designed to display information from the [Public Talks](<msa-database-publishers#REPORT\_VIEWER>) database.
-* AttendDB\
-prefixed templates are designed to display **Meeting Attendance** information.
+* **AttendDB**\
+prefixed templates are designed to display [Meeting Attendance](<msa-meeting-attendance>) information.
 
 ## Import
 
