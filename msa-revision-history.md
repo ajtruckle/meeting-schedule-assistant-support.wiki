@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.2.0 - 2026 Edition (01.01.2026)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.2.0 - 2026 Edition (29.12.2025)
 
 * ![Image](<lib/IMG\_New.png>) [Meeting Attendance](<msa-meeting-attendance>): Added a new window featuring calendar-based date selection, automatic totals/averages, and integration with the **Database Report Viewer**.
 * ![Image](<lib/IMG\_New.png>) **Database Report Viewer**: Updated to support Meeting Attendance data, including a new dedicated tab, [setup](<msa-attend-report-viewer-setup>) window, and two built-in reports (*Averages by Month* and *Averages by Period*).
