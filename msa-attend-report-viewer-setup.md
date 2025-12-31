@@ -8,7 +8,7 @@ This window allows you to configure how the **Meeting Attendance** report is gen
 
 ## Built-in Reports
 
-The Report Viewer includes two built-in reports that determine how attendance data is grouped and averaged:
+The Report Viewer includes three built-in reports that determine how attendance data is grouped and averaged:
 
 * **Averages by Month**\
 This report displays all attendance figures for the selected month and calculates **separate averages for each meeting** within that month.
