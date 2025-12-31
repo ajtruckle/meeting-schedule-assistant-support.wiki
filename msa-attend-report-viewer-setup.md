@@ -14,6 +14,8 @@ The Report Viewer includes two built-in reports that determine how attendance da
 This report displays all attendance figures for the selected month and calculates **separate averages for each meeting** within that month.
 * **Averages by Period**\
 This report summarizes attendance **totals for each month** across the selected period and calculates **one combined average per meeting** for the entire period.
+* **Trends Chart**\
+This report provides a visual timeline of attendance across the selected period. It features an interactive line graph where you can hover over data points to see specific figures.
 
 These reports use the date range and formatting options defined in the **Setup** window.
 

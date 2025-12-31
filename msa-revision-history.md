@@ -1,5 +1,10 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.2.1 - 2026 Edition (1.1.2026)
+
+* ![Image](<lib/IMG\_New.png>) **New Attendance Trends Report:** Added a new interactive "Trends Chart" report. This report uses a dynamic line graph to visualize attendance patterns over time, featuring interactive tooltips that display specific figures when hovering over data points.
+* ![Image](<lib/IMG\_New.png>) **Data Accuracy Optimization**: Updated attendance reports and average calculations to automatically exclude meetings with zero attendance. This ensures that averages remain accurate and that trend charts are not skewed by missing data or cancelled meetings due to special events like the Memorial.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.2.0 - 2026 Edition (29.12.2025)
 
 * ![Image](<lib/IMG\_New.png>) [Meeting Attendance](<msa-meeting-attendance>): Added a new window featuring calendar-based date selection, automatic totals/averages, and integration with the **Database Report Viewer**.
