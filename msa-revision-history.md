@@ -71,5 +71,5 @@
 
 [](<MARKDOWN>)
 
-[Meeting Schedule Assistant 25.0](<Newtopic>)
+[Meeting Schedule Assistant 25.0](<msa-revision-history-v25>)
 
