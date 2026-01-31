@@ -1,5 +1,10 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.2.2 - 2026 Edition (31.1.2026)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 1 and 79 are now available in Gujarati.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Update Arabic outlines: 47, 63, 112 and 131.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.2.1 - 2026 Edition (1.1.2026)
 
 * ![Image](<lib/IMG\_New.png>) **New Attendance Trends Report:** Added a new interactive "Trends Chart" report. This report uses a dynamic line graph to visualize attendance patterns over time, featuring interactive tooltips that display specific figures when hovering over data points.
