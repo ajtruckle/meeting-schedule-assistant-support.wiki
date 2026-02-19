@@ -29,11 +29,11 @@ Each outline displays:
 
 The Category Filter appears above the Public Talks list and allows you to quickly narrow the list by outline category.
 
-* ### When no category is selected, all talks are displayed.
-* ### When you click a specific category, only talks belonging to that category are shown.
-* ### The filter applies instantly and does not affect any of your congregation‑specific data (Count, Notes, Last given, etc.).
+* When **no category** is selected, all talks are displayed.
+* When you click a **specific category**, only talks belonging to that category are shown.
+* The filter applies instantly and does not affect any of your congregation‑specific data (Count, Notes, Last given, etc.).
 
-### Use this filter to quickly locate talks within a particular theme, such as Family/Youth, Christian Living, Prophecy, or any other category defined in the database.
+Use this filter to quickly locate talks within a particular theme, such as Family/Youth, Christian Living, Prophecy, or any other category defined in the database.
 
 ### Double-click behaviour
 
@@ -65,6 +65,10 @@ Submit all pending updates you have created.
 Remove all pending updates without sending.
 
 These options replace the older “Submit Update” button. The workflow is now more flexible and supports multiple pending updates before submission.
+
+For full details about creating or editing a talk update, see the dedicated help topic:
+
+[Manage Talk Update](<msa-talkdb-manage-pt-update>)&nbsp;
 
 ## Closing the Window With Unsaved Talk Updates
 

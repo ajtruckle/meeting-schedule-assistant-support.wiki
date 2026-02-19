@@ -1,6 +1,6 @@
-# Talk Update Window
+# Manage Talk Update
 
-## Talk Update Window
+## Managing Talk Update
 
 The **Talk Update** window is used to create or edit an update for a specific public talk outline. Updates are stored as pending until you choose to send them using the **Talk Updates \> Send Pending Updates…** option.
 

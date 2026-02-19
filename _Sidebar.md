@@ -37,7 +37,7 @@
   - [Meeting Attendance](<msa-meeting-attendance>)
   - [Public Talks](<msa-database-publictalks>)
     - [Manage](<msa-talkdb-manage-public-talks>)
-      - [Talk Update Window](<msa-talkdb-manage-pt-update>)
+      - [Manage Talk Update](<msa-talkdb-manage-pt-update>)
   - [Special Events](<msa-database-special-events>)
     - [Bethel Speaker Service Talk](<msa-database-specialevents-bspkr>)
     - [Memorial](<msa-database-specialevents-mem>)
