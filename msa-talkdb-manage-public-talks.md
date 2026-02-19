@@ -6,93 +6,161 @@ Database \> Public Talks \> **Manage**
 
 ![Manage Public Talks menu button](<lib/DLG\_PublicTalks\_Manage\_MenuButton.png>)
 
+This window allows you to view, update, and maintain all public talk outlines, along with congregation‑specific history and speaker information.
+
 ***
 
 ![Manage Public Talks window](<lib/MAP\_DLG\_TalkDB\_Manage.png>)
 
-![Notes Icon](<lib/IMG\_Note.png>)To learn more about the features of this window, glance down the table below or highlight the control you are interested in by clicking on the screenshot above.
+The main window is divided into several functional areas. You can click elements in the screenshot to highlight their descriptions.
 
-## Public Talks
+## Public Talks List
 
-This is a list of all of available public talk outlines. Select an outline in the list to display all available information for that outline.
+This list displays all available public talk outlines. Selecting a talk shows its details, history, and speakers.
 
-| **Outline date** | Each outline has an **issue date** in the lower left corner (e.g.: **04/18** for **April 2018**). |
-| --- | --- |
-| **Category** | This is the **category** of the outline as indicated on the official S-99a document. |
-| **Has multimedia** | Some public talk outlines have official images or videos to be used. |
+Each outline displays:
 
+* **Talk number and theme**
+* **Outline date** (bottom left)
+* **Category** (bottom left)
+* **Has multimedia** indicator (bottom left)
 
-![Notes Icon](<lib/IMG\_Note.png>)The **Outline date** and **Has multimedia** details are *read-only*. Please use the **Submit Update** tool to let us know about any official changes for the benefit of other users.
+## Category Filter
+
+The Category Filter appears above the Public Talks list and allows you to quickly narrow the list by outline category.
+
+* ### When no category is selected, all talks are displayed.
+* ### When you click a specific category, only talks belonging to that category are shown.
+* ### The filter applies instantly and does not affect any of your congregation‑specific data (Count, Notes, Last given, etc.).
+
+### Use this filter to quickly locate talks within a particular theme, such as Family/Youth, Christian Living, Prophecy, or any other category defined in the database.
+
+### Double-click behaviour
+
+Double‑clicking a talk in the list will:
+
+* Add a new update for that talk, or
+* Edit the existing update for that talk\
+(depending on whether an update already exists)
+
+This is equivalent to choosing **Add Update for This Talk…** or **Edit Update for This Talk…** from the **Talk Updates** menu button.
+
+## Talk Updates Menu Button
+
+The **Talk Updates** button provides access to all update‑related actions for the selected outline.
+
+![Image](<lib/DLG\_TalkDB\_Manage\_Talk\_Updates.png>)
+
+Menu options include:
+
+* **Add Update for This Talk…**\
+Create a new update entry for the selected outline.
+* **Edit Update for This Talk…**\
+Enabled when an update already exists.
+* **Remove Update for This Talk…**\
+Remove the existing update entry.
+* **Send Pending Updates…**\
+Submit all pending updates you have created.
+* **Clear Pending Updates**\
+Remove all pending updates without sending.
+
+These options replace the older “Submit Update” button. The workflow is now more flexible and supports multiple pending updates before submission.
+
+## Closing the Window With Unsaved Talk Updates
+
+If you attempt to close the **Manage Public Talks** window while you still have **pending talk updates**, a confirmation dialog will appear. This prevents accidental loss of work.
+
+![Image](<lib/DLG\_TalkDB\_Manage\_Close-Popup.png>)
+
+The dialog presents three choices:
+
+* **Send Updates and Close**\
+Immediately sends all pending updates and then closes the window.
+* **Keep Editing (Don’t Close)**\
+Returns you to the window so you can continue reviewing or modifying your updates.
+* **Close Without Sending**\
+Closes the window and discards all pending updates.
+
+Use this prompt to ensure you don’t unintentionally lose changes you intended to submit.
+
+## Outline Information
+
+Displayed at the bottom of the window:
+
+* **Outline date**\
+The official issue date (e.g., “September 2015”).\
+*Read‑only.*
+* **Category**\
+The outline’s category from the S‑99a document.\
+*Read‑only.*
+* **Has multimedia**\
+Indicates whether the outline includes official images or videos.\
+*Read‑only.*
+
+If you notice an official change, please use **Talk Updates \> Add Update for This Talk…** to notify us.
 
 ### Category Filter
 
 When nothing is selected, all talks are displayed. When a specific filter is clicked, only talks within that category are shown
 
-## Submit Update
+## Details Panel
 
-*Meeting Schedule Assistant* sponsors over 50 languages and public talk outlines are always being revised and re-issued.
+This information is stored locally in a secondary database and can be edited as needed.
 
-![Submit Update Window](<lib/DLG\_PublicTalks\_SubmitUpdate.png>)
+**Count**
 
-You can use the **Submit Update** feature to inform us of any revisions, and the appropriate database will be updated accordingly.
+How many times this talk has been given in your congregation.
 
-To use this feature:
+**Notes**
 
-1. Select the outline in the list.
-1. Click Submit Update.
-1. Make the required changes.
+Use this field for any congregation‑specific notes (e.g., “Excluded per announcement sheet, March 2024”).
 
-If a **new outline** has been released, please include the new outline number in the **Message** area. Feel free to add any additional information in the message.
+**Last given**
 
-When you're ready, click the **Submit** button to send the information.
+Select the date the talk was last given.
 
-Please note:
+You may use the dropdown arrow or adjust the date fields manually.
 
-* An active internet connection is required for this feature to function.
-* You need to configure your [email account](<msa-options-email>) in the application preferences.
+**Talk never given**
 
-## Details
+When checked:
+
+* The date field is disabled
+* The date is automatically set to **01‑01‑1900**
+* The talk is treated as “never given” in date‑ordered reports
+
+The software refreshes **Count** and **Last given** automatically at startup, provided your Assignment History database is up‑to‑date.
 
 The following information is stored in a secondary database within the user application data folder. You can update this information as needed.
 
-| **Count** | This indicates how many times the talk has been given in your congregation. |
-| --- | --- |
-| **Notes** | Use this field to make any notes about this outline. For example, if the outline is excluded, you could note the reference from the *monthly announcement sheet* that stated it should be excluded. |
-| **Last given** | Click the arrow to select the date when the talk was **last given**. Alternatively, you can click on the individual parts of the date in the edit box and use the arrow keys to adjust them. |
-| **Talk never given** | If **checked**, the date entry is disabled and automatically set to **01-01-1900**. Uncheck this option to enable the date field again and reset it to today's date. ![Note Icon](<lib/IMG\_Note.png>)When checked, this indicates that the talk has **never been given** in your congregation. Setting such an old date ensures it will be correctly positioned in any date-ordered reports you generate. |
-
-
-The software automatically refreshes the **Count** and **Last given** details when it starts.
-
-![Notes Icon](<lib/IMG\_Note.png>)This update will only work if the **Assignment History** database is kept up-to-date. Therefore, when saving schedules in the Meeting Editor, please make sure to say **yes** to the prompt to update the history.
-
 ## Availability
 
-| **Exclude from** | This setting is to be used in conjunction with the **Exclude talk** option. Normally, you will be informed of the date from which you need to start excluding the talk. |
-| --- | --- |
-| **Exclude talk** | Sometimes, you might be instructed to temporarily **remove** a talk outline from **circulation**. Enabling this option will remove the talk number from the dropdown lists when managing your talk exchange. |
+**Exclude from**
 
+Specify the date from which the talk should be excluded.
+
+**Exclude talk**
+
+Temporarily removes the talk from selection lists when managing talk exchanges.
 
 ## Talk History
 
-This is a list of dates when the talk was given in your congregation.
+Shows all dates when the talk was given in your congregation, including:
 
-The following information is displayed:
+* Date
+* Speaker
+* Congregation
 
-* *Date*
-* *Speaker*
-* *Congregation*
+This list is populated from your Assignment History database.
 
 ## Speakers List
 
-This is a list of speakers who give this talk.
+Shows all speakers who give this talk, including:
 
-The following information is displayed:
+* Speaker name
+* Congregation
 
-* *Speaker*
-* *Congregation*
-
-## View Menu —Report Viewer
+## Report Viewer (View → Report Viewer)
 
 The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. Here’s what you can do with it:
 
@@ -103,28 +171,14 @@ The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows y
 
 Feel free to explore the reports and templates available in the Report Viewer.
 
-## Search — Find
+## Search (Find)
 
-The [Find](<msa-database-find>) option allows you to search by number, text or date within the public talk database. The following fields are supported:
+Use [Find](<msa-database-find>) to search by number, text, or date within the public talk database.
 
-* Number
+Supported fields:
 
-  * Talk number
-  * Count
+* **Number**: Talk number, Count
+* **Text**: Theme, Notes
+* **Date**: Outline, Last given, Exclude from
 
-* Text
-
-  * Theme
-  * Notes
-
-* Date
-
-  * Outline
-  * Last given
-  * Exclude from
-
-&nbsp;This feature helps you efficiently locate relevant information quickly and accurately.
-
-## Search — Find Next
-
-The **Find Next** option, or pressing the **F3** key, continues the search from the current position. The search will continuously wrap around, meaning it will restart from the beginning if necessary, unless no matches are found. This ensures you don't miss any relevant information during your search.
+**Find Next** (or **F3**) continues the search and wraps around automatically.
