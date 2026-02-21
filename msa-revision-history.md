@@ -1,5 +1,13 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.0 - 2026 Edition (21.02.2026)
+
+* ![Image](<lib/IMG\_New.png>)**Updated:** **Public Talk Manager** now uses a [menu button](<msa-talkdb-manage-public-talks#TALK\_UPDATES>) and supports **bulk submission** of updated talk information.
+* **Internal:** Updated **Google Calendar Interface** NuGet Packages.
+* **Internal:** Updated **MSA Tools** NuGet Packages.
+* **Internal:** Updated **MSA Tools Library** NuGet Packages.
+* **Internal**: Updated **WebView2** NuGet packages.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.2.2 - 2026 Edition (31.01.2026)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 1 and 79 are now available in Gujarati.

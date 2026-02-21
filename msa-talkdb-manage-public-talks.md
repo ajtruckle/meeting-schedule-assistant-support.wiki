@@ -1,4 +1,4 @@
-# Manage
+# Manager
 
 To display:
 
@@ -22,7 +22,7 @@ Each outline displays:
 
 * **Talk number and theme**
 * **Outline date** (bottom left)
-* **Category** (bottom left)
+* **Category** (bottom right)
 * **Has multimedia** indicator (bottom left)
 
 ## Category Filter
