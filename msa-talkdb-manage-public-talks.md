@@ -30,10 +30,75 @@ Each outline displays:
 The Category Filter appears above the Public Talks list and allows you to quickly narrow the list by outline category.
 
 * When **no category** is selected, all talks are displayed.
-* When you click a **specific category**, only talks belonging to that category are shown.
-* The filter applies instantly and does not affect any of your congregation‑specific data (Count, Notes, Last given, etc.).
+* When you click a specific category, **only talks belonging to that category** are shown.
+* The filter applies instantly and does **not** affect any of your congregation‑specific data (Count, Notes, Last Given, etc.).
 
-Use this filter to quickly locate talks within a particular theme, such as Family/Youth, Christian Living, Prophecy, or any other category defined in the database.
+Use this filter to quickly locate talks within a particular category, such as *Family/Youth, Christian Living, Prophecy,* or any other category defined in the database.
+
+## Additional Filters
+
+The **Additional Filters** menu (accessible via the filter button above the talk list) provides more ways to refine the list. These filters can be combined with each other and with the Category Filter.
+
+![Image](<lib/DLG\_TalkDB\_Manage\_Talk\_Filter.png>)
+
+Below is a description of each filter and how it affects the results.
+
+### **Has Media / No Media**
+
+These filters help you find talks based on whether media is available.
+
+* **Has Media** – Shows only talks that include media (slides, images, etc.).
+* **No Media** – Shows only talks that do *not* include media.
+
+These two options are **mutually exclusive**. Selecting one will automatically deselect the other.
+
+### **Excluded / Included**
+
+These filters relate to whether a talk has been marked as excluded in your congregation.
+
+* **Excluded** – Shows only talks that you have marked as excluded.
+* **Included** – Shows only talks that are *not* excluded.
+
+These options are also **mutually exclusive**.
+
+### **Booked / Not Booked**
+
+These filters help you identify talks based on future assignments.
+
+* **Booked** – Shows talks that have a future booking or scheduled assignment.
+* **Not Booked** – Shows talks that currently have no upcoming assignments.
+
+Again, these options are **mutually exclusive**.
+
+### **Never Given**
+
+Shows only talks that have **never been given** in your congregation.
+
+A talk is considered “never given” when it has **no last‑heard date** and has **never been invited**.
+
+### **Unassigned**
+
+Shows talks that **have no speakers assigned** to give them.
+
+This is useful when reviewing outlines that may need attention or updating.
+
+### **How Filters Work Together**
+
+All filters are applied **at the same time**.\
+For example, you can combine:
+
+* Category: *Christian Living*
+* Has Media
+* Not Booked
+* Unassigned
+
+The talk list updates instantly as you toggle each filter.
+
+***
+
+If you want, I can help you write a matching screenshot caption, add cross‑references to related help topics, or create a short “Examples” section to make the feature even more discoverable.
+
+&nbsp;
 
 ### Double-click behaviour
 
