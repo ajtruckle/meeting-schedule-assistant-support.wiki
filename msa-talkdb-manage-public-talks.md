@@ -80,7 +80,8 @@ A talk is considered “never given” when it has **no last‑heard date** and 
 
 Shows talks that **have no speakers assigned** to give them.
 
-This is useful when reviewing outlines that may need attention or updating.
+* This may indicate that your congregation’s speaker list needs updating.
+* It may also highlight talks that could potentially be assigned to local brothers in the future.
 
 ### **How Filters Work Together**
 
@@ -93,12 +94,6 @@ For example, you can combine:
 * Unassigned
 
 The talk list updates instantly as you toggle each filter.
-
-***
-
-If you want, I can help you write a matching screenshot caption, add cross‑references to related help topics, or create a short “Examples” section to make the feature even more discoverable.
-
-&nbsp;
 
 ### Double-click behaviour
 
