@@ -105,15 +105,12 @@ Specify the value to filter against.
 * Number fields accept numeric input.
 * Text fields accept free‑text input.
 
-For “Between” operators, two values are required.
-
 ### How Advanced Filters Interact with Other Filters
 
 Advanced Filters run **in addition to**:
 
 * Category Filter
 * Additional Filters
-* Search box (if used)
 
 This allows very fine‑grained combinations, such as:
 
