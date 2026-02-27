@@ -65,38 +65,41 @@ You can filter on one of three data types:
 
 * **Date** — e.g., last given date, last invited date
 * **Number** — e.g., talk number
-* **Text** — e.g., talk title, speaker name, theme, or other text fields
+* **Text** — e.g., talk title, or notes
 
 The available fields depend on the type you select.
 
 ### &#51;. Choose the Operator
 
-Operators vary depending on the selected type:
+The available operators depend on the selected **Filter Type**. The software uses the following operator sets:
 
-**Date operators**
+#### Date and Number Operators
 
-* Equals
-* Before
-* After
-* Between
+These two types share the same operator list:
 
-**Number operators**
+* **\=** — Equal
+* **\!=** — Not equal
+* **\<** — Less than
+* **\<=** — Less than or equal
+* **\>** — Greater than
+* **\>=** — Greater than or equal
 
-* Equals
-* Not Equals
-* Less Than
-* Greater Than
-* Between
+The default operator for Date and Number filters is **=**.
 
-**Text operators**
+#### Text Operators
 
-* Contains
-* Starts With
-* Ends With
-* Equals
-* Not Equals
+Text fields support a wider range of matching options:
 
-(If you want, I can list the exact operator labels you settled on in the UI.)
+* **\=** — Exact match
+* **\!=** — Does not exactly match
+* **LIKE** — SQL‑style pattern match (use % as a wildcard)
+* **NOT LIKE** — SQL‑style negative pattern match
+* **CONTAINS** — Field contains the specified text
+* **NOT CONTAINS** — Field does *not* contain the specified text
+* **STARTS WITH** — Field begins with the specified text
+* **ENDS WITH** — Field ends with the specified text
+
+The default operator for Text filters is **CONTAINS**.
 
 ### &#52;. Enter the Value
 
@@ -133,7 +136,3 @@ Double‑clicking a talk in the list will:
 * Edit the existing update for that talk\
 depending on whether an update already exists.\
 This is equivalent to choosing **Add Update for This Talk…** or **Edit Update for This Talk…** from the Talk Updates menu button.
-
-***
-
-Would you like me to produce a polished wiki‑ready version with images placeholders, anchors, and cross‑links to related topics (e.g., Category Filter, Talk Updates)?
