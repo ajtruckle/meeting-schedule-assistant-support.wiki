@@ -90,8 +90,6 @@ Text fields support a wider range of matching options:
 
 * **\=** — Exact match
 * **\!=** — Does not exactly match
-* **LIKE** — SQL‑style pattern match (use % as a wildcard)
-* **NOT LIKE** — SQL‑style negative pattern match
 * **CONTAINS** — Field contains the specified text
 * **NOT CONTAINS** — Field does *not* contain the specified text
 * **STARTS WITH** — Field begins with the specified text
