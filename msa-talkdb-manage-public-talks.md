@@ -35,67 +35,40 @@ The Category Filter appears above the Public Talks list and allows you to quickl
 
 Use this filter to quickly locate talks within a particular category, such as *Family/Youth, Christian Living, Prophecy,* or any other category defined in the database.
 
-## Additional Filters
+**Additional Filters**\
+The filter button above the talk list opens the **Additional Filters** menu.
 
-The **Additional Filters** menu (accessible via the filter button above the talk list) provides more ways to refine the list. These filters can be combined with each other and with the Category Filter.
+These toggle‑based filters let you refine the list further (e.g., Has Media, Booked, Never Given, Unassigned).
 
-![Image](<lib/DLG\_TalkDB\_Manage\_Talk\_Filter.png>)
+Full details are documented in the dedicated topic: [Additional Filters](<msa-talkdb-manage-pt-filters#ADDITIONAL\_FEATURES>)
 
-Below is a description of each filter and how it affects the results.
+## Advanced Filters
 
-### **Has Media / No Media**
+The filter menu also includes an **Advanced** option.
 
-These filters help you find talks based on whether media is available.
+When enabled, an extra panel is enabled above the list, allowing precise filtering based on:
 
-* **Has Media** – Shows only talks that include media (slides, images, etc.).
-* **No Media** – Shows only talks that do *not* include media.
+* **Filter type** (Date, Number, or Text)
+* **Operator** (such as Equals, Contains, Before, Between, etc.)
+* **Value** to filter against
 
-These two options are **mutually exclusive**. Selecting one will automatically deselect the other.
+Advanced Filters work alongside the Category Filter and Additional Filters, allowing very fine‑grained combinations.
 
-### **Excluded / Included**
-
-These filters relate to whether a talk has been marked as excluded in your congregation.
-
-* **Excluded** – Shows only talks that you have marked as excluded.
-* **Included** – Shows only talks that are *not* excluded.
-
-These options are also **mutually exclusive**.
-
-### **Booked / Not Booked**
-
-These filters help you identify talks based on future assignments.
-
-* **Booked** – Shows talks that have a future booking or scheduled assignment.
-* **Not Booked** – Shows talks that currently have no upcoming assignments.
-
-Again, these options are **mutually exclusive**.
-
-### **Never Given**
-
-Shows only talks that have **never been given** in your congregation.
-
-A talk is considered “never given” when it has **no last‑heard date** and has **never been invited**.
-
-### **Unassigned**
-
-Shows talks that **have no speakers assigned** to give them.
-
-* This may indicate that your congregation’s speaker list needs updating.
-* It may also highlight talks that could potentially be assigned to local brothers in the future.
+Full details are documented in the dedicated topic: [Advanced Filters](<msa-talkdb-manage-pt-filters#ADVANCED\_FILTERS>)
 
 ### **How Filters Work Together**
 
-All filters are applied **at the same time**.\
+All filters are applied **at the same time:**
+
 For example, you can combine:
 
-* Category: *Christian Living*
-* Has Media
-* Not Booked
-* Unassigned
+* Category Filter
+* Additional Filters
+* Advanced Filters
 
-The talk list updates instantly as you toggle each filter.
+The talk list updates instantly as you adjust any of theme.
 
-### Double-click behaviour
+### Double-click Behaviour
 
 Double‑clicking a talk in the list will:
 
