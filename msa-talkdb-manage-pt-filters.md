@@ -46,8 +46,6 @@ For example, you can combine:
 
 The talk list updates instantly as you toggle each filter.
 
-***
-
 ## Advanced Filters
 
 The **Advanced** option in the filter menu enables a more precise, data‑driven way to filter the talk list. When enabled, an extra filter panel appears above the list.
