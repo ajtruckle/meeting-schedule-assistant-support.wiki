@@ -118,14 +118,3 @@ This allows very fine‑grained combinations, such as:
 * Additional Filter: *Not Booked*
 * Advanced Filter: *Last Given Date* → *Before* → *1 Jan 2020*
 * Advanced Filter: *Title* → *Contains* → “family”
-
-***
-
-## Double‑click Behaviour
-
-Double‑clicking a talk in the list will:
-
-* Add a new update for that talk, **or**
-* Edit the existing update for that talk\
-depending on whether an update already exists.\
-This is equivalent to choosing **Add Update for This Talk…** or **Edit Update for This Talk…** from the Talk Updates menu button.
