@@ -4,7 +4,7 @@
 
 The **Additional Filters** menu (opened from the filter button above the talk list) provides quick, toggle‑based ways to refine the list. These filters can be combined with each other and with the Category Filter.
 
-![Image](<lib/DLG\_TalkDB\_Manage\_Talk\_Filter.png>)
+![Screenshot of the filtering panel showing a text filter set to “CONTAINS: future,” with a dropdown of additional filter options such as Has Media, No Media, Excluded, Included, Booked, Not Booked, Never Given, Unassigned, and Advanced. Below, a results list displays four matching items containing the word “future.”](<lib/DLG\_TalkDB\_Manage\_Talk\_Filter.png>)
 
 ### Has Media / No Media
 
