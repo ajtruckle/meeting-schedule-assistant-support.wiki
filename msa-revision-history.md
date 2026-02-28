@@ -1,5 +1,11 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.2 - 2026 Edition (01.03.2026)
+
+* ![Image](<lib/IMG\_New.png>) **Added a Google Groups icon to the [**Social Icons](<msa#SOCIAL\_ICON\_NEWS\_FEED>) **panel, linking to the new support community at [**https://groups.google.com/g/meeting-schedule-assistant-support](<•%20https://groups.google.com/g/meeting-schedule-assistant-support> "target=\"\_blank\"")**.**
+* ![Image](<lib/IMG\_New.png>) **Added new [**Additional Filters](<msa-talkdb-manage-public-talks#ADDITIONAL\_FILTERS>) **to the Public Talk Manager, providing quick toggle‑based options such as Has Media, Booked, Never Given, and Unassigned.**
+* ![Image](<lib/IMG\_New.png>) **Introduced [**Advanced Filters](<msa-talkdb-manage-public-talks#ADVANCED\_FILTERS>) **in the Public Talk Manager, enabling precise filtering by type (Date, Number, Text), operator (Equals, Contains, Before, etc.), and value.**
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.0 - 2026 Edition (21.02.2026)
 
 * ![Image](<lib/IMG\_New.png>)**Updated:** **Public Talk Manager** now uses a [menu button](<msa-talkdb-manage-public-talks#TALK\_UPDATES>) and supports **bulk submission** of updated talk information.
