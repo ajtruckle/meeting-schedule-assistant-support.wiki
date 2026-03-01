@@ -17,7 +17,7 @@ The **Additional Filters** menu (opened from the filter button above the talk li
 
 ### How These Filters Combine
 
-All Additional Filters are applied simultaneously.\
+All enabled Additional Filters are applied simultaneously.\
 For example, you can combine:
 
 * Category: *Christian Living*
@@ -31,7 +31,7 @@ The talk list updates instantly as you toggle each filter.
 
 The Advanced option in the filter menu enables a more precise, data‑driven way to filter the talk list. When enabled, an additional filter panel appears above the list, allowing you to build a structured filter based on a **field**, an **operator**, and a **value**.
 
-Advanced filtering works in four steps.
+Advanced filtering works in four simple steps:&nbsp;
 
 ## &#49;. Enable Advanced Mode
 
