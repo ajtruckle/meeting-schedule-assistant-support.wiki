@@ -60,31 +60,21 @@ The system automatically selects the correct operator set and input control base
 The operator defines how the selected field should be compared to the value you enter.\
 The available operators depend on the **data type** of the selected field.
 
-### Date and Number Operators
+| **Field Type** | **Operator** | **Meaning / Description** |
+| --- | --- | --- |
+| **Date / Number** | \= | Equals *(default)* |
+|  | \!= | Not equal |
+|  | \< | Less than |
+|  | \<= | Less than or equal |
+|  | \> | Greater than |
+|  | \>= | Greater than or equal |
+| **Text** | \= | Exact match |
+|  | \!= | Does not exactly match |
+|  | Contains | Field contains the specified text *(default)* |
+|  | Does not contain | Field does not contain the specified text |
+|  | Starts with | Field begins with the specified text |
+|  | Ends with | Field ends with the specified text |
 
-These fields use comparison operators:
-
-* **\= (Equals)**
-* **\!= (Not equal)**
-* **\< (Less than)**
-* **\<= (Less or equal)**
-* **\> (Greater than)**
-* **\>= (Greater or equal)**
-
-The default operator for Date and Number fields is **= (Equals)**.
-
-### Text Operators
-
-Text fields support matching and pattern‑based operators:
-
-* **\= (Equals)** — Exact match
-* **\!= (Not equal)** — Does not exactly match
-* **Contains** — Field contains the specified text
-* **Does not contain** — Field does not contain the specified text
-* **Starts with** — Field begins with the specified text
-* **Ends with** — Field ends with the specified text
-
-The default operator for Text fields is **Contains**.
 
 ## &#52;. Enter the Value
 
