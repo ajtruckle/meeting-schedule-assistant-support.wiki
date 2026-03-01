@@ -31,7 +31,7 @@ The talk list updates instantly as you toggle each filter.
 
 The Advanced option in the filter menu enables a more precise, data‑driven way to filter the talk list. When enabled, an additional filter panel appears above the list, allowing you to build a structured filter based on a **field**, an **operator**, and a **value**.
 
-Advanced filtering works in four simple steps:&nbsp;
+Advanced filtering works in five simple steps:&nbsp;
 
 ## &#49;. Enable Advanced Mode
 
@@ -84,7 +84,11 @@ The value control changes automatically based on the field type:
 * **Number fields** show a numeric input with spinner.
 * **Text fields** show a free‑text edit box.
 
-Once a value is entered, the talk list updates immediately to reflect the filter.
+## &#53;. Apply the Filter
+
+After entering your value, click the **Apply** (✓) button (located to the left of the **Clear Filter** button) to perform the advanced filtering.
+
+The talk list updates when you click **Apply**.
 
 ### How Advanced Filters Interact with Other Filters
 
@@ -99,3 +103,7 @@ This allows very fine‑grained combinations, such as:
 * Additional Filter: *Not Booked*
 * Advanced Filter: *Last Given Date* → *Before* → *1 Jan 2020*
 * Advanced Filter: *Title* → *Contains* → “family”
+
+## Clearing the Filter
+
+To remove all advanced filtering and return to the full talk list, click the **Clear Filter** button.
