@@ -6,33 +6,14 @@ The **Additional Filters** menu (opened from the filter button above the talk li
 
 ![Screenshot of the filtering panel showing a text filter set to “CONTAINS: future,” with a dropdown of additional filter options such as Has Media, No Media, Excluded, Included, Booked, Not Booked, Never Given, Unassigned, and Advanced. Below, a results list displays four matching items containing the word “future.”](<lib/DLG\_TalkDB\_Manage\_Talk\_Filter.png>)
 
-### Has Media / No Media
+| **Filter** | **Options** | **Description** |
+| --- | --- | --- |
+| **Has Media** | Has Media / No Media | Filters talks based on whether they include media (slides, images, etc.). These options are mutually exclusive. |
+| **Excluded** | Excluded / Included | Filters talks based on whether they are marked as excluded in your congregation. These options are mutually exclusive. |
+| **Booked** | Booked / Not Booked | Filters talks based on whether they have a future booking or scheduled assignment. These options are mutually exclusive. |
+| **Never Given** | — | Shows only talks that have never been given in your congregation (no last-heard date and never invited). |
+| **Unassigned** | — | Shows talks that have no speakers assigned. This may indicate your speaker list needs updating or highlight talks that could be assigned locally. |
 
-* **Has Media** — Shows only talks that include media (slides, images, etc.).
-* **No Media** — Shows only talks that do not include media.\
-These options are mutually exclusive.
-
-### Excluded / Included
-
-* **Excluded** — Shows only talks that you have marked as excluded in your congregation.
-* **Included** — Shows only talks that are not excluded.\
-These options are mutually exclusive.
-
-### Booked / Not Booked
-
-* **Booked** — Shows talks that have a future booking or scheduled assignment.
-* **Not Booked** — Shows talks that currently have no upcoming assignments.\
-These options are mutually exclusive.
-
-### Never Given
-
-Shows only talks that have never been given in your congregation.\
-A talk is considered “never given” when it has no last‑heard date and has never been invited.
-
-### Unassigned
-
-Shows talks that have no speakers assigned to give them.\
-This may indicate that your congregation’s speaker list needs updating, or highlight talks that could be assigned to local brothers in the future.
 
 ### How These Filters Combine
 
@@ -48,62 +29,72 @@ The talk list updates instantly as you toggle each filter.
 
 ## Advanced Filters
 
-The **Advanced** option in the filter menu enables a more precise, data‑driven way to filter the talk list. When enabled, an extra filter panel appears above the list.
+The Advanced option in the filter menu enables a more precise, data‑driven way to filter the talk list. When enabled, an additional filter panel appears above the list, allowing you to build a structured filter based on a **field**, an **operator**, and a **value**.
 
-Advanced filtering works in four steps:
+Advanced filtering works in four steps.
 
-### &#49;. Enable Advanced Mode
+## &#49;. Enable Advanced Mode
 
-Select **Advanced** from the filter menu.\
-This reveals the advanced filter controls.
+Choose **Advanced...** from the filter menu.\
+The advanced filter controls become enabled above the talk list.
 
-### &#50;. Choose the Filter Type
+## &#50;. Choose the Field
 
-You can filter on one of three data types:
+Use the **Field** combo to select which part of the talk record you want to filter on.\
+Examples include:
 
-* **Date** — e.g., last given date, last invited date
-* **Number** — e.g., talk number
-* **Text** — e.g., talk title, or notes
+* Theme
+* Notes
+* Number
+* Count
+* Outline date
+* Last given
+* Next invited
+* Excluded from
 
-The available fields depend on the type you select.
+Each field has a specific data type (Text, Number, or Date).\
+The system automatically selects the correct operator set and input control based on the field you choose.
 
-### &#51;. Choose the Operator
+## &#51;. Choose the Operator
 
-The available operators depend on the selected **Filter Type**. The software uses the following operator sets:
+The operator defines how the selected field should be compared to the value you enter.\
+The available operators depend on the **data type** of the selected field.
 
-#### Date and Number Operators
+### Date and Number Operators
 
-These two types share the same operator list:
+These fields use comparison operators:
 
-* **\=** — Equal
-* **\!=** — Not equal
-* **\<** — Less than
-* **\<=** — Less than or equal
-* **\>** — Greater than
-* **\>=** — Greater than or equal
+* **\= (Equals)**
+* **\!= (Not equal)**
+* **\< (Less than)**
+* **\<= (Less or equal)**
+* **\> (Greater than)**
+* **\>= (Greater or equal)**
 
-The default operator for Date and Number filters is **=**.
+The default operator for Date and Number fields is **= (Equals)**.
 
-#### Text Operators
+### Text Operators
 
-Text fields support a wider range of matching options:
+Text fields support matching and pattern‑based operators:
 
-* **\=** — Exact match
-* **\!=** — Does not exactly match
-* **CONTAINS** — Field contains the specified text
-* **NOT CONTAINS** — Field does *not* contain the specified text
-* **STARTS WITH** — Field begins with the specified text
-* **ENDS WITH** — Field ends with the specified text
+* **\= (Equals)** — Exact match
+* **\!= (Not equal)** — Does not exactly match
+* **Contains** — Field contains the specified text
+* **Does not contain** — Field does not contain the specified text
+* **Starts with** — Field begins with the specified text
+* **Ends with** — Field ends with the specified text
 
-The default operator for Text filters is **CONTAINS**.
+The default operator for Text fields is **Contains**.
 
-### &#52;. Enter the Value
+## &#52;. Enter the Value
 
-Specify the value to filter against.
+The value control changes automatically based on the field type:
 
-* Date fields use a date picker.
-* Number fields accept numeric input.
-* Text fields accept free‑text input.
+* **Date fields** show a date picker.
+* **Number fields** show a numeric input with spinner.
+* **Text fields** show a free‑text edit box.
+
+Once a value is entered, the talk list updates immediately to reflect the filter.
 
 ### How Advanced Filters Interact with Other Filters
 
