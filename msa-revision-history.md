@@ -1,5 +1,10 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.3 - 2026 Edition (04.03.2026)
+
+* ![Image](<lib/IMG\_Bug.png>) Fixed an issue with [Copy Special Event](<msa-database-special-events#COPYEVENT>) for dark mode users ([Google Groups Discussion](<https://groups.google.com/g/meeting-schedule-assistant-support/c/8n2684-3lL0> "target=\"\_blank\"")).
+* ![Image](<lib/IMG\_Bug.png>) Fixed an issue where the checkbox focus rectangle rendered incorrectly in dark mode. The bug only affected right‑aligned checkboxes.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.2 - 2026 Edition (02.03.2026)
 
 * ![Image](<lib/IMG\_New.png>) Added a **Google Groups** icon to the [Social Icons](<msa#SOCIAL\_ICON\_NEWS\_FEED>) panel, linking to the new support community at [https://groups.google.com/g/meeting-schedule-assistant-support](<https://groups.google.com/g/meeting-schedule-assistant-support> "target=\"\_blank\"").
