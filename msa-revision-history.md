@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.4 - 2026 Edition (xx.03.2026)
+
+* ![Image](<lib/IMG\_Bug.png>) Fixed an issue where [Auto Assign](<srr-editor-auto-assign-menu#AUTO>) could crash if an assignment had no eligible names (reported on [GitHub](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/175> "target=\"\_blank\"")).
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.3 - 2026 Edition (04.03.2026)
 
 * ![Image](<lib/IMG\_Bug.png>) Fixed an issue with [Copy Special Event](<msa-database-special-events#COPYEVENT>) for dark mode users ([Google Groups Discussion](<https://groups.google.com/g/meeting-schedule-assistant-support/c/8n2684-3lL0> "target=\"\_blank\"")).
