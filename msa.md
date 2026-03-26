@@ -131,7 +131,17 @@ The Social Icons panel offers quick access to essential online resources that he
 * Access the **RSS feed** to stay current with the latest news and articles
 * Visit the **Google Groups** forum to share feedback or request support
 
-The **News and Articles** feed provides timely updates and insights related to *Meeting Schedule Assistant*, requiring an active internet connection to stay current. It showcases the latest announcements — including new version releases, feature enhancements, and notices about updated workbook availability — ensuring users are always informed about important changes. Some key articles are pinned at the top for quick access, making it easy to catch up on essential updates or revisit helpful resources. This feed is an invaluable tool for staying aligned with ongoing developments and maximizing the software’s capabilities.
+### Refreshing the News Feed
+
+The **News and Articles** feed provides timely updates and insights related to *Meeting Schedule Assistant*, including new version releases, feature enhancements, and notices about updated workbook availability. To make sure you’re always seeing the latest information, you can refresh the feed at any time by clicking the **Refresh** icon in the top‑right corner of the panel. This immediately retrieves the newest articles, provided you have an active internet connection.
+
+Pinned items remain at the top of the list, giving you quick access to essential announcements and helpful resources.
+
+### Adjusting the Zoom Level
+
+For improved readability, the News Feed panel supports adjustable **zoom levels**. You can change the zoom using your mouse wheel or the standard zoom hotkeys. If you prefer to use hotkeys, click once inside the News Feed panel first to give it focus — this ensures the shortcuts apply to the feed rather than the main window.
+
+Your chosen zoom level is remembered automatically, so the feed will open at your preferred size the next time you use the application.
 
 ## Section 7 — Week Overview
 
