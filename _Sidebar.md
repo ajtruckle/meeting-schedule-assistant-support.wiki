@@ -5,6 +5,7 @@
 - [Overview](<msa-overview>)
   - [Quick Start - Getting Started](<msa-quick-start>)
   - [Using Meeting Schedule Assistant](<msa>)
+    - [Social Icons & News and Articles Feed](<msa-social-news>)
   - [Using the 64 bit edition](<msa-64bit>)
 - [File Menu](<msa-file-menu>)
   - [Create Meeting Schedule](<msa-create-mwb>)

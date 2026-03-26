@@ -119,29 +119,9 @@ Select the schedule type you would like to use from those available in the dropd
 
 ## Section 6 — Social Icons / News and Articles Feed
 
-![Image](<lib/DLG\_MSA\_NewsAndArticlesFeed.png>)
+The Social Icons panel and the News \& Articles Feed help you stay connected with the latest information, resources, and community channels related to Meeting Schedule Assistant. The Social Icons provide quick access to key online platforms — including the official website, support forums, newsletters, video tutorials, and real‑time update channels. Alongside this, the News \& Articles Feed delivers timely announcements such as new releases, feature updates, and workbook availability, with pinned items always visible for convenience.
 
-The Social Icons panel offers quick access to essential online resources that help you stay connected and informed about Meeting Schedule Assistant. Each icon links to a different platform or service, making it easy to explore tutorials, receive updates, and engage with the community.
-
-* Visit the **official website** for comprehensive information and downloads
-* Visit the **Support Forum** to follow updates and share feedback.
-* Browse archived newsletters via **MailChimp** for past announcements and tips
-* Join the **WhatsApp** channel to receive real-time updates and alerts
-* Watch video tutorials on **YouTube** to learn how to use features effectively
-* Access the **RSS feed** to stay current with the latest news and articles
-* Visit the **Google Groups** forum to share feedback or request support
-
-### Refreshing the News Feed
-
-The **News and Articles** feed provides timely updates and insights related to *Meeting Schedule Assistant*, including new version releases, feature enhancements, and notices about updated workbook availability. To make sure you’re always seeing the latest information, you can refresh the feed at any time by clicking the **Refresh** icon in the top‑right corner of the panel. This immediately retrieves the newest articles, provided you have an active internet connection.
-
-Pinned items remain at the top of the list, giving you quick access to essential announcements and helpful resources.
-
-### Adjusting the Zoom Level
-
-For improved readability, the News Feed panel supports adjustable **zoom levels**. You can change the zoom using your mouse wheel or the standard zoom hotkeys. If you prefer to use hotkeys, click once inside the News Feed panel first to give it focus — this ensures the shortcuts apply to the feed rather than the main window.
-
-Your chosen zoom level is remembered automatically, so the feed will open at your preferred size the next time you use the application.
+Learn more: [Social Icons \& News and Articles Feed](<msa-social-news>)&nbsp;
 
 ## Section 7 — Week Overview
 
