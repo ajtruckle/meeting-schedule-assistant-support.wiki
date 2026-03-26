@@ -65,31 +65,9 @@ Any [Special Events](<msa-database-special-events>) are displayed if you hover t
 
 ## Section 4 — Meeting Schedules
 
-![Meeting Schedules](<lib/DLG\_MSA\_MWB.png>)
+The Meeting Schedules section provides quick access to creating and editing schedules within Meeting Schedule Assistant. You can open the Meeting Editor with a chosen date range, revisit recently used schedules, or work with Foreign‑Language Group settings when applicable. This section streamlines the process of managing schedules and ensures you can quickly get to the information you need.
 
-### Create
-
-Displays the [Meeting Editor](<mwb-editor>), with everything setup for your chosen **date range**.
-
-![Notes Icon](<lib/IMG\_Note.png>)You can also **create** a new schedule from the [File](<msa-create-mwb>) menu.
-
-### Edit
-
-Click the button to select the schedule that you want to open and it will be displayed in the [Meeting Editor](<mwb-editor>).
-
-Or, you can click the drop-down arrow, to display a list of **recently opened** schedules (up to 10). Simply select one of these schedules to open it in the **Meeting Editor**:
-
-![MWB — Recent File List](<lib/DLG\_MSA\_MWB\_MRU.png>)
-
-![Notes Icon](<lib/IMG\_Note.png>)You can also **open** an existing schedule from the [File](<msa-open-mwb>) menu.
-
-### Foreign-Language Group
-
-This dropdown list is disabled when your congregation does not sponsor a **Foreign-Language Group**. Please read the [Overview of Foreign-Language Group mode](<mwb-editor-foreign-lg>) help topic to learn how to use this feature correctly. The following prompt is displayed for you to confirm your actions:
-
-![Foreign-Language Group Popup Window](<lib/DLG\_MSA\_FLG\_Popup.jpg>)
-
-![Notes Icon](<lib/IMG\_Note.png>)A hyperlink has been provided on the right-hand side to the reference material in the *Organized to Do Jehovah's Will* publication. The same hyperlink is also displayed at the bottom of the pop-up window.
+Learn more: [Meeting Schedules](<msa-meeting-schedules>)
 
 ## Section 5 — Assignment Schedules
 

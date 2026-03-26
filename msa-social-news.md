@@ -1,4 +1,4 @@
-# Social Icons & News and Articles Feed
+# Social Icons and News Feed
 
 ## Overview
 
