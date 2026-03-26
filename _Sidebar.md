@@ -7,6 +7,7 @@
   - [Using Meeting Schedule Assistant](<msa>)
     - [Meeting Schedules](<msa-meeting-schedules>)
     - [Social Icons and News Feed](<msa-social-news>)
+    - [Week Overview](<msa-week-overview>)
   - [Using the 64 bit edition](<msa-64bit>)
 - [File Menu](<msa-file-menu>)
   - [Create Meeting Schedule](<msa-create-mwb>)

@@ -103,13 +103,9 @@ Learn more: [Social Icons \& News and Articles Feed](<msa-social-news>)&nbsp;
 
 ## Section 7 — Week Overview
 
-The Week Overview changes as you click different dates from week to week. You can make the summary panel larger by resizing the window as needed.
+The Week Overview panel provides a clear summary of the midweek and weekend meetings for the selected week, along with any special events that affect the congregation’s schedule. As you move between weeks, the panel updates automatically, giving you an at‑a‑glance view of assignments, meeting details, and attendance information. You can resize the window to expand the summary panel for easier reading.
 
-Use the ◀️ / ▶️ arrows to quickly move between weeks.
-
-![Summary Panel](<lib/DLG\_MSA\_SummaryPanel.png>)
-
-![Notes Icon](<lib/IMG\_Note.png>)The information that is displayed in this summary panel is obtained from the **Assignment History** database.
+Learn more: [Week Overview](<msa-week-overview>)
 
 ## Section 8 — Status Bar
 
