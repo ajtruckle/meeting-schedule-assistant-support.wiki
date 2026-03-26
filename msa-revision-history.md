@@ -1,5 +1,11 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.7 - 2026 Edition (xx.04.2026)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Introduced a **This Week** button in the **Meeting Editor**, making it easy to jump straight back to the current week whenever it’s available.
+* ![Image](<lib/IMG\_New.png>) You can now keep **Meeting Attendance** up to date directly from the **Weekly Overview** panel on the main window.
+* ![Image](<lib/IMG\_New.png>) Did you know you can adjust the **zoom level** of the **News Feed** panel on the main window? Your chosen zoom level is now remembered.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.4 - 2026 Edition (18.03.2026)
 
 * ![Image](<lib/IMG\_Bug.png>) Fixed an issue where [Auto Assign](<srr-editor-auto-assign-menu#AUTO>) could crash if an assignment had no eligible names (reported on [GitHub](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/175> "target=\"\_blank\"")).
