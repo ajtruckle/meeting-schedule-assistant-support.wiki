@@ -33,14 +33,16 @@ This helps you quickly identify weeks that differ from the standard meeting patt
 
 ## Updating Meeting Attendance
 
-You can update the **Meeting Attendance** for each meeting directly from the Week Overview panel.
+You can update the **Meeting Attendance** for each meeting directly from the Week Overview panel. This allows you to keep attendance records current without using the [Meeting Attendance](<msa-meeting-attendance>) manager.
 
-This allows you to keep attendance records current without using the [Meeting Attendance](<msa-meeting-attendance>) manager.
-
-When you change any attendance values in the panel, the updates are **not** saved immediately. Instead, a confirmation message is displayed asking if you want to save the updated information to the database. This prompt is only shown if you have made changes, and it appears when you:
+When you change any attendance values in the panel, the updates are **not saved immediately**. Instead, a confirmation message appears asking whether you want to save the updated information to the database. This prompt is only shown if you have made changes, and it appears when you:
 
 * navigate from one week to another
 * choose a different week via the calendar
 * or close the application
+
+Confirmation message shown when attendance values have been modified
+
+![Image](<lib/DLG\_Popup\_PromptToSaveMeetingAttendance.png>)
 
 Only after you confirm are the updated attendance values saved to the database.
