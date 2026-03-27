@@ -63,26 +63,34 @@ The Week Overview panel provides a clear summary of the midweek and weekend meet
 
 ![Status Bar](<lib/DLG\_MSA\_StatusBar.png>)
 
-The **status bar** provides information as it performs certain actions and it has 3 panes:
+The status bar appears at the bottom of the main application window and provides useful feedback as you work. It is divided into three panes:
 
-* Left — Progress Bar
-* Middle — Generic information (e.g. file names)
-* Right — [Local](<msa-congdb-manage-congregations#LOCAL>) Congregation Name
+* **Left — Progress Bar**\
+Displays progress when the application is performing longer operations.
+* **Middle — Information Pane**\
+Shows contextual information such as file names or status messages.
+* **Right — Congregation Name**\
+Displays the name of the currently selected [local](<msa-congdb-manage-congregations#LOCAL>) congregation.
 
-## Grippers
+## Resizing the Layout (Grippers)
 
-Grippers are small draggable handles that let you resize different parts of the main window. Meeting Schedule Assistant uses two grippers so that you can adjust the layout to suit your preferences.
+Meeting Schedule Assistant includes two draggable grippers that let you resize key areas of the main window. These allow you to adjust the layout to suit your screen size and personal preferences.
 
-* **Vertical Gripper** — Located between the **Calendar** and the **News and Articles** panel.\
-Use this to adjust how much space is given to the calendar section compared to the news area.
-* **Horizontal Gripper** — Located between the **News and Articles** panel and the **Week Overview** section.\
-Use this to control the height of the Week Overview summary panel.
+### Vertical Gripper
 
-### How to use
+Located between the **Calendar** and the **News and Articles** panel.\
+Use it to change how much space each of these sections occupies.
 
-1. Move your mouse pointer over the gripper until it changes to a resize cursor (↔ or ↕).
-1. Hold down the left mouse button.
-1. Drag the gripper in the desired direction.
-1. Release the mouse button when the panels are the size you prefer.
+### Horizontal Gripper
 
-Your layout adjustments are remembered automatically the next time you open the application.
+Located between the **News and Articles** panel and the **Week Overview** section.\
+Use it to adjust the height of the Week Overview summary.
+
+### How to Use
+
+* Move your mouse pointer over the gripper until it changes to a resize cursor (↔ or ↕).
+* Hold down the left mouse button.
+* Drag in the desired direction.
+* Release the mouse button when the panels are sized the way you prefer.
+
+Your layout adjustments are saved automatically and restored the next time you open the application.
