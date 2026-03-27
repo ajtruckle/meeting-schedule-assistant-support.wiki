@@ -61,8 +61,6 @@ The Week Overview panel provides a clear summary of the midweek and weekend meet
 
 ## Section 8 — Status Bar
 
-![Status Bar](<lib/DLG\_MSA\_StatusBar.png>)
-
 The status bar appears at the bottom of the main application window and provides useful feedback as you work. It is divided into three panes:
 
 * **Left — Progress Bar**\
