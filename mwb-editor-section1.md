@@ -6,9 +6,9 @@
 
 ## Week of Meeting
 
-The meeting dates are automatically calculated based on the start and end weeks you specified when opening the editor. Use the ◀️ / ▶️ arrows to quickly move between weeks.
+The meeting dates are automatically calculated based on the start and end weeks you specified when opening the editor. Use the ◀️ / ▶️ arrows to quickly move between weeks, or select the **This Week** button to jump straight back to the current week whenever it’s available.
 
-![Week of meeting](<lib/DLG\_MWBEditor\_WeekOfMeeting.png>)
+![Selecting week of meeting](<lib/DLG\_MWBEditor\_WeekOfMeeting.png>)
 
 *Figure 2: Selecting a week from the dropdown*
 

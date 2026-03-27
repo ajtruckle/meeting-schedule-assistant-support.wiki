@@ -2,7 +2,7 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.7 - 2026 Edition (xx.04.2026)
 
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Introduced a **This Week** button in the **Meeting Editor**, making it easy to jump straight back to the current week whenever it’s available.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Introduced a [This Week](<mwb-editor-section1#WEEK\_OF\_MEETING>) button in the **Meeting Editor**, making it easy to jump straight back to the current week whenever it’s available.
 * ![Image](<lib/IMG\_New.png>) You can now keep [Meeting Attendance](<msa-week-overview#UPDATING\_MEETING\_ATTENDANCE>) up to date directly from the **Weekly Overview** panel on the main window.
 * ![Image](<lib/IMG\_New.png>) Did you know you can adjust the [zoom level](<msa#ADJUSTING\_THE\_ZOOM\_LEVEL>) of the **News Feed** panel on the main window? Your chosen zoom level is now remembered.
 
