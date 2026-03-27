@@ -67,45 +67,25 @@ Any [Special Events](<msa-database-special-events>) are displayed if you hover t
 
 The Meeting Schedules section provides quick access to creating and editing schedules within Meeting Schedule Assistant. You can open the Meeting Editor with a chosen date range, revisit recently used schedules, or work with Foreign‑Language Group settings when applicable. This section streamlines the process of managing schedules and ensures you can quickly get to the information you need.
 
-Learn more: [Meeting Schedules](<msa-meeting-schedules>)
+**Learn more:** [Meeting Schedules](<msa-meeting-schedules>)
 
 ## Section 5 — Assignment Schedules
 
-![Sound Rota Schedules - Active Schedule Type](<lib/DLG\_MSA\_SRR.png>)
+The Assignment Schedules section lets you create and edit schedules for roles such as sound, platform, and other congregation assignments. You can open the Assignments Editor with a chosen date range, revisit recently used schedules, or switch between different schedule types to match your congregation’s needs. Each schedule type maintains its own settings, making it easy to customise how Meeting Schedule Assistant behaves.
 
-### Create
-
-Displays the [Assignments Editor](<srr-editor>), with everything setup for your chosen **date range**.
-
-![Notes Icon](<lib/IMG\_Note.png>)You can also **create** a new schedule from the [File](<msa-create-srr>) menu.
-
-### Edit
-
-Click the button to select the schedule that you want to open and it will be displayed in the [Assignments Editor](<srr-editor>).
-
-Or, you can click the drop-down arrow, to display a list of **recently opened** schedules (up to 10). Simply select one of these schedules to open it in the **Assignments Editor**:
-
-![SRR — Recent Files List](<lib/DLG\_MSA\_SRR\_MRU.png>)
-
-![Notes Icon](<lib/IMG\_Note.png>)You can also **open** an existing schedule from the [File](<msa-open-srr>) menu.
-
-### Active Schedule Type
-
-[Schedule Types](<msa-options-settings#SCHEDULE\_TYPES>) hold their own copy of the **programs settings**. They are designed to help you to quickly customise how *Meeting Schedule Assistant* behaves. These are also included when you perform a [Backup](<msa-backup-settings>) or [Restore](<msa-restore-settings>) of the *Meeting Schedule Assistant* settings.
-
-Select the schedule type you would like to use from those available in the dropdown list. **Schedule Types** can be managed from the [Settings](<msa-options-settings#SCHEDULE\_TYPES>) window.
+**Learn more:** [Assignment Schedules](<msa-assignment-schedules>)
 
 ## Section 6 — Social Icons / News and Articles Feed
 
 The Social Icons panel and the News \& Articles Feed help you stay connected with the latest information, resources, and community channels related to Meeting Schedule Assistant. The Social Icons provide quick access to key online platforms — including the official website, support forums, newsletters, video tutorials, and real‑time update channels. Alongside this, the News \& Articles Feed delivers timely announcements such as new releases, feature updates, and workbook availability, with pinned items always visible for convenience.
 
-Learn more: [Social Icons \& News and Articles Feed](<msa-social-news>)&nbsp;
+**Learn more:** [Social Icons \& News and Articles Feed](<msa-social-news>)&nbsp;
 
 ## Section 7 — Week Overview
 
 The Week Overview panel provides a clear summary of the midweek and weekend meetings for the selected week, along with any special events that affect the congregation’s schedule. As you move between weeks, the panel updates automatically, giving you an at‑a‑glance view of assignments, meeting details, and attendance information. You can resize the window to expand the summary panel for easier reading.
 
-Learn more: [Week Overview](<msa-week-overview>)
+**Learn more:** [Week Overview](<msa-week-overview>)
 
 ## Section 8 — Status Bar
 

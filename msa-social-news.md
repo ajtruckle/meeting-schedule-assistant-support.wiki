@@ -1,4 +1,4 @@
-# Social Icons and News Feed
+# Section 6 - Social Icons and News Feed
 
 ## Overview
 
