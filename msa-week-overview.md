@@ -28,7 +28,7 @@ This allows you to confirm the schedule at a glance without opening the Meeting 
 
 ## Special Events
 
-If a special event affects the congregation’s schedule — such as a circuit assembly, special talk, or memorial — it will appear in the Week Overview.\
+If a special event affects the congregation’s schedule — such as a Circuit Assembly, Special Talk, or Memorial — it will appear in the Week Overview.\
 This helps you quickly identify weeks that differ from the standard meeting pattern.
 
 ## Updating Meeting Attendance
@@ -40,8 +40,6 @@ When you change any attendance values in the panel, the updates are **not saved 
 * navigate from one week to another
 * choose a different week via the calendar
 * or close the application
-
-Confirmation message shown when attendance values have been modified
 
 ![Image](<lib/DLG\_Popup\_PromptToSaveMeetingAttendance.png>)
 
