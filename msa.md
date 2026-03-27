@@ -2,7 +2,9 @@
 
 ![Meeting Schedules - Active Schedule Type](<lib/DLG\_MSA\_OVERVIEW.png>)
 
-This is the main (resizeable) application window and can be broken down into 7 sections:
+The main application window is fully resizable and organised into eight key sections, each providing access to different features of Meeting Schedule Assistant. These sections help you navigate schedules, manage congregation data, configure settings, and stay up to date with news and reminders.
+
+You can explore each area in more detail using the links below:
 
 * Section 1 — [Menu Bar](<msa#MENU\_BAR>)
 * Section 2 — [Toolbar](<msa#TOOLBAR>)
@@ -13,9 +15,7 @@ This is the main (resizeable) application window and can be broken down into 7 s
 * Section 7 — [Week Overview](<msa#WEEK\_OVERVIEW>)
 * Section 8 — [Status Bar](<msa#STATUS\_BAR>)
 
-Please see the [Contacting Me](<contact-form>) help page if you want to contact me about anything concerning this program. Please see the [Revision History](<msa-revision-history-v19>) to see what the latest features and changes are.
-
-***
+For additional information, you may also wish to visit the [Contacting Me](<contact-form>) page or review the [Revision History](<msa-revision-history-v19>) to see the latest features and changes.
 
 ## Section 1 — Menu Bar
 
