@@ -49,19 +49,9 @@ The toolbar has several handy shortcuts to some of the commonly used features in
 
 ## Section 3 — Calendar
 
-The calendar is limited to the next four months and you can select a maximum date range of 90 days.
+The Calendar allows you to select the date range used when creating new schedules. It displays up to four months at a time and supports flexible selection methods, including dragging, Shift‑clicking, and keyboard navigation. Special Events are highlighted when you hover over a date, helping you choose an appropriate range.
 
-![Calendars](<lib/DLG\_MSA\_Calendars.png>)
-
-A date range can be selected in several ways:
-
-* Click the start date and drag the cursor to the end date.
-* Click the start date and Shift-click the end date.
-* Click on the start date, hold down the Shift key and use the LEFT/RIGHT arrow keys to move to the end date.
-
-Any [Special Events](<msa-database-special-events>) are displayed if you hover the mouse over the date.
-
-![Note Icon](<lib/IMG\_Note.png>)The **date range** must be set when you need to create a **new schedule**.&nbsp;
+**Learn more:** [Calendar](<msa-calendar>)
 
 ## Section 4 — Meeting Schedules
 

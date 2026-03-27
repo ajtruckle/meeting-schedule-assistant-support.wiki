@@ -5,6 +5,7 @@
 - [Overview](<msa-overview>)
   - [Quick Start - Getting Started](<msa-quick-start>)
   - [Using Meeting Schedule Assistant](<msa>)
+    - [Section 3 - Calendar](<msa-calendar>)
     - [Section 4 - Meeting Schedules](<msa-meeting-schedules>)
     - [Section 5 - Assignment Schedules](<msa-assignment-schedules>)
     - [Section 6 - Social Icons and News Feed](<msa-social-news>)
