@@ -31,21 +31,9 @@ There are 5 menus:
 
 # Section 2 — Toolbar
 
-![Main Toolbar](<lib/DLG\_MSA\_Toolbar.png>)
+The main toolbar provides quick access to commonly used features in Meeting Schedule Assistant. Each button opens a dedicated tool or manager, allowing you to navigate efficiently without using the main menu.
 
-The toolbar has several handy shortcuts to some of the commonly used features in the software
-
-* [Publishers Database](<msa-database-publishers>)
-* [Field Service Group Manager](<msa-group-manager>)
-* [Congregation Manager](<msa-congdb-manage-congregations>)
-* [Field Ministry Manager](<msa-field-ministry-manager>)
-* [Public Talks](<msa-database-publictalks>)
-* [Special Events](<msa-database-special-events>)
-* [Calendar Options](<msa-options-calendars>)
-* [Settings](<msa-options-settings>)
-* [Backup Settings](<msa-backup-settings>)
-* [Restore Settings](<msa-restore-settings>)
-* [Help](<msa-help-menu>)
+**Learn more:** [Toolbar](<msa-toolbar>)
 
 ## Section 3 — Calendar
 
