@@ -136,6 +136,7 @@
     - [Section 6: Assignment History](<mwb-editor-section6>)
     - [Section 7: Preview Mode](<mwb-editor-section7>)
     - [Section 8: Styles and other settings](<mwb-editor-section8>)
+      - [Interactive Midweek Meeting Worksheet](<mwb-editor-section8-worksheet>)
   - [Exporting Schedules](<mwb-editor-file-export>)
     - [Exporting S-89 Data](<mwb-editor-export-s89-data>)
   - [Printing Schedules](<mwb-editor-file-print>)
