@@ -6,9 +6,19 @@ The **Worksheet-New-Look** template provides interactive note-taking capabilitie
 
 ## Edit Button Feature
 
+![Image](<lib/IMG\_Worksheet\_Edit\_Button.png>)
+
+Figure 1: The Edit button is prominently displayed in each notes section. Click to open the rich text editor.
+
 ### What is it?
 
-Each section of the meeting worksheet (Opening Comments, Treasures, Bible Reading, Student Talks, Living as Christians, etc.) includes an **Edit** button that opens a rich text editor. This allows you to input detailed notes that you can format with:
+Each section of the meeting worksheet (Opening Comments, Treasures, Bible Reading, Student Talks, Living as Christians, etc.) includes an **Edit** button that opens a rich text editor.
+
+![Image](<lib/IMG\_Worksheet\_Rich\_Text\_Editor.png>)
+
+Figure 2: The rich text editor provides formatting tools for bold, italic, lists, and more.
+
+This allows you to input detailed notes that you can format with:
 
 * **Bold**, *Italic*, and \<u\>Underline\</u\> text
 * Bulleted and numbered lists
@@ -26,11 +36,19 @@ Each section of the meeting worksheet (Opening Comments, Treasures, Bible Readin
 
 After saving, your formatted notes appear in a shaded display area beneath the Edit button. You can edit them again at any time by clicking the Edit button again—your existing content will load into the editor for modification.
 
+![Image](<lib/IMG\_Worksheet\_Saved\_Notes\_Display.png>)
+
+Figure 3: Saved notes appear in the display area and can be edited again at any time.
+
 ## Storage Manager
 
 ### What is it?
 
 The **Storage Manager** is a utility that lets you view, manage, and delete all your saved notes across different meeting dates. All notes are stored locally in your browser—nothing is sent to any server.
+
+![Image](<lib/IMG\_Worksheet\_Storage\_Manager\_Panel.png>)
+
+Figure 4: The Storage Manager organizes your notes by meeting date for easy review and management.
 
 ### How to Access
 
@@ -58,23 +76,6 @@ All notes are stored exclusively in your browser's local storage. This means:
 * No account or login is required
 * Notes remain on your device only
 * Clearing your browser data will remove all saved notes
-
-## Visual Reference
-
-### Image Placeholders
-
-The following images are being prepared to accompany this documentation:
-
-| **Placeholder** | **Description** | **Caption** |
-| --- | --- | --- |
-| edit-button-screenshot.png | Screenshot showing the Edit button in a notes section | *The Edit button is prominently displayed in each notes section. Click to open the rich text editor.* |
-| rich-text-editor.png | Screenshot of the rich text editor modal with toolbar | *The rich text editor provides formatting tools for bold, italic, lists, and more.* |
-| saved-notes-display.png | Screenshot showing saved notes displayed below the Edit button | *Saved notes appear in the display area and can be edited again at any time.* |
-| storage-manager-panel.png | Screenshot of the Storage Manager panel showing saved notes by date | *The Storage Manager organizes your notes by meeting date for easy review and management.* |
-| print-preview.png | Screenshot showing print preview with edit buttons hidden | *When printing, edit buttons are automatically hidden while your notes remain visible.* |
-| study-content-example.png | Screenshot showing embedded study content from the brochures | *The enhanced version displays study point content directly in the worksheet for quick reference.* |
-| mobile-pdf-view.png | Screenshot of worksheet PDF viewed on a tablet or phone | *Save as PDF to view your worksheet on any device, even without internet access.* |
-
 
 ## Troubleshooting
 
