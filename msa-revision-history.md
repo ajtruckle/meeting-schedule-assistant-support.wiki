@@ -3,7 +3,7 @@
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.7 - 2026 Edition (xx.04.2026)
 
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed a bug in the **Meeting Editor** where the **tab control** (used to change the view mode) became **disabled** whenever there was a special event, such as the Memorial.
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Implemented the new **Worksheet‑New‑Look** template, now using Bootstrap 5 and Font Awesome 7. This update also adds support for custom notes in several areas of the worksheet. An enhanced edition with integrated student study material is available to create yourself; I can explain how if you’re interested.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Implemented the new [Interactive Worksheet](<mwb-editor-section8-worksheet>) template, now using Bootstrap 5 and Font Awesome 7. This update also adds support for custom notes in several areas of the worksheet. An enhanced edition with integrated student study material is available to create yourself; I can explain how if you’re interested.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Introduced a [This Week](<mwb-editor-section1#WEEK\_OF\_MEETING>) button in the **Meeting Editor**, making it easy to jump straight back to the current week whenever it’s available.
 * ![Image](<lib/IMG\_New.png>) You can now keep [Meeting Attendance](<msa-week-overview#UPDATING\_MEETING\_ATTENDANCE>) up to date directly from the **Weekly Overview** panel on the main window.
 * ![Image](<lib/IMG\_New.png>) Did you know you can adjust the [zoom level](<msa#ADJUSTING\_THE\_ZOOM\_LEVEL>) of the **News Feed** panel on the main window? Your chosen zoom level is now remembered.
