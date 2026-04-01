@@ -63,14 +63,13 @@ Click the **Storage** button near the top of the worksheet to open the Storage M
 ### **View Saved Notes**
 
 * Notes are grouped by meeting date
-* Each section shows a preview
-* Expand a date to view all notes for that meeting
+* Each note shows a preview
 
 ### **Delete Options**
 
-* **Delete Section** — Remove notes for a single section (e.g., Treasures)
-* **Delete Date** — Remove all notes for one meeting
-* **Clear All** — Remove *all* saved notes (use with caution)
+* Delete Single Note — Click the bin icon next to a note to delete just that one item.
+* Delete All — Remove all notes for the current meeting date.
+* Clear All Notes — Remove **every saved note** across all meeting dates (use with caution).
 
 ## **Data Privacy**
 
