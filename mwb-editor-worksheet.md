@@ -93,21 +93,18 @@ You can share your worksheet with the Chairman or Auxiliary Classroom Counsellor
 
 ### **My notes disappeared**
 
-* Make sure you’re using the same browser and device
-* Clearing browser cache or local storage removes all notes
-* Notes are tied to specific dates and sections
-
-### **The Edit button isn’t working**
-
-* Ensure JavaScript is enabled
-* Refresh the page
-* Check the browser console for errors (F12 → Console)
+* Notes are tied to the specific meeting date — make sure you’re viewing the correct one.
+* Notes are stored locally in your browser; if the editor was reset or browser data was cleared, notes may be gone.
 
 ### **Storage Manager shows no notes**
 
-* You may not have saved any notes yet
-* Your browser data may have been cleared
-* You might be viewing a different meeting date
+* You may not have saved any notes yet.
+* You might be viewing a different meeting date.
+
+### **The Edit button isn’t opening the editor**
+
+* Try refreshing the Meeting Editor.
+* If the template was exported and opened externally, JavaScript may be disabled — see the separate [Sharing Guide](<mwb-editor-worksheet-sharing>) help topic.
 
 ### **Print looks different from the screen**
 
@@ -116,11 +113,3 @@ This is intentional. Print styles are optimized for paper/PDF:
 * Edit buttons are hidden
 * Colours are preserved
 * Spacing is adjusted for readability
-
-# **Need Help?**
-
-If you run into issues with the interactive features, try:
-
-* Refreshing the page
-* Clearing your browser cache *(note: this deletes saved notes)*
-* Using a modern browser (Chrome, Edge, Firefox, Safari)
