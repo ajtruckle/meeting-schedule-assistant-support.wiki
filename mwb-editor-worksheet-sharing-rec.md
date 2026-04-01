@@ -1,66 +1,80 @@
 # Recipient Guide
 
-## For the Chairman and Auxiliary Class Counsellors
+## **For the Chairman and Auxiliary Class Counsellors**
 
-This guide explains how to use the worksheet you have received.
+This guide explains how to open and use the worksheet you have received.
 
-## Which Version Did You Receive?
+## **Which Version Did You Receive?**
 
-### PDF Version
+### **PDF Version**
 
 * **File extension:** .pdf
-* **How to open:** Double-click the file; it will open in your browser or PDF reader
-* **Features:** Read-only viewing only (no editing)
+* **How to open:** Double‑click the file; it will open in your browser or PDF reader
+* **Features:** Read‑only — you can view the worksheet but cannot edit or add notes
 
-### HTML Version (Interactive)
+### **HTML Version (Interactive)**
 
-* **Files received:** Three files (or a ZIP folder containing them)
+If you received the interactive version, you will have **three files**, or a **ZIP folder** containing them:
 
-  * Worksheet.html (or similar name)
-  * Worksheet-New-Look.css
-  * worksheet-editor.js
+* Worksheet.html (or similar name)
+* Worksheet-New-Look.css
+* worksheet-editor.js
 
-* **How to open:**
+#### **How to open the interactive version**
 
-  * If received as a ZIP, extract all files to a single folder
-  * Ensure all three files are in the same folder
-  * Double-click the .html file to open in your browser
+1. If you received a ZIP file, extract all files into **one folder**.
+1. Make sure all three files are together in the same folder.
+1. Double‑click the .html file to open it in your browser.
 
-**Features:** Full interactive functionality with Edit buttons, rich text editor, and Storage Manager
+#### **Features**
 
-## Using the Interactive Version
+* Full interactive worksheet
+* Edit buttons for taking notes
+* Rich text editor (bold, italic, lists, etc.)
+* Storage Manager for reviewing or deleting notes
 
-### Taking Notes
+# **Using the Interactive Version**
 
-* Each section has an [Edit](<mwb-editor-worksheet#EDIT\_BUTTON>) button
-* Click it to open the rich text editor
-* Format your notes using the toolbar (bold, italic, lists, etc.)
-* Click **Save** to store your notes locally on your device
+## **Taking Notes**
 
-### Managing Notes
+![Image](<lib/IMG\_Worksheet\_Edit\_Button.png>)
 
-* Use the [Storage Manager](<mwb-editor-worksheet#STORAGE\_MANAGER>) button to view, organize, or delete saved notes
-* Notes are grouped by meeting date
-* All notes remain on your device only
+Figure 1: The Edit button appears in each notes section. Click it to open the rich text editor.
 
-### Printing
+* Each section has an **Edit** button.
+* Click it to open the rich text editor.
+* Format your notes using the toolbar.
+* Click **Save** to store your notes locally on your device.
 
-* Press Ctrl + P to print or save as PDF
-* Edit buttons are automatically hidden when printing
-* Your saved notes remain visible
+## **Managing Notes**
 
-## Requirements
+![Image](<lib/IMG\_Worksheet\_Storage\_Manager\_Panel.png>)
 
-* **Modern browser:** Chrome, Edge, or Firefox (latest version)
-* **JavaScript enabled:** Required for interactive features
+Figure 2: The Storage Manager organizes your notes by meeting date.
 
-## Troubleshooting
+* Click the **Storage Manager** button to view or manage your notes.
+* Notes are grouped by meeting date.
+* You can delete individual notes, all notes for a meeting date, or all notes entirely.
+* All notes stay on **your device only** — nothing is uploaded or shared.
+
+## **Printing**
+
+* Press **Ctrl + P** to print or save as PDF.
+* Edit buttons are automatically hidden when printing.
+* Your saved notes remain visible in the printed version.
+
+## **Requirements**
+
+* A modern browser: **Chrome, Edge, or Firefox**
+* JavaScript enabled (normally enabled by default)
+
+## **Troubleshooting**
 
 | **Issue** | **Solution** |
 | --- | --- |
-| Notes don't save | Ensure JavaScript is enabled; try refreshing the page |
-| Storage Manager shows nothing | You haven't saved any notes yet, or browser data was cleared |
-| Edit button doesn't work | Refresh the page |
-| CSS/JS missing | Make sure all three files are in the same folder when opening the HTML file |
+| Notes don’t save | Refresh the page and try again |
+| Storage Manager shows nothing | You may not have saved any notes yet, or your browser data was cleared |
+| Edit button doesn’t work | Refresh the page |
+| Worksheet looks unstyled | Make sure the HTML, CSS, and JS files are all in the same folder |
 
 
