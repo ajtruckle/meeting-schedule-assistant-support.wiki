@@ -1,117 +1,125 @@
 # Interactive Midweek Meeting Worksheet
 
-## Overview
+## 🌿 Overview
 
-The **Worksheet-New-Look** template provides interactive note-taking capabilities that allow you to include your own notes directly on the worksheet. All notes are automatically saved in your browser's local storage and will persist even after you close the worksheet.
+The **Worksheet‑New‑Look** template lets you take rich, formatted notes directly on the meeting worksheet. Everything you write is saved automatically in your browser’s local storage, so your notes stay with you even after closing the page.
 
-## Edit Button Feature
+# **Edit Button \& Notes Editor**
 
 ![Image](<lib/IMG\_Worksheet\_Edit\_Button.png>)
 
-Figure 1: The Edit button is prominently displayed in each notes section. Click to open the rich text editor.
+Figure 1: The Edit button appears in each notes section. Click it to open the rich text editor.
 
-### What is it?
+## ✨ What the Editor Does
 
-Each section of the meeting worksheet (Opening Comments, Treasures, Bible Reading, Student Talks, Living as Christians, etc.) includes an **Edit** button that opens a rich text editor.
+Every section of the worksheet—Opening Comments, Treasures, Bible Reading, Student Talks, Living as Christians, and more—includes an **Edit** button. Clicking it opens a full rich text editor where you can write and format your notes.
 
 ![Image](<lib/IMG\_Worksheet\_Rich\_Text\_Editor.png>)
 
-Figure 2: The rich text editor provides formatting tools for bold, italic, lists, and more.
+Figure 2: The rich text editor includes tools for bold, italic, lists, and more.
 
-This allows you to input detailed notes that you can format with:
+### Formatting Options
 
-* **Bold**, *Italic*, and \<u\>Underline\</u\> text
+You can format your notes using:
+
+* **Bold**, *Italic*, and \<u\>Underline\</u\>
 * Bulleted and numbered lists
 * Indentation for structured notes
 
-### How to Use
+## 📝 How to Use the Notes Editor
 
-1. **Locate the Edit button** - Each notes section has a prominent gradient button labeled "Edit" with a pencil icon.
-1. **Click Edit** - This opens a modal dialog with a full rich text editor toolbar.
-1. **Write your notes** - Use the toolbar buttons to format your text as desired.
-1. **Save** - Click the "Save" button to store your notes. They will appear in the display area below the Edit button.
-1. **Cancel** - Click "Cancel" to close the editor without saving changes.
+1. **Locate the Edit button** — Each notes section has a gradient “Edit” button with a pencil icon.
+1. **Click Edit** — A modal window opens with the full editor toolbar.
+1. **Write your notes** — Format them however you like.
+1. **Save** — Your notes appear in the display area below the button.
+1. **Cancel** — Close the editor without saving changes.
 
-### Notes Display
+## 📄 Notes Display
 
-After saving, your formatted notes appear in a shaded display area beneath the Edit button. You can edit them again at any time by clicking the Edit button again—your existing content will load into the editor for modification.
+After saving, your formatted notes appear in a shaded display area beneath the Edit button. You can reopen the editor at any time—your existing notes will load automatically for editing.
 
 ![Image](<lib/IMG\_Worksheet\_Saved\_Notes\_Display.png>)
 
-Figure 3: Saved notes appear in the display area and can be edited again at any time.
+Figure 3: Saved notes appear in the display area and can be edited anytime.
 
-## Storage Manager
+# **Storage Manager**
 
-### What is it?
+## 📦 What It Is
 
-The **Storage Manager** is a utility that lets you view, manage, and delete all your saved notes across different meeting dates. All notes are stored locally in your browser—nothing is sent to any server.
+The **Storage Manager** lets you view, manage, and delete all your saved notes across different meeting dates. Everything is stored locally in your browser—nothing is uploaded or shared.
 
 ![Image](<lib/IMG\_Worksheet\_Storage\_Manager\_Panel.png>)
 
-Figure 4: The Storage Manager organizes your notes by meeting date for easy review and management.
+Figure 4: The Storage Manager organizes your notes by meeting date.
 
-### How to Access
+## 🔍 How to Access
 
-Look for the **Storage** button (located near the top the worksheet). Click it to open the storage manager panel.
+Click the **Storage** button near the top of the worksheet to open the Storage Manager panel.
 
-### Storage Manager Features
+## 🧰 Storage Manager Features
 
-#### View Saved Notes
+### **View Saved Notes**
 
-* Notes are organized by meeting date
-* Each section shows a preview of the saved content
-* Expand any date to see all notes for that meeting
+* Notes are grouped by meeting date
+* Each section shows a preview
+* Expand a date to view all notes for that meeting
 
-#### Delete Options
+### **Delete Options**
 
-* **Delete Section** - Remove notes for a specific section (e.g., just your Treasures notes for a particular date)
-* **Delete Date** - Remove all notes for a specific meeting date
-* **Clear All** - Remove ALL saved notes from the worksheet (use with caution)
+* **Delete Section** — Remove notes for a single section (e.g., Treasures)
+* **Delete Date** — Remove all notes for one meeting
+* **Clear All** — Remove *all* saved notes (use with caution)
 
-### Data Privacy
+## **Data Privacy**
 
-All notes are stored exclusively in your browser's local storage. This means:
+Your notes are stored **only** in your browser’s local storage:
 
-* No data is transmitted over the internet
-* No account or login is required
-* Notes remain on your device only
-* Clearing your browser data will remove all saved notes
+* No data is sent over the internet
+* No login or account is required
+* Notes stay on your device
+* Clearing browser data will delete all saved notes
 
-## Sharing the Worksheet
+## **Sharing the Worksheet**
 
-The worksheet can be shared with the **Chairman** and **Auxiliary Classroom Counsellors** using either PDF or HTML Export. PDF is ideal for quick reference, while HTML preserves all interactive features.
+You can share your worksheet with the Chairman or Auxiliary Classroom Counsellors using **PDF Export** or **HTML Export**.
 
-➡️ [**View detailed sharing instructions →**](<sharing-guide.md>)
+* **PDF** is ideal for printing or quick reference
+* **HTML** keeps all interactive features intact
 
-## Troubleshooting
+➡️ *View detailed sharing instructions → [*Sharing Guide](<mwb-editor-worksheet-sharing>)
 
-### My notes disappeared\!
+## **Troubleshooting**
 
-* Check that you're using the same browser on the same device
-* Clearing browser cache or local storage will remove all notes
-* Notes are date and section specific—make sure you're looking at the correct meeting
+### **My notes disappeared**
 
-### The Edit button isn't working
+* Make sure you’re using the same browser and device
+* Clearing browser cache or local storage removes all notes
+* Notes are tied to specific dates and sections
 
-* Ensure JavaScript is enabled in your browser
-* Try refreshing the page
+### **The Edit button isn’t working**
+
+* Ensure JavaScript is enabled
+* Refresh the page
 * Check the browser console for errors (F12 → Console)
 
-### Storage Manager shows no notes
+### **Storage Manager shows no notes**
 
-* You haven't saved any notes yet, or
-* Browser data has been cleared, or
-* You're viewing a different meeting date
+* You may not have saved any notes yet
+* Your browser data may have been cleared
+* You might be viewing a different meeting date
 
-### Print looks different than screen
+### **Print looks different from the screen**
 
-* This is intentional—print styles optimize for paper/PDF
-* Edit buttons are hidden, colors are preserved, and spacing is adjusted for readability
+This is intentional. Print styles are optimized for paper/PDF:
 
-## Need Help?
+* Edit buttons are hidden
+* Colours are preserved
+* Spacing is adjusted for readability
 
-If you encounter issues with the interactive features, try:
+# **Need Help?**
 
-1. Refreshing the page
-1. Clearing your browser cache (note: this will delete saved notes\!)
-1. Using a modern browser (Chrome, Edge, Firefox, Safari)
+If you run into issues with the interactive features, try:
+
+* Refreshing the page
+* Clearing your browser cache *(note: this deletes saved notes)*
+* Using a modern browser (Chrome, Edge, Firefox, Safari)

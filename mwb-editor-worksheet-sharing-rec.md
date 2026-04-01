@@ -32,7 +32,7 @@ This guide explains how to use the worksheet you have received.
 
 ### Taking Notes
 
-* Each section has an [Edit](<mwb-editor-worksheet#EDIT\_BUTTON\_FEATURE>) button
+* Each section has an [Edit](<mwb-editor-worksheet#EDIT\_BUTTON>) button
 * Click it to open the rich text editor
 * Format your notes using the toolbar (bold, italic, lists, etc.)
 * Click **Save** to store your notes locally on your device
