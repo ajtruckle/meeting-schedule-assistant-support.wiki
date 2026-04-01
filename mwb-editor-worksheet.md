@@ -2,7 +2,9 @@
 
 ## 🌿 Overview
 
-The **Worksheet‑New‑Look** template lets you take rich, formatted notes directly on the meeting worksheet. Everything you write is saved automatically in your browser’s local storage, so your notes stay with you even after closing the page.
+This template is fully designed for both light and dark mode, adapting automatically to your browser or system theme for comfortable viewing at any time of day.
+
+The **Worksheet‑New‑Look** template lets you take rich, formatted notes directly on the meeting worksheet. Everything you write is saved automatically in your browser’s local storage, so your notes stay with you even after you close the page.
 
 # **Edit Button \& Notes Editor**
 
