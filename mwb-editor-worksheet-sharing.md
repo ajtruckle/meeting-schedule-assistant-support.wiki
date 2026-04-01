@@ -1,61 +1,91 @@
 # Sharing Guide
 
-## Sharing the Worksheet with Chairman and Counsellors
+## **Sharing the Worksheet with the Chairman and Counsellors**
 
-This guide explains how to share the worksheet with the **Chairman** and **Auxiliary Classroom Counsellors**.
+This guide explains how to share the worksheet with the Chairman and Auxiliary Classroom Counsellors. You can export the worksheet as a **PDF** for quick reference or as an **HTML file** that preserves all interactive features.
 
-## Sharing Options
+## **Sharing Options**
 
-Choose the method that best suits the recipient's needs:
+Choose the method that best suits the recipient:
 
 | **Method** | **Best For** | **Recipient Can Edit** |
 | --- | --- | --- |
-| **PDF Export** | Quick reference, printing | ❌ No (read-only) |
+| **PDF Export** | Quick reference, printing | ❌ No (read‑only) |
 | **HTML Export** | Full interactive features, personal notes | ✅ Yes |
 
 
-## Option 1: Export as PDF
+## **Option 1: Export as PDF**
 
-**Steps:**
+![Image](<lib/IMG\_Sharing\_PDF\_Export.png>)
 
-1. Ensure all notes are saved in the worksheet
-1. Select [Print](<mwb-editor-file-menu#PRINT\_PREVIEW>) from the **File** menu or context menu
-1. Select **Save as PDF** as the destination
-1. Name the file and save
-1. Email or share the PDF file
+**Figure 1: Saving the worksheet as a PDF for easy sharing.**
 
-**Recipient needs:** A PDF viewer (built into most devices)
+### Steps
 
-## Option 2: Export as HTML (Full Interactive)
+1. Make sure all your notes are saved.
+1. Select [Print](<mwb-editor-file-menu#PRINT\_PREVIEW>) from the **File** menu or right‑click context menu.
+1. Choose **Save as PDF** as the destination.
+1. Name the file and save it.
+1. Email or share the PDF with the Chairman or Counsellors.
 
-**Steps:**
+### Recipient Needs
 
-1. From the Meeting Editor, go to [File \> Export \> HTML](<mwb-editor-file-menu#EXPORT>)
-1. Name the file and choose a folder to save it
-1. **Locate the CSS and JS files:**
-- &nbsp;
+* Any standard PDF viewer (built into most devices)
 
-  - Right-click on the worksheet in the editor
-  - Select **Open File Location** from the context menu
-  - This opens the folder containing the source CSS and JS files
+## **Option 2: Export as HTML (Full Interactive Version)**
 
-4. Copy the following files from that source folder:
-- &nbsp;
+### Steps
 
-  - Worksheet-New-Look.css
-  - worksheet-editor.js
+**Step 1 — Export the HTML file**
 
-5. Paste these two files into the same folder where you saved the exported HTML file
-5. Select all three files (HTML, CSS, JS) and compress them into a ZIP folder
-5. Share the ZIP folder with the recipient
-5. Instruct the recipient to extract all files to the same folder and open the .html file
+Go to **File → Export → HTML** in the Meeting Editor.
 
-**Recipient needs:** A modern browser (Chrome, Edge, Firefox)
+Choose a name and a folder for the exported file.
 
-## For Recipients: How to Use the Worksheet
+**Step 2 — Open the source folder**
 
-[**See instructions for Chairman and Counsellors** ](<mwb-editor-worksheet-sharing-rec>)
+You need two supporting files (CSS and JS) from the worksheet’s source folder.
 
-## Important Note
+![Image](<lib/IMG\_Sharing\_Open\_File\_Location.png>)
 
-When recipients use the HTML version, their notes are saved locally on their own device.
+**Figure 2: Opening the source folder to access the CSS and JS files.**
+
+To open the folder:
+
+* Right‑click the worksheet in the editor
+* Select **Open File Location**\
+This opens the folder containing the source files.
+
+**Step 3 — Copy the required files**
+
+From the source folder, copy:
+
+* Worksheet-New-Look.css
+* worksheet-editor.js
+
+**Step 4 — Place the files together**
+
+Paste both files into the **same folder** where you saved the exported HTML file.
+
+**Step 5 — Create a ZIP package**
+
+Select all three files (HTML, CSS, JS) and compress them into a **ZIP** folder.
+
+**Step 6 — Share with the recipient**
+
+Send the ZIP folder to the Chairman or Counsellors.
+
+**Step 7 — Instructions for the recipient**
+
+Tell the recipient to:
+
+* Extract all files into the same folder
+* Open the .html file in a modern browser
+
+## **For Recipients: How to Use the Worksheet**
+
+➡️ View detailed recipient instructions → [Recipient Guide](<mwb-editor-worksheet-sharing-rec>)&nbsp;
+
+## **Important Note**
+
+When recipients use the **HTML version**, their notes are stored **locally on their own device**. Nothing is shared or uploaded.
