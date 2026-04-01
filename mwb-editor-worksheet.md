@@ -87,7 +87,7 @@ You can share your worksheet with the Chairman or Auxiliary Classroom Counsellor
 * **PDF** is ideal for printing or quick reference
 * **HTML** keeps all interactive features intact
 
-➡️ *View detailed sharing instructions → [*Sharing Guide](<mwb-editor-worksheet-sharing>)
+➡️ View detailed sharing instructions → [Sharing Guide](<mwb-editor-worksheet-sharing>)
 
 ## **Troubleshooting**
 
