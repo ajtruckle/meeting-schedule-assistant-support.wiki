@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.7 - 2026 Edition (xx.04.2026)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.7 - 2026 Edition (03.04.2026)
 
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed a bug in the **Meeting Editor** where the **tab control** (used to change the view mode) became **disabled** whenever there was a special event, such as the Memorial.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Implemented the new [Interactive Worksheet](<mwb-editor-worksheet>) template, now using Bootstrap 5 and Font Awesome 7. This update also adds support for custom notes in several areas of the worksheet.
