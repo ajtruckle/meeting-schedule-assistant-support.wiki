@@ -2,6 +2,7 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.4.0 - 2026 Edition (xx.xx.2026)
 
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added [Screen Capture](<mwb-editor-tools-menu#SCREEN\_CAPTURE>) to the **Tools** menu (Shift + LWin + S) to launch the Windows Snipping Tool overlay for quick screen captures.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Renamed *Worksheet‑New‑Look* to **Worksheet‑S‑140‑New‑Look**, now using the improved XML data in the Meeting Editor.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Enhanced the **Worksheet‑S‑140‑New‑Look** template with Scroll to Top, AV Team duties, and support for Weekend Meeting and Memorial worksheets.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added a new **Display Options** menu in the Meeting Editor to choose which worksheet types are shown; this currently applies only to the new Worksheet‑S‑140‑New‑Look template.
