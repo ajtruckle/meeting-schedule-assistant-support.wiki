@@ -11,6 +11,7 @@
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Applied minor cosmetic refinements to the **Storage Manager** within the new worksheet.
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue where the **Notes** caption was always visible on the new worksheet.
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed duplicate popup messages after updating meeting attendance via Weekly Overview.
+* ![Image](<lib/IMG\_Bug.png>) Fixed an issue in [Advanced Filters](<msa-talkdb-manage-pt-filters#ADVANCED\_FILTERS>) where **date comparisons** incorrectly included the time component, causing some date‑based filters (such as Last Given or Outline Date) to return unexpected results.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.3.7 - 2026 Edition (03.04.2026)
 
