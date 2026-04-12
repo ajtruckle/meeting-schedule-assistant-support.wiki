@@ -8,7 +8,7 @@ Figure 1: Expanded Display Options menu, showing controls for selecting weeks an
 
 ## **&#49;. Current Week**
 
-Use **Current Week** when you want the preview to show only the week containing today’s date.
+Shows only the week that is currently selected in the Meeting Editor.
 
 This is especially useful when printing:
 
@@ -25,7 +25,7 @@ Selecting **Weeks to Include…** opens a dialog listing all meeting weeks curre
 You can:
 
 * **Check or uncheck** individual weeks
-* Use **Quick Select** to apply a preset (e.g., *All*, *None*, *This Month*, etc.)
+* Use **Quick Select** to apply a preset (e.g., All, None, or one or more months covered by the date range).
 * Click **OK** to update the preview
 
 ![Weeks to Include window](<lib/DLG\_MWBEditor\_Weeks\_To\_Include.png>)
