@@ -4,31 +4,29 @@ There are **five** different views available to preview your schedule. Each serv
 
 ![Preview tabs](<lib/DLG\_MWBEditor\_Section6.png>)
 
-***
-
 ## Preview Tabs
 
-* 📝**Editor**\
+* **Editor**\
 This is the **default view**, limited to the selected meeting.
 
-⚠️ **Note:** Any assignment conflicts are highlighted with a **🔴 red background** (customizable via the template’s stylesheet). This view is **not suitable for printing or saving as PDF**.
+**Note:** Any assignment conflicts are highlighted with a **🔴 red background** (customizable via the template’s stylesheet). This view is **not suitable for printing or saving as PDF**.
 
-* 📘 **Workbook**\
+* **Workbook**\
 Displays the **regular meeting schedule**, week by week.
-* 📄 **Worksheet**\
+* **Worksheet**\
 Displays the **Chairman’s** and **Auxiliary Counsellor’s worksheets**.
-* 🎟️ **Slips**\
+* **Slips**\
 Displays the **S-89 assignment slips** for printing or review.
-* 📊 **Custom**\
+* **Custom**\
 Displays any **extra reports** you’ve created yourself.
 
 ## Toolbar Buttons
 
 Some views support additional controls. Here's what’s available:
 
-* 🖥️ [Full Screen](<mwb-editor-file-print#FULL\_SCREEN>) – Available in *all* views.
-* 🧍‍♂️🧍‍♀️ [Personal Copies](<mwb-editor-file-print#PERSONAL\_COPIES>) – Only available in the **Workbook** view.
-* 📅 [Weeks to Include](<mwb-editor-file-print#WEEKS\_TO\_INCLUDE>) – Not available in the **Editor** view.
+* [Full Screen](<mwb-editor-file-print#FULL\_SCREEN>) – Available in *all* views.
+* [Personal Copies](<mwb-editor-file-print#PERSONAL\_COPIES>) – Only available in the **Workbook** view.
+* [Display Options](<Newtopic>) – Opens tools for selecting weeks and worksheet types.
 
 ## Context Menu
 
