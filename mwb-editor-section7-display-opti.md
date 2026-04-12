@@ -49,7 +49,3 @@ The menu lists all available worksheet categories, such as:
 You can toggle them individually, or open **Selected Worksheets…** for a consolidated multi‑select dialog when working with many worksheet types.
 
 **Note:** These options are only supported by the **new worksheet template**.
-
-## **&#52;. Behaviour in Editor View**
-
-The **Display Options** menu is disabled in the **Editor** view because the Editor always shows only the currently selected meeting.

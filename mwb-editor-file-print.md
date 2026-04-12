@@ -34,26 +34,6 @@ Clicking the [Personal Copies](<mwb-editor-print-personal-copies>) button will d
 
 ![Note Icon](<lib/IMG\_Note.png>)The **Personal Copies** button is only enabled in the **Workbook** view.
 
-## Weeks to Include
-
-![Weeks to Include button](<lib/DLG\_MWBEditor\_WeeksToInclude.png>)
-
-Clicking the button will display this small pop-up window with the list of meeting dates.
-
-![Weeks to Include window](<lib/DLG\_MWBEditor\_Weeks\_To\_Include.png>)
-
-**Check** / **Uncheck** the meeting dates as required (or use the Quick Select feature). Click **OK** when you are ready and the preview will update.
-
-### Current Week
-
-Clicking the dropdown arrow will display a small menu and you can then toggle the **Current Week** mode:
-
-![Current Week menu item](<lib/DLG\_MWBEditor\_WeeksToInclude\_CurrentWeek.png>)
-
-Set the **Current Week** option if you want to limit the view to the active week only (useful for printing **assignment slips** or **worksheets**).
-
-![Note Icon](<lib/IMG\_Note.png>)The **Weeks to Include** button is disabled in the **Editor** view.
-
 ## Save as PDF
 
 Did you know that you can directly save the schedule as a **PDF** file from the **Print** window? Select **Save as PDF** in the list of printers and adjust the other properties as required (e.g. paper size, scale factor, margins and so on) and then click **Save**.

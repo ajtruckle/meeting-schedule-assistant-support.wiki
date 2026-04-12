@@ -135,7 +135,7 @@
     - [Section 5: Living as Christians](<mwb-editor-section5>)
     - [Section 6: Assignment History](<mwb-editor-section6>)
     - [Section 7: Preview Mode](<mwb-editor-section7>)
-      - [Display Options](<Newtopic>)
+      - [Display Options](<mwb-editor-section7-display-opti>)
     - [Section 8: Styles and other settings](<mwb-editor-section8>)
       - [Interactive Midweek Meeting Worksheet](<mwb-editor-worksheet>)
         - [Sharing Guide](<mwb-editor-worksheet-sharing>)

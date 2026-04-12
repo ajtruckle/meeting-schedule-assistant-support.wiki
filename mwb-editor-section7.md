@@ -26,37 +26,36 @@ Some views support additional controls. Here's what’s available:
 
 * [Full Screen](<mwb-editor-file-print#FULL\_SCREEN>) – Available in *all* views.
 * [Personal Copies](<mwb-editor-file-print#PERSONAL\_COPIES>) – Only available in the **Workbook** view.
-* [Display Options](<Newtopic>) – Opens tools for selecting weeks and worksheet types.
+* [Display Options](<mwb-editor-section7-display-opti>) – Opens tools for selecting weeks and worksheet types.
 
 ## Context Menu
 
 ![Image](<lib/MNU\_IE\_Context\_Menu.png>)
 
-💡 **Tip:** You can **right-click the preview area** to access a special context menu with useful shortcuts:
+**Tip:** You can **right-click the preview area** to access a special context menu with useful shortcuts:
 
-* 🔄 [Refresh](<mwb-editor-view-menu#REFRESH>)– Reload the current schedule view.
-* 📤 [Export](<mwb-editor-file-export>) – Save the schedule as **HTML**, **PDF**, or **S-89 Data**.
-* 🖨️ [Print](<mwb-editor-file-menu#PRINT\_PREVIEW>) – Print the schedule (or use **Print to PDF**).
-* 📸 [Screenshot Tool](<https://www.groovypost.com/howto/use-the-web-capture-tool-in-microsoft-edge-for-screenshots/> "target=\"\_blank\"") – Capture and annotate parts of the schedule:
+* [Refresh](<mwb-editor-view-menu#REFRESH>)– Reload the current schedule view.
+* [Export](<mwb-editor-file-export>) – Save the schedule as **HTML**, **PDF**, or **S-89 Data**.
+* [Print](<mwb-editor-file-menu#PRINT\_PREVIEW>) – Print the schedule (or use **Print to PDF**).
+* **More Tools** – Provides additional browser-based tools:
 
-  * Select full or partial views.
-  * Add **comments**, **highlights**, or other annotations.
+  * **Share** – Uses your browser’s built‑in sharing options.
 
 ### Advanced Viewing Options
 
 Found under the **View** sub-menu:
 
-* 🎨 **CSS** – View the stylesheets that define the schedule’s appearance.
-* 📂 **XML** – Access the raw schedule data.
-* 🧩 **XSL** – Examine the transformation template that processes the XML.
-* 🧾 **View Source** – See the final HTML used to render the schedule.
+* **CSS** – View the stylesheets that define the schedule’s appearance.
+* **XML** – Access the raw schedule data.
+* **XSL** – Examine the transformation template that processes the XML.
+* **View Source** – See the final HTML used to render the schedule.
 
-⚙️ **Note:** These tools are mainly used to **customize** or **create templates**.
+**Note:** These tools are mainly used to **customize** or **create templates**.
 
 ### Other Tools
 
-* 🔎 [Find](<mwb-editor-edit-menu#FIND>) – Quickly search for specific words or phrases within the schedule.
-* 📁 **Open File Location** – Opens the working data folder and highlights the active schedule template file.
-* 🛠️ [Inspect](<https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/css/inspect> "target=\"\_blank\"") – Analyse the structure and content of the schedule for deeper insight.
+* [Find](<mwb-editor-edit-menu#FIND>) – Quickly search for specific words or phrases within the schedule.
+* **Open File Location** – Opens the working data folder and highlights the active schedule template file.
+* &nbsp;[Inspect](<https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/css/inspect> "target=\"\_blank\"") – Analyse the structure and content of the schedule for deeper insight.
 
-👉 Click on the respective links within the app to learn more about each feature.
+Click on the respective links within the app to learn more about each feature.
