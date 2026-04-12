@@ -56,6 +56,6 @@ Found under the **View** sub-menu:
 
 * [Find](<mwb-editor-edit-menu#FIND>) – Quickly search for specific words or phrases within the schedule.
 * **Open File Location** – Opens the working data folder and highlights the active schedule template file.
-* &nbsp;[Inspect](<https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/css/inspect> "target=\"\_blank\"") – Analyse the structure and content of the schedule for deeper insight.
+* [Inspect](<https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/css/inspect> "target=\"\_blank\"") – Analyse the structure and content of the schedule for deeper insight.
 
 Click on the respective links within the app to learn more about each feature.
