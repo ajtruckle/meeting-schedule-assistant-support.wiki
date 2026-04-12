@@ -20,17 +20,17 @@ Toggling the option immediately updates the preview.
 
 ## **&#50;. Weeks to Include**
 
-Selecting **Weeks to Include…** opens a dialog listing all meeting weeks currently in the schedule.
+Selecting **Weeks to Include…** opens a window listing all meeting weeks currently in the schedule.
+
+![Weeks to Include window](<lib/DLG\_MWBEditor\_Weeks\_To\_Include.png>)
+
+Figure 2: Weeks to Include window, used for selecting which meeting weeks appear in the preview.
 
 You can:
 
 * **Check or uncheck** individual weeks
 * Use **Quick Select** to apply a preset (e.g., All, None, or one or more months covered by the date range).
 * Click **OK** to update the preview
-
-![Weeks to Include window](<lib/DLG\_MWBEditor\_Weeks\_To\_Include.png>)
-
-Figure 2: Weeks to Include dialog, used for selecting which meeting weeks appear in the preview.
 
 This allows you to tailor the Workbook or Worksheet views to a specific date range.
 
@@ -46,6 +46,4 @@ The menu lists all available worksheet categories, such as:
 * Weekend Chairman
 * Memorial
 
-You can toggle them individually, or open **Selected Worksheets…** for a consolidated multi‑select dialog when working with many worksheet types.
-
-**Note:** These options are only supported by the **new worksheet template**.
+You can switch worksheet types on or off individually, or use **Selected Worksheets…** when you want to select several at the same time.
