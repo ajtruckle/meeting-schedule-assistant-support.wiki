@@ -26,7 +26,7 @@ Some views support additional controls. Here's what’s available:
 
 * [Full Screen](<mwb-editor-file-print#FULL\_SCREEN>) – Available in *all* views.
 * [Personal Copies](<mwb-editor-file-print#PERSONAL\_COPIES>) – Only available in the **Workbook** view.
-* [Display Options](<mwb-editor-section7-display-opti>) – Opens tools for selecting weeks and worksheet types.
+* [Display Options](<mwb-editor-display-options>) – Opens tools for selecting weeks and worksheet types.
 
 ## Context Menu
 
