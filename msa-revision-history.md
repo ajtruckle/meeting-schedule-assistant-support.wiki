@@ -1,12 +1,13 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.4.0 - 2026 Edition (xx.xx.2026)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.4.0 - 2026 Edition (15.04.2026)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added [Screen Capture](<mwb-editor-tools-menu#SCREEN\_CAPTURE>) to the **Tools** menu (Shift + LWin + S) to launch the Windows Snipping Tool overlay for quick screen captures.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Renamed *Worksheet‑New‑Look* to **Worksheet‑S‑140‑New‑Look**, now using the improved XML data in the Meeting Editor.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Enhanced the **Worksheet‑S‑140‑New‑Look** template with Scroll to Top, AV Team duties, and support for Weekend Meeting and Memorial worksheets.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added a new [Display Options](<mwb-editor-display-options>) menu in the Meeting Editor to choose which worksheet types are shown; this currently applies only to the new Worksheet‑S‑140‑New‑Look template.
 * ![Image](<lib/IMG\_Language.png>) ![Image](<lib/IMG\_MWB.png>) Updated meeting songs: added **song 163** in many languages and refreshed **song 152** in Saramaccan.
+* ![Image](<lib/IMG\_New.png>) Updated Public Talk titles: English 47, 103, 112, 131, 132, 166
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Improved the **Submit Talk Updates** feature: talk data is now sorted by talk number and the CategoryId field is correctly included.
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Applied minor cosmetic refinements to the **Storage Manager** within the new worksheet.
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue where the **Notes** caption was always visible on the new worksheet.
