@@ -5,6 +5,7 @@
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 14, 17, 23, 68, 89, 111, 120 and 129 are now available in Gujarati.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Afrikaans** Public Talks database has been updated (**S-34-AF 2026**).
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Albanian** Public Talks database has been updated (**S-34-AL 2025**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Arabic** Public Talks database has been updated (**S-34-A 2026**).
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Dutch** Public Talks database has been updated (**S-34-O 2026**).
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **French** Public Talks database has been updated (**S-34-F 2025**).
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Italian** Public Talks database has been updated (**S-34-I 2026**).
