@@ -1,5 +1,19 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.4.1 - 2026 Edition (xx.05.2026)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 14, 17, 23, 68, 89, 111, 120 and 129 are now available in Gujarati.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Afrikaans** Public Talks database has been updated (**S-34-AF 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Albanian** Public Talks database has been updated (**S-34-AL 2025**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Dutch** Public Talks database has been updated (**S-34-O 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **French** Public Talks database has been updated (**S-34-F 2025**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Italian** Public Talks database has been updated (**S-34-I 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Portuguese Brazil** Public Talks database has been updated (**S-34-T 2025**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Spanish** Public Talks database has been updated (**S-34-S 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Tagalog** Public Talks database has been updated (**S-34-TG 2025**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Turkish** Public Talks database has been updated (**S-34-TK 2025**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Zulu** Public Talks database has been updated (**S-34-ZU 2024**).
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.4.0 - 2026 Edition (15.04.2026)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Added [Screen Capture](<mwb-editor-tools-menu#SCREEN\_CAPTURE>) to the **Tools** menu (Shift + LWin + S) to launch the Windows Snipping Tool overlay for quick screen captures.
