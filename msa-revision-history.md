@@ -1,5 +1,18 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.4.2 - 2026 Edition (04.05.2026)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Armenian** Public Talks database has been updated (**S-34-REA 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Bulgarian** Public Talks database has been updated (**S-34-BL 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Cebuano** Public Talks database has been updated (**S-34-CV 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Chinese Simplified** Public Talks database has been updated (**S-34-CHS 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Cibemba** Public Talks database has been updated (**S-34-CW 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Croatian** Public Talks database has been updated (**S-34-C 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Czech** Public Talks database has been updated (**S-34-B 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Danish** Public Talks database has been updated (**S-34-D 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **English** Public Talks database has been updated (**S-34-E 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Vietnamese** Public Talks database has been updated (**S-34-VT 2026**).
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.4.1 - 2026 Edition (26.04.2026)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 14, 17, 23, 68, 89, 111, 120 and 129 are now available in Gujarati.
