@@ -22,17 +22,48 @@ Pressing **Yes** will cause the editor to export the information again (**withou
 
 ## Validation Error Descriptions
 
+# Songs \& Opening Items
+
 | **Error** | **Detailed Error Description** |
 | --- | --- |
 | Weekly Bible reading | The weekly Bible reading has not been specified |
-| Opening song number | The opening song number is still set to the default value of 1 - **This might be OK.** |
-| Middle song number | The middle song number is still set to the default value of 1 - **This might be OK** |
-| Closing song number | The closing song number is still set to the default value of 1 - **This might be OK** |
+| Opening song number | The opening song number is still set to the default value of 1 - This might be OK. |
+| Middle song number | The middle song number is still set to the default value of 1 - This might be OK |
+| Closing song number | The closing song number is still set to the default value of 1 - This might be OK |
 | Closing song text has not been specified | The closing song is supposed to be custom text but it has not been provided. |
+
+
+# Treasures From God’s Word
+
+| **Error** | **Detailed Error Description** |
+| --- | --- |
 | Treasures 1 | The first Treasures From God's Word theme has not been specified |
-| Teaching Video Study Point | No study lesson has been selected from the dropdown list for the Teaching item. |
+
+
+# Apply Yourself to the Field Ministry
+
+## Discussion with Video
+
+| **Error** | **Detailed Error Description** |
+| --- | --- |
 | Discussion with Video theme | No theme has been provided for the Discussion with Video item. |
 | Discussion with Video material | No material has been provided for the Discussion with Video item. |
+
+
+## What Would You Say?
+
+| **Error** | **Detailed Error Description** |
+| --- | --- |
+| WWYS Theme | The What Would You Say? theme has not been specified. |
+| WWYS Material | The What Would You Say? material has not been specified. |
+| WWYS No Prompts Selected | At least one What Would You Say? prompt must be selected. |
+| WWYS Prompt Missing Text | A What Would You Say? prompt is selected but no text has been provided. |
+
+
+## Student Assignments
+
+| **Error** | **Detailed Error Description** |
+| --- | --- |
 | Student Bible Reading | The student's Bible reading material has not been specified |
 | Student 1 material | The first student's material has not been specified |
 | Student 1 item type | The first student's item type has not been specified |
@@ -43,9 +74,27 @@ Pressing **Yes** will cause the editor to export the information again (**withou
 | Student 4 material | The fourth student's material has not been specified |
 | Student 4 item type | The fourth student's item type has not been specified |
 | Material Study Points | One or more study points might be incorrect |
+
+
+# Living as Christians
+
+| **Error** | **Detailed Error Description** |
+| --- | --- |
 | Living 1 | The first Living As Christians item theme has not been specified |
 | Living 2 | The second Living As Christians item theme has not been specified |
+
+
+# Congregation Bible Study
+
+| **Error** | **Detailed Error Description** |
+| --- | --- |
 | CBS Material | The Congregation Bible Study material has not been specified |
+
+
+# Watchtower Study
+
+| **Error** | **Detailed Error Description** |
+| --- | --- |
 | Watchtower theme | The Watchtower theme has not been specified |
 
 
