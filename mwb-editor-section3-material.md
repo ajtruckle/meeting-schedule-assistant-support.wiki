@@ -1,10 +1,8 @@
 # Edit Assignment Material
 
-# Assignments Material
+Click the **Edit assignments material** button on the Meeting Editor to open the window.
 
-Click the **Edit assignments material** button on the Meeting Editor to display this window.
-
-This window allows you to enter all the key information for the **Apply Yourself to the Field Ministry** section of the midweek meeting.
+Use it to enter all the key information for the **Apply Yourself to the Field Ministry** section of the midweek meeting.
 
 In most cases, this information will already be provided by volunteers who prepare the monthly data. However, you may need to enter the details manually if:
 
