@@ -69,7 +69,7 @@
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Public Talks**: Updated Sesotho (South Africa) — Outline 58.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Assignment History**: Added a shortcut to customize the [filter](<mwb-editor-section6#FILTERING>) drop-down list.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Meeting Editor**: Added a shortcut to customize the [note](<mwb-editor-section1#NOTE>), [theme](<mwb-editor-section5#LIVING\_ITEMS>) and [method](<mwb-editor-section5#LIVING\_ITEMS>) drop-down lists.
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Student Material**: Added shortcuts to customize the [assignment type](<mwb-editor-section3-material>) and [material](<mwb-editor-section3-material>) drop-down lists.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Student Material**: Added shortcuts to customize the [assignment type](<mwb-editor-section4-material>) and [material](<mwb-editor-section4-material>) drop-down lists.
 * ![Image](<lib/IMG\_Bug.png>) **Bug Fix**: Resolved an issue affecting [updates](<msa-database-publictalks#UPDATE>) to public talk outlines in a few specific languages.
 * Internal: Updated **WebView2** NuGet package.
 

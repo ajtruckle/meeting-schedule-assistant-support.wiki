@@ -290,7 +290,7 @@
 
 * ![Image](<lib/IMG\_Bug.png>) Fixed a bug that was preventing the software from starting for some users.
 * The **Meeting Editor** now supports the *new changes* made to the *Meeting Workbook* that came into affect in [January 2024](<https://www.jw.org/en/library/jw-meeting-workbook/january-february-2024-mwb/> "target=\"\_blank\""). (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/17> "target=\"\_blank\""))
-* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Revised the [Assignment Material](<mwb-editor-section3-material>) window to support the *Love People* brochure and *two* *Discussion (with Video)* assignments.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Revised the [Assignment Material](<mwb-editor-section4-material>) window to support the *Love People* brochure and *two* *Discussion (with Video)* assignments.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) You can now assign **two** brothers on the [Discussion (with Video)](<mwb-editor-section4#EDIT\_DISCUSSION\_VIDEO\_ASSIGNMENTS>) assignments window.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated **Workbook** templates.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Updated **Worksheet** templates.
