@@ -1,108 +1,109 @@
 # Edit Assignment Material
 
-Click the [Edit assignments material](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) button on the Meeting Editor to display this window.
+# Assignments Material
 
-![Edit assignment material button](<lib/DLG\_AssignTypeMaterial\_01.png>)
+Click the **Edit assignments material** button on the Meeting Editor to display this window.
 
-***
+This window allows you to enter all the key information for the **Apply Yourself to the Field Ministry** section of the midweek meeting.
 
-![Edit assignment material](<lib/DLG\_AssignTypeMaterial.png>)
+In most cases, this information will already be provided by volunteers who prepare the monthly data. However, you may need to enter the details manually if:
 
-*Figure 1: Assignments Material window*
+* You are using a language without a volunteer
+* You are preparing your schedule before the volunteer data becomes available
 
-## Overview
+The window is divided into three tabs:
 
-Use the **Assignments Material** window to provide all the key information for the **Apply Yourself to the Field Ministry** section of the midweek meeting.
+1. **Brochure**
+1. **Students**
+1. **What Would You Say?**
 
-In most cases, this window will already be filled in by volunteers who provide the monthly data. However, you may need to enter the information manually if:
+**Tip:** Use **CTRL + I** and **CTRL + B** to automatically insert *italic* or **bold** tags around selected text.
 
-* 🌐 You're using a language without a volunteer.
-* 🕒 You're preparing your schedule before the volunteer data becomes available.
+## Brochure Tab
 
-The window contains three main sections:
+### Screenshot
 
-1. 🗣️ **Discussion Items**
-1. 🎓 **Student Items**
-1. 🔄 **Reset**
+![Brochure tab of the Assignments Material window](<lib/BROCHURE-IMAGE.png>)
 
-💡 **Tip:** Use CTRL + I and CTRL + B to add *italic* or **bold** tags to selected text automatically.
+Figure 1: Brochure tab — define the two Discussion with Video items
 
-## Section 1 — Discussion Items
+### Description
 
-![Material - Discussion Items](<lib/DLG\_AssignTypeMaterial\_03.png>)
+This tab is used to define the **Discussion with Video** items. These assignments are normally handled by an Elder or Ministerial Servant.
 
-*Figure 2: Discussion with Video section - Set the Theme, Material and Duration*
+Each of the two panels represents one video discussion item.
 
-These items are assigned to an **Elder** or **Ministerial Servant**. Input the details exactly as shown in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"").
+### How to use this tab
 
-To use this section:
+* **Check the box** to enable the discussion item
+* Enter the **Theme** exactly as shown in the Meeting Workbook
+* Enter the **Material** (usually the scripture or workbook reference)
+* Select the **duration** in minutes
+* Use the **Brochure** menu button to choose the brochure source when applicable
 
-* ☑️ Check the box to activate the controls.
-* 📝 Enter the **theme** and **material**.
-* ⏱️ Select or enter the **duration** in minutes.
-* 👥 Click the [Edit Discussion with Video Assignments](<mwb-editor-section4#EDIT\_DISCUSSION\_VIDEO\_ASSIGNMENTS>) button (in the Meeting Editor) to assign speakers.
+These details will appear in the Meeting Editor and on the generated schedule.
 
-## Section 2 — Student Items
+## Students Tab
 
-![Material - Student Assignments](<lib/DLG\_AssignTypeMaterial\_02.png>)
+### Screenshot
 
-*Figure 3: Student assignments section - Set the&nbsp; Type, Material, Study Reference and Duration*
+![Students tab of the Assignments Material window](<lib/STUDENTS-IMAGE.png>)
 
-You can assign up to **four student parts** in this section. Use the information from the **Meeting Workbook**.
+Figure 2: Students tab — define up to four student assignments
 
-For each item:
+### Description
 
-* ☑️ Enable the controls by checking the box.
-* 📘 Select the **assignment type** from the drop-down.
-* 📋 Paste or type in the **material**.
-* 📖 Choose the **brochure** used for the study reference:
+This tab is used to define up to **four student assignments** for the week. These correspond to the student parts shown in the Meeting Workbook.
 
-  * th — Teaching Brochure
-  * lmd — Love People Brochure
+Each assignment block contains:
 
-* ⏱️ Select the **duration** in minutes.
+* **Enable** checkbox
+* **Assignment Type** drop‑down
+* **Material / Description** field
+* **Study reference** (brochure + lesson + point)
+* **Duration** in minutes
+* **Edit icon** to customise the text
 
-📌 **Note:** The brochure selection affects the available list of study references.
+### Supported brochures
 
-![Study Reference drop-lists](<lib/DLG\_AssignTypeMaterial\_Study\_References.png>)
+* **th** — Teaching Brochure
+* **lmd** — Love People Brochure
 
-*Figure 4: Brochure study reference drop-lists*
+The brochure you select determines which study references are available.
 
-### Customizing the Lists
+### Customising the lists
 
-To match the Meeting Workbook wording exactly, you can **personalize** the assignment type and material drop-downs.
+You can personalise the **Assignment Type** and **Material** drop‑downs to match the wording used in your language or the Meeting Workbook.
 
-To update:
+To update a list:
 
-* Click the ✏️ **Pencil** icon next to the description field.
-* Select ✅ **Add to list** to save the current text.
-* Choose 🛠️ **Edit list** to open the [Customize Lists](<mwb-editor-customize-lists>) window, where you can add, edit, or delete entries.
+* Click the **✏️ pencil icon** next to the description field
+* Choose **Add to list** to save the current text
+* Choose **Edit list** to open the *Customise Lists* window, where you can add, edit, or delete entries
 
-![Image](<lib/DLG\_AssignTypeMaterial\_Customize\_Lists.png>)
+This allows you to maintain consistent terminology across schedules.
 
-*Figure 5: Customize the Student Assignment and Material lists by using the popup menu*
+## What Would You Say? Tab
 
-## Section 3 — Reset
+### Screenshot
 
-At the bottom-left of the window is the **Reset Week** button — useful for:
+![Image](<lib/WWYS-IMAGE.png>)
 
-* 🗓️ Monthly volunteers
-* 🌐 Languages without monthly data
+Figure 3: What Would You Say? tab — define the theme, material, and up to three prompts
 
-Clicking it opens a pop-up where you can choose from several predefined **default modes**. The controls will update automatically.
+### Description
 
-**Example Default Modes:**
+This tab defines the **What Would You Say?** item, which provides practical discussion prompts for the congregation.
 
-![Reset Week flyout menu](<lib/DLG\_AssignTypeMaterial\_Reset.jpg>)
+### Features
 
-*Figure 6: Reset Week flyout menu*
+* **Include** checkbox to enable the item
+* **Theme** (default: *What Would You Say?*)
+* **Material** field for the source or scenario
+* **Duration** in minutes
+* **Prompts 1–3**, each with:
 
-| **Mode** | **First Student Item** | **Second Student Item** | **Third Student Item** |
-| --- | --- | --- | --- |
-| **Default** | Initial Call – 3 min | Return Visit – 4 min | Bible Study – 5 min |
-| **Initial Call Video** | Initial Call Video – 5 min | Initial Call – 3 min | Initial Call – 5 min |
-| **Return Visit Video** | Return Visit Video – 5 min | Return Visit – 3 min | Return Visit – 5 min |
-| **Other Video (Before)** | Discussion with Video – 10 min | Bible Study – 5 min |  |
-| **Other Video (After)** | Discussion with Video – 10 min | Bible Study – 5 min |  |
+  * Enable checkbox
+  * Text field for the discussion question
 
-
+You may include one, two, or all three prompts depending on the workbook instructions.
