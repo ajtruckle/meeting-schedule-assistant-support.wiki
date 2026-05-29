@@ -37,7 +37,6 @@ Each of the two panels represents one video discussion item.
 * Enter the **Theme** exactly as shown in the Meeting Workbook
 * Enter the **Material** (usually the scripture or workbook reference)
 * Select the **duration** in minutes
-* Use the **Brochure** menu button to choose the brochure source when applicable
 
 These details will appear in the Meeting Editor and on the generated schedule.
 
