@@ -2,8 +2,6 @@
 
 ![Apply Yourself To The Field Ministry](<lib/MAP\_DLG\_MWBEditor\_Section3.jpg>)
 
-![Note Icon](<lib/IMG\_Note.png>)Learn more about **section three** by looking through the rest of this help topic. Or, as an alternative, click on the button you are interested in on the screenshot above.
-
 ## Edit assignments material
 
 Use ![Edit student material](<lib/DLG\_MWBEditor\_BTN\_STUDENT\_MATERIAL.jpg>) button to display the [Edit Assignment Material](<mwb-editor-section3-material>) window. From here you can specify or adjust the various assignment **type** and **material** information
