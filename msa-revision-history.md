@@ -1,5 +1,21 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.5.0 - 2026 Edition (xx.06.2026)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Improved the [**Assignments Material window](<mwb-editor-section3-material>) with a clearer tab‑based layout and added full support for the new *What Would You Say?* item introduced in the September/October 2026 Meeting Workbooks.
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Estonian** Public Talks database has been updated (**S-34-ST 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Finnish** Public Talks database has been updated (**S-34-ST 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **German** Public Talks database has been updated (**S-34-X 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Greek** Public Talks database has been updated (**S-34-G 2026**).
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Gujarati** Public Talks database has been updated (**S-34-GU 2025**).
+
+- ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Gun** Public Talks database has been updated (**S-34-EG 2025**).
+- ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Haitian Creole** Public Talks database has been updated (**S-34-CR 2024**).
+- ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Hindi** Public Talks database has been updated (**S-34-HI 2026**).
+- ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Hungarian** Public Talks database has been updated (**S-34-H 2026**).
+- ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Fixed an issue with the new interactive worksheet.
+- **Internal**: Updated **WebView2** NuGet packages.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.4.2 - 2026 Edition (04.05.2026)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Armenian** Public Talks database has been updated (**S-34-REA 2026**).
