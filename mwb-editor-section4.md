@@ -6,11 +6,23 @@
 
 ***
 
-## Edit discussion with video assignments
+## Other Assignments Menu
 
-The ![Edit discussion with video assignments](<lib/DLG\_MWBEditor\_BTN\_DISCUSSION\_ASSIGN.jpg>) button is only enabled when **Discussion with Video** [material](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) has been specified. The following **resizeable** window is displayed:
+The **Other assignments** menu button is enabled when **Brochure** or **What Would You Say?** [material](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) has been specified.
+
+![Edit discussion with video assignments](<lib/DLG\_MWBEditor\_BTN\_DISCUSSION\_ASSIGN.png>)
+
+## Brochure
+
+Click the **Brochure** option to open the corresponding assignment window.
+
+The following resizable window is then displayed, allowing you to manage the details for the selected item.
 
 ![Discussion with Video window](<lib/DLG\_DiscussionVideo\_Assign.png>)
+
+## What Would You say?
+
+\[Image and text to be provided\]
 
 ### Making Manual Assignments
 
@@ -40,18 +52,20 @@ Use the ![Edit student assignments](<lib/DLG\_MWBEditor\_BTN\_STUDENT\_ASSIGN.jp
 
 ![Spply Yourself to the Field Ministry](<lib/DLG\_StudentAssign.png>)
 
-The publishers listed here are those who have the [Assistant](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) / [Student - Discussion](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) / [Student - Talk](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) assignments in the **Publishers Database**.
+This window uses a **tab control** to manage assignments for each audience — for example, *Main Hall* and *Auxiliary Classrooms*. Select the appropriate tab to view or edit the student assignments for that audience.
 
-You populate the student assignments in exactly the same way as you do for the **Bible Reading** assignment. Click the symbol to display the [Student Selector](<mwb-editor-selecting-students>) window and choose the **student** / **assistant**. The **study number** is automatically filled in from the [Student Material](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) information.
+The publishers listed here are those who have [Assistant](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) / [Student - Discussion](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) / [Student - Talk](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) assignments in the **Publishers Database**.
 
-The following student items do not have an **Assistant**:
+You populate the student assignments in exactly the same way as for the **Bible Reading** assignment. Click the symbol to open the [Student Selector](<mwb-editor-selecting-students>) window and choose the student or assistant. The **Study #** is automatically filled in from the [Student Material](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) information.
+
+The following student items do **not** have an assistant:
 
 * *Talk*
 * *Explain Your Beliefs (Talk)*
 
-The **auxiliary classes** will be made available as appropriate.
+Auxiliary classrooms will appear as tabs when they are available for that week.
 
-Finally, you can click on the **information symbol** to see what the type / material is for the chosen student item.
+Finally, you can click the **information symbol** to see the type and material for the selected student item.
 
 ## Edit assignments material
 
