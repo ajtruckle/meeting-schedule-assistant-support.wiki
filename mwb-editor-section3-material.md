@@ -90,7 +90,7 @@ Figure 3: What Would You Say? tab — define the theme, material, and up to thre
 
 ### Description
 
-This tab defines the **What Would You Say?** item, which provides practical discussion prompts for the congregation.
+This tab defines the What Would You Say? item using the theme, material, and prompts taken directly from the Meeting Workbook.
 
 ### Features
 
