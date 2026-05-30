@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.5.0 - 2026 Edition (xx.06.2026)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.5.0 - 2026 Edition (30.05.2026)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Improved** the [Assignment Material](<mwb-editor-section4-material>) window with a clearer tab‑based layout and added full support for the new **What Would You Say?** item introduced in the September/October 2026 Meeting Workbooks.
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Added** new [validation](<mwb-editor-data-validation>) errors for the **What Would You Say?** item, helping monthly data volunteers ensure the theme, material, and prompts are all correctly entered.
