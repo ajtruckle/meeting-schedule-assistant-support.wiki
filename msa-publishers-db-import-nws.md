@@ -20,8 +20,6 @@ Click the folder icon and choose your **NWS Desktop Publishers CSV** file.
 
 * The file **must be UTF‑8 encoded**
 * The file **must include column headers**
-* **There must be exactly one publisher record per line**\
-(each CSV row represents one publisher)
 
 ### &#50;. Choose whether to reset your database
 
