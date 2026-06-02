@@ -39,6 +39,7 @@
     - [Importing Data from CLM Explorer](<msa-publishers-db-import-clm>)
       - [Using the right Date Format](<msa-pub-db-import-date-format>)
     - [Importing Data from Deckhand](<msa-publishers-db-import-deck>)
+    - [Importing Data from NWS Desktop](<msa-publishers-db-import-nws>)
   - [Field Ministry Manager](<msa-field-ministry-manager>)
   - [Field Service Group Manager](<msa-group-manager>)
   - [Meeting Attendance](<msa-meeting-attendance>)
