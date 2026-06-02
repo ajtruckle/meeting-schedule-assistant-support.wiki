@@ -1,7 +1,5 @@
 # Importing Data from NWS Desktop
 
-# Importing Data from NWS Desktop
-
 &nbsp;
 
 > ⚠️ **Please perform a complete backup before undertaking the steps below as this operation cannot be undone.**
@@ -89,7 +87,7 @@ Supported values:
 
 Anything else is ignored.
 
-***
+&nbsp;
 
 ## Privilege → Appointed / Serving
 
@@ -104,7 +102,7 @@ The **Privilege** column controls both *AppointedAs* and baseline *ServingAs*.
 | No or blank | None | Not Appointed | Other |
 
 
-***
+&nbsp;
 
 ## PioneerStatus → ServingAs Override
 
@@ -118,13 +116,13 @@ Only applied when **Privilege ≠ UBP**.
 | blank / other | no change |
 
 
-***
+&nbsp;
 
 ## Notes
 
 The **Notes** column is imported directly into the publisher’s Notes field.
 
-***
+&nbsp;
 
 # Assignment Flags (UseFor…)
 
@@ -151,7 +149,7 @@ Only the following NWS Desktop fields are supported:
 
 Unsupported assignment fields are ignored.
 
-***
+&nbsp;
 
 # Unsupported Fields
 
@@ -168,7 +166,7 @@ The following NWS Desktop fields are **not imported**:
 * Custom fields
 * Any UseFor… fields not listed above
 
-***
+&nbsp;
 
 # Limitations
 
@@ -178,7 +176,7 @@ The following NWS Desktop fields are **not imported**:
 * Invalid or unexpected values may be silently ignored
 * Only the fields listed above are imported
 
-***
+&nbsp;
 
 # Import Log \& Summary
 
