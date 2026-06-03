@@ -2,7 +2,8 @@
 
 &nbsp;
 
-> ⚠️ **Please perform a complete backup before undertaking the steps below as this operation cannot be undone.**
+**⚠️ Backup Reminder**\
+Please perform a complete backup before undertaking the steps below — this operation cannot be undone.
 
 &nbsp;
 
@@ -25,18 +26,19 @@ Click the folder icon and choose your **NWS Desktop Publishers CSV** file.
 
 Before importing, MSA will prompt:
 
-> *“Remove all existing publishers from the database before importing?”*\
-**Yes / No / Cancel**
+![Image](<lib/IMG\_Reset\_Publisher\_Database\_Confirmation.png>)
 
-* **Cancel** → aborts the import
-* **No** → imports into the existing database
-* **Yes** →
+Figure 1: Import Publishers from NWS Desktop — confirmation dialog prompting whether to reset or merge the Publishers Database before importing.
 
-  * Clears all publishers
-  * Clears all field service groups
-  * Clears the publisher listbox
-  * Rebuilds the group list
-  * Then imports fresh from the CSV
+This dialog asks:
+
+> *“Remove all existing publishers from the database before importing?”*
+
+*Options:*
+
+* **Yes** — Clears all publishers and field service groups, resets the Assignment History databases, refreshes the listbox, and then imports fresh from the CSV.
+* **No** — Merges the new data into the existing Publishers Database.
+* **Cancel** — Aborts the import entirely.
 
 ### &#51;. Start the Import
 
