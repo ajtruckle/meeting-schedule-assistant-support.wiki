@@ -1,5 +1,13 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.5.1 - 2026 Edition (06.06.2026)
+
+* ![Image](<lib/IMG\_New.png>) Added support for importing **speakers** from NWS Desktop (CSV)
+* ![Image](<lib/IMG\_New.png>) Added support for importing **publishers** from NWS Desktop (CSV)
+* ![Image](<lib/IMG\_New.png>) Added support for importing **publishers** from KHS (CSV)
+
+- ![Image](<lib/IMG\_Language.png>) Corrected minor **Japanese translations**
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.5.0 - 2026 Edition (30.05.2026)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Improved** the [Assignment Material](<mwb-editor-section4-material>) window with a clearer tab‑based layout and added full support for the new **What Would You Say?** item introduced in the September/October 2026 Meeting Workbooks.
