@@ -5,8 +5,7 @@
 * ![Image](<lib/IMG\_New.png>) Added support for importing **speakers** from NWS Desktop (CSV)
 * ![Image](<lib/IMG\_New.png>) Added support for importing **publishers** from NWS Desktop (CSV)
 * ![Image](<lib/IMG\_New.png>) Added support for importing **publishers** from KHS (CSV)
-
-- ![Image](<lib/IMG\_Language.png>) Corrected minor **Japanese translations**
+* ![Image](<lib/IMG\_Language.png>) Corrected minor **Japanese translations**
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.5.0 - 2026 Edition (30.05.2026)
 
