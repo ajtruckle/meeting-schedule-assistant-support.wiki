@@ -63,6 +63,7 @@
   - [Find Entries](<msa-database-find>)
 - [Import Menu](<msa-import-menu>)
   - [Congregations](<Newtopic>)
+    - [From NWS Desktop](<msa-import-congregation-nws>)
   - [Publishers](<Newtopic1>)
     - [Importing Publishers from Deckhand](<msa-publishers-db-import-deck>)
     - [Importing Publishers from NWS Desktop](<msa-publishers-db-import-nws>)
