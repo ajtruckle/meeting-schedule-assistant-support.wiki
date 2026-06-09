@@ -63,6 +63,7 @@
     - [Setup - Meeting Attendance](<msa-attend-report-viewer-setup>)
   - [Options](<msa-database-options>)
   - [Find Entries](<msa-database-find>)
+- [Import Menu](<msa-import-menu>)
 - [Options Menu](<msa-options-menu>)
   - [Custom Assignments](<msa-options-custom-assign>)
   - [Settings](<msa-options-overview>)
