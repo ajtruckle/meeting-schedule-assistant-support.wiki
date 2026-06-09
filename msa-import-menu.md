@@ -65,12 +65,6 @@ After the import finishes, a summary is displayed showing how many items were ad
 
 # Detailed Importer Pages
 
-Each importer has its own help topic explaining:
+Each importer has its own help topic that explains the required CSV format and how the importer processes your data.
 
-* Required fields
-* Optional fields
-* How memo mapping works
-* What data is created or updated
-* Any special behaviour unique to that importer
-
-Links to these pages appear directly in the Import menu and within the importer dialogs.
+You can find these topics in the Help system under the Import section.
