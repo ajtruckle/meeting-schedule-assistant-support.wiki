@@ -16,23 +16,14 @@ Click the folder icon and choose your **NWS Desktop Publishers CSV** file.
 * The file **must be UTF‑8 encoded**
 * The file **must include column headers**
 
-### &#50;. Choose whether to reset your database
+### &#50;. Choose whether to reset or merge your publisher database
 
-Before importing, MSA will prompt:
+Before importing, you may be prompted to decide how Meeting Schedule Assistant should handle your existing publisher list.
 
-![Image](<lib/IMG\_Reset\_Publisher\_Database\_Confirmation.png>)
+This is a standard confirmation used by all publisher importers.\
+For a full explanation of the options (Reset, Merge, or Cancel), see [Reset vs Merge](<msa-import-menu#RESET\_OR\_MERGE>) in the Import Menu topic.
 
-Figure 1: Import Publishers from NWS Desktop — confirmation dialog prompting whether to reset or merge the Publishers Database before importing.
-
-This dialog asks:
-
-> *“Remove all existing publishers from the database before importing?”*
-
-*Options:*
-
-* **Yes** — Clears all publishers and field service groups, resets the Assignment History databases, refreshes the listbox, and then imports fresh from the CSV.
-* **No** — Merges the new data into the existing Publishers Database.
-* **Cancel** — Aborts the import entirely.
+After you make your choice, the NWS Desktop importer will continue with the import process.
 
 ### &#51;. Start the Import
 
