@@ -1,4 +1,4 @@
-# Importing Publishers from NWS Desktop
+# From NWS Desktop
 
 **⚠️ Backup Reminder**\
 Please perform a complete backup before undertaking the steps below — this operation cannot be undone.

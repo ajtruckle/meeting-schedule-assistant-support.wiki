@@ -1,4 +1,4 @@
-# Importing Publishers from Deckhand
+# From Deckhand
 
 Select **Import \> Publishers \> From Deckhand** to import publisher records from a Deckhand export file into Meeting Schedule Assistant.
 
