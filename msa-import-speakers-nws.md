@@ -14,7 +14,8 @@ The NWS Desktop Speaker importer reads a CSV file exported from NWS Desktop and 
 * Optional memo fields (if mapped)
 
 If a speaker already exists, they are skipped.\
-If the congregation named in the CSV does not exist, a **placeholder** congregation is created.\
+If the congregation named in the CSV does not exist, a **placeholder** congregation is created.
+
 It does **not** modify existing speakers, congregations, assignment history, or meeting schedules.
 
 ## Required Format
