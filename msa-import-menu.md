@@ -1,8 +1,8 @@
 # Import Menu
 
-The **Import** menu provides tools for bringing congregation, publisher, and speaker information into Meeting Schedule Assistant from a variety of external sources. These options are designed to help you migrate data, coordinate with other congregations, or keep your records consistent across different applications.
+The **Import** menu provides tools for bringing congregation, publisher, and speaker information into Meeting Schedule Assistant from a variety of external sources. These options help you migrate data, coordinate with other congregations, and keep your records consistent across different applications.
 
-Importing does not replace the normal use of the Congregations or Speakers databases. Instead, it offers a quick way to populate or update them using information you already have.
+Importing does not replace the normal use of the Congregations or Publishers databases. Instead, it provides a quick way to populate or update them using information you already have.
 
 ## What You Can Import
 
@@ -14,7 +14,7 @@ Used to import basic congregation information such as the congregation name, mee
 
 ### Publishers
 
-Used to import publisher lists from supported applications. Depending on the source, this may include roles, notes, and other optional fields.
+Used to import publisher lists from supported applications. Depending on the source, this may include roles, notes, assignment eligibility, and other optional fields.
 
 ### Speakers
 
@@ -24,7 +24,7 @@ Each importer is designed for a specific application or file format. The require
 
 ## Other Importers
 
-Two additional publisher importers — [CLM Explorer](<msa-publishers-db-import-clm>) and [Generic Importing](<msa-pub-db-import-generic>) — are available only from within the Publishers Database window. They do not appear in the main Import menu.
+Two additional publisher importers — CLM Explorer and Assignment History — are available only from within the Publishers Database window. Their help topics are titled [Importing Data from CLM Explorer](<msa-publishers-db-import-clm>)&nbsp; and [Generic Importing](<msa-pub-db-import-generic>) . These importers do not appear in the main Import menu.
 
 # Why You Might Import Congregations
 
@@ -48,7 +48,7 @@ Figure 1: Reset or merge the Publishers Database before importing.
 
 | **Option** | **What It Does** | **When to Use It** |
 | --- | --- | --- |
-| **Yes — Reset Database** | Removes all publishers, memo fields, group assignments, and assignment eligibility settings before importing. *(Does not affect assignment history.)* | Use when you want a completely fresh publisher list from the import file. |
+| **Yes — Reset Database** | Removes all publishers, memo fields, group assignments, and assignment eligibility settings before importing. *(Assignment history databases are not modified.)* | Use when you want a completely fresh publisher list from the import file. |
 | **No — Merge** | Keeps existing publishers and adds new ones. Existing publishers may be skipped or updated depending on the importer. | Use when you want to add or update publishers without losing your current list. |
 | **Cancel** | Stops the import with no changes. | Use if you selected the wrong file or want to review your data first. |
 
@@ -67,8 +67,10 @@ Although each importer has its own details, the general workflow is the same:
 
 After the import finishes, a summary is displayed showing how many items were added, updated, or skipped.
 
+Not all steps apply to every importer; each importer’s help page explains its specific workflow.
+
 # Detailed Importer Pages
 
 Each importer has its own help topic that explains the required CSV format and how the importer processes your data.
 
-You can find these topics in the Help system under the Import section.
+You can find these topics in the Help system under **Import Menu**. Some importers also include a Help button in their own windows.
