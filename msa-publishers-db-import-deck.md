@@ -1,6 +1,8 @@
 # Importing Publishers from Deckhand
 
-In the **Publishers Database** window, select **Deckhand** from the **Import** fly-out menu on the **Database** menu.
+Select **Import \> Publishers \> From Deckhand** to import publisher records from a Deckhand export file into Meeting Schedule Assistant.
+
+You can also access the same importer from the **Publisher Database** window.
 
 ![Image](<lib/DLG\_Import\_From\_Deckhand\_Menu.png>)
 
