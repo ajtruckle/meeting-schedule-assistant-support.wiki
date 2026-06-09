@@ -65,7 +65,7 @@
   - [Congregations](<Newtopic>)
     - [From NWS Desktop](<msa-import-congregation-nws>)
   - [Publishers](<Newtopic1>)
-    - [From Deckhand](<msa-publishers-db-import-deck>)
+    - [From Deckhand](<msa-import-publishers-deckhand>)
     - [From KHS](<msa-import-publishers-khs>)
     - [From NWS Desktop](<msa-publishers-db-import-nws>)
   - [Speakers](<Newtopic2>)

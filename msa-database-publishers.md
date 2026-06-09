@@ -58,7 +58,7 @@ Displays the [Importing Students from CLM Explorer](<msa-publishers-db-import-cl
 
 ## Import from Deckhand
 
-Displays the [Importing Data from Deckhand](<msa-publishers-db-import-deck>) window which allows you to automatically populate the database from the [Deckhand](<https://deckhand.org.au/About> "target=\"\_blank\"") software. Click the link to find out more.
+Displays the [Importing Data from Deckhand](<msa-import-publishers-deckhand>) window which allows you to automatically populate the database from the [Deckhand](<https://deckhand.org.au/About> "target=\"\_blank\"") software. Click the link to find out more.
 
 ![Image](<lib/DLG\_Import\_From\_Deckhand\_Menu.png>)
 

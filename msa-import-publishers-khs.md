@@ -36,7 +36,7 @@ These must match exactly as written in the CSV header.
 
 **Import → Publishers → From KHS**
 
-![Import menu open, showing Publishers → From KHS.](<lib/IMG\_Import\_Speakers\_KHS.png>)
+![Import menu open, showing Publishers → From KHS.](<lib/IMG\_Import\_Publishers\_KHS.png>)
 
 *Figure 1: Selecting the KHS Publisher importer from the Import menu*
 
@@ -44,7 +44,7 @@ These must match exactly as written in the CSV header.
 
 ### &#49;. Select the KHS CSV file
 
-Choose the CSV file exported from NWS Desktop.
+Choose the CSV file exported from KHS.
 
 The importer immediately reads the header row and validates the required columns.
 
