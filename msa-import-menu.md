@@ -26,7 +26,7 @@ Each importer is designed for a specific application or file format. The require
 
 Two additional publisher importers — CLM Explorer and Assignment History — are available only from within the Publishers Database window. Their help topics are titled [Importing Data from CLM Explorer](<msa-publishers-db-import-clm>)&nbsp; and [Generic Importing](<msa-pub-db-import-generic>) . These importers do not appear in the main Import menu.
 
-# Why You Might Import Congregations
+## Why You Might Import Congregations
 
 Importing congregations is useful when:
 
@@ -38,7 +38,7 @@ Importing congregations is useful when:
 
 Some importers can automatically create congregations if they do not already exist. This is especially helpful when importing speakers, as speakers must belong to a congregation.
 
-# Reset vs Merge (Publishers Only)
+## Reset vs Merge (Publishers Only)
 
 Some publisher importers will ask how you want to handle your existing publisher database before importing.
 
@@ -55,7 +55,7 @@ Figure 1: Reset or merge the Publishers Database before importing.
 
 This prompt appears only for importers that modify the **Publishers Database**.
 
-# How the Import Process Works
+## How the Import Process Works
 
 Although each importer has its own details, the general workflow is the same:
 
@@ -69,7 +69,7 @@ After the import finishes, a summary is displayed showing how many items were ad
 
 Not all steps apply to every importer; each importer’s help page explains its specific workflow.
 
-# Detailed Importer Pages
+## Detailed Importer Pages
 
 Each importer has its own help topic that explains the required CSV format and how the importer processes your data.
 
