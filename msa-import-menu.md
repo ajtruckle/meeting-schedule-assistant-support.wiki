@@ -36,18 +36,20 @@ Some importers can automatically create congregations if they do not already exi
 
 # Reset vs Merge (Publishers Only)
 
-When importing publishers, you may be asked how to handle your existing publisher list:
+Some publisher importers will ask how you want to handle your existing publisher database before importing.
 
-**Reset Database**\
-Clears all publishers and assignment history before importing.
+![Confirmation dialog titled ‘Import Publishers from NWS Desktop’ showing options to reset or merge the Publishers Database, with a reminder that Assignment History databases will also be reset.](<lib/IMG\_Reset\_Publisher\_Database\_Confirmation.png>)
 
-**Merge**\
-Keeps your existing publishers and adds or updates records from the import file.
+Figure 1: Reset or merge the Publishers Database before importing.
 
-**Cancel**\
-Stops the import without making any changes.
+| **Option** | **What It Does** | **When to Use It** |
+| --- | --- | --- |
+| **Yes — Reset Database** | Removes all publishers, memo fields, group assignments, and assignment eligibility settings before importing. *(Does not affect assignment history.)* | Use when you want a completely fresh publisher list from the import file. |
+| **No — Merge** | Keeps existing publishers and adds new ones. Existing publishers may be skipped or updated depending on the importer. | Use when you want to add or update publishers without losing your current list. |
+| **Cancel** | Stops the import with no changes. | Use if you selected the wrong file or want to review your data first. |
 
-This prompt appears only for importers that modify the publisher database.
+
+This prompt appears only for importers that modify the **Publishers Database**.
 
 # How the Import Process Works
 
