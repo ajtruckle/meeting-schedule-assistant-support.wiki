@@ -1,157 +1,141 @@
 # From NWS Desktop
 
-**⚠️ Backup Reminder**\
-Please perform a complete backup before undertaking the steps below — this operation cannot be undone.
+This importer allows you to bring publisher information exported from **NWS Desktop** into **Meeting Schedule Assistant**. It is available from the [Import menu](<msa-import-menu>).
 
-In the **Publishers Database** window, select **NWS Desktop** from the **Import** fly‑out menu on the **Database** menu.
+Use this importer when you have a NWS Desktop CSV export containing publisher details and want to **add new publishers** to Meeting Schedule Assistant. Only new publishers are added; existing publishers are skipped.
 
-This tool allows you to import publishers from an **NWS Desktop CSV export** into your current MSA database.
+## What This Importer Does
 
-# How to Use
+The NWS Desktop Publisher importer reads a CSV file exported from NWS Desktop and imports:
 
-### &#49;. Select the NWS CSV file
+* Publisher names
+* Their gender
+* Their roles (Elder, Ministerial Servant, Unbaptized Publisher, Regular Pioneer)
 
-Click the folder icon and choose your **NWS Desktop Publishers CSV** file.
+**Only new publishers are added**.\
+If a publisher already exists, they are skipped.
 
-* The file **must be UTF‑8 encoded**
-* The file **must include column headers**
+It does **not** modify existing speakers, congregations, assignment history, or meeting schedules.
 
-### &#50;. Choose whether to reset or merge your publisher database
+## Required Format
 
-Before importing, you may be prompted to decide how Meeting Schedule Assistant should handle your existing publisher list.
+The CSV file must contain the following fields:
 
-This is a standard confirmation used by all publisher importers.\
-For a full explanation of the options (Reset, Merge, or Cancel), see [Reset vs Merge](<msa-import-menu#RESET\_OR\_MERGE>) in the Import Menu topic.
+* **DisplayName**
+* **FirstName**
+* **LastName**
+* **Notes**
+* **Gender**
+* **GroupName**
+* **GroupResponsibility**
+* **Privilege**
+* **PioneerStatus**
+* **UseForChairman**
+* **UseForAuxiliaryCounselor**
+* **UseForPrayers**
+* **UseForTreasuresTalk**
+* **UseForTreasuresGems**
+* **UseForTreasuresBR**
+* **UseForApplyIC**
+* **UseForApplyRV**
+* **UseForApplyBS**
+* **UseForApplyExplaining**
+* **UseForApplyStudentTalk**
+* **UseForApplyAssistant**
+* **UseForLivingParts**
+* **UseForCBS**
+* **UseForCBSReader**
 
-After you make your choice, the NWS Desktop importer will continue with the import process.
+These must match exactly as written in the CSV header.
 
-### &#51;. Start the Import
+## Opening the Importer
 
-MSA will:
+### From the Import Menu
 
-* Create new publishers
-* Create new groups if needed
-* Apply privilege and pioneer status
-* Apply supported assignment flags
-* Save the database
-* Display a detailed log with a summary
+**Import → Publishers → From NWS Desktop**
 
-# CSV Import Guide — What’s Supported
+![Image](<lib/IMG\_Import\_Publishers\_NWS\_Desktop.png>)
+
+*Figure 1: Selecting the NWS Desktop Publisher importer from the Import menu.*
+
+## Import Steps
+
+### &#49;. Select the NWS Desktop CSV file
+
+Choose the CSV file exported from NWS Desktop.
+
+The importer immediately reads the header row and validates the required columns.
+
+### &#50;. Complete the import
+
+A summary is displayed showing how many publishers were added or skipped.
 
 ## Field Mappings
 
-### Name Fields
+| **Field** | **How it’s used in Meeting Schedule Assistant** |
+| --- | --- |
+| **DisplayName** | The publisher’s display name. |
+| **FirstName** | The publisher’s first name. |
+| **LastName** | The publisher’s last name. |
+| **Notes** | Notes imported from NWS Desktop. |
+| **Gender** | The publisher’s gender. |
+| **GroupName** | The field service group the publisher belongs to. |
+| **GroupResponsibility** | The publisher’s responsibility within the group. |
+| **Privilege** | Determines *AppointedAs* and baseline *ServingAs*. |
+| **PioneerStatus** | Overrides *ServingAs* when applicable. |
+| **UseForChairman** | Eligibility for Chairman assignments. |
+| **UseForAuxiliaryCounselor** | Eligibility for Auxiliary Class Counsellor. |
+| **UseForPrayers** | Eligibility for Prayer assignments. |
+| **UseForTreasuresTalk** | Eligibility for Treasures talk. |
+| **UseForTreasuresGems** | Eligibility for Gems. |
+| **UseForTreasuresBR** | Eligibility for Bible Reading. |
+| **UseForApplyIC** | Eligibility for Student Discussion. |
+| **UseForApplyRV** | Eligibility for Student Discussion. |
+| **UseForApplyBS** | Eligibility for Student Discussion. |
+| **UseForApplyExplaining** | Eligibility for Student Discussion. |
+| **UseForApplyStudentTalk** | Eligibility for Student Talk. |
+| **UseForApplyAssistant** | Eligibility for Assistant roles. |
+| **UseForLivingParts** | Eligibility for Living parts. |
+| **UseForCBS** | Eligibility for CBS Conductor. |
+| **UseForCBSReader** | Eligibility for CBS Reader. |
 
-MSA determines the publisher’s name using:
 
-1. **DisplayName**
-1. If empty → **FirstName + LastName**
-1. If still empty → row is skipped
+## Privilege Mapping
 
-### Gender
-
-Based on the **Gender** column:
-
-* Female → **Female**
-* Anything else (including blank) → **Male**
-
-### GroupName
-
-* New groups are **created automatically**
-* Existing groups are reused
-* After import, the group list is refreshed if new groups were added
-
-### GroupResponsibility
-
-Supported values:
-
-* Overseer → Group Overseer
-* Assistant → Group Assistant
-
-Anything else is ignored.
-
-## Privilege → Appointed / Serving
-
-The **Privilege** column controls both *AppointedAs* and baseline *ServingAs*.
+The **Privilege** value determines both *AppointedAs* and the baseline *ServingAs* status used in Meeting Schedule Assistant. The following table shows how each Privilege code is interpreted.
 
 | **Privilege** | **Meaning** | **AppointedAs** | **ServingAs** |
 | --- | --- | --- | --- |
-| E | Elder | Elder | Publisher |
-| MS | Ministerial Servant | MS | Publisher |
-| PUB | Publisher | Not Appointed | Publisher |
-| UBP | Unbaptised Publisher | Not Appointed | Unbaptised Publisher |
-| No or blank | None | Not Appointed | Other |
+| **E** | Elder | Elder | Publisher |
+| **MS** | Ministerial Servant | MS | Publisher |
+| **PUB** | Publisher | Not Appointed | Publisher |
+| **UBP** | Unbaptised Publisher | Not Appointed | Unbaptised Publisher |
+| **No / blank** | None | Not Appointed | Other |
 
 
-## PioneerStatus → ServingAs Override
+## Pioneer Status Override
 
-Only applied when **Privilege ≠ UBP**.
+When applicable, **PioneerStatus** can override the *ServingAs* value. This override is only applied when the publisher is **not** an Unbaptised Publisher. The table below shows how PioneerStatus affects ServingAs.
 
 | **PioneerStatus** | **ServingAs** |
 | --- | --- |
-| RegularPioneer | Regular Pioneer |
-| AuxiliaryPioneer | Publisher |
-| Publisher | Publisher |
-| blank / other | no change |
+| **RegularPioneer** | Regular Pioneer |
+| **AuxiliaryPioneer** | Publisher |
+| **Publisher** | Publisher |
+| **blank / other** | no change |
 
 
-## Notes
+## Summary
 
-The **Notes** column is imported directly into the publisher’s Notes field.
+The NWS Desktop Publisher importer provides a simple way to bring publisher information into Meeting Schedule Assistant. It supports:
 
-# Assignment Flags (UseFor…)
+* Importing publisher identity details
+* Their gender
+* Field service group assignment
+* Privilege and pioneer status
+* Assignment eligibility flags for meeting parts
 
-Only the following NWS Desktop fields are supported:
+**Only new publishers are added.**\
+Existing publishers are skipped.
 
-| **CSV Column** | **MSA Assignment** |
-| --- | --- |
-| UseForChairman | Chairman |
-| UseForAuxiliaryCounselor | Auxiliary Class Counsellor |
-| UseForPrayers | Prayer |
-| UseForTreasuresTalk | OCLM Treasures |
-| UseForTreasuresGems | OCLM Gems |
-| UseForTreasuresBR | Student Bible Reading |
-| UseForApplyIC | Student Discussion |
-| UseForApplyRV | Student Discussion |
-| UseForApplyBS | Student Discussion |
-| UseForApplyExplaining | Student Discussion |
-| UseForApplyStudentTalk | Student Talk |
-| UseForApplyAssistant | Assistant |
-| UseForLivingParts | OCLM Living |
-| UseForCBS | CBS Conductor |
-| UseForCBSReader | CBS Reader |
-
-
-Unsupported assignment fields are ignored.
-
-# Unsupported Fields
-
-The following NWS Desktop fields are **not imported**:
-
-* Address
-* Phone numbers
-* Email
-* Emergency contacts
-* DOB
-* Spiritual status fields not represented in MSA
-* Public witnessing fields
-* Duty / Maintenance / Cleaning / Garden fields
-* Custom fields
-* Any UseFor… fields not listed above
-
-# Limitations
-
-* Partial imports are not supported — the entire CSV is processed
-* Duplicate publishers are skipped (existing records are not updated)
-* Group name clashes are not resolved
-* Invalid or unexpected values may be silently ignored
-* Only the fields listed above are imported
-
-# Import Log \& Summary
-
-After the import completes, MSA displays a log dialog showing:
-
-* Each added publisher
-* Each skipped duplicate
-* Any errors
-* A final summary:
+After processing the file, a summary report shows how many publishers were added or skipped.
