@@ -1,4 +1,4 @@
-# Importing Data from Deckhand
+# Importing Publishers from Deckhand
 
 In the **Publishers Database** window, select **Deckhand** from the **Import** fly-out menu on the **Database** menu.
 
