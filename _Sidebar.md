@@ -68,6 +68,7 @@
     - [Importing Publishers from Deckhand](<msa-publishers-db-import-deck>)
     - [Importing Publishers from NWS Desktop](<msa-publishers-db-import-nws>)
   - [Speakers](<Newtopic2>)
+    - [From NWS Desktop](<msa-import-speakers-nws>)
 - [Options Menu](<msa-options-menu>)
   - [Custom Assignments](<msa-options-custom-assign>)
   - [Settings](<msa-options-overview>)

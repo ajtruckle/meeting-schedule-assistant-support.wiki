@@ -29,17 +29,6 @@ The CSV file must contain the following fields:
 
 These must match exactly as written in the CSV header.
 
-## What these fields represent
-
-| **Field** | **Meaning** |
-| --- | --- |
-| **Name** | Congregation name |
-| **WeekendMeetingDay** | Day of the weekend meeting (e.g., “Sunday”) |
-| **WeekendMeetingTime** | Time of the weekend meeting (24‑hour format recommended) |
-| **PTCFirstName** | First name of the Public Talk Coordinator |
-| **PTCLastName** | Last name of the Public Talk Coordinator |
-
-
 ## Opening the Importer
 
 ### From the Import Menu
@@ -54,23 +43,18 @@ These must match exactly as written in the CSV header.
 
 ### &#49;. Select the NWS Desktop CSV file
 
-Select the CSV file exported from NWS Desktop.
+Choose the CSV file exported from NWS Desktop.\
+The importer immediately reads the header row and validates the required columns.
 
-The importer will immediately read the header row and validate the required fields.
-
-### &#50;. Review detected fields
-
-The importer reads the CSV header and validates the required column.
-
-### &#51;. Map optional memo fields (Congregation and Talk Coordinator)
+### &#50;. Map optional memo fields (Congregation and Talk Coordinator)
 
 If your CSV contains additional columns, you may map them to memo fields.\
-The mapping dialog contains two tabs:
+The mapping window contains two tabs:
 
 * **Congregation Memo Fields**
 * **Talk Coordinator Memo Fields**
 
-![Image](<lib/IMG\_Import\_Congregations\_Field\_Mappings.png>)
+![Field mapping dialog showing two tabs: Congregation and Talk Coordinator.](<lib/IMG\_Import\_Congregation\_Field\_Mappings.png>)
 
 Figure 2: Optional memo field mapping. Use the tabs to map fields for the congregation and for the talk coordinator.
 
@@ -78,11 +62,11 @@ Use these to map CSV columns to the appropriate memo fields.
 
 Mapping is optional — if you do not select anything, memo fields remain empty.
 
-### &#52;. Complete the import
+### &#51;. Complete the import
 
 A summary is displayed showing how many congregations were added or skipped.
 
-## How NWS Desktop Fields Are Interpreted
+## Field Mappings
 
 | **Field** | **How It’s Used in Meeting Schedule Assistant** |
 | --- | --- |
