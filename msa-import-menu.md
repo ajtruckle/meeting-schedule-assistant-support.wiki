@@ -4,7 +4,7 @@ The **Import** menu provides tools for bringing congregation, publisher, and spe
 
 Importing does not replace the normal use of the Congregations or Speakers databases. Instead, it offers a quick way to populate or update them using information you already have.
 
-# What You Can Import
+## What You Can Import
 
 The Import menu is organised into three groups:
 
@@ -21,6 +21,10 @@ Used to import publisher lists from supported applications. Depending on the sou
 Used to import public speakers and the outlines they can give. Some importers also include notes or privilege information.
 
 Each importer is designed for a specific application or file format. The required fields vary depending on the source, and each importer has its own dedicated help page with full details.
+
+## Other Importers
+
+Two additional publisher importers — [CLM Explorer](<msa-publishers-db-import-clm>) and [Generic Importing](<msa-pub-db-import-generic>) — are available only from within the Publishers Database window. They do not appear in the main Import menu.
 
 # Why You Might Import Congregations
 
