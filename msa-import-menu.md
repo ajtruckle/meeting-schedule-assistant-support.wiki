@@ -55,7 +55,7 @@ Importing congregations is useful when:
 
 Some importers can automatically create congregations if they do not already exist. This is especially helpful when importing speakers, as speakers must belong to a congregation.
 
-## Reset vs Merge (Publishers Only)
+## Handling Existing Publisher Data
 
 Some publisher importers will ask how you want to handle your existing publisher database before importing.
 
@@ -65,8 +65,8 @@ Figure 1: Reset or merge the Publishers Database before importing.
 
 | **Option** | **What It Does** | **When to Use It** |
 | --- | --- | --- |
-| **Yes — Reset Database** | Removes all publishers, memo fields, group assignments, and assignment eligibility settings before importing. *(Assignment history databases are not modified.)* | Use when you want a completely fresh publisher list from the import file. |
-| **No — Merge** | Keeps existing publishers and adds new ones. Existing publishers may be skipped or updated depending on the importer. | Use when you want to add or update publishers without losing your current list. |
+| **Yes — Reset Database** | Removes all publishers, memo fields, group assignments, assignment eligibility settings, and resets assignment history databases before importing. | Use when you want a completely fresh publisher list from the import file. |
+| **No — Merge** | Preserves existing publishers and assignment history while adding or updating records from the import file. | Use when you want to add or update publishers without losing your current list. |
 | **Cancel** | Stops the import with no changes. | Use if you selected the wrong file or want to review your data first. |
 
 
