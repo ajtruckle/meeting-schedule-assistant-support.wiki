@@ -15,7 +15,7 @@ This importer does **not** provide mapping options, preview screens, or overwrit
 
 This importer does not use a CSV file.
 
-It requires an **MSA Congregations XML file** created using the *Export* feature in Meeting Schedule Assistant.
+It requires a **Congregations XML file** created using the *Export* feature in Meeting Schedule Assistant.
 
 If you need to create one, see:
 
@@ -29,7 +29,7 @@ When you import a congregation from an MSA XML file, the importer brings in **al
 * All associated speakers
 * Speaker privileges and talk outlines
 * Memo fields
-* Coordinator details
+* Talk Coordinator details
 
 This is a complete import of the congregation as it existed in the original Meeting Schedule Assistant database.
 
@@ -55,9 +55,8 @@ When prompted, browse to the XML file you received from another coordinator.
 
 ### **&#51;. Complete the import**
 
-If congregations were imported, a message shows how many were added.
-
-If an error occurs, the log file opens so you can review the details.
+* If congregations were imported, a message shows how many were added.
+* If an error occurs, the log file opens so you can review the details.
 
 ## **Duplicate Congregations**
 
