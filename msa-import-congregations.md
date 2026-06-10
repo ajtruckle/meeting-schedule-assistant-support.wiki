@@ -2,7 +2,7 @@
 
 The following congregation importers are available. Select the importer that matches the source of your data.
 
-#### Available importers:
+#### Choose an importer:
 
 * [From MSA ](<msa-import-congregations-msa>) — Import congregations from another Meeting Schedule Assistant installation using an XML file. Adds new congregations and reports how many were imported.
 * [From NWS Desktop ](<msa-import-congregations-nws>) — Learn how to import congregations from NWS Desktop into Meeting Schedule Assistant, with support for meeting times and memo field mapping.

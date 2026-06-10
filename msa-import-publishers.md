@@ -2,7 +2,7 @@
 
 The following publisher importers are available. Select the importer that matches the source of your data.
 
-#### Available importers:
+#### Choose an importer:
 
 * [From Deckhand ](<msa-import-publishers-deckhand>) — Import publishers from Deckhand into Meeting Schedule Assistant using a CSV file. Adds new publishers with gender, standing, and type details and reports added or skipped records.
 * [From KHS ](<msa-import-publishers-khs>) — Import publishers from KHS into Meeting Schedule Assistant using a CSV file. Adds new publishers with gender and role details and reports added or skipped records.
