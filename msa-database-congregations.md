@@ -16,10 +16,9 @@ Opens the [Congregation Manager](<msa-congdb-manage-congregations>) window, allo
 
 ## Import
 
-There are two [import](<msa-congdb-congregation-import>) modes to choose from:
+Meeting Schedule Assistant supports several ways to import congregation information from external applications. The list below shows all congregation importers currently available in your installation.
 
-* Import from MSA
-* Import from PTS
+&nbsp;
 
 ## Export
 

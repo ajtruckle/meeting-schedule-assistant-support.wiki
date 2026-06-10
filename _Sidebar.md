@@ -27,7 +27,6 @@
     - [Congregation Manager](<msa-congdb-manage-congregations>)
     - [Speakers](<msa-congdb-manage-speakers>)
     - [Hyperlinks](<msa-congdb-congregation-links>)
-    - [Import](<msa-congdb-congregation-import>)
     - [Export](<msa-congdb-congregation-export>)
     - [Time Changes Manager](<msa-congdb-times-manager>)
   - [Publishers](<msa-database-publishers>)

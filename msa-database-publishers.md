@@ -50,17 +50,19 @@ For example:
 | --- |
 
 
+## Import
+
+Meeting Schedule Assistant supports several ways to import publisher information from external applications. The list below shows all publisher importers currently available in your installation.
+
+#### Available importers:
+
+* [Using the right Date Format](<msa-pub-db-import-date-format>)
+
 ## Import from CLM Explorer
 
-Displays the [Importing Students from CLM Explorer](<msa-publishers-db-import-clm>) window which allows you to automatically populate the database from the [CLM Explorer](<https://www.tmsware.com/> "target=\"\_blank\"") software. Click the link to find out more.
+Open the [Importing Students from CLM Explorer](<msa-publishers-db-import-clm>) window which allows you to automatically populate the database from the [CLM Explorer](<https://www.tmsware.com/> "target=\"\_blank\"") software. Click the link to learn more.
 
 ![Menu - Import from CLM Explorer](<lib/DLG\_Import\_From\_CLM\_Explorer\_Menu.png>)
-
-## Import from Deckhand
-
-Displays the [Importing Data from Deckhand](<msa-import-publishers-deckhand>) window which allows you to automatically populate the database from the [Deckhand](<https://deckhand.org.au/About> "target=\"\_blank\"") software. Click the link to find out more.
-
-![Image](<lib/DLG\_Import\_From\_Deckhand\_Menu.png>)
 
 ## Report Viewer
 

@@ -12,7 +12,7 @@ Use this importer if you maintain congregation and speaker information in **Publ
   * Talk Coordinator
   * Speaker Coordinator
 
-* Saves these memo labels into Meeting Schedule Assistant settings
+* Saves these memo labels into Meeting Schedule Assistant settings (see [**Labels**](<msa-database-options#LABELS> "github.com") for where these are stored and customised)
 * Shows a confirmation message when complete
 
 This importer does **not** provide mapping options, preview screens, or overwrite settings.
@@ -52,6 +52,8 @@ The importer reads the PTS database and loads all congregation records.
 The importer retrieves memo labels from PTS and stores them in Meeting Schedule Assistant using language‑specific settings.
 
 ### **&#52;. Review the result**
+
+A confirmation message appears when the import is complete.
 
 ## **Summary**
 
