@@ -20,9 +20,9 @@ Meeting Schedule Assistant supports several ways to import congregation informat
 
 #### Available importers:
 
-* [From MSA](<msa-import-publishers-msa>)
-* [From NWS Desktop](<msa-import-congregation-nws>)
-* [From PTS](<msa-import-publishers-pts>)
+* [From MSA](<msa-import-congregations-msa>)
+* [From NWS Desktop](<msa-import-congregations-nws>)
+* [From PTS](<msa-import-congregations-pts>)
 
 ## Export
 

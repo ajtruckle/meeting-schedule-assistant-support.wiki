@@ -14,9 +14,9 @@ Used to import basic congregation information such as the congregation name, mee
 
 #### Available importers:
 
-* [From MSA](<msa-import-publishers-msa>)
-* [From NWS Desktop](<msa-import-congregation-nws>)
-* [From PTS](<msa-import-publishers-pts>)
+* [From MSA](<msa-import-congregations-msa>)
+* [From NWS Desktop](<msa-import-congregations-nws>)
+* [From PTS](<msa-import-congregations-pts>)
 
 ### Publishers
 
@@ -26,8 +26,8 @@ Used to import publisher lists from supported applications. Depending on the sou
 
 * [From Deckhand](<msa-import-publishers-deckhand>)
 * [From KHS](<msa-import-publishers-khs>)
-* [From NWS Desktop](<msa-publishers-db-import-nws>)
-* [From PTS](<msa-import-publishers-pts1>)
+* [From NWS Desktop](<msa-import-publishers-nws>)
+* [From PTS](<msa-import-publishers-pts>)
 
 ### Speakers
 

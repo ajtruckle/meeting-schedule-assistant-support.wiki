@@ -1,62 +1,74 @@
 # From PTS
 
-Use this importer if you maintain congregation and speaker information in **Public Talks (PTS)**. It reads the PTS database directly and imports congregation data and memo labels into Meeting Schedule Assistant.
+Use this importer when you maintain publisher information in the **Public Talks (PTS)** application. It reads the PTS database directly and allows you to add new publishers to Meeting Schedule Assistant.
 
 The **importer** only available when the [Public Talks](<https://www.publictalksoftware.co.uk/public-talks/> "target=\"\_blank\"") application is installed.&nbsp;
 
-## **What this importer does**
+## **What This Importer Does**
 
-* Reads the **PTS database** directly (no file selection required)
-* Imports all congregation records
-* Retrieves memo labels for:
+The PTS Publisher importer reads the Public Talks database and displays a list of publishers who are not yet in your Publishers Database.\
+From this list, you can:
 
-  * Congregations
-  * Talk Coordinator
-  * Speaker Coordinator
+* Select which publishers to import
+* Set their **gender**
+* Choose how they are **serving** (Unbaptized Publisher, Publisher, or Pioneer)
+* Indicate whether they are **appointed** (Elder or Ministerial Servant)
+* Set their **availability** for midweek and weekend meetings
 
-* Saves these memo labels into Meeting Schedule Assistant settings (see [**Labels**](<msa-database-options#LABELS> "github.com") for where these are stored and customised)
-* Shows a confirmation message when complete
+Only the publishers you tick are imported.\
+Existing publishers are skipped automatically.
 
-This importer does **not** provide mapping options, preview screens, or overwrite settings.
+This importer does not modify existing publishers, assignments, or meeting schedules.
 
-## ⚠️ **Important: Backup Recommended Before Using This Importer**
+## **Opening the Importer**
 
-The PTS importer begins importing **immediately** when you select the menu option.
+### **From the Import Menu**
 
-There is **no preview**, **no confirmation step**, and **no way to undo** the changes once the import starts.
+**Import → Publishers → From PTS**
 
-Because this importer writes congregation data, speakers, availability, talk outlines, memo fields, and coordinator details **directly into your Congregations database**, it is strongly recommended that you **create a backup first**.
+![Image](<lib/IMG\_Import\_Publishers\_PTS.png>)
 
-You can make a backup using the [Backup Settings](<msa-backup-settings>) feature before running this importer.
+Figure 1: Selecting the PTS Publisher importer from the Import menu.
 
-## Opening the Importer
+## **Importer Window Example**
 
-### From the Import Menu
+This is an example of the **Importing Publishers from PTS** window.
 
-**Import → Congregations → From PTS**
+It shows the list of publishers found in the Public Talks database who are not yet in Meeting Schedule Assistant.
 
-![Image](<lib/IMG\_Import\_Congregations\_PTS.png>)
+You can tick the names you want to import and adjust their gender, serving role, appointment status, and availability.
 
-*Figure 1: Selecting the PTS Congregation importer from the Import menu.*
+![Import Publishers](<lib/DLG\_ImportPublishers.png>)
 
-## **Import steps**
+Figure 2: Importing publishers from the Public Talks database, showing the list of new publishers and editable details.
+
+## **Import Steps**
 
 ### **&#49;. Open the importer**
 
-Go to **Congregations → Import from PTS**.
+The importer reads the Public Talks database and lists publishers not already in Meeting Schedule Assistant.
 
-### **&#50;. Import begins immediately**
+### **&#50;. Select publishers to import**
 
-The importer reads the PTS database and loads all congregation records.
+Tick the checkbox next to each name you want to import.
 
-### **&#51;. Memo labels are saved**
+You can adjust their gender, serving role, appointment status, and availability before importing.
 
-The importer retrieves memo labels from PTS and stores them in Meeting Schedule Assistant using language‑specific settings.
+### **&#51;. Complete the import**
 
-### **&#52;. Review the result**
-
-A confirmation message appears when the import is complete.
+Click **OK** to add the selected publishers to your Publishers Database. A confirmation message appears when the import is complete.
 
 ## **Summary**
 
-The PTS importer reads congregation data directly from the Public Talks database. It imports all congregations, retrieves memo labels, saves them into Meeting Schedule Assistant, and displays a confirmation message when finished.
+The PTS Publisher importer provides a simple way to bring publisher information from the Public Talks database into Meeting Schedule Assistant. It supports:
+
+* Importing publisher names
+* Their gender
+* Their serving role (Unbaptized Publisher, Publisher, Pioneer)
+* Their appointed status (Elder or Ministerial Servant)
+* Their availability for midweek and weekend meetings
+
+**Only new publishers are added.**\
+Existing publishers are skipped.
+
+After processing the list, a confirmation message indicates that the selected publishers have been imported.

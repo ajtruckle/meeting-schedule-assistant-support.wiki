@@ -41,7 +41,7 @@ These must match exactly as written in the CSV header.
 *Figure 1: Selecting the NWS Desktop speaker importer from the Import menu.*
 
 **Recommended order of use**\
-For best results, import your congregations first using the NWS Desktop [Congregation](<msa-import-congregation-nws>) importer, and then import your **speakers**.
+For best results, import your congregations first using the NWS Desktop [Congregation](<msa-import-congregations-nws>) importer, and then import your **speakers**.
 
 This ensures that speakers are added to the correct congregations and avoids creating unnecessary placeholder congregations.
 
