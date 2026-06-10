@@ -63,6 +63,8 @@
   - [Find Entries](<msa-database-find>)
 - [Import Menu](<msa-import-menu>)
   - [Congregations](<msa-import-congregations>)
+    - [From MSA](<msa-import-publishers-msa>)
+    - [From PTS](<msa-import-publishers-pts>)
     - [From NWS Desktop](<msa-import-congregation-nws>)
   - [Publishers](<msa-publishers>)
     - [From Deckhand](<msa-import-publishers-deckhand>)

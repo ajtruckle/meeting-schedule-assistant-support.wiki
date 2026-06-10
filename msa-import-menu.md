@@ -14,6 +14,8 @@ Used to import basic congregation information such as the congregation name, mee
 
 #### Available importers:
 
+* [From MSA](<msa-import-publishers-msa>)
+* [From PTS](<msa-import-publishers-pts>)
 * [From NWS Desktop](<msa-import-congregation-nws>)
 
 ### Publishers
