@@ -2,6 +2,7 @@
 
 The following speaker importers are available. Select the importer that matches the source of your data.
 
-#### Choose an importer:
+### Available importers:
 
-* [From NWS Desktop ](<msa-import-speakers-nws>) — Easily import NWS Desktop speaker data into Meeting Schedule Assistant. Add speakers, map memo fields, and ensure talks and privileges are correctly imported.
+* [From NWS Desktop ](<msa-import-speakers-nws>)\
+Easily import NWS Desktop speaker data into Meeting Schedule Assistant. Add speakers, map memo fields, and ensure talks and privileges are correctly imported.
