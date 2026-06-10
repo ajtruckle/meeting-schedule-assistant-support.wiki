@@ -11,4 +11,9 @@ Import publishers from KHS into Meeting Schedule Assistant using a CSV file. Add
 * [From NWS Desktop ](<msa-import-publishers-nws>)\
 Import NWS Desktop publisher data into Meeting Schedule Assistant with support for groups, privileges, pioneer status, and assignment flags.&nbsp;
 * [From PTS ](<msa-import-publishers-pts>)\
-Import publisher details from Public Talks into Meeting Schedule Assistant. Set gender, roles, and availability. Existing publishers are skipped.
+Import publisher details from Public Talks into Meeting Schedule Assistant. Set gender, roles, and availability. Existing publishers are skipped.&nbsp;
+
+### Other importer categories
+
+* [Congregations ](<msa-import-congregations>)
+* [Speakers ](<msa-import-speakers>)

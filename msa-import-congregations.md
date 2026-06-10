@@ -9,4 +9,9 @@ Import congregations from another Meeting Schedule Assistant installation using 
 * [From NWS Desktop ](<msa-import-congregations-nws>)\
 Learn how to import congregations from NWS Desktop into Meeting Schedule Assistant, with support for meeting times and memo field mapping.&nbsp;
 * [From PTS ](<msa-import-congregations-pts>)\
-Import congregations and memo labels from the Public Talks database directly into Meeting Schedule Assistant. Imports all congregations and saves memo fields automatically.
+Import congregations and memo labels from the Public Talks database directly into Meeting Schedule Assistant. Imports all congregations and saves memo fields automatically.&nbsp;
+
+### Other importer categories
+
+* [Publishers ](<msa-import-publishers>)
+* [Speakers ](<msa-import-speakers>)
