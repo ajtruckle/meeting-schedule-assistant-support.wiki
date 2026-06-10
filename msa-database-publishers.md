@@ -18,26 +18,6 @@ All of these various aspects of the application have now been brought together s
 
 ![Note Icon](<lib/IMG\_Note.png>)It is beyond the scope of this help topic to describe the syntax of the XML file. Do not manually alter the database unless you know what you are doing. Making such modifications outside of the application is done entirely at your own risk of data loss.
 
-***
-
-## Importing Publishers
-
-The **Import Publishers** menu item is only enabled if the [Public Talks](<https://www.publictalksoftware.co.uk/public-talks/> "target=\"\_blank\"") application is installed. This feature has been provided to assist you in populating the Publishers Database.
-
-![Image](<lib/MNU\_Item\_PublishersImport.png>)
-
-It reads the *Public Talks* *Database* and displays a list of all those who are not yet already in the *Publisher Database:*
-
-![Import Publishers](<lib/DLG\_ImportPublishers.png>)
-
-From this list you can then decide on who to import them by setting the check box against their name. In addition, you can set up some of the basic information, like:
-
-* Their *gender*
-* If they are a *publisher* or *serving* in some capacity
-* Or their *availability*
-
-![Notes Icon](<lib/IMG\_Note.png>)All other refinements (like assignments) would need to be made once they have been added to the publisher database.
-
 ## Exporting Publishers
 
 The **Export Publishers** menu item allows you to export a list of all the publishers' names into a simple XML document.
@@ -59,6 +39,7 @@ Meeting Schedule Assistant supports several ways to import publisher information
 * [From Deckhand](<msa-import-publishers-deckhand>)
 * [From KHS](<msa-import-publishers-khs>)
 * [From NWS Desktop](<msa-publishers-db-import-nws>)
+* [From PTS](<msa-import-publishers-pts1>)
 
 ## Import from CLM Explorer
 

@@ -2,6 +2,8 @@
 
 Use this importer if you maintain congregation and speaker information in **Public Talks (PTS)**. It reads the PTS database directly and imports congregation data and memo labels into Meeting Schedule Assistant.
 
+The **importer** only available when the [Public Talks](<https://www.publictalksoftware.co.uk/public-talks/> "target=\"\_blank\"") application is installed.&nbsp;
+
 ## **What this importer does**
 
 * Reads the **PTS database** directly (no file selection required)
