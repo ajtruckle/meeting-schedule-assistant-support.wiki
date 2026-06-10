@@ -56,7 +56,9 @@ Meeting Schedule Assistant supports several ways to import publisher information
 
 #### Available importers:
 
-* [Using the right Date Format](<msa-pub-db-import-date-format>)
+* [From Deckhand](<msa-import-publishers-deckhand>)
+* [From KHS](<msa-import-publishers-khs>)
+* [From NWS Desktop](<msa-publishers-db-import-nws>)
 
 ## Import from CLM Explorer
 

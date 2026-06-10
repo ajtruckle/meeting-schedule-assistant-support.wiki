@@ -65,7 +65,7 @@
     - [From MSA](<msa-import-publishers-msa>)
     - [From PTS](<msa-import-publishers-pts>)
     - [From NWS Desktop](<msa-import-congregation-nws>)
-  - [Publishers](<msa-publishers>)
+  - [Publishers](<msa-import-publishers>)
     - [From Deckhand](<msa-import-publishers-deckhand>)
     - [From KHS](<msa-import-publishers-khs>)
     - [From NWS Desktop](<msa-publishers-db-import-nws>)

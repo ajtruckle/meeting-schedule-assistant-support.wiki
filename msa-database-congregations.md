@@ -18,7 +18,11 @@ Opens the [Congregation Manager](<msa-congdb-manage-congregations>) window, allo
 
 Meeting Schedule Assistant supports several ways to import congregation information from external applications. The list below shows all congregation importers currently available in your installation.
 
-&nbsp;
+#### Available importers:
+
+* [From MSA](<msa-import-publishers-msa>)
+* [From PTS](<msa-import-publishers-pts>)
+* [From NWS Desktop](<msa-import-congregation-nws>)
 
 ## Export
 
