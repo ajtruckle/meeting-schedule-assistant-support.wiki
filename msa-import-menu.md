@@ -12,11 +12,15 @@ The Import menu is organised into three groups:
 
 Used to import basic congregation information such as the congregation name, meeting details, and talk coordinator. Some importers can also populate memo fields.
 
+#### Available importers:
+
 * [From NWS Desktop](<msa-import-congregation-nws>)
 
 ### Publishers
 
 Used to import publisher lists from supported applications. Depending on the source, this may include roles, notes, assignment eligibility, and other optional fields.
+
+#### Available importers:
 
 * [From Deckhand](<msa-import-publishers-deckhand>)
 * [From KHS](<msa-import-publishers-khs>)
@@ -25,6 +29,8 @@ Used to import publisher lists from supported applications. Depending on the sou
 ### Speakers
 
 Used to import public speakers and the outlines they can give. Some importers also include notes or privilege information.
+
+#### Available importers:
 
 * [From NWS Desktop](<msa-import-speakers-nws>)
 
@@ -76,9 +82,3 @@ Although each importer has its own details, the general workflow is the same:
 After the import finishes, a summary is displayed showing how many items were added, updated, or skipped.
 
 Not all steps apply to every importer; each importer’s help page explains its specific workflow.
-
-## Detailed Importer Pages
-
-Each importer has its own help topic that explains the required CSV format and how the importer processes your data.
-
-You can find these topics in the Help system under **Import Menu**. Some importers also include a Help button in their own windows.
