@@ -4,10 +4,10 @@ The following speaker importers are available. Select the importer that matches 
 
 ### Available importers:
 
-* [From NWS Desktop ](<msa-import-speakers-nws>)\
+* [From NWS Desktop](<msa-import-speakers-nws>) \
 Import speaker information from NWS Desktop into Meeting Schedule Assistant, including memo field mapping, public talk outlines, privileges, and congregation links.&nbsp;
 
-### Other importer categories
+### Other Importer Categories
 
-* [Congregations ](<msa-import-congregations>)
-* [Publishers ](<msa-import-publishers>)
+* [Congregations](<msa-import-congregations>)
+* [Publishers](<msa-import-publishers>)

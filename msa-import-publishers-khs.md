@@ -76,3 +76,9 @@ The KHS Publisher importer provides a simple way to bring publisher information 
 Existing publishers are skipped.
 
 After processing the file, a summary report shows how many publishers were added or skipped.
+
+### Related Importers
+
+* [From Deckhand](<msa-import-publishers-deckhand>)
+* [From NWS Desktop](<msa-import-publishers-nws>)
+* [From PTS](<msa-import-publishers-pts>)

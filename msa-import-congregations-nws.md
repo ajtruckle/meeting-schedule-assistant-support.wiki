@@ -102,3 +102,8 @@ The NWS Desktop Congregation importer provides a simple way to bring congregatio
 * Optional memo field mapping for both the congregation and the talk coordinator
 
 After processing the file, a summary report shows how many congregations were added or skipped.
+
+### Related Importers
+
+* [From MSA](<msa-import-congregations-msa>)
+* [From PTS](<msa-import-congregations-pts>)

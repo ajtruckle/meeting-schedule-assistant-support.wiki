@@ -99,3 +99,9 @@ The Deckhand Publisher importer provides a simple way to bring publisher informa
 Existing publishers are skipped.
 
 After processing the file, a summary report shows how many publishers were added or skipped.
+
+### Related Importers
+
+* [From KHS](<msa-import-publishers-khs>)
+* [From NWS Desktop](<msa-import-publishers-nws>)
+* [From PTS](<msa-import-publishers-pts>)

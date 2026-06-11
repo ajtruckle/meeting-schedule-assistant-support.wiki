@@ -59,4 +59,15 @@ A confirmation message appears when the import is complete.
 
 ## **Summary**
 
-The PTS importer reads congregation data directly from the Public Talks database. It imports all congregations, retrieves memo labels, saves them into Meeting Schedule Assistant, and displays a confirmation message when finished.
+The PTS importer reads congregation data directly from the Public Talks database. It supports:
+
+* Importing all congregations from the PTS database
+* Retrieving memo labels for congregations and coordinators
+* Saving memo fields automatically into Meeting Schedule Assistant settings
+
+After processing, the importer displays a confirmation message when the operation is complete.
+
+### Related Importers
+
+* [From MSA](<msa-import-congregations-msa>)
+* [From NWS Desktop](<msa-import-congregations-nws>)

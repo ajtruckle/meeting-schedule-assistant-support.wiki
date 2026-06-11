@@ -72,3 +72,9 @@ The PTS Publisher importer provides a simple way to bring publisher information 
 Existing publishers are skipped.
 
 After processing the list, a confirmation message indicates that the selected publishers have been imported.
+
+### Related Importers
+
+* [From Deckhand](<msa-import-publishers-deckhand>)
+* [From KHS](<msa-import-publishers-khs>)
+* [From NWS Desktop](<msa-import-publishers-nws>)

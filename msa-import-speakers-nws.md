@@ -112,3 +112,7 @@ Speakers are **added only**. Existing speakers are skipped.\
 If a congregation does not already exist, a **placeholder congregation** is created automatically.
 
 After processing the file, a summary report shows how many speakers were added or skipped.
+
+### Related Importers
+
+No other importers are available in this category.
