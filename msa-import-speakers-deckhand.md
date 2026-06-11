@@ -68,7 +68,7 @@ A summary is displayed showing how many congregations were added or skipped.
 | **Field** | **How it’s used in Meeting Schedule Assistant** |
 | --- | --- |
 | **Congregation** | The congregation the speaker belongs to. A placeholder is created if it does not exist. |
-| **Speaker** | The speaker’s first name. |
+| **Speaker** | The speaker’s name. |
 | **Standing** | The speaker’s role (Elder or Ministerial Servant). |
 | **Talks** | A comma‑separated list of talk numbers the speaker can give. |
 | **Mapped memo fields** | Any additional fields you map manually. Stored in the speaker’s memo record. |
