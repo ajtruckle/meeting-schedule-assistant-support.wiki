@@ -53,13 +53,9 @@ Choose the CSV file exported from NWS Desktop.
 
 The importer immediately reads the header row and validates the required columns.
 
-### &#50;. Map optional memo fields (Congregation and Talk Coordinator)
+### &#50;. Map optional memo fields (Speaker)
 
-If your CSV contains additional columns, you may map them to memo fields.\
-The mapping window contains two tabs:
-
-* **Congregation Memo Fields**
-* **Talk Coordinator Memo Fields**
+If your CSV contains additional columns, you may map them to memo fields.&nbsp;
 
 ![Field mapping dialog showing memo fields available for speakers.](<lib/IMG\_Import\_Speaker\_Field\_Mappings.png>)
 
@@ -117,4 +113,4 @@ Back to [Speaker Importers](<msa-import-speakers>)
 
 ## Related Importers
 
-No other importers are available in this category.
+* [From Deckhand](<msa-import-speakers-deckhand>)

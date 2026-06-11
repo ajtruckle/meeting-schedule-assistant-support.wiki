@@ -35,6 +35,7 @@ Used to import public speakers and the outlines they can give. Some importers al
 
 #### Available importers:
 
+* [From Deckhand](<msa-import-speakers-deckhand>)
 * [From NWS Desktop](<msa-import-speakers-nws>)
 
 Each importer is designed for a specific application or file format. The required fields vary depending on the source, and each importer has its own dedicated help page with full details.
