@@ -113,6 +113,6 @@ If a congregation does not already exist, a **placeholder congregation** is crea
 
 After processing the file, a summary report shows how many speakers were added or skipped.
 
-### Related Importers
+## Related Importers
 
 No other importers are available in this category.

@@ -103,7 +103,7 @@ The NWS Desktop Congregation importer provides a simple way to bring congregatio
 
 After processing the file, a summary report shows how many congregations were added or skipped.
 
-### Related Importers
+## Related Importers
 
 * [From MSA](<msa-import-congregations-msa>)
 * [From PTS](<msa-import-congregations-pts>)

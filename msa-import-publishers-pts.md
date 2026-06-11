@@ -73,7 +73,7 @@ Existing publishers are skipped.
 
 After processing the list, a confirmation message indicates that the selected publishers have been imported.
 
-### Related Importers
+## Related Importers
 
 * [From Deckhand](<msa-import-publishers-deckhand>)
 * [From KHS](<msa-import-publishers-khs>)

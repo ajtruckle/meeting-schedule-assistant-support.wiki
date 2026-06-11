@@ -64,10 +64,6 @@ During the import process, if any congregation names duplicate those already in 
 
 ## **Summary**
 
-The MSA importer provides a quick way to bring congregation data from another Meeting Schedule Assistant installation into your own database. It reads the XML file, adds all congregations it finds, and reports how many were imported. Errors are shown in the log file.
-
-## **Summary**
-
 The MSA importer provides a quick way to bring congregation data from another Meeting Schedule Assistant installation into your own database. It supports:
 
 * Importing all congregation records from the XML export
@@ -76,7 +72,7 @@ The MSA importer provides a quick way to bring congregation data from another Me
 
 After processing the file, a summary report shows how many congregations were imported. Any errors encountered during the process are written to the log file.
 
-### Related Importers
+## Related Importers
 
 * [From NWS Desktop](<msa-import-congregations-nws>)
 * [From PTS](<msa-import-congregations-pts>)

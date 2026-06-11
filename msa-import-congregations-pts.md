@@ -67,7 +67,7 @@ The PTS importer reads congregation data directly from the Public Talks database
 
 After processing, the importer displays a confirmation message when the operation is complete.
 
-### Related Importers
+## Related Importers
 
 * [From MSA](<msa-import-congregations-msa>)
 * [From NWS Desktop](<msa-import-congregations-nws>)

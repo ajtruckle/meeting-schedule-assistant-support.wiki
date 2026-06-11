@@ -140,7 +140,7 @@ Existing publishers are skipped.
 
 After processing the file, a summary report shows how many publishers were added or skipped.
 
-### Related Importers
+## Related Importers
 
 * [From Deckhand](<msa-import-publishers-deckhand>)
 * [From KHS](<msa-import-publishers-khs>)
