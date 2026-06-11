@@ -8,7 +8,7 @@ Importing does not replace the normal use of the Congregations or Publishers dat
 
 The Import menu is organised into three groups:
 
-### Congregations
+### [Congregations](<msa-import-congregations>)
 
 Used to import basic congregation information such as the congregation name, meeting details, and talk coordinator. Some importers can also populate memo fields.
 
@@ -18,7 +18,7 @@ Used to import basic congregation information such as the congregation name, mee
 * [From NWS Desktop](<msa-import-congregations-nws>)
 * [From PTS](<msa-import-congregations-pts>)
 
-### Publishers
+### [Publishers](<msa-import-publishers>)
 
 Used to import publisher lists from supported applications. Depending on the source, this may include roles, notes, assignment eligibility, and other optional fields.
 
@@ -29,7 +29,7 @@ Used to import publisher lists from supported applications. Depending on the sou
 * [From NWS Desktop](<msa-import-publishers-nws>)
 * [From PTS](<msa-import-publishers-pts>)
 
-### Speakers
+### [Speakers](<msa-import-speakers>)
 
 Used to import public speakers and the outlines they can give. Some importers also include notes or privilege information.
 
