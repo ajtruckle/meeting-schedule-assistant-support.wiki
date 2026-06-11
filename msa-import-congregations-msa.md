@@ -72,6 +72,8 @@ The MSA importer provides a quick way to bring congregation data from another Me
 
 After processing the file, a summary report shows how many congregations were imported. Any errors encountered during the process are written to the log file.
 
+Back to [Congregation Importers](<msa-import-congregations>)
+
 ## Related Importers
 
 * [From NWS Desktop](<msa-import-congregations-nws>)

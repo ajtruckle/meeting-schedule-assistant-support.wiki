@@ -100,6 +100,8 @@ Existing publishers are skipped.
 
 After processing the file, a summary report shows how many publishers were added or skipped.
 
+Back to [Publisher Importers](<msa-import-publishers>)
+
 ## Related Importers
 
 * [From KHS](<msa-import-publishers-khs>)
