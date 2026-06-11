@@ -33,6 +33,8 @@ The CSV file must contain the following fields:
 
 These must match exactly as written in the CSV header.
 
+Deckhand exports publishers as an Excel workbook containing a single **Publishers** tab. You must **save this tab as a UTF‑8 encoded CSV file**, ensuring that the first row contains the column headings.
+
 ## Opening the Importer
 
 ### From the Import Menu
