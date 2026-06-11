@@ -31,6 +31,8 @@ The CSV file must contain the following fields:
 
 These must match exactly as written in the CSV header.
 
+Note: Deckhand exports speakers as an Excel workbook with two tabs (Speakers and Public Talks). You must **save the Speakers tab as a UTF‑8 encoded CSV file**, ensuring that the first row contains the column headings.
+
 ## Opening the Importer
 
 ### From the Import Menu
