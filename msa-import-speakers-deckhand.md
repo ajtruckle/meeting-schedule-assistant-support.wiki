@@ -11,6 +11,7 @@ The Deckhand Speaker importer reads a CSV file exported from Deckhand and import
 * Speaker names
 * Their privilege
 * The list of public talks they can give
+* The Talk Coordinator flag
 * Optional memo fields (if mapped)
 
 If a speaker already exists, they are skipped.\
@@ -23,6 +24,7 @@ It does **not** modify existing speakers, congregations, assignment history, or 
 The CSV file must contain the following fields:
 
 * **Congregation**
+* **PTC**
 * **Speaker**
 * **Standing**
 * **Talks**
@@ -57,7 +59,8 @@ Figure 2: Optional memo field mapping for speakers. Map any additional CSV colum
 
 Use these to map CSV columns to the appropriate memo fields.
 
-Mapping is optional — if you do not select anything, memo fields remain empty.
+Mapping is optional — if you do not select anything, memo fields remain empty.\
+The importer also uses the PTC value to identify the talk coordinator **only when a placeholder congregation** is created.
 
 ### &#51;. Complete the import
 
@@ -68,6 +71,7 @@ A summary is displayed showing how many congregations were added or skipped.
 | **Field** | **How it’s used in Meeting Schedule Assistant** |
 | --- | --- |
 | **Congregation** | The congregation the speaker belongs to. A placeholder is created if it does not exist. |
+| **PTC** | Marks the speaker as the congregation’s talk coordinator. Only applied when a placeholder congregation is created. |
 | **Speaker** | The speaker’s name. |
 | **Standing** | The speaker’s role (Elder or Ministerial Servant). |
 | **Talks** | A comma‑separated list of talk numbers the speaker can give. |
@@ -92,6 +96,7 @@ Ensure all talk numbers in the CSV match the talk numbers defined in Meeting Sch
 
 The Deckhand Speaker importer provides a simple way to bring **speaker information** into Meeting Schedule Assistant. It supports:
 
+* Setting the Talk Coordinator when a placeholder congregation is created.
 * Importing speaker names
 * Their privilege
 * The list of public talks they can give
