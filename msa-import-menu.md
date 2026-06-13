@@ -29,6 +29,7 @@ Used to import publisher lists from supported applications. Depending on the sou
 #### Available importers:
 
 * [From Deckhand](<msa-import-publishers-deckhand>)
+* [From Hourglass](<msa-import-publishers-hourglass>)
 * [From KHS](<msa-import-publishers-khs>)
 * [From NWS Desktop](<msa-import-publishers-nws>)
 * [From PTS](<msa-import-publishers-pts>)

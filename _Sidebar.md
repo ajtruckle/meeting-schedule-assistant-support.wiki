@@ -67,6 +67,7 @@
     - [From PTS](<msa-import-congregations-pts>)
   - [Publishers](<msa-import-publishers>)
     - [From Deckhand](<msa-import-publishers-deckhand>)
+    - [From Hourglass](<msa-import-publishers-hourglass>)
     - [From KHS](<msa-import-publishers-khs>)
     - [From NWS Desktop](<msa-import-publishers-nws>)
     - [From PTS](<msa-import-publishers-pts>)

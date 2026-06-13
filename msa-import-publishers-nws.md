@@ -145,5 +145,6 @@ Back to [Publisher Importers](<msa-import-publishers>)
 ## Related Importers
 
 * [From Deckhand](<msa-import-publishers-deckhand>)
+* [From Hourglass](<msa-import-publishers-hourglass>)
 * [From KHS](<msa-import-publishers-khs>)
 * [From PTS](<msa-import-publishers-pts>)

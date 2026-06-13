@@ -6,6 +6,8 @@ The following publisher importers are available. Select the importer that matche
 
 * [From Deckhand](<msa-import-publishers-deckhand>) \
 Import CSV data from Deckhand to quickly add new publishers to Meeting Schedule Assistant, including gender, standing, and type information.&nbsp;
+* [From Hourglass](<msa-import-publishers-hourglass>) \
+Import JSON data from Hourglass into Meeting Schedule Assistant, adding publishers, groups, privileges, and overseer/assistant roles while skipping existing entries.&nbsp;
 * [From KHS](<msa-import-publishers-khs>) \
 Bring publisher records from KHS into Meeting Schedule Assistant via CSV, adding gender and role details while automatically skipping existing entries.&nbsp;
 * [From NWS Desktop](<msa-import-publishers-nws>) \

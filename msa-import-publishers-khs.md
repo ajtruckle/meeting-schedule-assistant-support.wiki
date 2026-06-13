@@ -82,5 +82,6 @@ Back to [Publisher Importers](<msa-import-publishers>)
 ## Related Importers
 
 * [From Deckhand](<msa-import-publishers-deckhand>)
+* [From Hourglass](<msa-import-publishers-hourglass>)
 * [From NWS Desktop](<msa-import-publishers-nws>)
 * [From PTS](<msa-import-publishers-pts>)
