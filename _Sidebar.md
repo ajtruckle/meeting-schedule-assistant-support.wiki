@@ -73,6 +73,7 @@
     - [From PTS](<msa-import-publishers-pts>)
   - [Speakers](<msa-import-speakers>)
     - [From Deckhand](<msa-import-speakers-deckhand>)
+    - [From Hourglass](<msa-import-speakers-hourglass>)
     - [From NWS Desktop](<msa-import-speakers-nws>)
 - [Options Menu](<msa-options-menu>)
   - [Custom Assignments](<msa-options-custom-assign>)

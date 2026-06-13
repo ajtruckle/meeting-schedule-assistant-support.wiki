@@ -114,3 +114,4 @@ Back to [Speaker Importers](<msa-import-speakers>)
 ## Related Importers
 
 * [From Deckhand](<msa-import-speakers-deckhand>)
+* [From Hourglass](<msa-import-speakers-hourglass>)

@@ -113,4 +113,5 @@ Back to [Speaker Importers](<msa-import-speakers>)
 
 ## Related Importers
 
+* [From Hourglass](<msa-import-speakers-hourglass>)
 * [From NWS Desktop](<msa-import-speakers-nws>)
