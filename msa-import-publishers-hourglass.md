@@ -47,6 +47,8 @@ These sections must appear exactly as exported by Hourglass.
 
 Choose the JSON file exported from Hourglass.
 
+If the JSON includes a privileges section, the importer converts the Hourglass privilege names into Meeting Schedule Assistant assignment permissions and applies any implied roles automatically.
+
 ### **&#50;. Complete the import**
 
 A summary is displayed showing how many groups / publishers were added or skipped.
