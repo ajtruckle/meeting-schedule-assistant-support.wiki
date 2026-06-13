@@ -31,8 +31,6 @@ The JSON file must contain the following sections:
 
 These sections must appear exactly as exported by Hourglass.
 
-Hourglass exports publishers and groups as a single JSON file using its built‑in Data Export feature. You must export the “Publishers + Groups” dataset to ensure all required information is included.
-
 ## Opening the Importer
 
 ### From the Import Menu
