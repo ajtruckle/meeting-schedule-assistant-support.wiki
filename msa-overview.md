@@ -30,7 +30,7 @@ Use the Assignments Editor to prepare other types of schedules. It uses the same
 
 Further reading: [Assignments Editor](<srr-editor>); [Auto Assign Menu](<srr-editor-auto-assign-menu>).
 
-* The **Meeting Editor** includes a [Meeting Workbook Transfer](<mwb-editor-workbook-transfer>) tool that makes it easy for brothers to share data with each other.
+The **Meeting Editor** includes a [Meeting Workbook Transfer](<mwb-editor-workbook-transfer>) tool that makes it easy for brothers to share data with each other.
 
 ## Getting Started
 
