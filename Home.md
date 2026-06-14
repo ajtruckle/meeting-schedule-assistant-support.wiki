@@ -44,7 +44,7 @@ This section contains introductory topics that help you install the software, le
 Quick start guide for Meeting Schedule Assistant, outlining essential setup steps and first-time configuration.
 
 - [Using Meeting Schedule Assistant ](<msa>)\
-This help topic provides an overview of the main application window in Meeting Schedule Assistant, explaining each of its eight sections and how to navigate and adjust the layout.
+Explore the eight main sections of Meeting Schedule Assistant and learn how each part of the window helps you manage schedules and congregation data.
 
 * [Using the 64 bit edition ](<msa-64bit>)\
 This help topic provides details about using the 64-bit edition of Meeting Schedule Assistant.
