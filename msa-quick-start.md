@@ -1,87 +1,98 @@
 # Quick Start - Getting Started
 
-## Welcome to *Meeting Schedule Assistant*\!
-
-![Get Started](<lib/IMG\_GetStarted.png>)
-
-So you don't want to read the **Help File** contents, you just want to get started\! OK, follow these vital steps, and you are on your way\!
-
-* Step 1 — [Custom Assignments](<msa-quick-start#STEP1>)
-* Step 2 — [Databases](<msa-quick-start#STEP2>)
-* Step 3 — [Other Settings](<msa-quick-start#STEP3>)
-* Step 4 — [Backup Settings](<msa-quick-start#STEP4>)
-* Step 5 — [Date Range](<msa-quick-start#STEP5>)
-* Step 6 — [Create Schedule](<msa-quick-start#STEP6>)
-
-***
+So you want to get up and running quickly? Follow these essential steps and you’ll be creating schedules in no time.
 
 ## Step 1 — Custom Assignments
 
-Use the [Custom Assignments Manager](<msa-options-custom-assign>) to add in any *additional assignments* into the software to meet the needs of your congregation.
+Use the [Custom Assignments Manager](<msa-options-custom-assign>) to add in any *additional assignments* into the software to meet&nbsp; your congregation uses.
+
+This ensures the editors know exactly which assignments to include.
 
 ## Step 2 — Databases
 
 Populating the databases is the next thing that needs to be done.
 
-![Databases menu](<lib/MNU\_Databases.png>)
-
 ### Congregations
 
-The [Congregations](<msa-database-congregations>) database is designed for the **Public Talk Coordinator** to use. You can manage *congregations*, their respective *speakers* and which *talk outlines* they give. It also has it's own *report viewer*.
+Open the [Congregations](<msa-congdb-manage-congregations>) database manager.
 
-You must add **your own** Congregation *as a minimum*, and set it as [Local](<msa-congdb-manage-congregations#LOCAL>), even if you don't add any speakers. The easiest way to do this is by clicking the **Add Congregation** hyperlink on the status bar:
+Designed for the **Public Talk Coordinator**.
 
-![Local congregation hyperlink](<lib/MNU\_Databases\_LocalCongregation.png>)
+You can manage:
 
-![Notes Icon](<lib/IMG\_Note.png>) Several parts of the software rely on this **Local Congregation** setting. Don't forget to set both **Meeting** **Day** / **Time** properties.
+* congregations
+* speakers
+* talk outlines
+* talk availability
+* digital media indicators
+
+You must add **your own congregation** and set it as **Local**, even if you don’t add speakers yet.
+
+Note: Several parts of the software rely on the *Local Congregation* setting. Don’t forget to set both *Meeting Day* and *Meeting Time*.
 
 ### Publishers
 
-The [Publishers](<msa-database-publishers>) database is deigned for the **Life and Ministry Meeting Overseer**, **Coordinator of the Body of Elders**, and any one else who has a responsibility of oversight for scheduling (e.g. **Sound Overseer** / **Attendant Overseer**).
+Open the [Publishers](<msa-database-publishers>) database manager.
 
-Here is a sample of the types of information you can manage for each **Publisher**:
+Designed for the **Life and Ministry Meeting Overseer**, **Coordinator of the Body of Elders**, and anyone responsible for scheduling (e.g., Sound or Attendant Overseer).
 
-* Assignments
-* Availability
-* Field Service Group&nbsp;
+You can manage:
 
-It also has it's own *report viewer*.
+* assignments
+* availability
+* Field Service Group
+* other publisher details
+
+This database also includes its own report viewer.
 
 ### Public Talks
 
-The [Public Talks](<msa-database-publictalks>) database is designed for the **Public Talk Coordinator**. Keep track of when when talk outlines have been requested and if they have digital media. You can also indicate if a particular talk outline is excluded.
+Open the [Public Talks](<msa-talkdb-manage-public-talks>) database manager.
+
+Designed for the **Public Talk Coordinator**.
+
+Track:
+
+* requested talk outlines
+* digital media availability
+* excluded outlines
 
 ## Step 3 — Other Settings
 
-![Options menu](<lib/MNU\_Options.png>)
+We are nearly ready to start using the software\! Just a few more things to configure.
 
-We are nearly ready to start using the software\! Just a few more things to do.
+Open the [Options](<msa-options-menu>) menu to fine‑tune how the editors behave.
 
-1. **Settings** — Fine-tune how the two editors will work on the [Settings](<msa-options-settings>) window. E.g. Day of Meeting / [Automatic Backup](<msa-options-automatic-backup>).
-1. **Headings** — Confirm how you want the [Headings](<msa-options-headings>) to appear on your **Assignment History** schedules.
-1. **Special Events** — Specify any upcoming dates for [Special Events](<msa-database-special-events>) (Theocratic).
-1. **Calendar Options** — Connect to your Google / Outlook [Calendars](<msa-options-calendars>) for synchronization.
+You can configure:
+
+* [Settings](<msa-options-overview>) — meeting days, automatic backup, editor behaviour
+* [Headings](<msa-options-headings>) — how headings appear on Assignment schedules
+* [Special Events](<msa-database-special-events>) — upcoming theocratic events
+* [Calendar Options](<msa-options-calendars>) — connect to Google or Outlook calendars
 
 ## Step 4 — Backup Settings
 
-Make a [Backup](<msa-backup-settings>) so that you can quickly get back up and running in a *disaster-recovery* situation. This can be done from the [Toolbar](<msa#TOOLBAR>) or **File** menu.
+Create a [Backup](<msa-backup-settings>) so you can quickly recover in a disaster‑recovery situation.
 
 ## Step 5 — Date Range
 
-Exit back to the main window and select a **date range**:
+Return to the main window and choose a date range.
 
-![Select Date Range](<lib/QuickStart4.png>)
+You can select a range by:
 
-A date range can be selected in several ways:
-
-* Click the start date and drag the cursor to the end date.
-* Click the start date and Shift-click the end date.
-* Click on the start date, hold down the Shift key and use the LEFT/RIGHT arrow keys to move to the end date.
+* clicking and dragging
+* clicking the start date and Shift‑clicking the end date
+* clicking the start date, holding Shift, and using the arrow keys
 
 ## Step 6 — Create Schedule
 
-**Create** the schedule and continue with the [Assignments Editor](<srr-editor>)&nbsp; or [Meeting Editor](<mwb-editor>).
+You’re ready to create your schedule using either:
 
-![File Menu](<lib/MAP\_QuickStart.png>)
+* the [Assignments Editor](<srr-editor>)
+* the [Meeting Editor](<mwb-editor>)
 
-![Teacup Icon](<lib/IMG\_Teacup.png>)... and that is basically it\! If you want to know more, make a cup of tea, sit back and check out the remainder of the help documentation.
+Once generated, you can refine, print, or export your schedule.
+
+## ![Teacup Icon](<lib/IMG\_Teacup.png>)And that’s it\!
+
+If you want to explore more features, make a cup of tea and browse the rest of the help documentation.

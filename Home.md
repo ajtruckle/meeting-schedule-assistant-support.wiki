@@ -41,7 +41,7 @@ The **Meeting Editor** includes a [Meeting Workbook Transfer](<mwb-editor-workbo
 This section contains introductory topics that help you install the software, learn the main application window, and understand when to use the 64‑bit edition.
 
 * [Quick Start - Getting Started ](<msa-quick-start>)\
-This help topic contains a quick start guide to get you up and running with Meeting Schedule Assistant.
+Quick start guide for Meeting Schedule Assistant, outlining essential setup steps and first-time configuration.
 
 - [Using Meeting Schedule Assistant ](<msa>)\
 This help topic provides an overview of the main application window in Meeting Schedule Assistant, explaining each of its eight sections and how to navigate and adjust the layout.
