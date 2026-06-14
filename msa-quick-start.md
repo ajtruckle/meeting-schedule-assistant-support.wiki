@@ -10,7 +10,7 @@ This ensures the editors know exactly which assignments to include.
 
 ## Step 2 — Databases
 
-Populating the databases is the next thing that needs to be done.
+Before you can create schedules, you need to populate the main databases.
 
 ### Congregations
 
@@ -86,12 +86,14 @@ You can select a range by:
 
 ## Step 6 — Create Schedule
 
-You’re ready to create your schedule using either:
+Create your schedule using either:
 
 * the [Assignments Editor](<srr-editor>)
 * the [Meeting Editor](<mwb-editor>)
 
-Once generated, you can refine, print, or export your schedule.
+![Create schedule](<lib/MAP\_QuickStart.png>)
+
+Figure 1: Use the Create button under either Meeting schedules or Assignment schedules to generate your first schedule.
 
 ## ![Teacup Icon](<lib/IMG\_Teacup.png>)And that’s it\!
 
