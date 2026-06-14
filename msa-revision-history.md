@@ -1,5 +1,17 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.0 - 2026 Edition (xx.07.2026)
+
+* ![Image](<lib/IMG\_New.png>) Improved the existing **MSA** and **PTS** congregation importers for better accuracy and consistency
+* ![Image](<lib/IMG\_New.png>) Improved the recently added **NWS Desktop** and **KHS** publisher **importers** for greater reliability
+* ![Image](<lib/IMG\_New.png>) Added support for importing **congregations** from **MSA (CSV)**
+* ![Image](<lib/IMG\_New.png>) Added support for importing **congregations** from **PTS (CSV)**
+* ![Image](<lib/IMG\_New.png>) Added support for importing **congregations** from **NWS Desktop (CSV)**
+* ![Image](<lib/IMG\_New.png>) Added support for importing **publishers** from **Deckhand (CSV)**
+* ![Image](<lib/IMG\_New.png>) Added support for importing **speakers** from **NWS Desktop (CSV)**
+* All importers are now grouped together on a dedicated **Import menu** in the **main application window** (see [Importing Data](<msa-import-menu>))
+* ![Image](<lib/IMG\_New.png>) The importers available in the **Publishers Database** window can now also be accessed from its own **Import menu**
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.5.1 - 2026 Edition (06.06.2026)
 
 * ![Image](<lib/IMG\_New.png>) Added support for importing **speakers** from NWS Desktop (CSV)
