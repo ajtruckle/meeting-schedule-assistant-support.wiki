@@ -20,7 +20,7 @@ Further reading: [Congregations](<msa-database-congregations>) database manager;
 
 Tools are provided to help you maintain a database of publishers and manage the Field Service Groups they are assigned to. The Meeting Editor makes it easier to prepare schedules, and workbook content can be added once you have requested the latest data by email. You can also generate reports for printing or sharing and create S‑89 slips using several methods.
 
-Further reading:&nbsp; [Publishers](<msa-database-publishers>) database manager; [Meeting Editor](<mwb-editor>); [Exporting S-89 Data](<mwb-editor-export-s89-data>).
+Further reading: [Publishers](<msa-database-publishers>) database manager; [Meeting Editor](<mwb-editor>); [Exporting S-89 Data](<mwb-editor-export-s89-data>).
 
 ### **Secretary**
 
