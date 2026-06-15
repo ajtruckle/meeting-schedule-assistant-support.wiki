@@ -30,7 +30,7 @@ The Calendar lets you select the date range used when creating new schedules. It
 
 This section provides quick access to creating and editing meeting schedules. You can open the Meeting Editor with a chosen date range, revisit recently used schedules, or work with Foreign‑Language Group settings when applicable.
 
-ℹ️ **Learn more: [**Meeting Schedules](<msa-meeting-schedules>)
+ℹ️ **Learn more:** [Meeting Schedules](<msa-meeting-schedules>)
 
 ## Section 5 — Assignment Schedules
 
