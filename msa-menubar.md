@@ -1,25 +1,66 @@
 # Section 1 - Menu Bar
 
-## Overview
+The Menu Bar sits at the top of the application window and provides access to the main features and configuration tools in Meeting Schedule Assistant. It is divided into six menus, each grouping related commands to help you navigate the software efficiently.
 
-The Menu Bar sits at the top of the application window and provides access to the main features and configuration tools in Meeting Schedule Assistant. It is divided into five menus, each grouping related commands to help you navigate the software efficiently.
+## **File**
 
-## File
+The [File](<msa-file-menu>) menu provides access to creating and opening meeting schedules and assignment schedules, as well as tools for backing up and restoring your program settings and data.
 
-The [File](<msa-file-menu>) menu provides access to creating and opening meeting schedules and assignment schedules, as well as tools for backing up and restoring your program settings. From here you can start new schedules based on your selected date range, open previously saved MWB or SRR files, and manage essential maintenance tasks such as backing up settings or installing S‑89 assignment slip templates.
+From here you can:
 
-## Tools
+* **Create new schedules** based on your selected date range
+* **Open existing MWB or SRR files**
+* **Back up your settings**
+* **Restore previously saved data**
+* **Install S‑89 assignment slip templates**
 
-The [Tools](<msa-tools-menu>) menu provides quick access to companion applications that integrate with Meeting Schedule Assistant. From here you can launch additional scheduling tools—such as Public Talks and VisitsRota—if they are installed on your computer, allowing you to manage related congregation schedules alongside your main meeting assignments.
+## **Tools**
 
-## Database
+The [Tools](<msa-tools-menu>) menu provides quick access to companion applications that integrate with Meeting Schedule Assistant. These additional scheduling tools—if installed on your computer—allow you to manage related congregation schedules alongside your main meeting assignments.
 
-The [Database](<msa-database-menu>) menu provides access to all congregation‑related data used throughout Meeting Schedule Assistant. From here you can manage congregations, publishers, field service groups, field ministry arrangements, public talk outlines, and special events. These tools ensure that the information used in schedules and editors is accurate, organised, and up to date.
+Common companion tools include:
 
-## Options
+* **Public Talks** — now discontinued but still available for download\
+(*link:* [https://www.publictalksoftware.co.uk/public-talks/](<https://www.publictalksoftware.co.uk/public-talks/>))
+* **Visits Rota** — a simple application for managing visits to the elderly, infirm, and those needing shepherding\
+(*link:* [https://www.publictalksoftware.co.uk/visits-rota/](<https://www.publictalksoftware.co.uk/visits-rota/>))
 
-The [Options](<msa-options-menu>) menu provides access to the settings that control how Meeting Schedule Assistant behaves and appears. From here you can manage custom assignments, adjust headings and reminders, configure calendar synchronisation, choose language and appearance preferences, and fine‑tune other application options to suit your congregation’s needs and your personal workflow.
+These tools work alongside Meeting Schedule Assistant to support a wider range of congregation scheduling needs.
 
-## Help
+## **Database**
 
-The [Help](<msa-help-menu>) menu provides access to resources that keep Meeting Schedule Assistant up to date and running smoothly. From here you can view version information, check for new schedule data or software updates, subscribe to the newsletter, write a user review, and access support tools such as bug reporting and remote assistance. It serves as the central place for staying informed, troubleshooting issues, and connecting with the wider user community.
+The [Database](<msa-database-menu>) menu provides access to all congregation‑related data used throughout Meeting Schedule Assistant. From here you can manage congregations, publishers, field service groups, field ministry arrangements, public talk outlines, and special events. You can also open the [Report Viewer](<msa-congdb-report-viewer>) and access [Database Options](<msa-database-options>) for configuring data‑related settings. These tools ensure that the information used in schedules and editors is accurate, organised, and kept up to date.
+
+The report viewer includes four tabbed modes:
+
+* **Congregations**
+* **Publishers**
+* **Public Talks**
+* **Meeting Attendance**
+
+## **Import**
+
+The [Import](<msa-import-menu>) menu provides tools for bringing external data into Meeting Schedule Assistant. Depending on your workflow, you can import congregation information, publisher records, and field service groups using the supported importers. Each importer is designed to help you update your database efficiently while preserving existing information where appropriate.
+
+## **Options**
+
+The [Options](<msa-options-menu>) menu provides access to the settings that control how Meeting Schedule Assistant behaves and appears. From here you can fine‑tune the application to suit your congregation’s needs and your personal workflow, including:
+
+* **Custom assignments**
+* **Headings and reminders**
+* **Calendar synchronisation**
+* **Language and appearance preferences**
+* **Other application behaviour settings**.
+
+## **Help**
+
+The [Help](<msa-help-menu>) menu provides access to resources that keep Meeting Schedule Assistant up to date and running smoothly. From here you can:
+
+* **View version information**
+* **Check for software updates**
+* **Check for new schedule data**
+* **Subscribe to the newsletter**
+* **Write a user review**
+* **Access support tools**, including bug reporting and remote assistance
+
+It also includes the **Check for Latest Schedule Information** feature, which lets you see whether newer Meeting Workbook data is available. If an update exists, you can use the **Request Data** option to send a pre‑filled email requesting the latest schedule information for personal use.
