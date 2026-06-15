@@ -10,7 +10,7 @@ You can explore each area in more detail using the links below:
 
 ## Section 1 — Menu Bar
 
-The Menu Bar provides access to all major features and settings in Meeting Schedule Assistant. It is organised into five menus—File, Tools, Database, Options, and Help—each containing commands related to schedule management, configuration, and application maintenance.
+The Menu Bar provides access to all major features and settings in Meeting Schedule Assistant. It is organised into six menus—File, Tools, Database, Import, Options, and Help—each containing commands related to schedule management, data maintenance, configuration, and application updates.
 
 ℹ️ **Learn more:** [Menu Bar](<msa-menubar>)
 
