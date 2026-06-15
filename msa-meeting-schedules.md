@@ -47,7 +47,7 @@ When enabled, selecting a group prompts you to confirm your choice:
 
 Figure 3: Foreign‑Language Group confirmation: When selecting a group, this dialog reminds you that the setting applies only to congregations sponsoring a Foreign‑Language Group and provides a reference to Organized to Do Jehovah’s Will (od 9:42‑44).
 
-A helpful hyperlink appears on the right‑hand side — and again at the bottom of the pop‑up — linking to the relevant reference material in the *Organized to Do Jehovah’s Will* publication.
+If a Foreign‑Language Group is selected, the confirmation window explains the purpose of the setting and provides a reference link for further guidance.
 
 For more details, see the [Foreign-Language Group mode ](<mwb-editor-foreign-lg>) help topic.
 
