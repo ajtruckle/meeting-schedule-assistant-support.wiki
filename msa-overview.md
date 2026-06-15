@@ -47,7 +47,7 @@ Quick start guide for Meeting Schedule Assistant, outlining essential setup step
 Explore the eight main sections of Meeting Schedule Assistant and learn how each part of the window helps you manage schedules and congregation data.
 
 * [Using the 64 bit edition ](<msa-64bit>)\
-This help topic provides details about using the 64-bit edition of Meeting Schedule Assistant.
+Learn when to use the 32-bit or 64-bit edition of Meeting Schedule Assistant and how database drivers affect Public Talks synchronisation.
 
 ## More Information
 
