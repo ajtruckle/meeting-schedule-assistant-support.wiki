@@ -53,8 +53,6 @@ Each of these features is documented in its own help topic.
 
 ## Navigation
 
-Back to Using Meeting Schedule Assistant
-
-**Previous Section:** Section 1 - Menu Bar
-
-**Next Section:** Section 3 - Calendar
+* Back to: [Using Meeting Schedule Assistant](<msa>)
+* Previous Section: [Section 1 - Menu Bar](<msa-menubar>)
+* Next Section: [Section 3 - Calendar](<msa-calendar>)
