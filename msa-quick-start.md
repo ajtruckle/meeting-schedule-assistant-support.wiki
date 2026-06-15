@@ -24,7 +24,6 @@ You can manage:
 * speakers
 * talk outlines
 * talk availability
-* digital media indicators
 
 You must add **your own congregation** and set it as **Local**, even if you don’t add speakers yet.
 
