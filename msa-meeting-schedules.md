@@ -1,7 +1,5 @@
 # Section 4 - Meeting Schedules
 
-## Overview
-
 The **Meeting Schedules** panel provides quick access to creating, opening, and managing schedules in Meeting Schedule Assistant.
 
 From here, you can:
