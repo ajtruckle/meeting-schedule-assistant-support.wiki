@@ -1,8 +1,6 @@
 # Section 3 - Calendar
 
-## Overview
-
-The Calendar panel lets you choose the date range used when creating new schedules. You can view up to the next four months and select a range of up to **90 days**. [Special Events](<msa-database-special-events>) are shown when you hover over a date, making it easy to identify weeks that include assemblies, Memorials, or other exceptions.
+The Calendar panel lets you choose the date range used when creating new schedules. You can view up to the next four months and select a range of up to 90 days. [Special Events](<msa-database-special-events>) are shown when you hover over a date, making it easy to identify weeks that include assemblies, the Memorial, or other exceptions.
 
 ## Selecting a Date Range
 
@@ -14,7 +12,7 @@ You can select a date range in several ways:
 
 Your chosen range is highlighted on the calendar.
 
-![Calendars](<lib/DLG\_MSA\_Calendars.png>)
+![Example: Selecting a date range using drag or Shift‑click.](<lib/DLG\_MSA\_Calendars.png>)
 
 Figure 1: Example: Selecting a date range using drag or Shift‑click.
 
@@ -22,7 +20,7 @@ Figure 1: Example: Selecting a date range using drag or Shift‑click.
 
 If a date includes a Special Event, hovering your mouse over it will display the event details. This helps you avoid selecting a range that overlaps with assemblies or other special weeks unless you intend to.
 
-![Image](<lib/DLG\_MSA\_Calendars\_Special\_Events.png>)
+![Example: Hovering over a date to view a Special Event.](<lib/DLG\_MSA\_Calendars\_Special\_Events.png>)
 
 Figure 2: Example: Hovering over a date to view a Special Event.
 
@@ -31,3 +29,11 @@ Figure 2: Example: Hovering over a date to view a Special Event.
 A valid date range must be selected when creating a new schedule.
 
 If no range is selected, the **Create** action will not proceed.
+
+## Navigation
+
+Back to Using Meeting Schedule Assistant
+
+**Previous Section:** Section 2 - Toolbar
+
+**Next Section:** Section 4 - Meeting Schedules
