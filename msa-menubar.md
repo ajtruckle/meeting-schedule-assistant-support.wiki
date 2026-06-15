@@ -64,3 +64,9 @@ The [Help](<msa-help-menu>) menu provides access to resources that keep Meeting 
 * **Access support tools**, including bug reporting and remote assistance
 
 It also includes the **Check for Latest Schedule Information** feature, which lets you see whether newer Meeting Workbook data is available. If an update exists, you can use the **Request Data** option to send a pre‑filled email requesting the latest schedule information for personal use.
+
+## Navigation
+
+Back to Using Meeting Schedule Assistant
+
+**Next Section:** Section 2 - Toolbar
