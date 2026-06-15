@@ -29,9 +29,9 @@ These tools work alongside Meeting Schedule Assistant to support a wider range o
 
 ## **Database**
 
-The [Database](<msa-database-menu>) menu provides access to all congregation‑related data used throughout Meeting Schedule Assistant. From here you can manage congregations, publishers, field service groups, field ministry arrangements, public talk outlines, and special events. You can also open the [Report Viewer](<msa-congdb-report-viewer>) and access [Database Options](<msa-database-options>) for configuring data‑related settings. These tools ensure that the information used in schedules and editors is accurate, organised, and kept up to date.
+The [Database](<msa-database-menu>) menu provides access to all congregation‑related data used throughout Meeting Schedule Assistant. From here you can manage congregations, publishers, field service groups, field ministry arrangements, public talk outlines, and special events You can also access [Database Options](<msa-database-options>) for configuring data‑related settings. These tools ensure that the information used in schedules and editors is accurate, organised, and kept up to date..
 
-The report viewer includes four tabbed modes:
+You can also open the [Report Viewer](<msa-congdb-report-viewer>), which provides four tabbed viewing modes of your data:
 
 * **Congregations**
 * **Publishers**
