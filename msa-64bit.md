@@ -1,13 +1,50 @@
 # Using the 64 bit edition
 
-| ![64 bit menu item](<lib/MNU\_Start\_64BIT.jpg>)There is a **64 bit** edition of **Meeting Schedule Assistant** available through your computer's **Start** menu. There are some things you need to know if you decide to use the 64 bit edition of the application and want to synchronize it with data from **Public Talks**. |
-| --- |
+Meeting Schedule Assistant is available in both **32‑bit** and **64‑bit** editions, and you can install **either or both** on the same computer.
+
+Windows 11 lists them as separate apps, clearly labelled:
+
+* **Meeting Schedule Assistant (32‑bit)**
+* **Meeting Schedule Assistant (64‑bit)**
+
+You can launch either edition from:
+
+* the **Start menu** (pinned or “All apps”)
+* the **taskbar** (if pinned)
+* a **desktop shortcut** (if created)
+* the installation folder in **Program Files** or **Program Files (x86)**
+
+Because Windows 11 no longer displays apps in a traditional folder tree, the two editions simply appear as individual entries. No additional configuration is required.
+
+## Choosing the Correct Edition
+
+Most users can run either edition without issue.
+
+However, if you synchronise data with **Public Talks**, the correct edition depends on:
+
+* the **database format** used by Public Talks (MDB or ACCDB)
+* the **bitness of the ODBC drivers** installed
+* the **bitness of Microsoft Office** (if present)
+
+The table below summarises the supported combinations.
+
+## Edition Selection Guide
+
+| **Public Talks Database** | **Office Installed** | **Required Driver** | **Which MSA Edition to Use** | **Notes** |
+| --- | --- | --- | --- | --- |
+| **MDB** (legacy) | None / Any | &#51;2‑bit MDB driver (built into Windows) | **&#51;2‑bit** | Works immediately; no extra setup |
+| **MDB** (legacy) | &#54;4‑bit Access or 64‑bit Access Runtime installed | &#54;4‑bit MDB driver | **&#54;4‑bit** | Required if you want to run the 64‑bit edition |
+| **ACCDB** | &#51;2‑bit Office | &#51;2‑bit Access Database Engine | **&#51;2‑bit** | Must install 32‑bit Access Runtime if not already present |
+| **ACCDB** | &#54;4‑bit Office | &#54;4‑bit Access Database Engine | **&#54;4‑bit** | Must install 64‑bit Access Runtime if not already present |
+| **ACCDB** | No Office installed | Choose either driver | **Match the driver you install** | Install 32‑bit or 64‑bit Access Runtime as preferred |
 
 
-| Scenario 1 |  |
-| --- | --- |
-| **Scenario 1:**&#8202;You are using the legacy **MDB** data format (the default database type) with **Public Talks**. | Windows **64 bit** comes supplied with a few **32 bit ODBC drivers**, one of which is the **MDB driver**. So you can use the **32 bit** edition of **Meeting Schedule Assistant** in this context. If you decide to use the **64 bit** edition then you will have to obtain the **64 bit ODBC drivers** by either installing **Microsoft Access 2010 (or higher)** in 64 bit mode (by default it installs as 32 bit even on 64-bit machines) or the **Microsoft Access 2010 runtime (or higher)** (64 bit). |
-| Scenario 2 |  |
-| **Scenario 2:** You have upgraded your database in Public Talks to the newer **ACCDB** data format. | Windows **64 bit** does not come with the ACCDB driver in either bit environment. You must obtain the driver. Now: - If you have Microsoft Office **32 bit** installed (not Microsoft Access) then you must download the **32 bit Microsoft Access 2010 runtime (or higher)** and use the **32 bit** edition of my software. - If you have **Microsoft Office 64 bit** installed (not Microsoft Access) then you must download the **64 bit** **Microsoft Access 2010 runtime (or higher)** and use the **64 bit** edition of my software. |
+## Practical Guidance
 
+You can install both editions of Meeting Schedule Assistant, but keep the following in mind:
 
+* Each edition can only use **ODBC drivers of the same bitness**
+* The ODBC drivers must support the **database format** you are using
+* Public Talks and Meeting Schedule Assistant must effectively **match bitness** to communicate correctly
+
+If you are unsure, the **32‑bit edition** remains the most universally compatible option — especially on systems with **32‑bit Office** installed.
