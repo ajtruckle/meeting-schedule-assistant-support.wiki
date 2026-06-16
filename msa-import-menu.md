@@ -94,3 +94,9 @@ Although each importer has its own details, the general workflow is the same:
 After the import finishes, a summary is displayed showing how many items were added, updated, or skipped.
 
 Not all steps apply to every importer; each importer’s help page explains its specific workflow.
+
+## Navigation
+
+* Back to: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
+* Previous: [Database Menu](<msa-database-menu>)
+* Next: [Options Menu](<msa-options-menu>)
