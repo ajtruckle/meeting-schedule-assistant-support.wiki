@@ -11,6 +11,9 @@
 * ![Image](<lib/IMG\_New.png>) Added support for importing **speakers** from **NWS Desktop (CSV)**
 * All importers are now grouped together on a dedicated **Import menu** in the **main application window** (see [Importing Data](<msa-import-menu>))
 * ![Image](<lib/IMG\_New.png>) The importers available in the **Publishers Database** window can now also be accessed from its own **Import menu**
+* ![Image](<lib/IMG\_New.png>) Added a link to the **Center Cursor on Screen** utility under **Tools \> More Tools**
+* ![Image](<lib/IMG\_New.png>) Renamed **Backup Settings** and **Restore Settings** to [Backup](<msa-backup>) and [Restore](<msa-restore>) to better reflect that these commands apply to all program data, not just settings.
+* ![Image](<lib/IMG\_New.png>) Completed a major review and restructuring of the **online help documentation**, including improved navigation, updated menu topics, and clearer explanations throughout
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.5.1 - 2026 Edition (06.06.2026)
 
