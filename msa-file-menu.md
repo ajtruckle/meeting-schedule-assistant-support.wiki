@@ -10,25 +10,31 @@ Let’s explore its essential features:
 
 Creates a new Meeting Workbook schedule (MWB).
 
-Make sure you have specified a [date range](<mwb-editor-overview#STEP2\_DATE\_RANGE>) in the Calendar before using this command. This command opens the [Meeting Editor](<mwb-editor>), where you can begin assigning parts and adjusting the schedule.
+Make sure you have specified a [date range](<mwb-editor-overview#STEP2\_DATE\_RANGE>) in the Calendar before using this command.
 
-For an overview of how to work with schedules, see [Meeting Schedules](<msa-meeting-schedules>).
+This command opens the [Meeting Editor](<mwb-editor>), where you can begin assigning parts and adjusting the schedule.
+
+For information on opening, creating, and managing schedules from the main window, see [Meeting Schedules](<msa-meeting-schedules>).
 
 ## Edit Meeting Schedule
 
 Opens an existing Meeting Workbook schedule (MWB).
 
-After selecting a file, the schedule opens in the [Meeting Editor](<mwb-editor>), for viewing or further editing.
+After selecting a file, the schedule opens in the [Meeting Editor](<mwb-editor>) for viewing or further editing.
 
-For guidance on editing schedules and using the recent files list, see [Meeting Schedules](<msa-meeting-schedules>).
+For guidance on using the Create/Edit buttons and the recent files list, see [Meeting Schedules](<msa-meeting-schedules>).
 
 ## Create Assignments Schedule
 
-Creates a new Sound Rota Report (SRR). Make sure you have specified a **valid date range** in the Calendar before using this command. When selected, it opens the [Assignments Editor](<srr-editor>), pre‑filled with the dates determined by your program options and the selected range.
+Creates a new Sound Rota Report (SRR).
+
+Make sure you have specified a valid date range in the Calendar before using this command.
+
+When selected, it opens the [Assignments Editor](<srr-editor>), pre‑filled with the dates determined by your program options and the selected range.
 
 You can then begin assigning roles and adjusting the rota as needed.
 
-For an overview of how to work with assignment schedules, see [Assignment Schedules](<msa-assignment-schedules>).
+For information on opening, creating, and managing assignment schedules from the main window, see [Assignment Schedule](<msa-assignment-schedules>).
 
 ## Edit Assignments Schedule
 
@@ -40,36 +46,30 @@ Once selected, the schedule opens in the [Assignments Editor](<srr-editor>) for 
 
 For easier organisation, it is recommended that you store your SRR files in a dedicated folder and name them clearly for quick identification.
 
-For guidance on editing schedules and using the recent files list, see [Assignment Schedules](<msa-assignment-schedules>).
+For guidance on using the Create/Edit buttons and the recent files list, see [Assignment Schedules](<msa-assignment-schedules>).
 
-Note: Opening a saved report will contain all the options available at the time it was saved, not the current options. The only exception to this rule is the exclusion dates selected for the brothers.
+**Note:** Opening a saved report restores all the options that were in effect when it was saved, not your current program options. The only exception is the exclusion dates selected for the brothers.
 
 ## Backup Settings
 
-Used to [backup](<msa-backup-settings>) all program settings, including brother data, from the registry and BIN files into a ZIP archive file. This can be kept in a safe place for doing a restore at a later date.
+Backs up all your Meeting Schedule Assistant settings—including brother data, personal preferences, and template files—into a single ZIP archive. Regular backups are strongly recommended, both for disaster recovery and when moving to a new computer or handing the assignment to another brother. You can also keep an off‑site copy using a memory stick, cloud storage, or by sharing it with someone you trust. For full details, see **Backup Settings**.
+
+For full details, see [Backup Settings](<msa-backup-settings>).
 
 ## Restore Settings
 
-Used to [restore](<msa-restore-settings>) a ZIP archive file that you created at an earlier date. This is a quick way to get all your default settings and brother data back. *Meeting Schedule Assistant* will restart automatically for the changes to take effect.
+Restores a previously created backup of your Meeting Schedule Assistant settings. You can choose a backup from the history list or browse to a ZIP file stored elsewhere. The restore process verifies the file, asks for confirmation, and then applies all saved settings. This is useful when recovering from data loss, moving to a new computer, or transferring the assignment to another brother.
 
-Another use for this facility could be for when you want to install *Meeting Schedule Assistant* onto another computer, or when you want to pass this on to another brother to use.
+For full details, see [Restore Settings](<msa-restore-settings>).
+
+**Note:** Regular backups are strongly recommended. They are invaluable for disaster recovery, migrating to a new computer, or handing the assignment over to another brother. You may also wish to enable the[Automatic Backup](<msa-options-automatic-backup>) feature.
 
 ## Install S-89 Assignment Slip Templates
 
-The S-89 assignment slips are used by the [Meeting Editor](<mwb-editor-section7>). The templates are **not** supplied with *Meeting Schedule Assistant*. You have to send a copy of your S-89 PDF file to [support@publictalksoftware.co.uk](<mailto:support@publictalksoftware.co.uk>) and then you will receive the templates ZIP file. Or use the [Contact Form](<https://www.publictalksoftware.co.uk/contact-form/> "target=\"\_blank\"") on the website.
+Installs the S‑89 assignment slip template files used by the [Meeting Editor](<mwb-editor-section7>). These templates are **not included** with Meeting Schedule Assistant; you must first request them by sending your S‑89 PDF to support or using the website’s contact form. Once you receive the ZIP file, this command installs the templates into the correct location on your computer.
 
-Once received, you can use this option on the *File* menu to quickly **install** the files to the right place on your computer.
-
-## Video Tutorial
-
-&nbsp;
-
-Video - Using S-89 Assignment Slips
-
-&nbsp;
+For full instructions, see [Install S‑89 Assignment Slip Templates](<msa-install-s89-slips>).
 
 ## Exit
 
-Shows you how to [close down](<msa-exit>) the application.
-
-![Note Icon](<lib/IMG\_Note.png>)Please make sure you use the **backup** feature on a regular basis. It is invaluable for a disaster recovery situation, when transferring to a new computer or handing the assignment over to another brother. Why not use the [Automatic Backup](<msa-options-automatic-backup>) feature instead?
+Closes Meeting Schedule Assistant. This command shuts down the program in the same way as clicking the standard window **Close** button.

@@ -228,7 +228,7 @@ Microsoft.Identity.Client.4.39.0 -\> Microsoft.Identity.Client.4.41.0
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) [Auto Assign](<srr-editor-auto-assign-menu#AUTO>) would sometimes crash in the **Assignments Editor**.
   * ![Image](<lib/IMG\_Bug.png>) Fixed several bugs in connection with **Special Events** in both editors.
   * ![Image](<lib/IMG\_Bug.png>) Any **Special Events** that you added were not showing with a tooltip on the main application [calendars](<msa#CREATING\_SCHEDULES>) unless you restarted the software.
-  * ![Image](<lib/IMG\_Bug.png>) Closing the software with the [Exit](<msa-exit>) menu item now works in the same way as clicking the **Close** icon in the top right corner of the title bar.
+  * ![Image](<lib/IMG\_Bug.png>) Closing the software with the Exit menu item now works in the same way as clicking the **Close** icon in the top right corner of the title bar.
   * Internal: Updated **Boost** to version 1.78.0
 
 ***

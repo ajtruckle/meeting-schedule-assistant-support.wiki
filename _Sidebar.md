@@ -16,7 +16,7 @@
 - [File Menu](<msa-file-menu>)
   - [Backup Settings](<msa-backup-settings>)
   - [Restore Settings](<msa-restore-settings>)
-  - [Exit](<msa-exit>)
+  - [Install S‑89 Assignment Slip Templates](<msa-install-s89-slips>)
 - [Tools Menu](<msa-tools-menu>)
 - [Database Menu](<msa-database-menu>)
   - [Congregations](<msa-database-congregations>)
