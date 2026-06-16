@@ -34,13 +34,13 @@ Opens an existing Sound Rota Report (SRR) in the [Assignments Editor](<srr-edito
 
 ***
 
-### **Backup Settings**
+### **Backup**
 
 Creates a ZIP archive containing all program settings, including brother data and personal preferences. Regular backups are recommended for disaster recovery, migrating to a new computer, or handing the assignment to another brother. For full instructions, see [Backup Settings](<msa-backup-settings>).
 
 ***
 
-### **Restore Settings**
+### **Restore**
 
 Restores settings from a previously created ZIP archive. You can select a backup from the history list or browse to a file. This is useful for recovery or transferring your configuration to another computer. For full instructions, see[Restore Settings](<msa-restore-settings>).
 

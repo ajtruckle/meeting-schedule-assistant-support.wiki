@@ -1,36 +1,43 @@
-# Backup Settings
+# Backup
 
-It is strongly encouraged that you backup your settings periodically so that in the catastrophic event you lose all your entered data (from a computer failure) you can restore it with the click of a button.
+Regularly creating a backup is strongly encouraged. In the event of a computer failure or other data loss, you can restore your entire Meeting Schedule Assistant environment with a single click.
 
-![File - Backup Settings](<lib/MNU\_Item\_BackupSettings.png>)
+You can access this feature from:
 
-![Toolbar - Backup Settings](<lib/MNU\_Item\_BackupSettings\_Toolbar.png>)
+* **File – [**Backup](<msa-backup-settings>)&nbsp;
+* **Toolbar – Backup**
 
-***
+## What the Backup Includes
 
-It is recommended that you create an off-site backup of this data too by either:
+This feature creates a **complete backup** of your Meeting Schedule Assistant data.\
+The ZIP archive contains:
 
-* Sharing with a friend.
-* Using an external memory stick.
-* Using a cloud service (like DropBox or OneDrive).
+* All personal **settings and preferences**
+* All **databases** (congregation, publishers, assignments, schedules, etc.)
+* All **templates**, including custom ones
+* All **S‑89 assignment slip files**
+* Any other data stored in your MSA application folders
 
-This feature can also be useful if you wish to share your data with another person who is also caring for the creation of schedules using *Meeting Schedule Assistant*, or is taking over your assignment of creating rosters and Schedules.
+In other words, the backup contains **everything needed to restore Meeting Schedule Assistant to its previous working state**.
 
-The data that is stored includes every setting that you have adjusted within *Meeting Schedule Assistant* to suit your personal preferences, and is stored in ZIP format.
+## Off‑Site Backup Recommendations
 
-A **progress bar** is displayed, which provides you with information about the backup process. For example:
+To protect against catastrophic data loss, it is recommended that you also create an **off‑site backup** by:
+
+* Sharing the ZIP file with a trusted friend
+* Saving it to an external USB memory stick
+* Using a cloud storage service such as OneDrive or Dropbox
+
+This feature is also useful when sharing your data with another person who helps prepare schedules, or when handing over the assignment entirely.
+
+## Progress Monitoring
+
+During the backup process, a progress bar is displayed to show the current status:
 
 ![Progress Monitoring](<lib/DLG\_MSA\_ProgressMonitoring.png>)
 
-### S-89 Assignment Slip Template Files
-
-The S-89 assignment slip template files will be included in the ZIP archive.
-
-![Note Icon](<lib/IMG\_Note.png>)If you want to keep the size of the ZIP file as small as possible then please only keep the required slip data files in the template folder. For example, the files for other languages can be removed.
+*Figure: The progress bar provides feedback during the backup process.*
 
 ## Video Tutorial
 
-&nbsp;
-
-Video - Backup and Restore Settings
-
+Watch the video tutorial on [YouTube](<https://www.youtube.com/embed/ZV4b5Ps3C\_s> "target=\"\_blank\"").

@@ -1,4 +1,4 @@
-# Restore Settings
+# Restore
 
 **Restore Settings** is available from the **File** menu can can't also be found on the **toolbar**.
 
