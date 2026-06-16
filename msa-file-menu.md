@@ -8,21 +8,41 @@ Let’s explore its essential features:
 
 ## Create Meeting Schedule
 
-Displays the [Meeting Editor](<mwb-editor-overview>) pre-filled with a set of dates determined from the program options and the date range that you selected. You can then make your assignments on the schedule. Click on the links for full details.
+Creates a new Meeting Workbook schedule (MWB).
+
+Make sure you have specified a [date range](<mwb-editor-overview#STEP2\_DATE\_RANGE>) in the Calendar before using this command. This command opens the [Meeting Editor](<mwb-editor>), where you can begin assigning parts and adjusting the schedule.
+
+For an overview of how to work with schedules, see [Meeting Schedules](<msa-meeting-schedules>).
 
 ## Edit Meeting Schedule
 
-Opens up a previously saved **Meeting WorkBook** schedule (MWB file type). It displays a file selection dialogue which you use to navigate to and select your saved schedule file and then displays the [Meeting Editor](<mwb-editor>) dialogue where you can work with the schedule. Click on the link for full details.
+Opens an existing Meeting Workbook schedule (MWB).
+
+After selecting a file, the schedule opens in the [Meeting Editor](<mwb-editor>), for viewing or further editing.
+
+For guidance on editing schedules and using the recent files list, see [Meeting Schedules](<msa-meeting-schedules>).
 
 ## Create Assignments Schedule
 
-Displays the [Assignments Editor](<srr-editor>) pre-filled with a set of dates determined from the program options and the date range that you selected. You can then make your assignments on the schedule. Click on the links for full details.
+Creates a new Sound Rota Report (SRR). Make sure you have specified a **valid date range** in the Calendar before using this command. When selected, it opens the [Assignments Editor](<srr-editor>), pre‑filled with the dates determined by your program options and the selected range.
+
+You can then begin assigning roles and adjusting the rota as needed.
+
+For an overview of how to work with assignment schedules, see [Assignment Schedules](<msa-assignment-schedules>).
 
 ## Edit Assignments Schedule
 
-Opens up a previously saved **Sound Rota Report** (SRR file type). It displays a file selection dialogue which you use to navigate to and select your saved schedule file and then displays the [Assignments Editor](<srr-editor>) dialogue where you can work with the schedule. Click on the link for full details.
+Opens an existing Sound Rota Report (SRR).
 
-![Note Icon](<lib/IMG\_Note.png>)Opening a saved report will contain all the options available at the time it was saved, not the current options. The only exception to this rule is the exclusion dates selected for the brothers.
+This command displays a file‑selection dialog where you can browse to your saved SRR file.
+
+Once selected, the schedule opens in the [Assignments Editor](<srr-editor>) for viewing or further editing.
+
+For easier organisation, it is recommended that you store your SRR files in a dedicated folder and name them clearly for quick identification.
+
+For guidance on editing schedules and using the recent files list, see [Assignment Schedules](<msa-assignment-schedules>).
+
+Note: Opening a saved report will contain all the options available at the time it was saved, not the current options. The only exception to this rule is the exclusion dates selected for the brothers.
 
 ## Backup Settings
 

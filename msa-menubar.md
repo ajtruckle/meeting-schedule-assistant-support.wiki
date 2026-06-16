@@ -1,4 +1,4 @@
-# 1. Menu Bar
+# Menu Bar
 
 The Menu Bar sits at the top of the application window and provides access to the main features and configuration tools in Meeting Schedule Assistant. It is divided into six menus, each grouping related commands to help you navigate the software efficiently.
 
@@ -68,4 +68,4 @@ It also includes the **Check for Latest Schedule Information** feature, which le
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Next Section: [2. Toolbar](<msa-toolbar>)
+* Next Section: [Toolbar](<msa-toolbar>)

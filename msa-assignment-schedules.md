@@ -1,4 +1,4 @@
-# 5. Assignment Schedules
+# Assignment Schedules
 
 The Assignment Schedules panel provides quick access to creating, opening, and managing schedules in Meeting Schedule Assistant.
 
@@ -17,7 +17,7 @@ Figure 1: Assignment Schedules panel: Use Create to start a new assignment sch
 
 Click **Create** to open the [Assignments Editor](<srr-editor>) with everything prepared for your selected date range.
 
-You can also create a new schedule from the [File](<msa-create-srr>) menu.
+You can also create a new schedule from the File menu.
 
 ## Editing an Existing Schedule
 
@@ -47,5 +47,5 @@ Figure 2: Schedule Type selection: Use the dropdown to choose the assignment rot
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous Section: [4. Meeting Schedules](<msa-meeting-schedules>)
-* Next Section: [6. Social Icons and News Feed](<msa-social-news>)
+* Previous Section: [Meeting Schedules](<msa-meeting-schedules>)
+* Next Section: [Social Icons and News Feed](<msa-social-news>)

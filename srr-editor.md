@@ -2,7 +2,7 @@
 
 ![Assignments Editor](<lib/MAP\_SRREditor.png>)
 
-The **Assignments Editor** is displayed when you select the [Create Report](<msa-create-srr>) or [Open Report](<msa-open-srr>) on the main application **File** menu. If you open a saved report, then the grid will automatically display all the assignments you previously made, and the file name will get displayed in the top left-hand corner of the dialogue. You can maximise the dialogue if you prefer to have a larger viewing area. This setting gets saved.
+The **Assignments Editor** is displayed when you select the Create Report or Open Report on the main application **File** menu. If you open a saved report, then the grid will automatically display all the assignments you previously made, and the file name will get displayed in the top left-hand corner of the dialogue. You can maximise the dialogue if you prefer to have a larger viewing area. This setting gets saved.
 
 ![Note Icon](<lib/IMG\_Note.png>)As you select or click a row in the schedule, the **Not Available** list will update to remind you which brothers can't be assigned.
 

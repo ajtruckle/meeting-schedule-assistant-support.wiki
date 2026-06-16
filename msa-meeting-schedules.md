@@ -1,4 +1,4 @@
-# 4. Meeting Schedules
+# Meeting Schedules
 
 The **Meeting Schedules** panel provides quick access to creating, opening, and managing schedules in Meeting Schedule Assistant.
 
@@ -17,7 +17,7 @@ Figure 1: Meeting Schedules panel: Use Create to start a new schedule, Edit to
 
 Click **Create** to open the [Meeting Editor](<mwb-editor>) with everything prepared for your selected date range.
 
-You can also create a new schedule from the [File](<msa-create-mwb>) menu.
+You can also create a new schedule from the File menu.
 
 ## Editing an Existing Schedule
 
@@ -29,7 +29,7 @@ You can also:
 
 * click the drop‑down arrow to view up to **10 recently opened schedules**
 * select one to open it immediately in the Meeting Editor
-* open an existing schedule from the [File](<msa-open-mwb>) menu
+* open an existing schedule from the File menu
 
 ![MWB — Recent File List](<lib/DLG\_MSA\_MWB\_MRU.png>)
 
@@ -52,5 +52,5 @@ For more details, see the [Foreign-Language Group mode ](<mwb-editor-foreign-lg>
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous Section: [3. Calendar](<msa-calendar>)
-* Next Section: [5. Assignment Schedules](<msa-assignment-schedules>)
+* Previous Section: [Calendar](<msa-calendar>)
+* Next Section: [Assignment Schedules](<msa-assignment-schedules>)
