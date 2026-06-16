@@ -52,3 +52,8 @@ Learn when to use the 32-bit or 64-bit edition of Meeting Schedule Assistant and
 ## More Information
 
 The help documentation includes a wealth of information. Use the **Table of Contents** to explore all available topics.
+
+## Navigation
+
+* Back to: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
+* Next: [Menu Bar](<msa-menu-bar>)
