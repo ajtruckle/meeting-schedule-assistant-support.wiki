@@ -1,4 +1,4 @@
-# Section 5 - Assignment Schedules
+# 5. Assignment Schedules
 
 The Assignment Schedules panel provides quick access to creating, opening, and managing schedules in Meeting Schedule Assistant.
 
@@ -47,5 +47,5 @@ Figure 2: Schedule Type selection: Use the dropdown to choose the assignment rot
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous Section: [Section 4 - Meeting Schedules](<msa-meeting-schedules>)
-* Next Section: [Section 6 - Social Icons and News Feed](<msa-social-news>)
+* Previous Section: [4. Meeting Schedules](<msa-meeting-schedules>)
+* Next Section: [6. Social Icons and News Feed](<msa-social-news>)

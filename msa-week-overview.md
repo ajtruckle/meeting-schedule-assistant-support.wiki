@@ -1,4 +1,4 @@
-# Section 7 - Week Overview
+# 7. Week Overview
 
 The **Week Overview** panel gives you a concise summary of the midweek and weekend meetings for the currently selected week. It also highlights any special events, adjustments, or exceptions that may affect the congregation’s schedule. As you navigate through different weeks, the panel updates automatically to reflect the relevant information.
 
@@ -66,4 +66,4 @@ If you tick **Don’t show this message next time**, the notification will be su
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous Section: [Section 6 - Social Icons and News Feed](<msa-social-news>)
+* Previous Section: [6. Social Icons and News Feed](<msa-social-news>)

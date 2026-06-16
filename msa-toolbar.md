@@ -1,4 +1,4 @@
-# Section 2 - Toolbar
+# 2. Toolbar
 
 The toolbar offers convenient shortcuts to many of the most frequently used features in Meeting Schedule Assistant. Each button opens a specific tool or manager, helping you move quickly between different areas of the application.
 
@@ -54,5 +54,5 @@ Each of these features is documented in its own help topic.
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous Section: [Section 1 - Menu Bar](<msa-menubar>)
-* Next Section: [Section 3 - Calendar](<msa-calendar>)
+* Previous Section: [1. Menu Bar](<msa-menubar>)
+* Next Section: [3. Calendar](<msa-calendar>)

@@ -16,17 +16,23 @@ You can launch either edition from:
 
 Because Windows 11 no longer displays apps in a traditional folder tree, the two editions simply appear as individual entries. No additional configuration is required.
 
+## Recommended Edition
+
+For most users, the **64‑bit edition** of Meeting Schedule Assistant is the preferred choice.
+
+It offers better performance on modern systems and aligns with the increasing number of installations of **64‑bit Microsoft Office**.
+
+You should only use the **32‑bit edition** if your system requires it — for example, if you have **32‑bit Office** installed or rely on **32‑bit ODBC drivers**.
+
 ## Choosing the Correct Edition
 
-Most users can run either edition without issue.
-
-However, if you synchronise data with **Public Talks**, the correct edition depends on:
+If you synchronise data with **Public Talks**, the correct edition depends on three factors:
 
 * the **database format** used by Public Talks (MDB or ACCDB)
-* the **bitness of the ODBC drivers** installed
-* the **bitness of Microsoft Office** (if present)
+* the **bitness of the ODBC drivers** installed on your system
+* the **bitness of Microsoft Office**, if present
 
-The table below summarises the supported combinations.
+The table below summarises the supported combinations and helps you determine which edition to use.
 
 ## Edition Selection Guide
 
@@ -47,4 +53,6 @@ You can install both editions of Meeting Schedule Assistant, but keep the follow
 * The ODBC drivers must support the **database format** you are using
 * Public Talks and Meeting Schedule Assistant must effectively **match bitness** to communicate correctly
 
-If you are unsure, the **32‑bit edition** remains the most universally compatible option — especially on systems with **32‑bit Office** installed.
+If you are unsure which edition to use, the **64‑bit edition is generally the better choice**. It offers improved performance on modern systems and aligns with the growing number of 64‑bit Office installations.
+
+Choose the **32‑bit edition** only if your system specifically requires it — for example, when using **32‑bit Office** or **32‑bit ODBC drivers**.

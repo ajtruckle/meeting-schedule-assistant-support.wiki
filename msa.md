@@ -6,6 +6,8 @@ Figure 1: Screenshot of the main Meeting Schedule Assistant window showing its e
 
 The main application window is fully resizable and organised into eight key sections, each providing access to different features of Meeting Schedule Assistant. These sections help you navigate schedules, manage congregation data, configure settings, and stay up to date with news and reminders.
 
+This guide walks through seven key areas of Meeting Schedule Assistant, from the Menu Bar to the Week Overview.
+
 You can explore each area in more detail using the links below:
 
 ## Section 1 — Menu Bar

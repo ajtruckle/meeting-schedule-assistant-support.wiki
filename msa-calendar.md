@@ -1,4 +1,4 @@
-# Section 3 - Calendar
+# 3. Calendar
 
 The Calendar panel lets you choose the date range used when creating new schedules. You can view up to the next four months and select a range of up to 90 days. [Special Events](<msa-database-special-events>) are shown when you hover over a date, making it easy to identify weeks that include assemblies, the Memorial, or other exceptions.
 
@@ -33,5 +33,5 @@ If no range is selected, the **Create** action will not proceed.
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous Section: [Section 2 - Toolbar](<msa-toolbar>)
-* Next Section: [Section 4 - Meeting Schedules](<msa-meeting-schedules>)
+* Previous Section: [2. Toolbar](<msa-toolbar>)
+* Next Section: [4. Meeting Schedules](<msa-meeting-schedules>)

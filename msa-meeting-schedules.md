@@ -1,4 +1,4 @@
-# Section 4 - Meeting Schedules
+# 4. Meeting Schedules
 
 The **Meeting Schedules** panel provides quick access to creating, opening, and managing schedules in Meeting Schedule Assistant.
 
@@ -52,5 +52,5 @@ For more details, see the [Foreign-Language Group mode ](<mwb-editor-foreign-lg>
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous Section: [Section 3 - Calendar](<msa-calendar>)
-* Next Section: [Section 5 - Assignment Schedules](<msa-assignment-schedules>)
+* Previous Section: [3. Calendar](<msa-calendar>)
+* Next Section: [5. Assignment Schedules](<msa-assignment-schedules>)

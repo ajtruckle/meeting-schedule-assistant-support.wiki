@@ -1,4 +1,4 @@
-# Section 6 - Social Icons and News Feed
+# 6. Social Icons and News Feed
 
 ## Overview
 
@@ -41,5 +41,5 @@ Your chosen zoom level is remembered automatically, so the feed will open at you
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous Section: [Section 5 - Assignment Schedules](<msa-assignment-schedules>)
-* Next Section: [Section 7 - Week Overview](<msa-week-overview>)
+* Previous Section: [5. Assignment Schedules](<msa-assignment-schedules>)
+* Next Section: [7. Week Overview](<msa-week-overview>)
