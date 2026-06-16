@@ -1,10 +1,10 @@
 # File Menu
 
-![File Menu](<lib/MNU\_MSA\_File.png>)
+![File menu in Meeting Schedule Assistant showing commands for creating and editing schedules, backing up or restoring settings, installing S‑89 templates, and exiting the program.](<lib/MNU\_MSA\_File.png>)
+
+Figure 1: The File menu provides options for managing schedules, templates, and program settings, including Backup, Restore, and Exit commands.
 
 ***
-
-Let’s explore its essential features:
 
 The File menu provides commands for creating and editing schedules, installing templates, and managing your program settings. Each item below includes a brief overview and links to more detailed topics where applicable.
 
