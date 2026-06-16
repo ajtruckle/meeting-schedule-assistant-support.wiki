@@ -38,10 +38,10 @@ These buttons let you configure calendar synchronisation and adjust general appl
 
 ### Group 4 — Backup \& Restore (2 buttons)
 
-These tools let you back up and restore your program settings, databases, and other important data.
+These tools let you create and restore complete backups of your Meeting Schedule Assistant data, including settings, databases, templates, and other important files.
 
-* [Backup Settings](<msa-backup>)
-* [Restore Settings](<msa-restore>)
+* [Backup](<msa-backup>)
+* [Restore](<msa-restore>)
 
 ### Group 5 —Help (1 button)
 

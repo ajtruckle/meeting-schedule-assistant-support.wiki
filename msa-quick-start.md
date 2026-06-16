@@ -97,3 +97,7 @@ Figure 1: Use the Create button under either Meeting schedules or Assignment sch
 ## ![Teacup Icon](<lib/IMG\_Teacup.png>)And that’s it\!
 
 If you want to explore more features, make a cup of tea and browse the rest of the help documentation.
+
+## Navigation
+
+* Back to: [Overview](<msa-overview>)

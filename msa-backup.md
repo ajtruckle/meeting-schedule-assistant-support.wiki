@@ -4,7 +4,7 @@ Regularly creating a backup is strongly encouraged. In the event of a computer f
 
 You can access this feature from:
 
-* **File** — [Backup](<msa-backup>)
+* **File — Backup**
 * **Toolbar – Backup**
 
 ## What the Backup Includes
@@ -43,3 +43,7 @@ During the backup process, a progress bar is displayed to show the current statu
 ## Video Tutorial
 
 Watch the video tutorial on [YouTube](<https://www.youtube.com/embed/ZV4b5Ps3C\_s> "target=\"\_blank\"").
+
+## Navigation
+
+* Back to: [File Menu](<msa-file-menu>)

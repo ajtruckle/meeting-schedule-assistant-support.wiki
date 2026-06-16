@@ -80,3 +80,7 @@ Located between the News \& Articles panel and the Week Overview section. Adjust
 1. Release the mouse button when the panels are sized the way you prefer.
 
 Your layout adjustments are saved automatically and restored the next time you open the application.
+
+## Navigation
+
+* Back to: [Overview](<msa-overview>)

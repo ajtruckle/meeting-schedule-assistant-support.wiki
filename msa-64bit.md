@@ -58,3 +58,7 @@ You can install both editions of Meeting Schedule Assistant, but keep the follow
 * Public Talks and Meeting Schedule Assistant must effectively **match bitness** to communicate correctly
 
 If you are unsure which edition to use, the **64‑bit edition is generally the better choice**. It offers improved performance on modern systems and aligns with the growing number of 64‑bit Office installations. Choose the **32‑bit edition** only if your system specifically requires it — for example, when using **32‑bit Office** or **32‑bit ODBC drivers**.
+
+## Navigation
+
+* Back to: [Overview](<msa-overview>)
