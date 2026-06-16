@@ -1,8 +1,8 @@
 # File Menu
 
-![File menu in Meeting Schedule Assistant showing commands for creating and editing schedules, backing up or restoring settings, installing S‑89 templates, and exiting the program.](<lib/MNU\_MSA\_File.png>)
+![File menu in Meeting Schedule Assistant showing commands for creating and editing schedules, backing up or restoring data, installing S‑89 templates, and exiting the program.](<lib/MNU\_MSA\_File.png>)
 
-Figure 1: The File menu provides options for managing schedules, templates, and program settings, including Backup, Restore, and Exit commands.
+Figure 1: cThe File menu provides options for managing schedules, templates, and program data, including the Backup, Restore, and Exit commands.
 
 ***
 
@@ -36,13 +36,13 @@ Opens an existing Sound Rota Report (SRR) in the [Assignments Editor](<srr-edito
 
 ### **Backup**
 
-Creates a ZIP archive containing all program settings, including brother data and personal preferences. Regular backups are recommended for disaster recovery, migrating to a new computer, or handing the assignment to another brother. For full instructions, see [Backup Settings](<msa-backup>).
+Creates a ZIP archive containing all program data, including settings, brother information, templates, schedules, and personal preferences. Regular backups are recommended for disaster recovery, migrating to a new computer, or handing the assignment to another brother. For full instructions, see [Backup](<msa-backup>).
 
 ***
 
 ### **Restore**
 
-Restores settings from a previously created ZIP archive. You can select a backup from the history list or browse to a file. This is useful for recovery or transferring your configuration to another computer. For full instructions, see[Restore Settings](<msa-restore>).
+Restores program data from a previously created ZIP archive. You can select a backup from the history list or browse to a file. This is useful for recovery or transferring your data to another computer. For full instructions, see [Restore](<msa-restore>).
 
 ***
 
