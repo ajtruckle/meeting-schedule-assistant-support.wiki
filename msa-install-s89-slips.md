@@ -23,10 +23,4 @@ Different languages use different versions of the S‑89 assignment slip. The ta
 
 ## Video Tutorial
 
-&nbsp;
-
 View video tutorial on [YouTube](<https://youtube.com/embed/pl24GLoExNo> "target=\"\_blank\"").
-
-&nbsp;
-
-## 
