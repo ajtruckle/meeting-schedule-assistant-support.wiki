@@ -117,6 +117,5 @@ Links to the [Remote Support](<https://www.publictalksoftware.co.uk/remote-suppo
 
 ## Navigation
 
-* Back to: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
+* Back to: [Menu Bar](<msa-menu-bar>)
 * Previous: [Options Menu](<msa-options-menu>)
-* Next: [Assignments Editor](<srr-editor>)

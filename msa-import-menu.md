@@ -97,6 +97,6 @@ Not all steps apply to every importer; each importer’s help page explains its 
 
 ## Navigation
 
-* Back to: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
+* Back to: [Menu Bar](<msa-menu-bar>)
 * Previous: [Database Menu](<msa-database-menu>)
 * Next: [Options Menu](<msa-options-menu>)

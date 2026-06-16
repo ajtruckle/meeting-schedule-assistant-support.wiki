@@ -53,6 +53,6 @@ Click [Center Cursor on Screen](<https://www.publictalksoftware.co.uk/sdm\_downl
 
 ## Navigation
 
-* Back to: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
+* Back to: [Menu Bar](<msa-menu-bar>)
 * Previous: [File Menu](<msa-file-menu>)
 * Next: [Database Menu](<msa-database-menu>)

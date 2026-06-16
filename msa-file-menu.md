@@ -58,6 +58,5 @@ Closes Meeting Schedule Assistant. This command shuts down the program in the sa
 
 ## Navigation
 
-* Back to: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
-* Previous: [Overview](<msa-overview>)
+* Back to: [Menu Bar](<msa-menu-bar>)
 * Next: [Tools Menu](<msa-tools-menu>)
