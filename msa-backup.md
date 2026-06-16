@@ -4,7 +4,7 @@ Regularly creating a backup is strongly encouraged. In the event of a computer f
 
 You can access this feature from:
 
-* **File — [**Backup](<msa-backup>)
+* **File** — [Backup](<msa-backup>)
 * **Toolbar – Backup**
 
 ## What the Backup Includes
