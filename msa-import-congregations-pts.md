@@ -27,7 +27,7 @@ There is **no preview**, **no confirmation step**, and **no way to undo** the ch
 
 Because this importer writes congregation data, speakers, availability, talk outlines, memo fields, and coordinator details **directly into your Congregations database**, it is strongly recommended that you **create a backup first**.
 
-You can make a backup using the [Backup Settings](<msa-backup-settings>) feature before running this importer.
+You can make a backup using the [Backup Settings](<msa-backup>) feature before running this importer.
 
 ## Opening the Importer
 

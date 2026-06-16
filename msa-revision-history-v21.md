@@ -160,7 +160,7 @@ I would like to thank our Afrikaans brother for coming forward again to continue
 * &nbsp;
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_SRR.png>) The behaviour of the **ALT + SHIFT + W** [hotkey](<srr-editor#HOTKEYS>) in the **Assignments Editor** has been changed. It will now automatically select the active schedule template in the **File Explorer** window.
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The behaviour of the **ALT + SHIFT + W** [hotkey](<mwb-editor-overview#HOTKEYS>) in the **Meeting Editor** has been changed. It will now automatically select the active schedule template in the **File Explorer** window.
-  * ![Image](<lib/IMG\_New.png>) Added a new [Open File Location](<msa-restore-settings#OPEN\_FILE\_LOCATION>) button to the **Restore Settings** window.
+  * ![Image](<lib/IMG\_New.png>) Added a new [Open File Location](<msa-restore#OPEN\_FILE\_LOCATION>) button to the **Restore Settings** window.
   * ![Image](<lib/IMG\_New.png>) The software now retains the **last three months** of Special Event data (unless you delete the events yourself). We decided to do this so that schedules which older special events would still display correctly.
   * ![Image](<lib/IMG\_Language.png>) Updated **Tamil** song titles (#56, #66, #72, #100, #103, #108, #122, #137).
   * ![Image](<lib/IMG\_Language.png>) Updated **English** Public Talk titles (#44, #54, #55, #64).

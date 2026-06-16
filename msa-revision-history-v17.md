@@ -320,7 +320,7 @@ Copy the above files to the **%appdata%\\Meeting Schedule Assistant** folder.
 
 * &nbsp;
   * Update: [Headings](<srr-editor-settings-overview#repeat\_column\_headings>) to appear at the start of each month (MantisBT: 0000584).
-  * Update: Include [S-89 Assignment Slips](<msa-backup-settings#s89>) files on backup (MantisBT: 0000581).
+  * Update: Include [S-89 Assignment Slips](<msa-backup#s89>) files on backup (MantisBT: 0000581).
   * Update: S-89 assignment slips for [prayer and bible study reader assignments](<mwb-editor#create\_slips>) (MantisBT: 0000580).
   * Update: [Date Text Case](<srr-editor-settings-overview#date\_text\_case>) on regular reports (MantisBT: 0000583).
   * Translation: Song #151 provided for (MantisBT: 0000563):\

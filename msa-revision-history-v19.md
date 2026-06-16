@@ -278,7 +278,7 @@ A similar bug affected the **Workbook** default templates.&nbsp; The following c
 
 * &nbsp;
   * Bug: [Student Selector](<mwb-editor-selecting-students>) window was not highlighting the correct students.
-  * Bug: [Backup Settings](<msa-backup-settings>) was showing a pop-up file name (this was left in accidentally whilst debugging the improved feature.
+  * Bug: [Backup Settings](<msa-backup>) was showing a pop-up file name (this was left in accidentally whilst debugging the improved feature.
 
 ***
 
@@ -286,9 +286,9 @@ A similar bug affected the **Workbook** default templates.&nbsp; The following c
 
 * &nbsp;
   * Translations: **Hungarian** translation fix.
-  * Update: [Restore Settings](<msa-restore-settings>) and [Backup Settings](<msa-backup-settings>) now use **progress monitoring**
+  * Update: [Restore Settings](<msa-restore>) and [Backup Settings](<msa-backup>) now use **progress monitoring**
 
-![Progress Monitoring](<lib/DLG\_MSA\_ProgressMonitoring.png>)
+![Progress bar showing the backup process in Meeting Schedule Assistant. The bar is at 68% and displays the current file being processed (“AssignmentSlips\\2020\\s‑89‑ptg.css”). The local congregation name is shown on the right side of the window.](<lib/DLG\_MSA\_ProgressMonitoring.png>)
 
 * &nbsp;
   * Update: *Sing Out Joyfully To Jehovah* in **Hindi** (*start date 7th January 2019*).

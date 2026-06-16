@@ -205,7 +205,7 @@
   * ![Image](<lib/IMG\_New.png>) You can now configure the [Automatic Backup](<msa-options-automatic-backup>) settings in *Meeting Schedule Assistant* during the installation process. This applies to **first time** (new) installs.
   * ![Image](<lib/IMG\_New.png>) The duration that the **Automatic Backup** system tray [notification](<msa-options-automatic-backup#TRAY\_NOTIFICATION>) is displayed has been increased from 10 seconds to **20 seconds**.
   * ![Image](<lib/IMG\_Bug.png>) The [Automatic Backup](<msa-options-automatic-backup>) feature was not working correctly in certain configurations. This has now been resolved (support forum [topic](<https://www.publictalksoftware.co.uk/support-forums/topic/error-when-automatic-backup-performed-on-exit/> "target=\"\_blank\"")).
-  * ![Image](<lib/IMG\_Bug.png>) The [Restore Settings](<msa-restore-settings>) window was not **resizing** the **backup log** correctly when making the window **wider**.
+  * ![Image](<lib/IMG\_Bug.png>) The [Restore Settings](<msa-restore>) window was not **resizing** the **backup log** correctly when making the window **wider**.
 
 ***
 
@@ -217,7 +217,7 @@
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Public Talk outline titles in **Indonesian** (revised).
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The **Meeting Editor** now automatically selects the **current week** in the list of [dates](<mwb-editor-section1#WEEK\_OF\_MEETING>) when opening an existing MWB data file.
   * ![Image](<lib/IMG\_New.png>) A new [Automatic Backup](<msa-options-automatic-backup>) feature has been added. It is now possible to automatically create a **Complete** or **Essential** backup whenever you shut down the software. Options have also been provided to prompt you to make a backup at agreed time intervals&nbsp; (support forum [topic](<https://www.publictalksoftware.co.uk/support-forums/topic/add-auto-backup-feature-to-msa/> "target=\"\_blank\"")).
-  * ![Image](<lib/IMG\_New.png>) A new [Restore Settings](<msa-restore-settings>) feature has been added. All backups are now displayed as a list in this new pop-up window. Select the backup to restore or use the **Browse** feature to select a backup that is not listed.
+  * ![Image](<lib/IMG\_New.png>) A new [Restore Settings](<msa-restore>) feature has been added. All backups are now displayed as a list in this new pop-up window. Select the backup to restore or use the **Browse** feature to select a backup that is not listed.
 
 ***
 
@@ -459,7 +459,7 @@
 
 * &nbsp;
   * Update: The **Publishers Database** window now has a [Lookup](<msa-database-publishers#PUBLISHER\_LOOKUP>) feature. Now it is really easy to quickly see all the student assignments a publisher has given (including future assignments).
-  * Help: I am starting to embed some of the links to the **online video tutorials** into the help documentation. For example: [Backup Settings](<msa-backup-settings>). You will need to be connected to the internet to view the video.
+  * Help: I am starting to embed some of the links to the **online video tutorials** into the help documentation. For example: [Backup Settings](<msa-backup>). You will need to be connected to the internet to view the video.
 
 ***
 
@@ -475,7 +475,7 @@
 * &nbsp;
   * Update: New main application [toolbar](<msa#TOOLBAR>)
   * Bug: Fixed some breakages with displaying help topics on several windows.
-  * Bug: [Backup Settings](<msa-backup-settings>) were not including the **10/19 S-89 Templates** (if installed) (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/2020-slips-backup/> "target=\"\_blank\""))
+  * Bug: [Backup Settings](<msa-backup>) were not including the **10/19 S-89 Templates** (if installed) (read more: [forum topic](<https://www.publictalksoftware.co.uk/support-forums/topic/2020-slips-backup/> "target=\"\_blank\""))
 
 ***
 

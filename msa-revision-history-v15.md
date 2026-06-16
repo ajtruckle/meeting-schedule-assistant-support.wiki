@@ -216,7 +216,7 @@ Thanks to **Konrad Walsh** for his support with this\!\
 **Version 13.0.5 - 2013 Edition** (31st October 2013)
 
 * Bug: Issue with Service Meeting schedule and **page breaks** (MantisBT: 0000247).
-* Bug: Can't load or find saved **Schedule Type** when [restoring backup](<msa-restore-settings>) (MantisBT: 0000253).
+* Bug: Can't load or find saved **Schedule Type** when [restoring backup](<msa-restore>) (MantisBT: 0000253).
 * Bug: Can't [delete schedule type](<msa-options-settings#scheduletypes>) (MantisBT: 0000258).
 
 **Version 13.0.4 - 2013 Edition** (23rd September 2013)
@@ -415,10 +415,10 @@ Please click on the MantisBT links to read about the changes made to the program
 \
 **Existing users must:**\
 \
-&#49;. [Backup settings](<msa-backup-settings>)\
+&#49;. [Backup settings](<msa-backup>)\
 &#50;. **Uninstall** SoundRota\
 &#51;. Install **Meeting Schedule Assistant**\
-&#52;. [Restore settings](<msa-restore-settings>)\
+&#52;. [Restore settings](<msa-restore>)\
 &nbsp;
 * Update: Added ❑ symbol to the **Announcement Sheet** for some of the headings each itemised announcement.\
 \

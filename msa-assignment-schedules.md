@@ -35,7 +35,7 @@ You can also:
 
 ## Active Schedule Type
 
-[Schedule Types](<msa-options-settings#SCHEDULE\_TYPES>) allow you to maintain different sets of program settings for your various assignment workflows. Each type stores its own configuration and is included when you perform a [Backup](<msa-backup-settings>) or [Restore](<msa-restore-settings>) of Meeting Schedule Assistant settings.
+[Schedule Types](<msa-options-settings#SCHEDULE\_TYPES>) allow you to maintain different sets of program settings for your various assignment workflows. Each type stores its own configuration and is included when you perform a [Backup](<msa-backup>) or [Restore](<msa-restore>) of Meeting Schedule Assistant settings.
 
 Select the schedule type you want to use from the dropdown list.\
 Schedule Types can be created, renamed, or removed from the **Settings** window.

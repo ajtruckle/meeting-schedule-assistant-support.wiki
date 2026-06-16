@@ -71,7 +71,7 @@ You can configure:
 
 ## Step 4 — Backup Settings
 
-Create a [Backup](<msa-backup-settings>) so you can quickly recover in a disaster‑recovery situation.
+Create a [Backup](<msa-backup>) so you can quickly recover in a disaster‑recovery situation.
 
 ## Step 5 — Date Range
 

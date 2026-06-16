@@ -85,7 +85,7 @@ Context help is provided through **tooltips**. These can be switched off using t
 
 ## Schedule Types
 
-These hold their own copy of the **programs settings**. They are designed to help you to quickly customise how Meeting Schedule Assistant behaves. These are also included when you perform a [backup](<msa-backup-settings>) or [restore](<msa-restore-settings>) of the Meeting Schedule Assistant settings.
+These hold their own copy of the **programs settings**. They are designed to help you to quickly customise how Meeting Schedule Assistant behaves. These are also included when you perform a [backup](<msa-backup>) or [restore](<msa-restore>) of the Meeting Schedule Assistant settings.
 
 ![Schedule Types](<lib/DLG\_Options\_ScheduleTypes.png>)
 

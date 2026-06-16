@@ -8,7 +8,7 @@
 
 ![Special Events Window Image Map](<lib/MAP\_Events.png>)
 
-The **Special Events** window is an easy way for you to manage all of the special meetings that occur during the year. All events that you add into this dialogue will automatically be included on any new schedules that you produce. When creating new schedules, the program will determine which (if any) of the events need to be included, and it will insert them automatically for you. All your special events get saved to a file on your computer and is included in any [backup](<msa-backup-settings>) / [restore](<msa-restore-settings>) that you perform.
+The **Special Events** window is an easy way for you to manage all of the special meetings that occur during the year. All events that you add into this dialogue will automatically be included on any new schedules that you produce. When creating new schedules, the program will determine which (if any) of the events need to be included, and it will insert them automatically for you. All your special events get saved to a file on your computer and is included in any [backup](<msa-backup>) / [restore](<msa-restore>) that you perform.
 
 Every time the window is displayed, the program will automatically list all existing events that you have entered. However, it will always **exclude** any events from the past. This is to ensure that the file which holds the event details does not get too large. It is assumed that all events that have already happened are no longer required.
 

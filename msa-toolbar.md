@@ -40,8 +40,8 @@ These buttons let you configure calendar synchronisation and adjust general appl
 
 These tools let you back up and restore your program settings, databases, and other important data.
 
-* [Backup Settings](<msa-backup-settings>)
-* [Restore Settings](<msa-restore-settings>)
+* [Backup Settings](<msa-backup>)
+* [Restore Settings](<msa-restore>)
 
 ### Group 5 —Help (1 button)
 

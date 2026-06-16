@@ -2,7 +2,7 @@
 
 ![Automatic backup settings](<lib/DLG\_AutomaticBackup.png>)
 
-*Meetings Schedule Assistant* has always allowed you to perform a full backup using the [Backup Settings](<msa-backup-settings>) feature. However, this puts the responsibility on the **user** to **remember** to manually backup the settings from time to time. It is all too easy to forget\! Before you know it, you are in a disaster recovery situation and don't have all the schedule changes that you had arranged yesterday\!
+*Meetings Schedule Assistant* has always allowed you to perform a full backup using the [Backup Settings](<msa-backup>) feature. However, this puts the responsibility on the **user** to **remember** to manually backup the settings from time to time. It is all too easy to forget\! Before you know it, you are in a disaster recovery situation and don't have all the schedule changes that you had arranged yesterday\!
 
 The **Automatic Backup** facility helps you avoid such situations (if it is set up properly and maintained). There are **three** main steps involved:
 
