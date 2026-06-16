@@ -33,5 +33,5 @@ If no range is selected, the **Create** action will not proceed.
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous Section: [Toolbar](<msa-toolbar>)
-* Next Section: [Meeting Schedules](<msa-meeting-schedules>)
+* Previous: [Toolbar](<msa-toolbar>)
+* Next: [Meeting Schedules](<msa-meeting-schedules>)

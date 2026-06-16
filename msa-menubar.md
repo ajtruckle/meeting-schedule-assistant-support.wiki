@@ -68,4 +68,4 @@ It also includes the **Check for Latest Schedule Information** feature, which le
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Next Section: [Toolbar](<msa-toolbar>)
+* Next: [Toolbar](<msa-toolbar>)

@@ -101,3 +101,4 @@ If you want to explore more features, make a cup of tea and browse the rest of t
 ## Navigation
 
 * Back to: [Overview](<msa-overview>)
+* Next: [Using Meeting Schedule Assistant](<msa>)

@@ -42,8 +42,11 @@ During the backup process, a progress bar is displayed to show the current statu
 
 ## Video Tutorial
 
+(This video tutorial is out of date)
+
 Watch the video tutorial on [YouTube](<https://www.youtube.com/embed/ZV4b5Ps3C\_s> "target=\"\_blank\"").
 
 ## Navigation
 
 * Back to: [File Menu](<msa-file-menu>)
+* Next: [Restore](<msa-restore>)

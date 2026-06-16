@@ -55,3 +55,9 @@ Installs the S‑89 assignment slip templates used by the Meeting Editor. These 
 ### **Exit**
 
 Closes Meeting Schedule Assistant. This command shuts down the program in the same way as clicking the standard window **Close** button.
+
+## Navigation
+
+* Back to: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
+* Previous: [Overview](<msa-overview>)
+* Next: [Tools Menu](<msa-tools-menu>)

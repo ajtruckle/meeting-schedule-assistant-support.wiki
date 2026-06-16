@@ -66,4 +66,4 @@ If you tick **Don’t show this message next time**, the notification will be su
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous Section: [Social Icons and News Feed](<msa-social-news>)
+* Previous: [Social Icons and News Feed](<msa-social-news>)

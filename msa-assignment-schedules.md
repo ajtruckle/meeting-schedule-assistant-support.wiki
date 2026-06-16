@@ -47,5 +47,5 @@ Figure 2: Schedule Type selection: Use the dropdown to choose the assignment rot
 ## Navigation
 
 * Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous Section: [Meeting Schedules](<msa-meeting-schedules>)
-* Next Section: [Social Icons and News Feed](<msa-social-news>)
+* Previous: [Meeting Schedules](<msa-meeting-schedules>)
+* Next: [Social Icons and News Feed](<msa-social-news>)

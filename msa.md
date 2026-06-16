@@ -84,3 +84,5 @@ Your layout adjustments are saved automatically and restored the next time you o
 ## Navigation
 
 * Back to: [Overview](<msa-overview>)
+* Previous: [Quick Start - Getting Started](<msa-quick-start>)
+* Next: [Using the 64 bit edition](<msa-64bit>)
