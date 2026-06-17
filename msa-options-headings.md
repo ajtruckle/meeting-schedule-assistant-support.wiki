@@ -36,7 +36,7 @@ In the Insert Date window:
 * Choose how the date should appear:\
 • **Full Month**\
 • **Abbreviated Month**\
-• **Customised Date** (see *Custom Date Formatting* for details)
+• **Customised Date** (see [Custom Date Formats](<msa-options-settings-dateformat>) for details)
 * Click **OK** to insert the variable at the current cursor position in the title.
 
 ### **Variable Syntax**
