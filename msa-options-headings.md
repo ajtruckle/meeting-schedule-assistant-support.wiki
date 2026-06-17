@@ -26,7 +26,7 @@ Press **Insert Date** to open the pop‑up window. Although you can type the var
 
 ![Insert Date Window](<lib/DLG\_InsertDate.jpg>)
 
-Figure 2: Insert Date dialog — choose which date to display and how it should appear in the report title.
+Figure 2: Insert Date window — choose which date to display and how it should appear in the report title.
 
 **Note:** The **Meeting Date** option is only active when using the *Customise Lists* feature in the Meeting Editor.
 
@@ -61,7 +61,7 @@ Figure 3: Alignment buttons — choose left, centre, or right alignment for the 
 
 ## Video Tutorial
 
-(This video tutorial is out of date)
+(Note: This video tutorial is based on an older version of the software.)
 
 Watch the video tutorial on [YouTube](<https://www.youtube.com/embed/Cr1ENXZQjYQ> "target=\"\_blank\"").
 
