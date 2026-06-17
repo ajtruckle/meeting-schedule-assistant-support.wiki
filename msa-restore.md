@@ -51,7 +51,7 @@ Select any backup in the list and click **Open File Location** to open File Expl
 
 ## Video Tutorial
 
-(This video tutorial is out of date)
+(Note: This video tutorial is based on an older version of the software.)
 
 Watch the video tutorial on [YouTube](<https://www.youtube.com/embed/ZV4b5Ps3C\_s> "target=\"\_blank\"").
 
