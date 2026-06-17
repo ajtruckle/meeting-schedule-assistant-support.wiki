@@ -1,49 +1,51 @@
 # Options Menu
 
-Overview of the **Options Menu**:
+## Overview of the Options Menu
 
-![Options Menu](<lib/MAP\_MNU\_Options.png>)
+![Options menu showing commands for Custom Assignments, Settings, Headings, Reminders, Calendar Options, Language, Scrollbars, and Appearance.](<lib/MAP\_MNU\_Options.png>)
+
+Figure 1: Options Menu: Provides access to configuration tools for assignments, reminders, calendars, language, and interface appearance.
 
 ***
 
-Let’s explore its essential features:
+The Options Menu provides access to all configuration tools in Meeting Schedule Assistant. From here you can customise assignments, adjust application behaviour, configure reminders, set up calendar synchronisation, choose languages, and personalise the appearance of the interface.
 
-## Custom Assignments
+Each submenu opens a dedicated window or settings area where you can fine‑tune how the application works. The following sections provide an overview of what each option controls.
 
-The [Custom Assignments](<msa-options-custom-assign>) feature allows you to include tasks not included by default. This feature accommodates any unique tasks within your congregation or any new assignments that may arise in the future. By using the Custom Assignments window, you can incorporate/remove/edit these assignments as needed.
+### **Custom Assignments**
 
-![Notes Icon](<lib/IMG\_Note.png>)Use the [Options](<msa-options-settings>) window to specify which of these custom assignments you would like to include in the [Assignments Editor](<srr-editor>).
+The [Custom Assignments](<msa-options-custom-assign>) feature allows you to include tasks that are not provided by default. You can add, edit, or remove custom tasks to accommodate unique congregation needs or new assignment types that may arise.
 
-## Settings
+### **Settings**
 
-Explore the comprehensive range of available [Settings](<msa-options-overview>) to tailor *Meeting Schedule Assistant* to your specific requirements.
+The [Settings](<msa-options-overview>) window provides access to a wide range of configuration options, including general preferences, email settings, monthly workbook data, automatic backups, and update checks.
 
-## Headings
+### **Headings**
 
-Details how to manage the default [Headings](<msa-options-headings>) used on new schedules.
+Control the default [Headings](<msa-options-headings>) used when creating new schedules.
 
-## Reminders
+### **Reminders**
 
-The [Reminders](<msa-options-reminders>) system, when integrated with the Meeting Editor, automatically generates pop-up messages. These reminders serve as prompts to keep track of important tasks or events related to the meetings.
+Configure pop‑up [Reminders](<msa-options-reminders>) that integrate with the Meeting Editor to help you keep track of important tasks.
 
-## Calendar Options
+### **Calendar Options**
 
-Details how to set-up the application to synchronize assignments with **Google** or **Outlook [**Calendars](<msa-options-calendars>). The idea is that you share this calendar with the publishers and thus they will have access to all assignments using their mobile devices.
+The [Calendars](<msa-options-calendars>) feature explains how to set up synchronisation with Google or Outlook calendars so publishers can view their assignments on their mobile devices.
 
-## Languages
+### **Language**
 
-Shows a snippet of the [languages](<msa-options-languages>) supported so far. The list is always being updated. After selecting a different language the program will automatically close down and restart.
+The [Language](<msa-options-languages>) feature lets you choose the language used by the application. The list includes fully supported languages as well as partially translated ones.
 
-## Scrollbars
+### Scrollbars
 
-Scrollbars are enabled by default in both the **Meeting Editor** and **Weekend Meeting Editor** to assist users with smaller screens. You can disable them permanently by toggling the relevant **Scrollbars** options.
+Enable or disable scrollbars in the Meeting Editor and Weekend Meeting Editor, useful for smaller screens.
 
-## Appearance
+### Appearance
 
-Windows offers two primary colour modes — light and dark — that can help reduce eye strain and enhance readability based on your environment. The available options are:
+Choose between light, dark, or automatic colour modes to match your Windows theme and improve readability.
 
-* **Automatic**: Adopts the colour mode specified in your Windows settings.
-* **Light**: Provides a bright, clean appearance, ideal for well-lit environments.
-* **Dark**: Features a darker interface that is easier on the eyes in low-light conditions.
+## Navigation
 
-Light mode is the default setting. Note that system windows (such as file dialogs) always display using the operating system’s colour mode.
+* Back to: [Menu Bar](<msa-menu-bar>)
+* Previous: [Import Menu](<msa-import-menu>)
+* Next: [Help Menu](<msa-help-menu>)

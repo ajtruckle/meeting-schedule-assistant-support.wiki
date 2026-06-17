@@ -1,5 +1,7 @@
 # Tools Menu
 
+## Overview of the Tools Menu
+
 ![Tools menu expanded, showing Public Talks, Visits Rota, and More Tools options. The More Tools item opens a submenu for additional utilities such as Center Cursor on Screen.](<lib/MNU\_MSA\_Tools\_Menu.png>)
 
 Figure 1: Tools menu displaying commands for Public Talks, Visits Rota, and a More Tools submenu for launching additional utilities.
@@ -8,7 +10,7 @@ Figure 1: Tools menu displaying commands for Public Talks, Visits Rota, and a Mo
 
 The Tools menu provides quick access to companion applications that can be used alongside Meeting Schedule Assistant. Some tools integrate directly with MSA, while others are simply launched for convenience.
 
-## Public Talks
+### Public Talks
 
 Starts an installed copy of **Public Talks** (if present on your computer).
 
@@ -22,7 +24,7 @@ You need **Public Talks version 20.0.3 or higher** installed for this feature to
 
 Click [Public Talks](<https://www.publictalksoftware.co.uk/public-talks/> "target=\"\_blank\"") to learn more about the application.
 
-## Visits Rota
+### Visits Rota
 
 Starts an installed copy of **Visits&nbsp; Rota** (if present on your computer).
 
