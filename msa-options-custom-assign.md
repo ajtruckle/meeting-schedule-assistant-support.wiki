@@ -1,16 +1,25 @@
 # Custom Assignments
 
-Click **Custom Assignments** on the **Options** menu to display the **Custom Assignments Manager**. Full details are provided below.
+Custom assignments allow you to add new assignment types that are not included by default in Meeting Schedule Assistant. This is useful when your congregation has additional duties that need to appear on schedules.
+
+You can access this feature from:
+
+* **Options — Custom Assignments**
 
 ***
 
 ### **Custom Assignments Manager Window**
 
-Create headings for assignments specific to your congregation’s schedule requirements. Some congregations prefer detailed schedules listing each duty in columns, while others keep them simple. Use this section to label the columns you want displayed on various reports.
+The Custom Assignments Manager displays all existing custom assignments in alphabetical order at the top of the window. Selecting one populates the edit boxes with its current details. Modify the text as required and press **Apply Changes** to save your edits.
 
-For example, you might add a column for those responsible for *Locking the Kingdom Hall after meetings*. This can be achieved using the **Custom Assignments Manager**. Each assignment you add can then appear as a column on your schedule.
+Each custom assignment includes:
 
-All existing custom assignments are listed alphabetically at the top. Selecting one populates the two edit boxes with its current details. You can then modify the text as required and press **Apply Changes** to make the changes permanent.
+* **Description:** the internal name of the duty
+* **Report Heading:**&nbsp; the text that appears as a column heading on schedules
+
+You can also choose the alignment of the assignment heading as it appears on the report.
+
+Once a custom assignment has been added, you can later use the [Publishers Database Manager](<msa-database-publishers>) to specify who can perform that duty.
 
 ![Custom Assignments Manager Window](<lib/DLG\_CustomAssignManager.png>)
 
@@ -22,7 +31,7 @@ Figure 1: Custom Assignments Manager window.
 
 Press **Add Assignment** to display the **Custom Assignment** dialog.
 
-Briefly describe the duty in the **Description** box, and specify how the column should appear on reports using the **Report Heading** box. Press **OK** to add the new assignment to the list.
+Briefly describe the duty in the **Description** box, and specify how the heading should appear on reports using the **Report Heading** box. Press **OK** to add the new assignment to the list.
 
 ![Assignment Details Window](<lib/DLG\_CustomAssign.png>)
 
@@ -40,7 +49,9 @@ You can change the report heading alignment by pressing the appropriate button j
 
 After adjusting alignment, press **Apply Changes** as previously described.
 
-**Note:** Once new assignments are added, you can use the [Publishers Database](<msa-database-publishers>) to specify who performs each duty, just as with other assignment types.
+***
+
+### Saving Your Changes
 
 **Note:** Make sure you dismiss the window by pressing **OK** to retain all your changes.
 
