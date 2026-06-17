@@ -54,14 +54,14 @@ The [Options](<msa-options-menu>) menu provides access to the settings that cont
 
 ## **Help**
 
-The [Help](<msa-help-menu>) menu provides access to resources that keep Meeting Schedule Assistant up to date and running smoothly. From here you can:
+The [Help](<msa-help-menu>) menu provides access to resources that keep Meeting Schedule Assistant up to date and running smoothly. From here you can:
 
-* **View version information**
-* **Check for software updates**
-* **Check for new schedule data**
-* **Subscribe to the newsletter**
-* **Write a user review**
-* **Access support tools**, including bug reporting and remote assistance
+* View version information and learn more **About Meeting Schedule Assistant**
+* Check for **software updates** and **new schedule data**
+* **Subscribe to the Newsletter** to stay informed about new features
+* **Write a User Review** to share your experience
+* **Start Live Chat…** for real‑time assistance through a Tawk.to chat window (responses are provided in English; you can continue using the program while the chat remains open)
+* Access additional **Support** tools, including bug reporting and remote assistance
 
 It also includes the **Check for Latest Schedule Information** feature, which lets you see whether newer Meeting Workbook data is available. If an update exists, you can use the **Request Data** option to send a pre‑filled email requesting the latest schedule information for personal use.
 

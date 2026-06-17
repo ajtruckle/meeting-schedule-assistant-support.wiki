@@ -13,7 +13,10 @@
 * ![Image](<lib/IMG\_New.png>) The importers available in the **Publishers Database** window can now also be accessed from its own **Import menu**
 * ![Image](<lib/IMG\_New.png>) Added a link to the **Center Cursor on Screen** utility under **Tools \> More Tools**
 * ![Image](<lib/IMG\_New.png>) Renamed **Backup Settings** and **Restore Settings** to [Backup](<msa-backup>) and [Restore](<msa-restore>) to better reflect that these commands apply to all program data, not just settings.
+* ![Image](<lib/IMG\_New.png>) Added [Start Live Chat…](<msa-help-menu#START\_LIVE\_CHAT>) to the Help menu, providing real‑time assistance through a Tawk.to chat window.
 * ![Image](<lib/IMG\_New.png>) Completed a major review and restructuring of the **online help documentation**, including improved navigation, updated menu topics, and clearer explanations throughout
+
+&nbsp;
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.5.1 - 2026 Edition (06.06.2026)
 

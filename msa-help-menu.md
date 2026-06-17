@@ -2,7 +2,7 @@
 
 Overview of the **Help Menu**:
 
-![Help Menu](<lib/MNU\_MSA\_Help.png>)
+![Help menu showing options for Help, About Meeting Schedule Assistant, Check for Latest Schedule Information, Check for Update, Subscribe to the Newsletter, Write a User Review, Start Live Chat, and the Support submenu.](<lib/MNU\_MSA\_Help.png>)
 
 Figure 1: Help menu displaying commands for accessing information, updates, newsletters, reviews, and support resources.
 
@@ -86,6 +86,12 @@ Figure 3: Newsletter subscription form — select your software interests and en
 If you have been using Meeting Schedule Assistant for some time, please consider writing a [User Review](<https://www.publictalksoftware.co.uk/user-reviews/> "target=\"\_blank\"") on the website. Reviews help other brothers decide whether the software is suitable for their needs.
 
 Feedback of any kind is always appreciated — whether it’s a short comment, suggestions for improvement, or simply letting us know how the software has helped you. Every piece of feedback contributes to making the application better for everyone.
+
+## **Start Live Chat…**
+
+Opens a **Tawk.to live chat window** for real‑time assistance. You can continue using Meeting Schedule Assistant while the chat window remains open.
+
+Messages can be written in several supported languages, but responses are provided in **English**. We’ll endeavour to reply promptly; if no one is available, you can leave your contact details and a message so we can follow up later.
 
 ## Support
 
