@@ -1,45 +1,72 @@
 # Headings
 
-The **Headings** window is available from the **Options** menu.
+Use this window to control the default report title and column headings that appear on new schedules. These headings are used throughout the **Assignments Editor**, where they form the column titles on the generated schedule.
 
-![Options - Headings](<lib/MNU\_Item\_Headings.png>)
+You can access this feature from:
+
+* **Options — Headings**
 
 ***
 
+### **Headings Window**
+
+The Headings window lists every column that can appear on a schedule. Select a heading from the list to edit its text. Any changes you make will be reflected on printed and exported schedules, and saved with the schedule file if you choose to save it.
+
 ![Headings](<lib/DLG\_Headings.png>)
 
-Use this window customize the **headings** for all the columns that can be displayed on the schedule. You also use it to specify the **title** for the schedule. The title is displayed when you *print* or *export* a schedule. All of these headings are included when you save the schedule (if you choose to save it).
+Figure 1: Headings window — customise the report title and column headings displayed on printed or exported schedules.
 
-## Insert Date
+## **Report Title**
 
-There are special **variables** that you can use in the report title to represent the **start** and/or **end** dates. They can be entered by hand but by far the simplest approach is to press the **Insert Date** button to display this pop-up window:
+The report title appears at the top of printed and exported schedules. You can type the title directly into the **Report Title** box, or you can insert special date variables using the **Insert Date** button. These variables automatically display the start, end, or meeting date for the schedule.
 
-![Image](<lib/DLG\_Headings\_BTN\_INSERT\_DATE.png>)
+### **Insert Date**
 
-![Notes Icon](<lib/IMG\_Note.png>)The **Meeting Date** option is only available in the **Meeting Editor** when you use the [Customize Lists](<mwb-editor-customize-lists>) feature.
+Press **Insert Date** to open the pop‑up window. Although you can type the variables manually, using this window is the simplest way to insert them.
 
-| ![Insert Date Window](<lib/DLG\_InsertDate.jpg>) Select the **date** that you want displayed. Select **how** you want the date displayed: **Full** Month **Abbreviated** Month **Customised** Date (see [here](<msa-options-settings#DATE\_FORMAT>) for more info about custom date formatting) Click **OK** to insert the variable into the report title (at the current cursor location). |
-| --- |
+![Insert Date Window](<lib/DLG\_InsertDate.jpg>)
 
+Figure 2: Insert Date dialog — choose which date to display and how it should appear in the report title.
 
-## Variables Syntax
+**Note:** The **Meeting Date** option is only active when using the *Customise Lists* feature in the Meeting Editor.
 
-| **Date** | **Full Month** | **Abbreviated Month** | **Custom Format** |
+In the Insert Date window:
+
+* Select the date you want to insert (Start, End, or Meeting).
+* Choose how the date should appear:\
+• **Full Month**\
+• **Abbreviated Month**\
+• **Customised Date** (see *Custom Date Formatting* for details)
+* Click **OK** to insert the variable at the current cursor position in the title.
+
+### **Variable Syntax**
+
+| **Date Type** | **Full Month** | **Abbreviated Month** | **Custom Format** |
 | --- | --- | --- | --- |
 | **Start** | $M1 | $MA1 | $MC1\[...\] |
 | **End** | $M2 | $MA2 | $MC2\[...\] |
 | **Meeting** | $MG | $MGA | $MGC\[...\] |
 
 
-![Note Icon](<lib/IMG\_Note.png>)Example: Sound and Attendants for $M1 - $M2
+**Example:**\
+*Sound and Attendants for $M1 – $M2*
 
-**Alignment** of a given heading can be achieved by selecting (or editing) the heading concerned and then clicking the appropriate alignment button. The default is **left** alignment for all headings.
+## **Heading Alignment**
+
+To change the alignment of a heading, select (or edit) the heading concerned and click the appropriate alignment button. All headings default to **left alignment**, but you can choose **centre** or **right** alignment as needed.
 
 ![Text alignment](<lib/DLG\_Headings\_AlignTooltip.png>)
 
+Figure 3: Alignment buttons — choose left, centre, or right alignment for the report heading.
+
 ## Video Tutorial
 
-&nbsp;
+(This video tutorial is out of date)
 
-Video - Editing Sound Rota Report Headings
+Watch the video tutorial on [YouTube](<https://www.youtube.com/embed/Cr1ENXZQjYQ> "target=\"\_blank\"").
 
+## Navigation
+
+* Back to: [Options Menu](<msa-options-menu>)
+* Previous: [Settings](<msa-options-overview>)
+* Next: [Reminders](<msa-options-reminders>)
