@@ -10,19 +10,19 @@ This guide walks through seven key areas of Meeting Schedule Assistant, from the
 
 You can explore each area in more detail using the links below:
 
-### Section 1 — Menu Bar
+## Section 1 — Menu Bar
 
 The Menu Bar provides access to all major features and settings in Meeting Schedule Assistant. It is organised into six menus—File, Tools, Database, Import, Options, and Help—each containing commands related to schedule management, data maintenance, configuration, and application updates.
 
 ℹ️ **Learn more:** [Menu Bar](<msa-menubar>)
 
-### Section 2 — Toolbar
+## Section 2 — Toolbar
 
 The main toolbar provides quick access to commonly used features. Each button opens a dedicated tool or manager, allowing you to navigate efficiently without using the main menu.
 
 ℹ️ **Learn more:** [Toolbar](<msa-toolbar>)
 
-### Section 3 — Calendar
+## Section 3 — Calendar
 
 The Calendar lets you select the date range used when creating new schedules. It displays up to four months at a time and supports flexible selection methods, including dragging, Shift‑clicking, and keyboard navigation. Special Events are highlighted when you hover over a date.
 

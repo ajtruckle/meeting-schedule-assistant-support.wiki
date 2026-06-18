@@ -8,7 +8,7 @@ Figure 1: Help menu displaying commands for accessing information, updates, news
 
 The Help menu provides access to information, support resources, update tools, and useful links that help you keep Meeting Schedule Assistant running smoothly.
 
-### About
+## About
 
 The **About** window displays essential details about the software, including version information and a collection of helpful hyperlinks.
 
@@ -39,7 +39,7 @@ Additional options include:
 
 These options are only enabled when relevant logs exist.
 
-### Check for Latest Schedule Information
+## Check for Latest Schedule Information
 
 This feature helps you determine whether newer Meeting Workbook data is available.
 
@@ -54,7 +54,7 @@ If a software update is required before new data can be used, the window will di
 
 Figure 2: Check for Latest Schedule Information window displaying the latest available schedule month.
 
-### Check for Update
+## Check for Update
 
 Use this feature to check whether a new version of Meeting Schedule Assistant is available in your current interface language.
 
@@ -66,7 +66,7 @@ Occasionally, major changes may prevent older saved reports from opening in the 
 
 🔔 It is recommended that you periodically check for program updates.
 
-### Subscribe to the Newsletter
+## Subscribe to the Newsletter
 
 Subscribing to the [Newsletter](<https://www.publictalksoftware.co.uk/newsletter-signup/> "target=\"\_blank\"") is one of the easiest ways to stay informed about new features and updates.
 
@@ -79,19 +79,19 @@ When signing up:
 
 Figure 3: Newsletter subscription form — select your software interests and enable Email under Privacy Permissions.
 
-### Write a User Review
+## Write a User Review
 
 If you have been using Meeting Schedule Assistant for some time, please consider writing a [User Review](<https://www.publictalksoftware.co.uk/user-reviews/> "target=\"\_blank\"") on the website. Reviews help other brothers decide whether the software is suitable for their needs.
 
 Feedback of any kind is always appreciated — whether it’s a short comment, suggestions for improvement, or simply letting us know how the software has helped you. Every piece of feedback contributes to making the application better for everyone.
 
-### **Start Live Chat…**
+## **Start Live Chat…**
 
 Opens a **Tawk.to live chat window** for real‑time assistance. You can continue using Meeting Schedule Assistant while the chat window remains open.
 
 Messages can be written in several supported languages, but responses are provided in **English**. We’ll endeavour to reply promptly; if no one is available, you can leave your contact details and a message so we can follow up later.
 
-### Support
+## Support
 
 The **Support** fly‑out menu provides access to additional help resources.
 
