@@ -1,24 +1,42 @@
 # Settings
 
-*Meeting Schedule Assistant* has a comprehensive range of available [Settings](<msa-options-overview>) to tailor the application to your specific requirements.
+![Settings window showing the General tab with options for report mode, excluded custom assignments, user counts, date format, and schedule types. The left panel displays tabs for General, Email, Monthly Workbook Data, Automatic Backup, and Check for Update.](<lib/IMG\_Settings\_Window.png>)
 
-## ![Settings](<lib/DLG\_Options\_Settings.png>)General
+Figure 1: The Settings window is a tabbed interface with separate tabs for General, Email, Monthly Workbook Data, Automatic Backup, and Check for Update.
 
-These [settings](<msa-options-settings>) manage how *Meeting Schedule Assistant* will behave. It determines what information gets displayed on the schedules and how the schedule dates get calculated. All of these options also get saved with the schedules.
+You can access this feature from:
 
-## Email
+* **Options — Settings**
+* **Toolbar — Settings**
 
-It is possible for **Monthly Data Volunteers** to configure the software to automatically [email](<msa-options-email>) the data ZIP archives to me.
+The Settings window is a **tabbed interface** that groups related options into separate tabs. Each tab controls a different aspect of how Meeting Schedule Assistant behaves, allowing you to tailor the application to your congregation’s needs and workflow.
 
-## Monthly Workbook Data
+## **General**
 
-Are you a **Monthly Data Volunteer**? Specify where you want the Meeting Editor to save the exported [data](<msa-options-monthly-data>) ZIP archives. And it is also possible to configure the software to automatically email the data ZIP archives to me.
+These settings control the overall behaviour of Meeting Schedule Assistant. They determine what information appears on schedules and how meeting dates are calculated. All options on this tab are saved with the schedule.
 
-## Automatic Backup
+For full instructions, see [General](<msa-options-settings>).
 
-Sometimes we find ourselves in a disaster recovery situation. Configure *Meeting Schedule Assistant* to make [automatic backups](<msa-options-automatic-backup>) of important data. If you keep these backups duplicated on an external drive then it some be fairly easy to get back up and running\!
+## **Email**
 
-## Check For Updates
+Monthly Data Volunteers can configure Meeting Schedule Assistant to automatically email the exported data ZIP archives.
 
-You can get *Meeting Schedule Assistant* to automatically [check](<msa-options-check-for-update>) for a new version. This way you can guarantee that you have the latest features and updates.
+For full instructions, see [Email](<msa-options-email>).
 
+## **Monthly Workbook Data**
+
+Specify where the Meeting Editor should save the exported data ZIP archives. Monthly Data Volunteers can also enable automatic emailing of these archives.
+
+For full instructions, see [Monthly Workbook Data](<msa-options-monthly-data>).
+
+## **Automatic Backup**
+
+Configure automatic backups of important data to help with disaster recovery. Keeping a copy of these backups on an external drive makes it easier to restore the application if needed.
+
+For full instructions, see [Automatic Backup](<msa-options-automatic-backup>).
+
+## **Check for Update**
+
+Enable automatic checks for new versions so you always have the latest features and improvements.
+
+For full instructions, see [Check For Update](<msa-options-check-for-update>).
