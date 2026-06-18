@@ -1,7 +1,5 @@
 # Database Menu
 
-## Overview of the Database Menu
-
 ![Database Menu](<lib/MAP\_MNU\_Database.png>)
 
 ***
