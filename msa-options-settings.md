@@ -20,7 +20,7 @@ This determines what dates get generated on the reports. The default mode is **M
 
 Use the dropdown list to choose which day is the first day of the **week**. The default is **Monday**.
 
-The days of the week listed are determined from the [language](<msa-options-languages>) you have selected. It is important to set these to the correct days, as they are used to calculate the right dates to show on the schedule that gets created.
+The days of the week listed are determined from the language you have selected. It is important to set these to the correct days, as they are used to calculate the right dates to show on the schedule that gets created.
 
 ## Date Format
 

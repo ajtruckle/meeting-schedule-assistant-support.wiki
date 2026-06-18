@@ -90,7 +90,6 @@
         - [Authorization](<msa-calendars-outlook-auth>)
       - [Google Calendar](<msa-options-calendars-google>)
         - [Authorization](<msa-calendars-google-auth>)
-    - [Languages](<msa-options-languages>)
   - [Help Menu](<msa-help-menu>)
 - [Assignments Editor](<srr-editor>)
   - [Menus](<srr-editor-menus>)

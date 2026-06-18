@@ -60,7 +60,7 @@ Figure 2: Check for Latest Schedule Information window displaying the latest ava
 
 ### Check for Update
 
-Use this feature to check whether a new version of Meeting Schedule Assistant is available in your current interface [language](<msa-options-languages>).
+Use this feature to check whether a new version of Meeting Schedule Assistant is available in your current interface language.
 
 An active Internet connection is required.
 

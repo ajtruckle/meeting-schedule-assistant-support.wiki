@@ -28,7 +28,9 @@ The [Calendars](<msa-options-calendars>) feature explains how to set up synchron
 
 ### **Language**
 
-The [Language](<msa-options-languages>) feature lets you choose the language used by the application. The list includes fully supported languages as well as partially translated ones.
+The Language feature lets you choose the language used by the application. Some languages are fully translated, while others are partial or incomplete. Changing the language restarts the application.
+
+If you would like to help with translation, the author would be happy to hear from you. You can also start the program in a specific language using the command‑line switch /lang=XXX, where *XXX* is the three‑letter language code.
 
 ### Scrollbars
 
