@@ -6,7 +6,7 @@
 
 Let’s explore its essential features:
 
-## Congregations
+### Congregations
 
 The [Congregations](<msa-database-congregations>) database serves as a central repository for managing congregation-related information. Here, you can perform several key actions:
 
@@ -17,7 +17,7 @@ The [Congregations](<msa-database-congregations>) database serves as a central r
 
 This database is used when assigning **Public Talks** using the [Weekend Meeting Editor](<mwb-editor-weekend-meeting>).
 
-## Publishers
+### Publishers
 
 The [Publishers](<msa-database-publishers>) database serves as a central hub for managing information related to publishers within the application. Here, you can perform several essential tasks:
 
@@ -25,7 +25,7 @@ The [Publishers](<msa-database-publishers>) database serves as a central hub for
 * **Edit Publishers**: If any publisher details need updating — for instance, changes in assignments or availability — you can easily edit the existing records.
 * **Delete Publishers**: When necessary, you can remove publishers from the database. This might occur if a publisher relocates or is no longer active.
 
-## Field Service Group Manager
+### Field Service Group Manager
 
 The [Field Service Group Manager](<msa-group-manager>) is a powerful tool that allows you to perform several essential tasks related to managing groups within your congregation. Here’s what you can do:
 
@@ -34,7 +34,7 @@ The [Field Service Group Manager](<msa-group-manager>) is a powerful tool that a
 * **Delete Groups**: When necessary, you can remove groups from the system. This might occur if a group merges with another.
 * **Assign Publishers**: The manager also facilitates the assignment of publishers to specific groups.
 
-## Field Ministry Manager
+### Field Ministry Manager
 
 The [Field Ministry Manager](<msa-field-ministry-manager>) window allows you to organize and manage field ministry meeting arrangements. You can schedule multiple meetings for different days, specify times, locations, and assign conductors.
 
@@ -42,11 +42,11 @@ The [Field Ministry Manager](<msa-field-ministry-manager>) window allows you to 
 
 Detailed information about the [Public Talks](<msa-database-publictalks>) database. From here you can manage information about each outline.
 
-## **Reminders**
+### **Reminders**
 
 Configure pop‑up [Reminders](<msa-options-reminders>) that integrate with the Meeting Editor to help you keep track of important tasks.
 
-## Special Events
+### Special Events
 
 The [Special Events Manager](<msa-database-special-events>) is a crucial tool for maintaining accurate and up-to-date information about special events within your congregation. Here’s why it matters:
 
@@ -55,7 +55,7 @@ The [Special Events Manager](<msa-database-special-events>) is a crucial tool fo
 
 Remember, keeping the Special Events Manager accurate benefits both scheduling efficiency and overall organization.
 
-## Report Viewer
+### Report Viewer
 
 The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. Here’s what you can do with it:
 
@@ -66,7 +66,7 @@ The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows y
 
 Feel free to explore the reports and templates available in the Report Viewer.
 
-## Options
+### Options
 
 Customise text colours, memo label descriptions and other settings on the [Options](<msa-database-options>) window.
 
