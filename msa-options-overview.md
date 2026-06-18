@@ -40,3 +40,9 @@ For full instructions, see [Automatic Backup](<msa-options-automatic-backup>).
 Enable automatic checks for new versions so you always have the latest features and improvements.
 
 For full instructions, see [Check For Update](<msa-options-check-for-update>).
+
+## Navigation
+
+* Back to: [Options Menu](<msa-options-menu>)
+* Previous: [Custom Assignments](<msa-options-custom-assign>)
+* Next: [Headings](<msa-options-headings>)
