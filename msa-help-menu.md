@@ -39,8 +39,6 @@ Additional options include:
 
 These options are only enabled when relevant logs exist.
 
-***
-
 ### Check for Latest Schedule Information
 
 This feature helps you determine whether newer Meeting Workbook data is available.
@@ -56,8 +54,6 @@ If a software update is required before new data can be used, the window will di
 
 Figure 2: Check for Latest Schedule Information window displaying the latest available schedule month.
 
-***
-
 ### Check for Update
 
 Use this feature to check whether a new version of Meeting Schedule Assistant is available in your current interface language.
@@ -69,8 +65,6 @@ If an update is found, it will be downloaded and the installation process will b
 Occasionally, major changes may prevent older saved reports from opening in the new version. If so, you will be notified. Your data file is rarely affected, so re‑entering information is unlikely to be necessary.
 
 🔔 It is recommended that you periodically check for program updates.
-
-***
 
 ### Subscribe to the Newsletter
 
@@ -85,23 +79,17 @@ When signing up:
 
 Figure 3: Newsletter subscription form — select your software interests and enable Email under Privacy Permissions.
 
-***
-
 ### Write a User Review
 
 If you have been using Meeting Schedule Assistant for some time, please consider writing a [User Review](<https://www.publictalksoftware.co.uk/user-reviews/> "target=\"\_blank\"") on the website. Reviews help other brothers decide whether the software is suitable for their needs.
 
 Feedback of any kind is always appreciated — whether it’s a short comment, suggestions for improvement, or simply letting us know how the software has helped you. Every piece of feedback contributes to making the application better for everyone.
 
-***
-
 ### **Start Live Chat…**
 
 Opens a **Tawk.to live chat window** for real‑time assistance. You can continue using Meeting Schedule Assistant while the chat window remains open.
 
 Messages can be written in several supported languages, but responses are provided in **English**. We’ll endeavour to reply promptly; if no one is available, you can leave your contact details and a message so we can follow up later.
-
-***
 
 ### Support
 
