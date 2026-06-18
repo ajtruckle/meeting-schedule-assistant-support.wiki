@@ -53,6 +53,12 @@ The [Special Events Manager](<msa-database-special-events>) is a crucial tool fo
 
 Remember, keeping the Special Events Manager accurate benefits both scheduling efficiency and overall organization.
 
+### **Reminders**
+
+Configure pop‑up [Reminders](<msa-options-reminders>) that integrate with the Meeting Editor to help you keep track of important tasks.
+
+### &nbsp;
+
 ## Report Viewer
 
 The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. Here’s what you can do with it:

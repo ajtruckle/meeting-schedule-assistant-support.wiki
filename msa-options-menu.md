@@ -24,10 +24,6 @@ The [Settings](<msa-options-overview>) window provides access to a wide range of
 
 Control the default [Headings](<msa-options-headings>) used when creating new schedules.
 
-### **Reminders**
-
-Configure pop‑up [Reminders](<msa-options-reminders>) that integrate with the Meeting Editor to help you keep track of important tasks.
-
 ### **Calendar Options**
 
 The [Calendars](<msa-options-calendars>) feature explains how to set up synchronisation with Google or Outlook calendars so publishers can view their assignments on their mobile devices.

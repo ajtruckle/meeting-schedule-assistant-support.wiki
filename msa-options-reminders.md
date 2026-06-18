@@ -1,23 +1,42 @@
 # Reminders
 
-Click on Reminders to display the **Reminders Manager** window. From here you can **add** / **edit** / **delete** reminders as needed.
+Reminders are a handy way to keep track of things you don’t want to forget while preparing your schedules. Many congregations use them for small but important tasks that need attention at the right moment — not weeks earlier, and not after the deadline has passed. By linking each reminder to a **meeting week**, the software can gently prompt you at just the right time.
 
-![Options - Reminders](<lib/MNU\_Item\_Reminders.png>)
+You can access this feature from:
 
-***
+* **Database — Reminders**
+
+## Reminders Window
+
+The **Reminders Window** lists all reminders currently associated with meeting weeks. From here, you can **add**, **edit**, or **delete** reminders as needed.
+
+Reminders are often used for tasks such as:
+
+* **Monthly Congregation Accounts**
+* **Announcements** that need to be made on a specific week
+* **Assembly or Convention preparation** (e.g., review, travel, or assignment planning)
+* **Branch‑requested reminders** that must be made before a particular event
 
 ![Reminders window](<lib/DLG\_Reminders.png>)
 
-Each reminder is associated with a corresponding meeting **week**.
+Figure 1: Reminders window — manage reminders linked to meeting weeks.
 
-The idea is that a **pop-up message** is automatically displayed as you create your schedules using the editor, and select a [meeting date](<mwb-editor-section1#WEEK\_OF\_MEETING>). For example:
+## **Reminders on the Calendar**
 
-![Popup Reminder](<lib/DLG\_Reminders\_Message.jpg>)
+Reminders also appear on the main application calendar. When you hover over a date that has a reminder attached, a tooltip shows the reminder text. This gives you a quick way to see upcoming tasks without opening the Reminders window.
 
-You have the opportunity to:
+## Popup Reminder
 
-* **Delete** the reminder if you no longer need it.
-* **Leave** the reminder **as is** by clicking **OK** (it will continue to re-display until deleted).
-* **Change** **the date** (and optionally the text) of the reminder to another date (useful to **recurring** reminders).
+When you select a meeting date in the editor that has a reminder attached, a pop‑up message appears automatically. This ensures important tasks surface at the moment you are scheduling that week.
 
-It is hoped that this reminder facility will be useful to you as you plan ahead with your scheduling.
+![Popup Reminder](<lib/DLG\_Reminders\_Message.png>)
+
+**Figure 2: Popup reminder — displayed when a reminder is linked to the selected meeting week.**
+
+You can choose to:
+
+* **Delete the reminder** if it is no longer needed
+* **Keep the reminder** by clicking **OK**, allowing it to reappear next time
+* **Change the reminder date** (and optionally the text), which is useful for recurring or postponed tasks
+
+This simple reminder system helps you stay organised and ensures nothing important slips through as you plan your schedules.
