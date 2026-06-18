@@ -2,7 +2,7 @@
 
 The Menu Bar sits at the top of the application window and provides access to the main features and configuration tools in Meeting Schedule Assistant. It is divided into six menus, each grouping related commands to help you navigate the software efficiently.
 
-### **File**
+## **File**
 
 The [File](<msa-file-menu>) menu provides access to creating and opening meeting schedules and assignment schedules, as well as tools for backing up and restoring your program settings and data.
 
@@ -14,7 +14,7 @@ From here you can:
 * **Restore previously saved data**
 * **Install S‑89 assignment slip templates**
 
-### **Tools**
+## **Tools**
 
 The [Tools](<msa-tools-menu>) menu provides quick access to companion applications that integrate with Meeting Schedule Assistant. These additional scheduling tools—if installed on your computer—allow you to manage related congregation schedules alongside your main meeting assignments.
 
@@ -27,7 +27,7 @@ Common companion tools include:
 
 These tools work alongside Meeting Schedule Assistant to support a wider range of congregation scheduling needs.
 
-### **Database**
+## **Database**
 
 The [Database](<msa-database-menu>) menu provides access to all congregation‑related data used throughout Meeting Schedule Assistant. From here you can manage congregations, publishers, field service groups, field ministry arrangements, public talk outlines, and special events You can also access [Database Options](<msa-database-options>) for configuring data‑related settings. These tools ensure that the information used in schedules and editors is accurate, organised, and kept up to date..
 
@@ -38,11 +38,11 @@ You can also open the [Report Viewer](<msa-congdb-report-viewer>), which provide
 * **Public Talks**
 * **Meeting Attendance**
 
-### **Import**
+## **Import**
 
 The [Import](<msa-import-menu>) menu provides tools for bringing external data into Meeting Schedule Assistant. Depending on your workflow, you can import congregation information, publisher records, and field service groups using the supported importers. Each importer is designed to help you update your database efficiently while preserving existing information where appropriate.
 
-### **Options**
+## **Options**
 
 The [Options](<msa-options-menu>) menu provides access to the settings that control how Meeting Schedule Assistant behaves and appears. From here you can fine‑tune the application to suit your congregation’s needs and your personal workflow, including:
 
@@ -52,7 +52,7 @@ The [Options](<msa-options-menu>) menu provides access to the settings that cont
 * **Language and appearance preferences**
 * **Other application behaviour settings**.
 
-### **Help**
+## **Help**
 
 The [Help](<msa-help-menu>) menu provides access to resources that keep Meeting Schedule Assistant up to date and running smoothly. From here you can:
 

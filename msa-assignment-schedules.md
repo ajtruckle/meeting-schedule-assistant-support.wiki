@@ -11,7 +11,7 @@ From here, you can:
 
 ![Meeting Schedules - Active Schedule Type](<lib/DLG\_MSA\_SRR.png>)
 
-Figure 1: Assignment Schedules panel: Use Create to start a new assignment schedule, Edit to open or select a recent one, and choose a Schedule Type for your rota workflow.
+Figure 1: The Assignment Schedules panel.
 
 ## Creating a New Schedule
 
@@ -33,6 +33,8 @@ You can also:
 
 ![Example: Selecting a recently opened assignment schedule.](<lib/DLG\_MSA\_SRR\_MRU.png>)
 
+Figure 2: The recent assignment schedules list.
+
 ## Active Schedule Type
 
 [Schedule Types](<msa-options-settings#SCHEDULE\_TYPES>) allow you to maintain different sets of program settings for your various assignment workflows. Each type stores its own configuration and is included when you perform a [Backup](<msa-backup>) or [Restore](<msa-restore>) of Meeting Schedule Assistant settings.
@@ -42,7 +44,7 @@ Schedule Types can be created, renamed, or removed from the **Settings** window.
 
 ![Example: Choosing a schedule type for assignment rotas.](<lib/DLG\_MSA\_ACTIVE\_SCHEDULE\_TYPE.png>)
 
-Figure 2: Schedule Type selection: Use the dropdown to choose the assignment rota configuration you want to work with. Each type stores its own settings and can be managed from the Settings window.
+Figure 3: The Schedule Type selection dropdown.
 
 ## Navigation
 

@@ -2,7 +2,7 @@
 
 ![Tools menu expanded, showing Public Talks, Visits Rota, and More Tools options. The More Tools item opens a submenu for additional utilities such as Center Cursor on Screen.](<lib/MNU\_MSA\_Tools\_Menu.png>)
 
-Figure 1: Tools menu displaying commands for Public Talks, Visits Rota, and a More Tools submenu for launching additional utilities.
+Figure 1: The Tools menu.
 
 ***
 

@@ -11,7 +11,7 @@ From here, you can:
 
 ![Meeting Schedules](<lib/DLG\_MSA\_MWB.png>)
 
-Figure 1: Meeting Schedules panel: Use Create to start a new schedule, Edit to open or select a recent one, and choose a Foreign‑Language Group when applicable.
+Figure 1: The Meeting Schedules panel.
 
 ## Creating a New Schedule
 
@@ -33,7 +33,7 @@ You can also:
 
 ![MWB — Recent File List](<lib/DLG\_MSA\_MWB\_MRU.png>)
 
-Figure 2: Recent schedules list: Click the arrow beside Edit to view up to ten recently opened schedules. Selecting one loads it directly in the Meeting Editor.
+Figure 2: The recent schedules list.
 
 ## Foreign‑Language Group
 
@@ -43,7 +43,7 @@ When enabled, selecting a group prompts you to confirm your choice:
 
 ![Foreign-Language Group Popup Window](<lib/DLG\_MSA\_FLG\_Popup.jpg>)
 
-Figure 3: Foreign‑Language Group confirmation: When selecting a group, this dialog reminds you that the setting applies only to congregations sponsoring a Foreign‑Language Group and provides a reference to Organized to Do Jehovah’s Will (od 9:42‑44).
+Figure 3: The Foreign‑Language Group confirmation dialog.
 
 If a Foreign‑Language Group is selected, the confirmation window explains the purpose of the setting and provides a reference link for further guidance.
 

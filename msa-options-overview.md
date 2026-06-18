@@ -2,7 +2,7 @@
 
 ![Settings window showing the General tab with options for report mode, excluded custom assignments, user counts, date format, and schedule types. The left panel displays tabs for General, Email, Monthly Workbook Data, Automatic Backup, and Check for Update.](<lib/IMG\_Settings\_Window.png>)
 
-Figure 1: The Settings window is a tabbed interface with separate tabs for General, Email, Monthly Workbook Data, Automatic Backup, and Check for Update.
+Figure 1: The Settings window showing the General tab.
 
 You can access this feature from:
 

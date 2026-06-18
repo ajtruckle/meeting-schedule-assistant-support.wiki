@@ -12,7 +12,7 @@ The panel lists midweek and weekend meeting assignments for the selected week, i
 
 ![Summary Panel](<lib/DLG\_MSA\_SummaryPanel.png>)
 
-Figure 1: Week Overview panel: Displays midweek and weekend meeting details for the selected week. Use the navigation arrows to move between weeks and view assignments at a glance.
+Figure 1: The Week Overview panel.
 
 ## Midweek and Weekend Meeting Details
 
@@ -33,7 +33,7 @@ You can update the **Meeting Attendance** for each meeting directly from the Wee
 
 ![Updating the meeting attendance from within the week overview panel](<lib/DLG\_WeekOverview\_UpdateMeetingAttendance.png>)
 
-Figure 2: Week Overview panel: Editable attendance fields for the selected week. Enter in‑person and online attendance values directly without opening the Meeting Attendance manager.
+Figure 2: Editable attendance fields in the Week Overview panel.
 
 When you change any attendance values, the updates are **not saved immediately**. Instead, a confirmation message appears asking whether you want to save the updated information to the database. This prompt only appears if you have made changes, and it is shown when you:
 
@@ -43,7 +43,7 @@ When you change any attendance values, the updates are **not saved immediately**
 
 ![Dialog box titled “Meeting Schedule Assistant” displaying a message: “You have unsaved changes to meeting attendance. Save before switching weeks?” with Yes and No buttons.](<lib/DLG\_Popup\_PromptToSaveMeetingAttendance.png>)
 
-Figure 3: Confirmation prompt: Appears when unsaved attendance changes exist. Choose Yes to save the updated values before switching weeks or closing the application.
+Figure 3: The confirmation prompt for unsaved attendance changes.
 
 Only after you confirm are the updated attendance values saved to the database.
 
@@ -53,7 +53,7 @@ If you navigate to a week where the **Assignment History** database has not yet 
 
 ![Example: Notification shown when the Assignment History database requires an upgrade.](<lib/DLG\_Popup\_PromptToUpgradeAssignmentHistory.png>)
 
-Figure 4: Upgrade notification: Appears when the Assignment History database requires updating. Click Find out more for details or Don’t show this message next time to suppress future reminders.
+Figure 4: The Assignment History upgrade notification.
 
 ### Expanded Information
 

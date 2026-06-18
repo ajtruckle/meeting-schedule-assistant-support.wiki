@@ -21,7 +21,7 @@ Once a custom assignment has been added, it becomes available in the **Assignmen
 
 ![Custom Assignments Manager Window](<lib/DLG\_CustomAssignManager.png>)
 
-Figure 1: Custom Assignments Manager window.
+Figure 1: The Custom Assignments Manager window.
 
 ## **Adding a New Assignment**
 

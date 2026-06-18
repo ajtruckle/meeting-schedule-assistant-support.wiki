@@ -12,7 +12,7 @@ The Headings window lists every column that can appear on a schedule. Select a h
 
 ![Headings](<lib/DLG\_Headings.png>)
 
-Figure 1: Headings window — customise the report title and column headings displayed on printed or exported schedules.
+Figure 1: The Headings window.
 
 ## **Report Title**
 

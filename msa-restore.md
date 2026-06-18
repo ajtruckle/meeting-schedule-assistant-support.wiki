@@ -17,7 +17,7 @@ If you have created multiple backups using the **same file name** (for example, 
 
 ![Restore Settings window showing the Backup History list with multiple ZIP files sorted by date and time. The right‑hand panel includes buttons for Restore, Browse, Open File Location, Cancel, and Help.](<lib/IMG\_File\_RestoreSettings.png>)
 
-Figure 1: The Restore window lists available backups in descending date order.
+Figure 1: The Restore window showing the list of available backups.
 
 ## How to Restore a Backup
 

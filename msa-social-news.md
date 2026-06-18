@@ -1,12 +1,10 @@
 # Social Icons and News Feed
 
-## Overview
-
 This section of the main window helps you stay informed and connected with the wider Meeting Schedule Assistant ecosystem. The **Social Icons** panel provides quick access to essential online resources, while the **News \& Articles Feed** keeps you up to date with the latest announcements, updates, and helpful information.
 
 ![News and articles feed](<lib/DLG\_MSA\_NewsAndArticlesFeed.png>)
 
-Figure 1: News and Articles Feed: View the latest announcements, version updates, and pinned notices from Meeting Schedule Assistant. Click the Refresh icon to retrieve new items.
+Figure 1: The News \& Articles Feed.
 
 ## Social Icons Panel
 
