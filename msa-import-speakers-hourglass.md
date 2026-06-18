@@ -37,7 +37,7 @@ These must match exactly as written in the CSV header.
 
 ![Image](<lib/IMG\_Import\_Speakers\_NWS\_Hourglass.png>)
 
-*Figure 1: Selecting the Hourglass speaker importer from the Import menu.*
+*Figure 1: Selecting the Hourglass importer.*
 
 ## Import Steps
 
@@ -53,7 +53,7 @@ If your CSV contains additional columns, you may map them to memo fields.
 
 ![Image](<lib/IMG\_Import\_Speaker\_Field\_Mappings\_Hourglass.png>)
 
-Figure 2: Optional memo field mapping for speakers. Map any additional CSV columns to speaker memo fields.
+Figure 2: The memo‑field mapping window.
 
 Use these to map CSV columns to the appropriate memo fields.
 

@@ -41,7 +41,7 @@ This is a complete import of the congregation as it existed in the original Meet
 
 ![Image](<lib/IMG\_Import\_Congregations\_MSA.png>)
 
-*Figure 1: Selecting the MSA Congregation importer from the Import menu.*
+*Figure 1: Selecting the MSA importer.*
 
 ## **Import steps**
 

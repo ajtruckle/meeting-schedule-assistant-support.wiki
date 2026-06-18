@@ -37,7 +37,7 @@ These must match exactly as written in the CSV header.
 
 ![Image](<lib/IMG\_Import\_Congregations\_NWS\_Desktop.png>)
 
-*Figure 1: Selecting the NWS Desktop importer from the Import menu.*
+*Figure 1: Selecting the NWS Desktop importer.*
 
 ## Import Steps
 
@@ -56,7 +56,7 @@ The mapping window contains two tabs:
 
 ![Field mapping dialog showing two tabs: Congregation and Talk Coordinator.](<lib/IMG\_Import\_Congregation\_Field\_Mappings.png>)
 
-Figure 2: Optional memo field mapping. Use the tabs to map fields for the congregation and for the talk coordinator.
+Figure 2: The memo‑field mapping window.
 
 Use these to map CSV columns to the appropriate memo fields.
 

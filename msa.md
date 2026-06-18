@@ -2,7 +2,7 @@
 
 ![Meeting Schedule Assistant window](<lib/DLG\_MSA\_OVERVIEW.png>)
 
-Figure 1: Screenshot of the main Meeting Schedule Assistant window showing its eight numbered sections.
+Figure 1: The main window showing the eight numbered sections.
 
 The main application window is fully resizable and organised into eight key sections, each providing access to different features of Meeting Schedule Assistant. These sections help you navigate schedules, manage congregation data, configure settings, and stay up to date with news and reminders.
 

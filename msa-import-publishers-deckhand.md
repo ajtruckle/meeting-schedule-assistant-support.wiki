@@ -43,7 +43,7 @@ Deckhand exports publishers as an Excel workbook containing a single **Publisher
 
 ![Image](<lib/IMG\_Import\_Publishers\_Deckhand.png>)
 
-*Figure 1: Selecting the Deckhand Publisher importer from the Import menu.*
+*Figure 1: Selecting the Deckhand importer.*
 
 ## Import Steps
 

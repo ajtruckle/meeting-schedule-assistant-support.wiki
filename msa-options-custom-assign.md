@@ -31,7 +31,7 @@ Briefly describe the duty in the **Description** box, and specify how the **colu
 
 ![Assignment Details Window](<lib/DLG\_CustomAssign.png>)
 
-Figure 2: Custom Assignment dialog — enter a description and report heading, then press OK to add the new assignment.
+Figure 2: The Custom Assignment dialog.
 
 ## **Changing Report Heading Alignment**
 
@@ -39,7 +39,7 @@ You can change the alignment of the assignment’s **column heading** by pressin
 
 ![Screenshot showing three alignment buttons for left, centre, and right alignment under the Report Heading field.](<lib/CTRL\_Alignment.png>)
 
-**Figure 3: Alignment buttons — choose left, centre, or right alignment for the report heading.**
+**Figure 3: Alignment buttons for the assignment’s report heading.**
 
 After adjusting alignment, press **Apply Changes** as previously described.
 

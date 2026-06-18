@@ -52,7 +52,7 @@ If a software update is required before new data can be used, the window will di
 
 ![Dialog box titled “Check for Latest Schedule Information” showing the Meeting Workbook Data Status. It indicates the latest available data month (English \[ENG\] — 2025‑12) and includes a Request Data link to send an email for the most recent workbook data. A note at the bottom reminds users to verify their email settings before submitting a request.](<lib/DLG\_Check\_For\_MWB\_Data.png>)
 
-Figure 2: Check for Latest Schedule Information window displaying the latest available schedule month.
+Figure 2: The Check for Latest Schedule Information window.
 
 ## Check for Update
 
