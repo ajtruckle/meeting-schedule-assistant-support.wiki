@@ -40,3 +40,9 @@ You can choose to:
 * **Change the reminder date** (and optionally the text), which is useful for recurring or postponed tasks
 
 This simple reminder system helps you stay organised and ensures nothing important slips through as you plan your schedules.
+
+## Navigation
+
+* Back to: [Database Menu](<msa-database-menu>)
+* Previous: [Public Talks](<msa-database-publictalks>)
+* Next: [Special Events](<msa-database-special-events>)

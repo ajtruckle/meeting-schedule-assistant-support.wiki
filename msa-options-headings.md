@@ -6,9 +6,7 @@ You can access this feature from:
 
 * **Options — Headings**
 
-***
-
-### **Headings Window**
+## **Headings Window**
 
 The Headings window lists every column that can appear on a schedule. Select a heading from the list to edit its text. Any changes you make will be reflected on printed and exported schedules, and saved with the schedule file if you choose to save it.
 

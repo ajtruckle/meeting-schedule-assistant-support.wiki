@@ -6,9 +6,7 @@ You can access this feature from:
 
 * **Options — Custom Assignments**
 
-***
-
-### **Custom Assignments Manager Window**
+## **Custom Assignments Manager Window**
 
 The Custom Assignments Manager displays all existing custom assignments in alphabetical order at the top of the window. Selecting one populates the edit boxes with its current details. Modify the text as required and press **Apply Changes** to save your edits.
 
@@ -25,9 +23,7 @@ Once a custom assignment has been added, it becomes available in the **Assignmen
 
 Figure 1: Custom Assignments Manager window.
 
-***
-
-### **Adding a New Assignment**
+## **Adding a New Assignment**
 
 Press **Add Assignment** to display the **Custom Assignment** dialog.
 
@@ -37,9 +33,7 @@ Briefly describe the duty in the **Description** box, and specify how the **colu
 
 Figure 2: Custom Assignment dialog — enter a description and report heading, then press OK to add the new assignment.
 
-***
-
-### **Changing Report Heading Alignment**
+## **Changing Report Heading Alignment**
 
 You can change the alignment of the assignment’s **column heading** by pressing the appropriate button just under the heading.
 
@@ -49,9 +43,7 @@ You can change the alignment of the assignment’s **column heading** by pressin
 
 After adjusting alignment, press **Apply Changes** as previously described.
 
-***
-
-### Saving Your Changes
+## Saving Your Changes
 
 **Note:** Make sure you dismiss the window by pressing **OK** to retain all your changes.
 

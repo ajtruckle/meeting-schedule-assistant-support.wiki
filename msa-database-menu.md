@@ -44,6 +44,10 @@ The [Field Ministry Manager](<msa-field-ministry-manager>) window allows you to 
 
 Detailed information about the [Public Talks](<msa-database-publictalks>) database. From here you can manage information about each outline.
 
+## **Reminders**
+
+Configure pop‑up [Reminders](<msa-options-reminders>) that integrate with the Meeting Editor to help you keep track of important tasks.
+
 ## Special Events
 
 The [Special Events Manager](<msa-database-special-events>) is a crucial tool for maintaining accurate and up-to-date information about special events within your congregation. Here’s why it matters:
@@ -52,12 +56,6 @@ The [Special Events Manager](<msa-database-special-events>) is a crucial tool fo
 * **Visual Indication on Calendars**: When you mark an event as “special,” it will be visually highlighted on the main calendars. Look out for **bold** fonts — those indicate special events. This helps you quickly identify and prioritize these important occasions.
 
 Remember, keeping the Special Events Manager accurate benefits both scheduling efficiency and overall organization.
-
-### **Reminders**
-
-Configure pop‑up [Reminders](<msa-options-reminders>) that integrate with the Meeting Editor to help you keep track of important tasks.
-
-### &nbsp;
 
 ## Report Viewer
 
