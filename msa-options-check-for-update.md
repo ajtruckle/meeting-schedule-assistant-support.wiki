@@ -73,15 +73,13 @@ The **Submit Workbook Request Statistics** checkbox is enabled only when **Check
 
 **Default setting:** *Unchecked.*
 
-If this option remains unchecked, a confirmation dialog appears each time you request workbook data, asking whether you want to submit anonymous statistics.
+If this option remains unchecked, a confirmation popup appears each time you request workbook data, asking whether you want to submit anonymous statistics.
 
-![Dialog prompt asking you to confirm that you want to submit anonymous statistics whenever you submit a request for workbook data.](<lib/DLG\_MWB\_SubmitData.png>)
+![Popup titled Meeting Schedule Assistant showing a message about submitting workbook request statistics. It explains that anonymous data is logged when requesting workbook data and offers Yes, No, and Stop displaying this message options, along with a Find out more link and a support email address.](<lib/DLG\_MWB\_SubmitData.png>)
 
-Figure 2: Confirmation dialog asking whether to submit anonymous workbook request statistics.
+Figure 2: Confirmation popup asking whether to submit anonymous workbook request statistics.
 
-**Figure 2:** Confirmation dialog shown when submitting workbook data without enabling automatic statistics submission.
-
-The dialog includes:
+The popup includes:
 
 * **Find out more** — Opens additional information about what data is collected.
 * **Stop displaying this message** — Prevents the prompt from appearing again.
