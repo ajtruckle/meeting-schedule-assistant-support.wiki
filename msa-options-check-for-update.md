@@ -38,8 +38,7 @@ When enabled, a dropdown list becomes available where you can choose how often t
 
 * **Every Day**
 * **Every Week**
-* **Ask before checking, once a week** &nbsp;
-
+* **Ask before checking, once a week**\
 The software will prompt you before performing the check.
 
 ### **Do not check for updates**
