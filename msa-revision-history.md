@@ -14,6 +14,7 @@
 * ![Image](<lib/IMG\_New.png>) Added a link to the **Center Cursor on Screen** utility under **Tools \> More Tools**
 * ![Image](<lib/IMG\_New.png>) Renamed **Backup Settings** and **Restore Settings** to [Backup](<msa-backup>) and [Restore](<msa-restore>) to better reflect that these commands apply to all program data, not just settings.
 * ![Image](<lib/IMG\_New.png>) Added [Start Live Chat…](<msa-help-menu#START\_LIVE\_CHAT>) to the Help menu, providing real‑time assistance through a Tawk.to chat window.
+* ![Image](<lib/IMG\_New.png>) Replaced the RSS Feed icon on the Social Icons Panel with a new Start Live Chat button, providing direct access to real‑time support via Tawk.to
 * ![Image](<lib/IMG\_New.png>) Completed a major review and restructuring of the **online help documentation**, including improved navigation, updated menu topics, and clearer explanations throughout
 * ![Image](<lib/IMG\_New.png>) Moved the [Reminders](<msa-options-reminders>) feature from the Options menu to the Database menu to better reflect that reminders are congregation data stored in the XML file.
 

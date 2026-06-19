@@ -1,6 +1,6 @@
 # Custom Date Formats
 
-Dates in reports are normally displayed using your computer’s **short date format**, as set in the **Regional settings**. However, you have full control over how dates appear by using custom formatting.
+Dates in reports normally follow your computer’s **short date format**, as defined in your Regional settings. However, Meeting Schedule Assistant also lets you fully customise how dates appear by using your own formatting codes.
 
 ![Custom date format](<lib/DLG\_DateFormat.png>)
 
@@ -10,19 +10,19 @@ Dates in reports are normally displayed using your computer’s **short date for
 
 To use a custom date format:
 
-1. Enable the **Use Custom Date** option.
-1. Enter a format string in the **edit box**, or select one of the **11 predefined formats** from the dropdown.
-1. You can edit any selected format. If you do, the dropdown will change to **User Defined**.
+1. Enable **Use Custom Date**.
+1. Enter a format string in the edit box, or choose one of the **11 predefined formats** from the dropdown.
+1. You can modify any predefined format. When you do, the dropdown automatically changes to **User Defined**.
 
-The format string can include special characters (format codes) for date parts, and any other text you enter will appear as-is in the output.
+Your format string can include special characters (format codes) that represent date parts. Any other characters you type will appear literally in the output.
 
 ## Format Codes
 
-There are **two sets of supported format codes**, depending on language and version.
+Meeting Schedule Assistant supports two sets of date format codes. The set available depends on your language and version.
 
 ### &#49;. Standard Format Codes (All Languages)
 
-These **percent-based (%) format codes** can be used with *all languages*.
+These percent‑based codes are supported in every language.
 
 | **Code** | **Description** |
 | --- | --- |
@@ -34,12 +34,12 @@ These **percent-based (%) format codes** can be used with *all languages*.
 | %m | Month with leading zero (01–12) |
 | %y | Last two digits of the year (00–99) |
 | %Y | Full year (e.g., 2025) |
-| %#d, %#m, %#y | Same as above but **without** leading zeros |
+| %#d, %#m, %#y | Same as above but without leading zeros |
 
 
 ### &#50;. Extended Format Codes
 
-The following **non-percent format codes** are supported starting in version 19.0.4. They provide a more intuitive formatting style similar to other common date formats.
+Available from **version 19.0.4** onward, these codes offer a more intuitive formatting style similar to other date‑formatting systems.
 
 | **Code** | **Description** |
 | --- | --- |
@@ -53,28 +53,20 @@ The following **non-percent format codes** are supported starting in version 19.
 | MMMM | Full month name |
 | y | Last digit of the year (0–9) |
 | yy | Last two digits of the year (00–99) |
-| yyyy | Full four-digit year |
+| yyyy | Full four‑digit year |
 
 
 ### Exceptions — Languages That Must Use Standard % Codes Only
 
-The extended format codes are **not** supported in the following languages. These languages must continue using the standard % codes:
+The extended format codes are **not supported** in the following languages. These languages must continue using the standard percent‑based codes:
 
-* Amharic
-* Arabic
-* Aukan
-* Cebuano
-* Chinese Simplified
-* Cibemba
-* Gun
-* Haitian Creole
-* Saramaccan
-* Sesotho (South Africa)
-* Sranantongo
+Amharic, Arabic, Aukan, Cebuano, Chinese Simplified, Cibemba, Gun, Haitian Creole, Saramaccan, Sesotho (South Africa), Sranantongo.
 
 ## Displaying Literal Text
 
-To show **literal characters** (e.g., labels or symbols) in your format:
+To include literal characters (such as labels or symbols) in your date format:
 
-* Wrap them in **single quotes** 'like this'.
-* To include a single quote in the output, use **two single quotes**: 'abc''bar' → abc'bar.
+* Wrap them in **single quotes**:\
+'like this'
+* To include a single quote in the output, use **two single quotes**:\
+'abc''bar' → abc'bar
