@@ -2,66 +2,102 @@
 
 ![Check For Update Settings](<lib/DLG\_SettingsUpdate1.png>)
 
-*Meeting Schedule Assistant* is updated on a regular basis with new features and bug fixes.You can stay informed about new versions in several ways:
+*Figure 1: The Check for Update settings page.*
 
-1. Signing up for the [Newsletter](<https://www.publictalksoftware.co.uk/newsletter-signup/> "target=\"\_blank\"").
-1. Subscribing to the [Whatsapp](<https://whatsapp.com/channel/0029VaUE6kX1CYoTVA5MNf43> "target=\"\_blank\"") channel.
-1. Subscribing to the [RSS](<https://www.publictalksoftware.co.uk/feed/> "target=\"\_blank\"") feed.
+The **Check for Update** settings control how Meeting Schedule Assistant looks for new versions of the software and whether it should also check for updated Meeting Workbook schedule data.
 
-In addition, you can configure the software to automatically check for new versions. The default setting is **Do not check for updates**.
+You can open this page from:
 
-![Notes Icon](<lib/IMG\_Note.png>)Tip: You can also [Check For Update](<msa-help-menu#CHECK\_FOR\_UPDATE>) manually from the **Help** menu
+* **Options → Settings → Check for Update**, or
+* **Toolbar → Settings**
 
-## Automatic Update Options
+Use this page to configure how often the application checks for program updates, whether to check for new schedule data, and whether anonymous workbook request statistics may be submitted. All settings on this page are saved with your application preferences.
 
-### Check automatically when application starts
+💡 **Tip:** You can also run **Check for Update** manually at any time from the **Help** menu.
 
-* Enables a dropdown list where you can choose how often to check for updates:
+## **Staying Informed**
 
-  * Every Day
-  * Every Week
+Meeting Schedule Assistant is updated regularly with new features and bug fixes.
 
-### Ask before checking, once a week
+You can stay informed about new versions in several ways:
 
-* The software will prompt you to confirm that you want to check for updates before proceeding.
+| **Source** | **Description** |
+| --- | --- |
+| [Newsletter](<https://www.publictalksoftware.co.uk/newsletter-signup/>) | Receive announcements and update notifications by email. |
+| [WhatsApp Channel](<https://whatsapp.com/channel/0029VaUE6kX1CYoTVA5MNf43>) | Get real‑time alerts and news directly on your mobile device. |
+| [News Feed](<msa-social-news>) | The built‑in News \& Articles panel displays the latest announcements and version releases. |
 
-### Do not check for updates
 
-* Select this option if you prefer not to automatically check for updates.
-* Note: When this option is selected, the **Check for Latest Schedule Information** setting (described below) will be disabled.
+## **Automatic Update Options**
 
-## Check for Latest Schedule Information
+**Check automatically when application starts**
 
-This option allows the software to periodically check if there are any updates to the meeting workbook schedule data.
+When enabled, a dropdown list becomes available where you can choose how often the software should check for updates:
 
-* The **Check for Latest Schedule Information** option becomes enabled when you select either:
+* **Every Day**
+* **Every Week**
+* **Ask before checking, once a week** &nbsp;
 
-  * **Check automatically when application starts**, or
-  * **Ask before checking, once a week**.
+The software will prompt you before performing the check.
 
-* If **Do not check for updates** is selected, this option will be disabled and cannot be checked.
-* **Default setting:** Unchecked.
+### **Do not check for updates**
 
-## Submit workbook request statistics
+Select this option if you prefer not to perform automatic update checks.
 
-This setting controls whether anonymous usage data is submitted when you request workbook data.
+When selected:
 
-* The **Submit Workbook Request Statistics** checkbox is only enabled when **Check for Latest Schedule Information** is checked.
-* **Default setting:** Unchecked.
+* No automatic update checks will occur.
+* The **Check for Latest Schedule Information** option (below) is disabled.
 
-If you leave this option unchecked, a popup window will appear each time you submit a workbook request, asking for permission to submit anonymous statistics:
+**Default setting:** *Do not check for updates.*
+
+## **Check for Latest Schedule Information**
+
+This option allows the software to periodically check whether newer Meeting Workbook schedule data is available.
+
+It becomes enabled only when:
+
+* **Check automatically when application starts** is selected, or
+* **Ask before checking, once a week** is selected.
+
+If **Do not check for updates** is chosen, this option is disabled.
+
+**Default setting:** *Unchecked.*
+
+## **Submit Workbook Request Statistics**
+
+This setting controls whether anonymous usage data is submitted when you request Meeting Workbook data.
+
+The **Submit Workbook Request Statistics** checkbox is enabled only when **Check for Latest Schedule Information** is turned on.
+
+**Default setting:** *Unchecked.*
+
+If this option remains unchecked, a confirmation dialog appears each time you request workbook data, asking whether you want to submit anonymous statistics.
 
 ![Dialog prompt asking you to confirm that you want to submit anonymous statistics whenever you submit a request for workbook data.](<lib/DLG\_MWB\_SubmitData.png>)
 
-* You can click **Find out more** in the dialog for additional details about the data submission.
-* You can also choose **Stop displaying this message** if you no longer want to be prompted.
+Figure 2: Confirmation dialog asking whether to submit anonymous workbook request statistics.
 
-### What information is submitted?
+**Figure 2:** Confirmation dialog shown when submitting workbook data without enabling automatic statistics submission.
 
-If you opt to submit workbook request statistics, the following anonymous information is sent:
+The dialog includes:
 
-* Date and time of the request.
-* Foreign-Language Group mode setting.
-* Application language.
-* Workbook language.
-* Application version.
+* **Find out more** — Opens additional information about what data is collected.
+* **Stop displaying this message** — Prevents the prompt from appearing again.
+
+### **What Information Is Submitted?**
+
+If you choose to submit workbook request statistics, the following **anonymous** information is sent:
+
+* Date and time of the request
+* Foreign‑Language Group mode setting
+* Application language
+* Workbook language
+* Application version
+
+No personal or identifiable information is ever included.
+
+## Navigation
+
+* Back to: [Settings](<msa-options-overview>)
+* Previous: [Automatic Backup](<msa-options-automatic-backup>)
