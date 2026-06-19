@@ -1,117 +1,121 @@
 # General
 
-![General settings](<lib/MAP\_DLG\_Options.png>)
+![Settings window showing the General tab with options for report mode, excluded custom assignments, user counts, date format, and schedule types. The left panel displays tabs for General, Email, Monthly Workbook Data, Automatic Backup, and Check for Update.](<lib/IMG\_Settings\_Window.png>)
 
-Use this dialogue to setup how *Meeting Schedule Assistant* will behave. It determines what information gets displayed on the schedules and how the schedule dates get calculated. All of these options also get saved with the schedules.
+Figure 1: The Settings window showing the General tab.
 
-![Note Icon](<lib/IMG\_Note.png>)Learn more about the available **Options** by looking through the rest of this help topic. Or, as an alternative, click on the option you are interested in on the screenshot above.
+You can open the **General** settings page in two ways:
+
+* **Options → Settings**
+* **Toolbar → Settings**
+
+The Settings window will open with the **General** tab selected by default.
+
+Use this page to control how Meeting Schedule Assistant displays information, calculates schedule dates, and handles assignment columns in the Assignments Editor. All settings on this page are saved with each schedule.
+
+💡 *Remember to press* **OK** *to save your changes. They’ll remain in effect until you modify your application settings again.*
 
 ## Report Mode
 
-You can select from several report modes.
+Select how Meeting Schedule Assistant creates your reports.
 
-![Report mode](<lib/DLG\_Options\_ReportMode.png>)
+* **Meeting** — Each row in the report represents a single meeting.
+* **Weekly** — Each row in the report represents one week.
 
-This determines what dates get generated on the reports. The default mode is **Meeting**, so each row in the report represents one meeting. In **Weekly** mode, each row in the report represents one week.
+The default mode is **Meeting**.
 
 ## First day of week
 
-![First day of week](<lib/DLG\_Options\_FirstDayWeek.png>)
+Choose which day your week begins on. The default is **Monday**.
 
-Use the dropdown list to choose which day is the first day of the **week**. The default is **Monday**.
-
-The days of the week listed are determined from the language you have selected. It is important to set these to the correct days, as they are used to calculate the right dates to show on the schedule that gets created.
+The list of days comes from the application’s interface language you’ve selected. This ensures dates are calculated and displayed correctly on the schedules you create.
 
 ## Date Format
 
-Customize how dates appear in the report:
+**Control how dates are displayed on your reports.**
 
-* **Use Custom Date** – Enable this to define a specific date format.
-* **Sample** – Shows a live preview.
-* **User Defined** – Becomes active when custom formatting is enabled.
+* **Use Custom Date** — Turn this on to specify a custom date format.
+* **Sample** — Displays a live preview of the current format.
+* **User Defined** — Lets you enter your own format when custom formatting is enabled.
 
-📅 Note: For more information on date formatting options, see the [**Custom Date Formats**](<msa-options-settings-dateformat>) help topic.
+For more information on available formatting codes, see the [Custom Date Formats](<msa-options-settings-dateformat>) help topic.
 
 ## Report Columns
 
-If you **never** have to deal with the **Platform** or **Platform Mike** assignments, then they can be **excluded** from the schedule by setting these options.These options are **checked** by default.
+Use these options to control which assignment columns appear in the **Assignments Editor** and how they behave on your schedules.
 
-| ![Report Columns](<lib/DLG\_Options\_ReportColumns.png>) All the **custom assignments** that you have added into the program through the [Custom Assignments](<msa-options-custom-assign>) manager are also listed here. |
-| --- |
+If your congregation does not use the **Platform** or **Platform Mike** assignments, you can disable them using the checkboxes provided. These options are enabled by default.
 
+All custom assignments you’ve added through the [Custom Assignments Manager](<msa-options-custom-assign>)&nbsp; are also listed here. Each assignment has its own column on the schedules, and you can choose where that column should be excluded using the **Exclude from** dropdown:
 
-You can exclude these assignments from any of the meetings on the schedule by using the dropdown list.
+* **None** — the assignment is included normally
+* **All Meetings** — the assignment does not appear in the Assignments Editor
+* **Midweek Meeting** — the assignment column is blank for midweek rows
+* **Weekend Meeting** — the assignment column is blank for weekend rows
 
-![Exclude from](<lib/DLG\_Options\_Exclude.png>)
+These settings help you tailor the Assignments Editor and your schedules to match the duties used in your congregation.
 
 ## Number of users / assignments
 
-Use these dropdown lists to select how many **microphone** users, **sound** users, **attendant** users and **cleaning** assignments you need.
+Use these dropdown lists to choose how many **Microphone**, **Sound**, **Attendant**, and **Cleaning** assignments your congregation needs. Each assignment type appears as its own column in the Assignments Editor and on the created schedules.
 
-![Number of Users](<lib/DLG\_Options\_NumUsers.png>)
+### **Available ranges**
 
-You can choose from:
+| **Assignment Type** | **Allowed Range** |
+| --- | --- |
+| Sound Users | &#48;–4 |
+| Microphone Users | &#48;–6 |
+| Attendants | &#48;–4 |
+| Cleaning Assignments | &#48;–2 |
 
-* &#48; to 4 sound users
-* &#48; to 6 microphone users
-* &#48; to 4 attendants
-* &#48; to 2 cleaning assignments
-
-This seems to be adequate for most congregations needs.
-
-These setting determine how many columns are displayed on the schedule for the **Microphone**, **Sound**, **Attendant** and **Cleaning** assignments. The default settings are 2 microphone users, 1 sound user, 1 attendant and 1 cleaning.
 
 ## Show Notes
 
-Set this option if you want to have your **notes** shown by default for every new schedule you produce.
-
-![Image](<lib/DLG\_Options\_ShowNotes.png>)
+Enable this option if you want the **Notes row** to appear by default on every new schedule you create. The Notes row is the final merged row across all columns on the schedule.
 
 ## Offline Help Documentation
 
-*Meeting Schedule Assistant* uses [online](<https://help-msa.publictalksoftware.co.uk> "target=\"\_blank\"") help documentation by default. This is to keep the setup file size down. However this does mean that you will need a connection to the internet for using the help system.
+By default, Meeting Schedule Assistant uses [online help documentation](<https://www.publictalksoftware.co.uk/help-msa/> "target=\"\_blank\"") to keep the setup file size small.
 
-![Image](<lib/DLG\_Options\_OfflineHelp.png>)
+This means you’ll need an internet connection to access the help system.
 
-Set this option if you prefer to make the help documentation available **offline**. The application will download a setup from the website and install the documentation (which is in CHM format).
+Enable this option if you prefer to have the help available **offline**.
+
+When selected, the application downloads and installs the help file (in **CHM format**) from the website so it can be viewed without an internet connection.
+
+💡 Did you know? The help documentation is also available as a [GitHub Wiki](<https://github.com/ajtruckle/meeting-schedule-assistant-support/wiki> "target=\"\_blank\""), and a PDF version can be provided on request.
 
 ## Display Tooltips
 
-Context help is provided through **tooltips**. These can be switched off using this option. They are displayed by default.
-
-![Image](<lib/DLG\_Options\_Tooltips.png>)
-
-![Note Icon](<lib/IMG\_Note.png>)Tooltips are of limited use. Many new features do not have them. This was to keep the amount of translations to a minimum.
+Tooltips provide brief context help when you hover over controls in the application. They are enabled by default, but you can turn them off using this option if you prefer not to see them.
 
 ## Schedule Types
 
-These hold their own copy of the **programs settings**. They are designed to help you to quickly customise how Meeting Schedule Assistant behaves. These are also included when you perform a [backup](<msa-backup>) or [restore](<msa-restore>) of the Meeting Schedule Assistant settings.
+Schedule Types store their own copy of the program’s settings. They let you quickly customise how Meeting Schedule Assistant behaves for different assignment workflows. Each type is included when you perform a [Backup](<msa-backup>) or [Restore](<msa-restore>) of your settings.
 
 ![Schedule Types](<lib/DLG\_Options\_ScheduleTypes.png>)
 
-### Load
+Figure 2: Example of the Schedule Types panel in Meeting Schedule Assistant.
 
-You must select a schedule type from the dropdown list (the default is always listed first) before you will be able to load it. Once it has been loaded, it becomes the **active** schedule type. All changes made to the program will be associated with this schedule type.
+| **Control** | **Description** |
+| --- | --- |
+| **Load** | Select a schedule type from the dropdown list (the default is always listed first) and click **Load**. The selected type becomes active, and all changes you make will apply to it. |
+| **Save As** | Enter a description for the new schedule type before saving. Saving makes it active, and all subsequent changes are associated with it. Duplicate descriptions are not allowed. |
+| **Delete** | Removes the currently selected schedule type. You cannot delete the default type. A confirmation prompt appears because this action cannot be undone. |
 
-### Save As
-
-You must enter a **description** for the new schedule type before it can be saved. Saving a new schedule type will make it active. All changes made to the program will be associated with this schedule type. You are not allowed to duplicate a schedule type description.
-
-### Delete
-
-Press this button to delete the currently selected schedule type from the program. Note that you are not allowed to delete the default schedule type. You are asked to confirm your actions because this operation can't be undone.
 
 ## Set File Associations
 
-*Meeting Schedule Assistant* is available as both **32 bit** and **64 bit** versions.
+Meeting Schedule Assistant is available in both **32‑bit** and **64‑bit** editions.
 
-![Image](<lib/DLG\_Options\_BTN\_SET\_FILE\_ASSOCIATIONS.png>)
+The software uses two file types:
 
-The software uses two types of files:
+| **File Type** | **Description** |
+| --- | --- |
+| **MWB** | Meeting Workbook Schedule — used by the **Meeting Editor** |
+| **SRR** | Assignments Rota — used by the **Assignments Editor** |
 
-* **MWB** — Meeting Workbook Schedule (used by the [Meeting Editor](<mwb-editor-overview>))
-* **SRR** — Assignments Rota (used by the [Assignments Editor](<srr-editor>))
 
-If you decide to start using the other bit edition then you can click this button to update the file associations.
+If you switch to a different edition of the program, click **Set File Associations** to update which version opens these files.
 
-![Note Icon](<lib/IMG\_Note.png>)Make sure you press the OK button to save your changes to the application settings. They will be retained until you adjust them again.
+💡 *Remember to press* **OK** *to save your changes. They’ll remain in effect until you modify your application settings again.*

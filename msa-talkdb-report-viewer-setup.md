@@ -69,10 +69,10 @@ The report has been designed for two main reasons:
 
 ## Date Format
 
-Customize how dates appear in the report:
+**Control how dates are displayed on your reports.**
 
-* **Use Custom Date** – Enable this to define a specific date format.
-* **Sample** – Shows a live preview.
-* **User Defined** – Becomes active when custom formatting is enabled.
+* **Use Custom Date** — Turn this on to specify a custom date format.
+* **Sample** — Displays a live preview of the current format.
+* **User Defined** — Lets you enter your own format when custom formatting is enabled.
 
-📅 Note: For more information on date formatting options, see the [**Custom Date Formats**](<msa-options-settings-dateformat>) help topic.
+For more information on available formatting codes, see the [Custom Date Formats](<msa-options-settings-dateformat>) help topic.

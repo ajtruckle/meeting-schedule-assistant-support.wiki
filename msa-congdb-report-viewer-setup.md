@@ -55,13 +55,13 @@ The **date range** determines how much information is included from the **assign
 
 ## Date Format
 
-Customize how dates appear in the report:
+**Control how dates are displayed on your reports.**
 
-* **Use Custom Date** – Enable this to define a specific date format.
-* **Sample** – Shows a live preview.
-* **User Defined** – Becomes active when custom formatting is enabled.
+* **Use Custom Date** — Turn this on to specify a custom date format.
+* **Sample** — Displays a live preview of the current format.
+* **User Defined** — Lets you enter your own format when custom formatting is enabled.
 
-📅 Note: For more information on date formatting options, see the [**Custom Date Formats**](<msa-options-settings-dateformat>) help topic.
+For more information on available formatting codes, see the [Custom Date Formats](<msa-options-settings-dateformat>) help topic.
 
 | Selection list The information displayed in the list depends upon the selected [report mode](<msa-congdb-report-viewer-setup#REPORT\_MODE>). Select which **congregations** / **talk numbers** to include in the report. ![Congregation database report setup - selection list](<lib/DLG\_CongDB\_Setup\_SelectionListCheck.png>) Check All Press this button to automatically **check all** the entries in the list. Uncheck All Press this button to automatically **uncheck** **all** highlighted entries in the selection list box. |
 | --- |
