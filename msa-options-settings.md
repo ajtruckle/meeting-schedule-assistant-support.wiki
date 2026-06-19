@@ -119,3 +119,8 @@ The software uses two file types:
 If you switch to a different edition of the program, click **Set File Associations** to update which version opens these files.
 
 💡 *Remember to press* **OK** *to save your changes. They’ll remain in effect until you modify your application settings again.*
+
+## Navigation
+
+* Back to: [Settings](<msa-options-overview>)
+* Next: [Email](<msa-options-email>)

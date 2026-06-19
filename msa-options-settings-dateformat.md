@@ -70,3 +70,7 @@ To include literal characters (such as labels or symbols) in your date format:
 'like this'
 * To include a single quote in the output, use **two single quotes**:\
 'abc''bar' → abc'bar
+
+## Navigation
+
+* Back to: [General](<msa-options-settings>)
