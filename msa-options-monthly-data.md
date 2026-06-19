@@ -1,28 +1,55 @@
 # Monthly Workbook Data
 
-![Monthly Workbook Data](<lib/DLG\_MonthlyWorkbookData1.png>)
+![Settings window showing the Monthly Workbook Data tab with a checked box labeled Automatically send monthly workbook data by email, a folder path field labeled Location for created ZIP files, and a browse button. The left panel displays other tabs: General, Email, Monthly Workbook Data, Automatic Backup, and Check For Update.](<lib/DLG\_MonthlyWorkbookData1.png>)
 
-![Notes Icon](<lib/IMG\_Note.png>)These settings are only useful to our monthly [volunteers](<mwb-editor-data-volunteering>).
+Figure 1: The Monthly Workbook Data settings page.
 
-![Settings](<lib/DLG\_MonthlyWorkbookData2.png>)
+The **Monthly Workbook Data** settings are used by congregations that submit workbook schedule information each month. These options are primarily intended for **Monthly Data Volunteers**.
 
-## Automatically send monthly workbook data by email
+You can open the **Monthly Workbook Data** settings page in two ways:
 
-Set this option if you would like the application to **automatically send an email** with your updated data to me (you can still do it *manually* if you prefer). But there are benefits to using this automated approach.
+* **Options → Settings**
+* **Toolbar → Settings**
 
-![Notes Icon](<lib/IMG\_Note.png>)It is assumed that you have already had a look at the [Email settings](<msa-options-email>) window and configured it correctly.
+After opening the Settings window, select the **Monthly Workbook Data** tab.
 
-## Location for created ZIP files
+## **Automatically Send Monthly Workbook Data by Email**
 
-Use the **browse** button to specify the **folder** where to keep a copy of all the **ZIP** files that are automatically sent by email. I suggest you use a cloud drive like *OneDrive* or *DropBox*. This way you also have a copy of your files remotely.
+Enable this option if you would like Meeting Schedule Assistant to automatically send your updated workbook data by email each month.
 
-The ZIP files have a specific *file name* to assist you with archiving:
+You can still send the data manually if you prefer, but the automated method is more reliable and ensures your information is submitted on time.
 
-**MWBData\_XXX\_YYYY\_MM\_DD\_YYYY\_MM\_DD.ZIP**
+💡 **Note:** Before enabling this feature, make sure you have already configured the [Email](<msa-options-email>) settings correctly.
 
-| **XXX** | Language Code |
+## **Location for Created ZIP Files**
+
+Use the **Browse** button to choose the folder where Meeting Schedule Assistant should store the ZIP files it creates.
+
+These ZIP files contain the exported workbook data that is sent by email.
+
+For safety and convenience, it is recommended to choose a **cloud‑based folder** such as OneDrive or Dropbox. This ensures you always have a remote copy of your submitted files.
+
+### **ZIP File Naming Format**
+
+Each exported file uses a structured filename to help with archiving:
+
+MWBData\_XXX\_YYYY\_MM\_DD\_YYYY\_MM\_DD.ZIP
+
+| **Component** | **Meaning** |
 | --- | --- |
+| **XXX** | Language code |
 | **YYYY\_MM\_DD** | First Monday on the schedule |
 | **YYYY\_MM\_DD** | Last Monday on the schedule |
 
 
+This naming format makes it easy to identify the language and date range covered by each submission.
+
+## **Related Topics**
+
+* [Monthly Workbook Data - Volunteering](<mwb-editor-data-volunteering>)
+
+## Navigation
+
+* Back to: [Settings](<msa-options-overview>)
+* Previous: [Email](<msa-options-email>)
+* Next: [Automatic Backup](<msa-options-automatic-backup>)
