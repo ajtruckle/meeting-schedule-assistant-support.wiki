@@ -21,7 +21,7 @@ After opening the Settings window, select the **Email** tab.
 
 The Email tab allows you to configure how Meeting Schedule Assistant connects to your email provider so it can send automated messages on your behalf. The layout mirrors the Microsoft Outlook Email Account page, so many users will find it familiar.
 
-## About Email Configuration
+### About Email Configuration
 
 Before proceeding, please note that email connection settings vary between providers.\
 Your email service provider should supply the correct server names, ports, and security requirements.
@@ -71,18 +71,12 @@ Figure 2: Server Information panel
 
 Enter your username and password.
 
-**Important:** Gmail users must still enter a password, but it is **not used**.\
+**⚠️ Important:** Gmail users must still enter a password, but it is **not used**.\
 Gmail connections use OAuth2 tokens instead.
 
 ## Step 5 — Test Account Settings
 
-Click **Test Account Settings** to verify your configuration.
-
-If successful, you will see:
-
-*All tests completed successfully.*
-
-A test email should appear in your inbox.
+Click **Test Account Settings** to verify your configuration, and if everything is set up correctly, a popup message will confirm that *All tests completed successfully* and a test email will appear in your inbox.
 
 💡 **Tip:** Monthly Workbook Data volunteers should also review the **Monthly Workbook Data** settings.
 
