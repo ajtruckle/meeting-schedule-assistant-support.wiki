@@ -47,21 +47,17 @@ For all other email providers, continue to Step 3.
 
 Specify your outgoing mail server and encryption type.
 
-Common SMTP settings (subject to change):
+The table below shows the common SMTP settings for popular providers, along with the default values used when no provider‑specific settings are supplied.
 
-| **Provider** | **SMTP Server** | **Port** | **Encryption** |
+| **Setting** | **Hotmail / Outlook** | **Yahoo** | **Default Value** |
 | --- | --- | --- | --- |
-| Hotmail/Outlook | smtp.live.com | &#53;87 | SSL/TLS |
-| Yahoo | smtp.mail.yahoo.com | &#52;65 | SSL/TLS |
+| SMTP Server | smtp.live.com | smtp.mail.yahoo.com | (blank) |
+| Port | &#53;87 | &#52;65 | &#50;5 |
+| Encryption | SSL/TLS | SSL/TLS | None |
+| Server Timeout | (user‑defined) | (user‑defined) | &#51;0 seconds |
 
 
-Default values:
-
-* Encryption: **None**
-* Port: **25**
-* Server timeout: **30 seconds** (adjustable up to 10 minutes)
-
-💡 **Tip:** Yahoo users must enable [Allow apps that use less secure sign in](<https://help.yahoo.com/kb/SLN27791.html?guccounter=1> "target=\"\_blank\"") in their Yahoo Account Security settings.
+⚠️ **Important:** Yahoo users must enable [Allow apps that use less secure sign in](<https://help.yahoo.com/kb/SLN27791.html?guccounter=1> "target=\"\_blank\"") in their Yahoo Account Security settings.
 
 ![Server Information panel showing example Gmail configuration with smtp.gmail.com, port 587, SSL/TLS encryption, and a 1‑minute timeout.](<lib/DLG\_Email\_ServerInfo.png>)
 
