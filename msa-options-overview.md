@@ -17,23 +17,23 @@ You can access this feature from:
 
 The Settings window is a tabbed interface that groups related options into separate tabs. Each tab controls a different aspect of how Meeting Schedule Assistant behaves, allowing you to tailor the application to your congregation’s needs and workflow.
 
-## General
+### General
 
 Controls the overall behaviour of Meeting Schedule Assistant, including report mode, excluded custom assignments, user counts, date format, and schedule types.
 
-## Email
+### Email
 
 Allows Monthly Data Volunteers to configure automatic emailing of exported data ZIP archives.
 
-## Monthly Workbook Data
+### Monthly Workbook Data
 
 Specifies where the Meeting Editor saves exported data ZIP archives and whether they should be emailed automatically.
 
-## Automatic Backup
+### Automatic Backup
 
 Configures automatic backups to help with disaster recovery and long‑term data protection.
 
-## Check for Update
+### Check for Update
 
 Controls how often the application checks for new versions and whether it should also check for updated Meeting Workbook schedule data.
 
