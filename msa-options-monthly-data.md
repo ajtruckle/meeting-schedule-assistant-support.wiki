@@ -48,7 +48,7 @@ This naming format makes it easy to identify the language and date range covered
 
 ## **Related Topics**
 
-* [Monthly Workbook Data - Volunteering](<mwb-editor-data-volunteering>)
+* [Monthly Workbook Data - Volunteering](<mwb-editor-data-volunteering>) — How volunteers submit workbook information
 
 ## Navigation
 
