@@ -4,10 +4,6 @@
 
 *Figure 1: The Email settings window*
 
-# Email Settings
-
-*Figure 1: The Email settings window.*
-
 Email features have been part of Meeting Schedule Assistant since version 17.2.4. They are primarily used by Monthly Workbook Data volunteers to automatically send their updated data files each month by email.
 
 💡 **Tip:** Gmail users must follow the Google‑specific setup instructions before configuring the settings on this page.
