@@ -8,6 +8,10 @@ The **Automatic Backup** settings allow Meeting Schedule Assistant to create bac
 
 💡 **Important:** Click **Apply Changes** to activate any modifications you make to the automatic backup settings.
 
+## **Using the Automatic Backup Settings**
+
+Use this page to configure what information is backed up, how backups are triggered, how often reminders appear, and where your backup files are stored. All settings on this page are saved with your application preferences.
+
 ## **Accessing the Automatic Backup Settings**
 
 You can open the **Automatic Backup** settings page in two ways:
