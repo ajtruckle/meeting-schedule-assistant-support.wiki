@@ -1,12 +1,18 @@
 # Custom Assignments
 
+![Custom Assignments Manager Window](<lib/DLG\_CustomAssignManager.png>)
+
+Figure 1: The Custom Assignments Manager window.
+
 Custom assignments allow you to add new assignment types that are not included by default in Meeting Schedule Assistant. This is useful when your congregation has additional duties that need to appear on schedules.
+
+## How to Access
 
 You can access this feature from:
 
 * **Options — Custom Assignments**
 
-## **Custom Assignments Manager Window**
+## **Using the Custom Assignments Manager**
 
 The Custom Assignments Manager displays all existing custom assignments in alphabetical order at the top of the window. Selecting one populates the edit boxes with its current details. Modify the text as required and press **Apply Changes** to save your edits.
 
@@ -18,10 +24,6 @@ Each custom assignment includes:
 You can also choose the alignment of the assignment heading as it appears on the report.
 
 Once a custom assignment has been added, it becomes available in the **Assignments Editor**, where it appears as a new column. You can then use the **Publishers Database Manager** to specify who can perform that duty.
-
-![Custom Assignments Manager Window](<lib/DLG\_CustomAssignManager.png>)
-
-Figure 1: The Custom Assignments Manager window.
 
 ## **Adding a New Assignment**
 

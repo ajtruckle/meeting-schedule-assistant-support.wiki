@@ -6,7 +6,7 @@
 
 The **Check for Update** settings control how Meeting Schedule Assistant checks for new versions of the software and whether it should also look for updated Meeting Workbook schedule data.
 
-## **Accessing the Check for Update Settings**
+## **How to Access**
 
 You can open the **Check for Update** settings page in two ways:
 

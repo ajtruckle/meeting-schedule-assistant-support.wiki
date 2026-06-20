@@ -6,7 +6,7 @@ Figure 1: The Headings window.
 
 Use this window to control the default report title and column headings that appear on new schedules. These headings are used throughout the Assignments Editor, where they form the column titles on the generated schedule.
 
-## **Accessing the Heading Window**
+## **How to Access**
 
 You can access this feature from:
 

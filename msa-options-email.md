@@ -8,7 +8,7 @@ Email features have been part of Meeting Schedule Assistant since version 17.2.4
 
 💡 **Tip:** Gmail users must follow the Google‑specific setup instructions before configuring the settings on this page.
 
-## Accessing the Email Settings
+## **How to Access**
 
 You can access this feature from:
 

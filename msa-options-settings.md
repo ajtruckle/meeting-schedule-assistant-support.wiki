@@ -4,7 +4,7 @@
 
 Figure 1: The Settings window showing the General tab.
 
-## **Accessing the General Settings**
+## **How to Access**
 
 You can open the **General** settings page in two ways:
 

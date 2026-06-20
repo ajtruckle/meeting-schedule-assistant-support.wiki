@@ -6,7 +6,7 @@ Figure 1: The Monthly Workbook Data settings page.
 
 The **Monthly Workbook Data** settings are used by congregations that submit workbook schedule information each month. These options are primarily intended for **Monthly Data Volunteers**.
 
-## **Accessing the Monthly Workbook Data Settings**
+## **How to Access**
 
 You can open the **Monthly Workbook Data** settings page in two ways:
 
@@ -14,6 +14,10 @@ You can open the **Monthly Workbook Data** settings page in two ways:
 * **Toolbar → Settings**
 
 After opening the Settings window, select the **Monthly Workbook Data** tab.
+
+## Using the Monthly Workbook Data Settings
+
+This tab contains options for managing how workbook schedule information is exported and submitted each month. It also includes settings for automatic email submission and the location where ZIP files are stored.
 
 ## **Automatically Send Monthly Workbook Data by Email**
 
