@@ -1,65 +1,104 @@
 # Email
 
-![Email settings](<lib/MAP\_DLG\_Email.png>)
+![Settings window showing the Email tab. The User Information section displays the dummy name Lorem Ipsum and email address lorem.ipsum@gmail.com. The Connect to Google checkbox is unchecked, and a Revoke button with a yellow key icon appears beside it. Below are sections for Server Information and Logon Information, both with empty fields. The Server Timeouts slider is set to 30 seconds. At the bottom are buttons OK, Cancel, and Help, with a Test Account Settings button to the right.](<lib/MAP\_DLG\_Email.png>)
 
-![Note Icon](<lib/IMG\_Note.png>)Learn more about **Email Settings** by looking through the rest of this help topic. Or, as an alternative, click on the option you are interested in on the screenshot above.
+*Figure 1: The Email settings window*
 
-**Email** features have been a part of *Meeting Schedule Assistant* since version 17.2.4. At the moment they are used by the monthly MWB [volunteers](<mwb-editor-data-volunteering>). It allows them to automatically send me their updated data files each month by email.
+# Email Settings
 
-![Note Icon](<lib/IMG\_Note.png>)GMail users\! Do you have a Gmail email address? Then it is important that you follow the steps outlined [here](<msa-options-email-google>) first. Then you can proceed as described in this help topic.
+*Figure 1: The Email settings window.*
 
-I have replicated most of the setting on the [Microsoft Outlook Email Account](<https://support.office.com/en-us/article/add-an-email-account-to-outlook-6e27792a-9267-4aa4-8bb6-c84ef146101b> "target=\"\_blank\"") page. So hopefully most of this will look familiar to you. Please note that it is beyond my help to support you with your email connection settings. Your **email service provider** should be able to supply you with whatever you require.
+Email features have been part of Meeting Schedule Assistant since version 17.2.4. They are primarily used by Monthly Workbook Data volunteers to automatically send their updated data files each month by email.
 
-## Step 1
+💡 **Tip:** Gmail users must follow the Google‑specific setup instructions before configuring the settings on this page.
 
-Type in your **name** and **email address**. This information will be used when sending the emails on your behalf.
+## Accessing the Email Settings
 
-![User Information](<lib/DLG\_Email\_UserInfo.png>)
+You can access this feature from:
 
-## Step 2
+* **Options → Settings**
+* **Toolbar → Settings**
 
-Do you have a Google Email address? Then you will need to set the **Connect to Google** option and press the **Authorise** button. This [help topic](<msa-options-email-google>) provides more information about the authorization process. Proceed to [Step 5](<msa-options-email#TEST\_ACCOUNT\_SETTINGS>) when you are ready.
+After opening the Settings window, select the **Email** tab.
 
-For all **other email accounts** you will need to supply the **Server Information** and **Logon Information**.
+## Using the Email Settings
 
-## Step 3
+The Email tab allows you to configure how Meeting Schedule Assistant connects to your email provider so it can send automated messages on your behalf. The layout mirrors the Microsoft Outlook Email Account page, so many users will find it familiar.
 
-Specify your **outgoing mail server** and **encrypted connection type**.
+## About Email Configuration
 
-![Server Information](<lib/DLG\_Email\_ServerInfo.png>)
+Before proceeding, please note that email connection settings vary between providers.\
+Your email service provider should supply the correct server names, ports, and security requirements.
 
-Here are some popular ones (subject to change):
+## Step 1 — User Information
 
-| **Email Service Provider** | **SMTP Mail Server** | **Port** | **Encryption Type** |
+Enter your name and email address.\
+This information is used when Meeting Schedule Assistant sends emails on your behalf.
+
+## Step 2 — Google Email Users
+
+If you use a **Gmail** address:
+
+* Enable **Connect to Google**
+* Click **Authorise**
+* Follow the Google OAuth2 process described in the Google Email child topic
+
+After authorisation, skip to **Step 5**.
+
+For all other email providers, continue to Step 3.
+
+## Step 3 — Server Information
+
+Specify your outgoing mail server and encryption type.
+
+Common SMTP settings (subject to change):
+
+| **Provider** | **SMTP Server** | **Port** | **Encryption** |
 | --- | --- | --- | --- |
-| Hotmail/Outlook | smtp.live.com | &#53;87 | SSL/TSL |
-| Yahoo | smtp.mail.yahoo.com | &#52;65 | SSL/TSL |
+| Hotmail/Outlook | smtp.live.com | &#53;87 | SSL/TLS |
+| Yahoo | smtp.mail.yahoo.com | &#52;65 | SSL/TLS |
 
 
-These are the default settings:
+Default values:
 
 * Encryption: **None**
 * Port: **25**
-* Server time out: **30 seconds** (You can change this in *10 second intervals* up to a maximum of **10 minutes**.)
+* Server timeout: **30 seconds** (adjustable up to 10 minutes)
 
-Please check with your email service provider if you are unsure about what settings to use.
+💡 **Tip:** Yahoo users must enable [Allow apps that use less secure sign in](<https://help.yahoo.com/kb/SLN27791.html?guccounter=1> "target=\"\_blank\"") in their Yahoo Account Security settings.
 
-![Note Icon](<lib/IMG\_Note.png>)Yahoo users need to log into their Yahoo account and go to the Account Security page. Then enable the option [Allow apps that use less secure sign in](<https://help.yahoo.com/kb/SLN27791.html?guccounter=1> "target=\"\_blank\"").
+![Server Information panel showing example Gmail configuration with smtp.gmail.com, port 587, SSL/TLS encryption, and a 1‑minute timeout.](<lib/DLG\_Email\_ServerInfo.png>)
 
-## Step 4
+Figure 2: Server Information panel
 
-Provide your **username** and **password**.
+## Step 4 — Logon Information
 
-![Logon Information](<lib/DLG\_Email\_LogonInfo.png>)
+Enter your username and password.
 
-Please be aware that the password is **NOT** used for *GMail* users. You should still specify it, but for GMail users the application will connect using a **OAuth2** token. See [here](<msa-options-email-google>) for more details.
+**Important:** Gmail users must still enter a password, but it is **not used**.\
+Gmail connections use OAuth2 tokens instead.
 
-## Step 5
+## Step 5 — Test Account Settings
 
-Finally, press ![Test Account Settings Button](<lib/DLG\_Email\_BTN\_TEST\_ACCOUNT.png>) to **verify** your settings. An error log is displayed if any problems occur. Otherwise, if all is well, you will see this message:
+Click **Test Account Settings** to verify your configuration.
 
-![All tests completed successfully](<lib/DLG\_Email\_Message.png>)
+If successful, you will see:
 
-If you look in your email in-box you should hopefully received a test email.
+*All tests completed successfully.*
 
-![Note Icon](<lib/IMG\_Note.png>)If you are a [volunteer](<mwb-editor-data-volunteering>) then you should also have a look at the [Monthly Workbook Data](<msa-options-monthly-data>) settings.
+A test email should appear in your inbox.
+
+💡 **Tip:** Monthly Workbook Data volunteers should also review the **Monthly Workbook Data** settings.
+
+## Related Topics
+
+* [Google Email Authorization](<msa-options-email-google>) (child topic)
+* [Monthly Workbook Data](<msa-options-monthly-data>)
+* [Automatic Backup](<msa-options-automatic-backup>)
+* [Check For Update](<msa-options-check-for-update>)
+
+## Navigation
+
+* Back to: [Settings](<msa-options-overview>)
+* Previous: [General](<msa-options-settings>)
+* Next: [Monthly Workbook Data](<msa-options-monthly-data>)
