@@ -4,12 +4,16 @@
 
 Figure 1: The Settings window showing the General tab.
 
+## **Accessing the General Settings**
+
 You can open the **General** settings page in two ways:
 
 * **Options → Settings**
 * **Toolbar → Settings**
 
 The Settings window will open with the **General** tab selected by default.
+
+## Using the General Settings
 
 Use this page to control how Meeting Schedule Assistant displays information, calculates schedule dates, and handles assignment columns in the Assignments Editor. All settings on this page are saved with each schedule.
 

@@ -6,6 +6,8 @@ Figure 1: The Monthly Workbook Data settings page.
 
 The **Monthly Workbook Data** settings are used by congregations that submit workbook schedule information each month. These options are primarily intended for **Monthly Data Volunteers**.
 
+## **Accessing the Monthly Workbook Data Settings**
+
 You can open the **Monthly Workbook Data** settings page in two ways:
 
 * **Options → Settings**

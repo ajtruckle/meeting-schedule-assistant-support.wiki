@@ -1,18 +1,20 @@
 # Headings
 
-Use this window to control the default report title and column headings that appear on new schedules. These headings are used throughout the **Assignments Editor**, where they form the column titles on the generated schedule.
+![Headings](<lib/DLG\_Headings.png>)
+
+Figure 1: The Headings window.
+
+Use this window to control the default report title and column headings that appear on new schedules. These headings are used throughout the Assignments Editor, where they form the column titles on the generated schedule.
+
+## **Accessing the Heading Window**
 
 You can access this feature from:
 
 * **Options — Headings**
 
-## **Headings Window**
+## Using the Headings Window
 
 The Headings window lists every column that can appear on a schedule. Select a heading from the list to edit its text. Any changes you make will be reflected on printed and exported schedules, and saved with the schedule file if you choose to save it.
-
-![Headings](<lib/DLG\_Headings.png>)
-
-Figure 1: The Headings window.
 
 ## **Report Title**
 

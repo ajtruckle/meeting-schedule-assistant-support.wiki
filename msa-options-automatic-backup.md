@@ -1,42 +1,73 @@
 # Automatic Backup
 
-![Automatic backup settings](<lib/DLG\_AutomaticBackup.png>)
+![Settings window showing the Automatic Backup tab with sections for What to backup, How to backup, and Where to backup. The selected options are Only make an essential backup when the program shuts down and Prompt the user when the program shuts down. A dropdown menu shows Never prompt to backup, and the backup folder path is F:\\My Backups\\MSA. The left panel displays other tabs: General, Email, Monthly Workbook Data, Automatic Backup, and Check For Update.](<lib/DLG\_AutomaticBackup.png>)
 
-*Meetings Schedule Assistant* has always allowed you to perform a full backup using the [Backup Settings](<msa-backup>) feature. However, this puts the responsibility on the **user** to **remember** to manually backup the settings from time to time. It is all too easy to forget\! Before you know it, you are in a disaster recovery situation and don't have all the schedule changes that you had arranged yesterday\!
+*Figure 1: The Automatic Backup settings page.*
 
-The **Automatic Backup** facility helps you avoid such situations (if it is set up properly and maintained). There are **three** main steps involved:
+The **Automatic Backup** settings allow Meeting Schedule Assistant to create backups of your data automatically, helping you avoid data loss and ensuring your schedules and preferences are safely preserved.
 
-* [What to backup](<msa-options-automatic-backup#WHAT\_TO\_BACKUP>)
-* [How to backup](<msa-options-automatic-backup#HOW\_TO\_BACKUP>)
-* [Where to backup](<msa-options-automatic-backup#WHERE\_TO\_BACKUP>)
+💡 **Important:** Click **Apply Changes** to activate any modifications you make to the automatic backup settings.
 
-![Notes Icon](<lib/IMG\_Note.png>)You need to click **Apply Changes** to **activate** your changes to the backup feature.
+## **Accessing the Automatic Backup Settings**
 
-## What to backup
+You can open the **Automatic Backup** settings page in two ways:
 
-The first thing to do is to decide **what information** you would like to get backed up on an **automatic** basis.
+* **Options → Settings**
+* **Toolbar → Settings**
 
-There are three settings to choose from:
+After opening the Settings window, select the **Automatic Backup** tab.
 
-* **Don't perform any backup when the program shuts down**
+## **What to Back Up**
+
+Choose what information Meeting Schedule Assistant should include when performing an automatic backup:
+
+* **Don’t perform any backup when the program shuts down**
 * **Make a complete backup when the program shuts down**
 * **Only make an essential backup when the program shuts down**
 
-In is entirely up to you as to what you want to back up. One suggestion is that you use the third option. This way you always have your critical information backed up. Then, whenever you make changes to the system (e.g. install updated S-89 Slip templates) you can perform a complete backup instead. Whatever works for you.
+A practical approach is to use **Only make an essential backup** for everyday use, then perform a **complete backup** manually when making major changes (for example, updating **S‑89 Slip templates**).
 
-## How to backup
+## **How to Back Up**
 
-Next, you decide **how** you want the backup to be performed. You can choose from:
+Decide how Meeting Schedule Assistant should trigger the backup process:
 
 * **Perform automatically when the program is shut down**
 * **Prompt the user when the program is shut down**
 
-The latter might be the best choice because there may be times when you start up *Meeting Schedule Assistant* to review details and don't actually make any changes. Thus, the latter option makes it a **flexible automatic backup**. best of both worlds\!
+Prompting is often the best choice if you sometimes open the application just to review details without making changes.
 
-| In addition, the **Automatic Backup** feature can prompt you to backup at **regular intervals**. The available choices are: **Never prompt to backup** **Prompt to backup every day** **Prompt to backup once a week** **Prompt to backup once a month** This is useful for those of you who like to keep *Meeting Schedule Assistant* running constantly in the background. Thus, you don't have to wait until you shut the application down. It will display a **small notification** which, when clicked, will start the backup process using your active settings. ![Automatic Backup Notification](<lib/DLG\_AutomaticBackup\_Notify.png>) ![Image](<lib/IMG\_Note.png>)You should restart the application **once a week** so that the application and perform some **routine maintenance** operations. |
-| --- |
+### **Backup Reminder Frequency**
 
+If you keep Meeting Schedule Assistant running for long periods, you can enable periodic reminders:
 
-## Where to backup
+* **Never prompt to backup**
+* **Prompt every day**
+* **Prompt once a week**
+* **Prompt once a month**
 
-Click on the **Folder** icon and then select the folder where you would like the backup data files to be saved to.
+When a reminder appears, clicking it starts the backup using your current settings.
+
+💡 **Tip:** Restart the application at least once a week to allow it to perform routine maintenance.
+
+![Image](<lib/DLG\_AutomaticBackup\_Notify.png>)
+
+**Figure 2: Backup reminder notification**
+
+## **Where to Back Up**
+
+Click the **Folder** icon to select the folder where your backup files will be saved.
+
+For safety and convenience, consider using a **cloud‑based folder** such as OneDrive or Dropbox so your backups are stored securely off‑device.
+
+💡 **Important:** Click **Apply Changes** to activate any modifications you make to the automatic backup settings.
+
+## Related Topics
+
+* [Backup](<msa-backup>) — Perform manual backups and learn what is included
+* [Restore](<msa-restore>) — Recover your data from a backup
+
+## Navigation
+
+* Back to: [Settings](<msa-options-overview>)
+* Previous: [Monthly Workbook Data](<msa-options-monthly-data>)
+* Next: [Check For Update](<msa-options-check-for-update>)
