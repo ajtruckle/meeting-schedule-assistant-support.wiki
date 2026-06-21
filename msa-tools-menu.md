@@ -6,50 +6,49 @@ Figure 1: The Tools menu.
 
 ***
 
-The Tools menu provides quick access to companion applications that can be used alongside Meeting Schedule Assistant. Some tools integrate directly with MSA, while others are simply launched for convenience.
+The Tools Menu provides quick access to companion applications and utilities that can be used alongside Meeting Schedule Assistant. Some tools integrate with MSA, while others are provided as convenient shortcuts.
 
 ### Public Talks
 
-Starts an installed copy of **Public Talks** (if present on your computer).
+Launches an installed copy of Public Talks (if available).
 
 Public Talks assists with preparing and maintaining weekend meeting talk schedules.
 
-Meeting Schedule Assistant includes features that can **read the Public Talks database** to import information, so this application is **partially integrated** with MSA.
+Meeting Schedule Assistant can read the Public Talks database to import information, providing partial integration between the applications.
 
-**Note:** Public Talks is **no longer in active development**, but it remains **available for download** on the website for those who still rely on it.
+Public Talks version 20.0.3 or higher is required for this feature.
 
-You need **Public Talks version 20.0.3 or higher** installed for this feature to work correctly.
-
-Click [Public Talks](<https://www.publictalksoftware.co.uk/public-talks/> "target=\"\_blank\"") to learn more about the application.
+Learn more about [Public Talks](<https://www.publictalksoftware.co.uk/public-talks/> "target=\"\_blank\"").
 
 ### Visits Rota
 
-Starts an installed copy of **Visits&nbsp; Rota** (if present on your computer).
+Launches an installed copy of Visits Rota (if available).
 
-Visits Rota helps you prepare simple schedules for:
+Visits Rota helps prepare schedules for visiting the elderly and infirm and shepherding arrangements.
 
-* Visiting the elderly and infirm
-* Shepherding
+This application does not integrate with Meeting Schedule Assistant; the Tools menu simply provides a convenient way to launch it.
 
-Unlike Public Talks, **Visits Rota does not integrate with Meeting Schedule Assistant**.
+Visits Rota version 19.0.0 or higher is required for this feature.
 
-The Tools menu simply provides a convenient way to launch the application if you use it alongside your congregation work.
+Learn more about [Visits Rota](<https://www.publictalksoftware.co.uk/visits-rota/> "target=\"\_blank\"").
 
-You need **Visits Rota version 19.0.0 or higher** installed for this feature to work correctly.
+### More Tools
 
-Click [Visits Rota](<https://www.publictalksoftware.co.uk/visits-rota/> "target=\"\_blank\"") to learn more about the application.
+Provides access to additional utilities that may be useful in congregation settings.
 
-## **More Tools**
+#### Center Cursor on Screen
 
-The Tools menu can also highlight additional utilities that may be useful in congregation settings. These applications do not integrate with Meeting Schedule Assistant, but they are mentioned here to make users aware of helpful tools that support meeting operations.
+Launches the Center Cursor on Screen utility.
 
-### **Center Cursor on Screen**
+This utility helps Kingdom Hall audio-visual teams locate the mouse pointer when working with multiple monitors. It operates independently from Meeting Schedule Assistant.
 
-The **Center Cursor on Screen** utility is designed for Kingdom Hall audio‑visual teams who work with **multiple monitors** during the meeting. It allows the operator to instantly centre the mouse pointer on a chosen screen — making it much easier to locate the cursor when switching between presentation software, media players, and other applications.
+Learn more about [Center Cursor on Screen](<https://www.publictalksoftware.co.uk/sdm\_downloads/center-cursor-on-screen/> "target=\"\_blank\"").
 
-This tool is **not part of Meeting Schedule Assistant** and does not interact with it. It is simply referenced here as a useful companion utility that some congregations may find beneficial at the sound desk.
+## Related Topics
 
-Click [Center Cursor on Screen](<https://www.publictalksoftware.co.uk/sdm\_downloads/center-cursor-on-screen/> "target=\"\_blank\"") to learn more about the application.
+* [Public Talks](<https://www.publictalksoftware.co.uk/public-talks/> "target=\"\_blank\"")
+* [Visits Rota](<https://www.publictalksoftware.co.uk/visits-rota/> "target=\"\_blank\"")
+* [Center Cursor on Screen](<https://www.publictalksoftware.co.uk/sdm\_downloads/center-cursor-on-screen/> "target=\"\_blank\"")
 
 ## Navigation
 
