@@ -1,31 +1,50 @@
-# Calendar Options
+# Calendars
 
-To open this window, go to **Options** \> **Calendar Options**
+![Calendar Options window showing tabs for Common, Outlook, and Google.
+The Common tab displays fields for default location, reminder settings, and event descriptions for midweek and weekend meetings, plus duty assignment options.](<lib/DLG\_Calendar\_Common\_Settings.png>)
 
-![Options - Calendar Options](<lib/MNU\_Options\_Calendar\_Options.png>)
+Figure 1: The Calendar Options window showing the Common tab.
 
-***
+The Calendar window allows you to configure how Meeting Schedule Assistant synchronises assignments with external calendars and controls how events are created.
 
-![Screenshot: Calendar Options – Common property page](<lib/DLG\_Calendar\_Common\_Settings.png>)
+You can synchronise your assignments with a **Google** or **Outlook** calendar. This is a convenient way for brothers and sisters who use mobile devices to stay up to date with the latest assignment information.
 
-You can synchronize your assignments with a **Google** or **Outlook** calendar. This is a convenient way for brothers and sisters who use mobile devices to stay up to date with the latest assignment information.
+You can also export an **iCalendar (ICS)** file from both the **Meeting Editor** and **Assignments Editor**. ICS files can be imported into most calendar applications.
 
-**Note:** You must already have an active Google or Outlook.com (or similar) account to use this feature.
+## How to Access
 
-You can also export an **iCalendar (ICS)** file from both the [Meeting Editor](<mwb-editor>) and [Assignments Editor](<srr-editor>). iCalendar files can be imported into most calendar applications.
+You can access this feature from:
 
-The Calendar Options window contains several sections that let you control how synchronization and exports work.
+* Options — Calendars
 
-## Overview
+## Using the Calendars Window
 
-* [Common Options](<msa-options-calendars-common>)\
-Customize how events are created. This includes the summary text, reminder interval, and default location.\
-These settings apply to all calendar tools: **Google Sync**, **Outlook Sync**, and **iCalendar Export**.
-* [Google Options](<msa-options-calendars-google>)\
-Connect to your Google account and choose which calendar to synchronize events with.
-* [Outlook Options](<msa-options-calendars-outlook>)\
-Connect to your Outlook account and choose which calendar to synchronize events with.
+The Calendars window is a tabbed interface that groups related synchronisation settings into separate tabs.
 
-## Saving Your Changes
+Each tab controls a different aspect of how Meeting Schedule Assistant interacts with calendars, allowing you to tailor event creation and publishing to your congregation’s needs.
 
-You must click **OK** to save any changes made in this window.
+💡 *Remember to press* **OK** *to save your changes. They’ll remain in effect until you modify your application settings again.*
+
+### Common
+
+Customise how events are created, including the summary text, reminder interval, and default location.\
+These settings apply to all calendar tools: Google Sync, Outlook Sync, and iCalendar Export.
+
+### Google
+
+Connect to your Google account and choose which calendar to synchronise events with.
+
+### Outlook
+
+Connect to your Outlook account and choose which calendar to synchronise events with.
+
+## **Related Topics**
+
+* [Common Settings](<msa-options-calendars-common>)
+* [Outlook Calendar](<msa-options-calendars-outlook>)
+* [Google Calendar](<msa-options-calendars-google>)
+
+## Navigation
+
+* Back to: [Options Menu](<msa-options-menu>)
+* Previous: [Headings](<msa-options-headings>)

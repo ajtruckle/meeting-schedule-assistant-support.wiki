@@ -20,7 +20,7 @@ Opens the Settings window for configuring general application preferences and ot
 
 Opens the Headings settings for managing default schedule headings.
 
-### Calendar Options
+### Calendars
 
 Opens calendar synchronisation options for connecting with supported calendar services.
 
@@ -43,7 +43,7 @@ Controls the application appearance mode, including light, dark, or automatic th
 * [Custom Assignments](<msa-options-custom-assign>)
 * [Settings](<msa-options-overview>)
 * [Headings](<msa-options-headings>)
-* [Calendar Options](<msa-options-calendars>)
+* [Calendars](<msa-options-calendars>)
 
 ## Navigation
 

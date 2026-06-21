@@ -6,7 +6,8 @@ The **Common** calendar settings are available in the **Calendar Options** windo
 
 ***
 
-![Screenshot: Calendar Options – Common property page](<lib/DLG\_Calendar\_Common\_Settings.png>)
+![Calendar Options window showing tabs for Common, Outlook, and Google.
+The Common tab displays fields for default location, reminder settings, and event descriptions for midweek and weekend meetings, plus duty assignment options.](<lib/DLG\_Calendar\_Common\_Settings.png>)
 
 These settings are common to all of the supported calendar tools:
 

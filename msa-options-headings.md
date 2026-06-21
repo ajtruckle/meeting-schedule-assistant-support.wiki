@@ -69,4 +69,4 @@ Watch the video tutorial on [YouTube](<https://www.youtube.com/embed/Cr1ENXZQjYQ
 
 * Back to: [Options Menu](<msa-options-menu>)
 * Previous: [Settings](<msa-options-overview>)
-* Next: [Calendar Options](<msa-options-calendars>)
+* Next: [Calendars](<msa-options-calendars>)
