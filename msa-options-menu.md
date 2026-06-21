@@ -22,7 +22,7 @@ Opens the Headings settings for managing default schedule headings.
 
 ### Calendars
 
-Opens calendar synchronisation options for connecting with supported calendar services.
+Opens Calendar synchronisation options for connecting with supported calendar services.
 
 ### Language
 

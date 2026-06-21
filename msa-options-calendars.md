@@ -5,9 +5,9 @@ The Common tab displays fields for default location, reminder settings, and even
 
 Figure 1: The Calendars window showing the Common tab.
 
-The Calendar window allows you to configure how Meeting Schedule Assistant synchronises assignments with external calendars and controls how events are created.
+The Calendars window lets you configure calendar integration and control how Meeting Schedule Assistant creates calendar events.
 
-💡 **Did you know?** You can also export an iCalendar (ICS) file from both the **Meeting Editor** and **Assignments Editor**. ICS files can be imported into most calendar applications.
+💡 **Did you know?** You can also export an **iCalendar (ICS**) file from both the **Meeting Editor** and **Assignments Editor**. ICS files can be imported into most calendar applications.
 
 ## How to Access
 
@@ -17,9 +17,9 @@ You can access this feature from:
 
 ## Using the Calendars Window
 
-The Calendars window is a tabbed interface that lets you synchronise assignments with **Google** or **Outlook** and adjust how events are created, with each tab controlling a different aspect of how Meeting Schedule Assistant publishes and manages calendar entries.
+The Calendars window is organised into tabs that group related settings. From here, you can configure calendar integration options and control how Meeting Schedule Assistant creates and manages calendar events.
 
-💡 *Remember to press* **OK** *to save your changes. They’ll remain in effect until you modify the calendar options again.*
+💡 **Remember:** Click **OK** to save your changes. These settings remain in effect until you update them again.
 
 ### Common
 
