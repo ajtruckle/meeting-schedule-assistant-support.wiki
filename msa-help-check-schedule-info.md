@@ -16,7 +16,7 @@ If a software update is required before new data can be used, the window will di
 ## Related Topics
 
 * [Email](<msa-options-email>)&nbsp;
-* Check for Update
+* [Check for Update](<msa-help-check-for-update>)
 
 ## Navigation
 
