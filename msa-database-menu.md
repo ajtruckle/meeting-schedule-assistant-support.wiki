@@ -2,69 +2,47 @@
 
 ![Database Menu](<lib/MAP\_MNU\_Database.png>)
 
+Figure 1: The Database menu.
+
 ***
 
-The Database Menu provides access to all congregation‑related data used throughout Meeting Schedule Assistant. From here you can manage congregations, publishers, field service groups, ministry arrangements, public talk outlines, reminders, special events, and reports.
+The Database Menu provides access to the main databases and managers used by Meeting Schedule Assistant.
 
 ### Congregations
 
-The Congregations database serves as a central repository for managing congregation‑related information. You can:
-
-* **Add** new congregations
-* **Edit** existing congregation details
-* **Delete** congregations no longer needed
-* **Manage associated speakers**
-
-This database is used when assigning Public Talks in the Weekend Meeting Editor.
+Opens the Congregations database for managing congregation records and related speaker information.
 
 ### Publishers
 
-The Publishers database stores information about all publishers in your congregation. You can:
-
-* **Add** new publishers
-* **Edit** existing publisher details
-* **Delete** publishers no longer active
+Opens the Publishers database for managing publisher records.
 
 ### Field Ministry Manager
 
-This window allows you to organise field ministry meeting arrangements. You can schedule multiple meetings, set times and locations, and assign conductors.
+Opens the Field Ministry Manager for managing field ministry meeting arrangements.
 
 ### Field Service Group Manager
 
-Use this manager to organise field service groups. You can:
-
-* **Add** new groups
-* **Edit** group details
-* **Delete** groups
-* **Assign publishers** to groups
+Opens the Field Service Group Manager for managing field service groups and assigning publishers to groups.
 
 ### Public Talks
 
-Manage the Public Talks database, including outline information and speaker availability.
+Opens the Public Talks database for managing talk outlines and speaker information.
 
 ### Reminders
 
-Configure pop‑up reminders that integrate with the Meeting Editor to help you track important tasks.
+Opens the Reminders window for configuring application reminders.
 
 ### Special Events
 
-The Special Events Manager stores information about congregation events. Special events:
-
-* are automatically included in new schedules
-* appear in bold on calendars for easy visibility
+Opens the Special Events Manager for managing congregation events.
 
 ### Report Viewer
 
-The Report Viewer allows you to print or export a variety of reports. It includes:
-
-* standard congregation and talk reports
-* custom templates (moved here in version 24.0.0)
-* **Field Service Group** template
-* **Field Ministry Assignments** template
+Opens the Report Viewer for viewing, printing, and exporting reports.
 
 ### Options
 
-Open the Options window to customise text colours, memo labels, and other application preferences.
+Opens the Options window for customising application preferences.
 
 ## Related Topics
 

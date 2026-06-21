@@ -1,18 +1,18 @@
 # Import Menu
 
-The **Import** menu provides tools for bringing congregation, publisher, and speaker information into Meeting Schedule Assistant from a variety of external sources. These options help you migrate data, coordinate with other congregations, and keep your records consistent across different applications.
+![Image](<lib/MAP\_MNU\_Import.png>)
 
-Importing does not replace the normal use of the Congregations or Publishers databases. Instead, it provides a quick way to populate or update them using information you already have.
+Figure 1: The Import menu.
 
-## What You Can Import
+***
 
-The Import menu is organised into three groups:
+The Import Menu provides tools for bringing congregation, publisher, and speaker information into Meeting Schedule Assistant from supported external sources.
 
-### Congregations
+Importing provides a way to populate or update databases using existing information from other applications.
 
-See the full overview: [Congregation Importers](<msa-import-congregations>)&nbsp;
+### Congregation Importers
 
-Used to import basic congregation information such as the congregation name, meeting details, and talk coordinator. Some importers can also populate memo fields.
+Imports congregation information such as congregation details, meeting information, and other supported fields.
 
 #### Available importers:
 
@@ -20,11 +20,11 @@ Used to import basic congregation information such as the congregation name, mee
 * [From NWS Desktop](<msa-import-congregations-nws>)
 * [From PTS](<msa-import-congregations-pts>)
 
-### Publishers
+See the full overview: [Congregation Importers](<msa-import-congregations>)&nbsp;
 
-See the full overview: [Publisher Importers](<msa-import-publishers>)&nbsp;
+### Publisher Importers
 
-Used to import publisher lists from supported applications. Depending on the source, this may include roles, notes, assignment eligibility, and other optional fields.
+Imports publisher information from supported applications. Depending on the source, this may include roles, notes, assignment eligibility, and other optional fields.
 
 #### Available importers:
 
@@ -34,11 +34,11 @@ Used to import publisher lists from supported applications. Depending on the sou
 * [From NWS Desktop](<msa-import-publishers-nws>)
 * [From PTS](<msa-import-publishers-pts>)
 
-### Speakers
+See the full overview: [Publisher Importers](<msa-import-publishers>)
 
-See the full overview: [Speaker Importers](<msa-import-speakers>)&nbsp;
+### Speaker Importers
 
-Used to import public speakers and the outlines they can give. Some importers also include notes or privilege information.
+Imports public speakers and related information from supported applications.
 
 #### Available importers:
 
@@ -46,31 +46,19 @@ Used to import public speakers and the outlines they can give. Some importers al
 * [From Hourglass](<msa-import-speakers-hourglass>)
 * [From NWS Desktop](<msa-import-speakers-nws>)
 
-Each importer is designed for a specific application or file format. The required fields vary depending on the source, and each importer has its own dedicated help page with full details.
+See the full overview: [Speaker Importers](<msa-import-speakers>)&nbsp;
 
-## Other Importers
+## Import Notes
 
-Two additional publisher importers — CLM Explorer and Assignment History — are available only from within the Publishers Database window. Their help topics are titled [Importing Data from CLM Explorer](<msa-publishers-db-import-clm>)&nbsp; and [Generic Importing](<msa-pub-db-import-generic>) . These importers do not appear in the main Import menu.
+Each importer is designed for a specific application or file format. Required fields vary depending on the source, and each importer has its own dedicated help topic.
 
-## Why You Might Import Congregations
-
-Importing congregations is useful when:
-
-* You are setting up Meeting Schedule Assistant for the first time
-* You are migrating from another scheduling application
-* You receive congregation lists from neighbouring congregations
-* You want to keep your congregation and speaker databases aligned
-* You need to add multiple congregations quickly without entering them manually
-
-Some importers can automatically create congregations if they do not already exist. This is especially helpful when importing speakers, as speakers must belong to a congregation.
-
-## Handling Existing Publisher Data
+### Handling Existing Publisher Data
 
 Some publisher importers will ask how you want to handle your existing publisher database before importing.
 
 ![Confirmation dialog titled ‘Import Publishers from NWS Desktop’ showing options to reset or merge the Publishers Database, with a reminder that Assignment History databases will also be reset.](<lib/IMG\_Reset\_Publisher\_Database\_Confirmation.png>)
 
-Figure 1: Reset or merge the Publishers Database before importing.
+Figure 2: Reset or merge the Publishers Database before importing.
 
 | **Option** | **What It Does** | **When to Use It** |
 | --- | --- | --- |
@@ -93,7 +81,13 @@ Although each importer has its own details, the general workflow is the same:
 
 After the import finishes, a summary is displayed showing how many items were added, updated, or skipped.
 
-Not all steps apply to every importer; each importer’s help page explains its specific workflow.
+## Related Topics
+
+* [Congregation Importers](<msa-import-congregations>)
+* [Publisher Importers](<msa-import-publishers>)
+* [Speaker Importers](<msa-import-speakers>)
+* [Importing Data from CLM Explorer](<msa-publishers-db-import-clm>)
+* [Generic Importing](<msa-pub-db-import-generic>)
 
 ## Navigation
 
