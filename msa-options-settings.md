@@ -6,7 +6,7 @@ Figure 1: The Settings window showing the General tab.
 
 ## **How to Access**
 
-You can open the **General** settings page in two ways:
+You can access this feature in two ways:
 
 * **Options → Settings**
 * **Toolbar → Settings**

@@ -10,7 +10,7 @@ The **Automatic Backup** settings allow Meeting Schedule Assistant to create bac
 
 ## **How to Access**
 
-You can open the **Automatic Backup** settings page in two ways:
+You can access this feature in two ways:
 
 * **Options → Settings**
 * **Toolbar → Settings**

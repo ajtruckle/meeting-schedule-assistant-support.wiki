@@ -8,9 +8,9 @@ The **Google** tab lets you connect Meeting Schedule Assistant to your Google ac
 
 ## **How to Access**
 
-You can access this feature from:
+You can access this feature in two ways:
 
-* **Options — Calendars**
+* **Options — Calendars**
 * **Toolbar — Calendars**
 
 After opening the Calendars window, select the **Google** tab.

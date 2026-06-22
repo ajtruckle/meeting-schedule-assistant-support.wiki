@@ -7,9 +7,10 @@ Figure 1: The Calendars window showing the Common tab.
 
 ## **How to Access**
 
-You can open the **Common** calendar settings from:
+You can access this feature in two ways:
 
-* **Options → Calendars**
+* **Options — Calendars**
+* **Toolbar — Calendars**
 
 The Calendars window opens with the **Common** tab selected by default.
 

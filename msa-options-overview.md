@@ -8,7 +8,7 @@ The Settings window allows you to configure how Meeting Schedule Assistant behav
 
 ## **How to Access**
 
-You can access this feature from:
+You can access this feature in two ways:
 
 * **Options — Settings**
 * **Toolbar — Settings**

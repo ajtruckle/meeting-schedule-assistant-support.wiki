@@ -10,7 +10,7 @@ Email features have been part of Meeting Schedule Assistant since version 17.2.4
 
 ## **How to Access**
 
-You can access this feature from:
+You can access this feature in two ways:
 
 * **Options → Settings**
 * **Toolbar → Settings**

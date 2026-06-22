@@ -8,7 +8,7 @@ The **Monthly Workbook Data** settings are used by congregations that submit wor
 
 ## **How to Access**
 
-You can open the **Monthly Workbook Data** settings page in two ways:
+You can access this feature in two ways:
 
 * **Options → Settings**
 * **Toolbar → Settings**

@@ -9,9 +9,10 @@ The Calendars window lets you configure calendar integration and control how Mee
 
 ## How to Access
 
-You can access this feature from:
+You can access this feature in two ways:
 
-* Options — Calendars
+* **Options — Calendars**
+* **Toolbar — Calendars**
 
 ## Using the Calendars Window
 

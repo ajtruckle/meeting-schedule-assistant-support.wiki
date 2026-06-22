@@ -11,7 +11,7 @@ Google Calendar synchronisation uses a one‑time **OAuth2** sign‑in process
 
 Press the **Authorise** button to start the process.
 
-![Google Calendar — Step 1](<lib/Google\_OAuth\_01.png>)
+![Meeting Schedule Assistant Calendar Options window displaying the Google tab. The Authorise button is highlighted, ready to begin the Google Calendar authorisation process.](<lib/Google\_OAuth\_01.png>)
 
 Figure 1: Google tab showing the Authorise button.
 
@@ -55,7 +55,7 @@ This indicates that you are now connected and have access to your Google Calen
 
 You can safely close the Google redirection page in your browser.
 
-![Google - Step 5](<lib/Google\_OAuth\_05.png>)
+![Meeting Schedule Assistant dialog box displaying the message “You are now authorised and have access to the calendar list. You can now close down the Google redirection page in the browser.”](<lib/Google\_OAuth\_05.png>)
 
 Figure 5: Authorisation confirmation message.
 
@@ -67,7 +67,7 @@ Only calendars that you own (and can write to) appear in this list.
 
 Select the calendar you want to use for synchronisation.
 
-![Google Calendar — Calendar List](<lib/Google\_OAuth\_CalendarList.png>)
+![Screenshot of the Calendar Options window with the Google tab selected. The “Calendar to use” list shows several calendar options, including Anno Domini, Imperial Calendar, Stardate, and Galactic Standard, with Galactic Standard highlighted. The Sign Out button indicates that authorisation is complete.](<lib/Google\_OAuth\_CalendarList.png>)
 
 Figure 6: Google calendar list.
 
