@@ -1,68 +1,91 @@
-# Common Settings
-
-The **Common** calendar settings are available in the **Calendar Options** window.
-
-![Screenshot: Selecting the “Common calendar settings” property sheet](<lib/DLG\_Calendar\_Common\_Settings\_Feature.png>)
-
-***
+# Common
 
 ![Calendar Options window showing tabs for Common, Outlook, and Google.
 The Common tab displays fields for default location, reminder settings, and event descriptions for midweek and weekend meetings, plus duty assignment options.](<lib/DLG\_Calendar\_Common\_Settings.png>)
 
-These settings are common to all of the supported calendar tools:
+Figure 1: The Calendars window showing the Common tab.
 
-* Google Sync
-* Outlook Sync
-* [iCalendar](<https://icalendar.org/> "target=\"\_blank\"") Export (ICS file format)
+## **How to Access**
 
-## Default Location
+You can open the **Common** calendar settings from:
 
-You can specify a default location for each calendar event. This will typically be the address of your Kingdom Hall.\
-Learn more about the benefits of specifying locations [here](<msa-database-special-events#LOCATION>).
+* **Options → Calendars**
 
-![Note Icon](<lib/IMG\_Note.png>)Note: The **Congregation** and **Foreign-Language Group** environments each have their own **Default Location**.
+The Calendars window opens with the **Common** tab selected by default.
 
-## Reminders
+## **Using the Common Settings**
 
-You can set **reminder alerts** for the events that are added to your calendar.
+Use this page to control the shared calendar behaviour used by all three calendar workflows in Meeting Schedule Assistant:
 
-![Image](<lib/DLG\_CalendarOptions\_Remiinders.png>)
+* **Google Calendar**
+* **Outlook Calendar**
+* **iCalendar (ICS) Export** — see [\<https://icalendar.org/\>](<https://icalendar.org> "target=\"\_blank\"") for details about the ICS standard
 
-![Note Icon](<lib/IMG\_Note.png>)Note: *Meeting Schedule Assistant* does not currently support all reminder alert features available in some calendar systems.
+These settings determine the default location, reminder behaviour, and event descriptions that are applied whenever Meeting Schedule Assistant creates calendar entries.
 
-1. Choose the time unit: **Minutes**, **Hours**, **Days**, or **Weeks**.
-1. Set or type your desired reminder interval.
+💡 **Remember to press OK to save your changes.**\
+They remain in effect until you modify your application settings again.
 
-   * The **OK** button will be disabled if the entered value is too large.
+## **Default Location**
 
-If you are using **Google**, reminders will appear like this:
+You can specify a default location for each calendar event. This is usually the address of your Kingdom Hall and will appear automatically in all calendar entries created by Meeting Schedule Assistant.
 
-![Screenshot: Google reminder example](<lib/DLG\_CalendarOptions\_Reminders\_Google.png>)
+Each environment — **Congregation** or **Foreign‑Language Group** — keeps its own Default Location, so you don’t need to change the setting when switching between them.
 
-If you are using **Outlook**, reminders will appear like this:
+## **Reminders**
 
-![Screenshot: Outlook reminder example](<lib/DLG\_CalendarOptions\_Reminders\_Outlook.png>)
+![Screenshot: Reminder settings](<lib/DLG\_CalendarOptions\_Remiinders.png>)
 
-If you are using another calendar system (e.g., **Thunderbird** via ICS file):
+Figure 2: Reminders section with “Set Reminder” enabled.
 
-![Image](<lib/DLG\_CalendarOptions\_Reminders\_Thunderbird.png>)
+You can set reminder alerts for the events added to your calendar.
 
-## Event Descriptions
+* Choose the time unit: **Minutes**, **Hours**, **Days**, or **Weeks**
+* Enter your desired reminder interval\
+The **OK** button is disabled if the value is too large
+
+💡 **Note:** Meeting Schedule Assistant does not currently support all reminder alert features available in some calendar systems.
+
+## **Event Descriptions**
 
 ![Screenshot: Event descriptions window](<lib/DLG\_CalendarOptions\_EventDescriptions1.png>)
 
-| Setting | Description |
-| --- | --- |
-| Event Descriptions | You can customize how events are described when added to your calendar. **Note:** Event descriptions for Duty assignments are unique to each [schedule type](<msa-options-settings#SCHEDULE\_TYPES>). Adjusting them in one schedule type will not affect others. |
-| Do not include special events | Choose whether to exclude special events from your calendar. For example, you may include special events in your MWB schedule but exclude them from your SRR schedule. |
-| Create Weekend Meeting calendar events | *(Outlook Calendar and ICS Export only)* Adds your MWB Weekend Meeting details to your calendar, including information about the Public Talk and Watchtower Study. |
-| Create individual events for each assignment&nbsp; | *(Google Calendar only)* Creates separate events for each assignment. This is an advanced option for users familiar with Google Calendar filters. Video: [Setting up filters in Google Calendar](<https://www.dropbox.com/s/7qr8itm33ngc8xb/adding-filters-in-gmail.mp4?dl=0>) |
+Figure 3: Event Descriptions section in the Common tab.
 
+You can customise how events are described when added to your calendar.\
+Duty assignment descriptions are unique to each schedule type, so adjusting them in one schedule type will not affect others.
 
-#### Sample Calendar View
+### **Event Descriptions**
 
-![Image](<lib/DLG\_CalendarOptions\_Thunderbird\_Sample.png>)
+Controls the text used for calendar entries.
 
-## Saving Your Changes
+Duty assignment descriptions are unique to each schedule type.
 
-You must click **OK** to save any changes made in this window.
+See [Schedule types](<msa-options-settings#SCHEDULE\_TYPES>) for details.
+
+### **Do not include special events**
+
+Choose whether to exclude special events from your calendar.
+
+### **Create Weekend Meeting calendar events** *(Outlook \& ICS only)*
+
+Adds Public Talk and Watchtower Study details to your calendar.
+
+### **Create individual events for each assignment** *(Google only)*
+
+Creates separate events for each assignment.
+
+This is intended for users who apply Google Calendar filters.
+
+See the video: [Setting up filters in Google Calendar](<https://www.dropbox.com/s/7qr8itm33ngc8xb/adding-filters-in-gmail.mp4?dl=0> "target=\"\_blank\"")
+
+### Sample Calendar View
+
+![Screenshot of calendar view in Thunderbird](<lib/DLG\_CalendarOptions\_Thunderbird\_Sample.png>)
+
+Figure 4: Sample calendar view in Thunderbird showing exported meeting and duty assignment events.
+
+## Navigation
+
+* Back to: [Calendars](<msa-options-calendars>)
+* Next: [Outlook Calendar](<msa-options-calendars-outlook>)

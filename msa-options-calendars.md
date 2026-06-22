@@ -7,8 +7,6 @@ Figure 1: The Calendars window showing the Common tab.
 
 The Calendars window lets you configure calendar integration and control how Meeting Schedule Assistant creates calendar events.
 
-💡 **Did you know?** You can also export an **iCalendar (ICS**) file from both the **Meeting Editor** and **Assignments Editor**. ICS files can be imported into most calendar applications.
-
 ## How to Access
 
 You can access this feature from:
@@ -19,12 +17,18 @@ You can access this feature from:
 
 The Calendars window is organised into tabs that group related settings. From here, you can configure calendar integration options and control how Meeting Schedule Assistant creates and manages calendar events.
 
-💡 **Remember:** Click **OK** to save your changes. These settings remain in effect until you update them again.
+💡 **Remember:** Click **OK** to save your changes.\
+These settings remain in effect until you update them again.
 
 ### Common
 
-Customise how events are created, including the summary text, reminder interval, and default location.\
-These settings apply to all calendar tools: Google Sync, Outlook Sync, and iCalendar Export.
+Customise how events are created, including the summary text, reminder interval, and default location.
+
+These settings apply to all calendar tools::
+
+* Google Calendar
+* Outlook Calendar
+* iCalendar (ICS) Export
 
 ### Google
 
