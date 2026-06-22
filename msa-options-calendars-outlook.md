@@ -26,7 +26,7 @@ Before you can synchronise your schedule, you must grant permission for Meeting 
 1. Click **Sign In**.
 1. A Microsoft sign‑in window will appear.
 1. Complete the authentication process.\
-*(See the dedicated [*Outlook Authorisation](<msa-calendars-outlook-auth>) *topic for more details.)*
+*(See the dedicated [Outlook Authorisation*](<msa-calendars-outlook-auth>) *topic for more details.)*
 1. Once connected, your available calendars will be listed.
 1. You may disconnect at any time by clicking **Sign Out**.
 
