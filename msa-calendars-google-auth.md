@@ -81,9 +81,11 @@ You’ll need internet access; the process removes access from your Google Acc
 
 Figure 7: Google access revoked message.
 
-If you encounter an error while revoking, try authenticating again and then repeat the revocation.
+For additional guidance, you can visit Google’s support page:
 
-For additional guidance, visit Google’s support page: https://support.google.com/accounts/answer/3466521 [(support.google.com in Bing)](<https://www.bing.com/search?q=%22https://support.google.com/accounts/answer/3466521%22\&utm\_source=copilot.com> "www.bing.com").
+[Share some access to your Google Account data with apps from other developers](<https://support.google.com/accounts/answer/14012355> "target=\"\_blank\"")
+
+(opens Google Support)
 
 ## Navigation
 
