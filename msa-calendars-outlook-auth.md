@@ -79,6 +79,10 @@ Figure 9: Outlook calendars list.
 
 Click **Sign out** to revoke authorisation at any time. You will need to repeat the authorisation process if you want to reconnect later.
 
+## Related Topics
+
+* [Google Authorisation](<msa-calendars-google-auth>)
+
 ## Navigation
 
 * Back to: [Outlook Calendar](<msa-options-calendars-outlook>)
