@@ -7,7 +7,7 @@ If you use a software firewall, you may see prompts asking whether to allow the 
 
 Outlook Calendar synchronisation uses a one‑time **OAuth2** sign‑in process. Once authorised, Meeting Schedule Assistant can create and update events in your Outlook calendars.
 
-## Step 1
+## Step 1 — Begin Authorisation
 
 Press the **Sign In** button to begin the process:
 
@@ -21,7 +21,7 @@ Figure 1: Calendar Options window showing the Outlook tab with the Sign In but
 
 Figure 2: Popup message displayed after selecting Sign In, explaining that a code will be copied to the clipboard.
 
-## Step 2
+## Step 2— Enter the Code
 
 The form below will appear in your browser. Simply paste the **code** (which is already on the **clipboard**) into the designated field and click **Next**.
 
@@ -29,7 +29,7 @@ The form below will appear in your browser. Simply paste the **code** (which is 
 
 Figure 3: Microsoft authorisation screen prompting the user to enter the code copied to the clipboard.
 
-## Step 3
+## Step 3— Choose an Account
 
 Sign in using the Outlook / Hotmail account you want to synchronise. Enter your password when prompted and continue.
 
@@ -37,7 +37,7 @@ Sign in using the Outlook / Hotmail account you want to synchronise. Enter your 
 
 Figure 4: Microsoft sign‑in and password screens used to authenticate your Outlook or Hotmail account.
 
-## Step 4
+## Step 4— Grant Permission
 
 Review the consent screen and click **Next** to continue.
 
@@ -59,7 +59,7 @@ Figure 7: Microsoft confirmation screen indicating that the sign‑in to MSA T
 
 Once the authentication procedure is complete, you will be able to utilize the calendar synchronization features within *Meeting Schedule Assistant*.
 
-## Step 5
+## Step 5— Security Notification Email
 
 After completing authorisation, Outlook may send you a security notification email confirming the activity. This is normal and requires no action.
 
