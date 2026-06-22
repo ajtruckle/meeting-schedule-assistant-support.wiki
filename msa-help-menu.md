@@ -53,7 +53,7 @@ Opens the Support fly‑out menu, which provides access to additional help resou
 
 ## Related Topics
 
-* [About](<Newtopic>)
+* [About](<msa-help-about>)
 * [Check for Latest Schedule Information](<msa-help-check-schedule-info>)&nbsp;
 * [Check for Update](<msa-help-check-for-update>)
 * [Subscribe to the Newsletter](<msa-help-subscribe-newsletter>)
