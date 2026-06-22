@@ -87,6 +87,10 @@ For additional guidance, you can visit Google’s support page:
 
 (opens Google Support)
 
+## Related Topics
+
+* [Outlook Authorisation](<msa-calendars-outlook-auth>)
+
 ## Navigation
 
 * Back to: [Google Calendar](<msa-options-calendars-google>)
