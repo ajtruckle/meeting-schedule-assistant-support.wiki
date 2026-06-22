@@ -39,7 +39,7 @@ Controls how often the application checks for new versions and whether it should
 
 ## Related Topics
 
-* [General](<msa-options-general>)
+* [General](<msa-options-settings>)
 * [Email](<msa-options-email>)
 * [Monthly Workbook Data](<msa-options-monthly-data>)
 * [Automatic Backup](<msa-options-automatic-backup>)
