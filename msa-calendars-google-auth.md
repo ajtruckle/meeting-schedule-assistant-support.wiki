@@ -1,77 +1,90 @@
 # Authorisation
 
-To utilize the **Google Calendar** feature, you’ll need an existing valid **Google account**. Afterwards, you’ll **authorize** my application to access your calendars. Typically, this authorization process only needs to be completed **once**.&nbsp;
+To use the **Google Calendar** feature, you’ll need a valid **Google Account**. Meeting Schedule Assistant must be authorised to access your calendars, and this process normally only needs to be completed once.
 
-![Note Icon](<lib/IMG\_Note.png>)To proceed, ensure that you have **internet access**. Additionally, if you have a **software firewall** installed, be prepared to encounter pop-up windows requesting permission to access the internet. Please **grant permission** when prompted.
+⚠️ **Internet access required:**\
+If you use a software firewall, you may see prompts asking whether to allow the application to connect to the internet. Choose **Allow** when prompted.
 
-The way Google has set up synchronizing to your calendars requires **authorization** using a mechanism called **OAuth2**. Please follow these steps:
+Google Calendar synchronisation uses a one‑time **OAuth2** sign‑in process. Once authorised, Meeting Schedule Assistant can create and update events in your Google Calendars.
 
-* Step 1: [Authorise](<msa-calendars-google-auth#STEP1>)
-* Step 2: [Select Email Account](<msa-calendars-google-auth#STEP2>)
-* Step 3: [Consent to agreement](<msa-calendars-google-auth#STEP3>)
-* Step 4: [Check Activity](<msa-calendars-google-auth#STEP4>)
-* Step 5: [Confirm](<msa-calendars-google-auth#STEP5>)
+## **Step 1 — Begin Authorisation**
 
-***
+Press the **Authorise** button to start the process.
 
-## Step 1
+*(Screenshot placeholder for Authorise button — same framing as Outlook Step 1)*
 
-Press the **Authorise** button to begin the process:
+**Figure 1:** Calendar Options window showing the Google tab with the **Authorise** button highlighted
 
-&nbsp;
+## **Step 2 — Choose an Account**
 
-## Step 2
+Your browser opens the Google sign‑in page.
 
-You should now see this **Choose an account** page in your web browser. **Select the account** that you want to use for calendar synchronization.
+Select the account you want to use for calendar synchronisation.
 
-![Select Google account](<lib/Google\_OAuth\_02.png>)
+![Google Calendar — Step 2](<lib/Google\_OAuth\_02.png>)
 
-## Step 3
+**Figure 1: Google sign‑in page showing the Choose an account screen.**
 
-This is the consent screen being verified by Google at the moment. Click on **Allow**:
+## **Step 3 — Grant Permission**
 
-![Google Calendar - Confirm Authorization](<lib/Google\_OAuth\_03.png>)
+Google displays a consent screen requesting access for *Public Talks and Meeting Schedule Assistant Calendar Interface*.
 
-## Step 4
+Review the information carefully, then click **Allow** to continue.
 
-Please follow these steps to review your activity:
+![Google Calendar — Step 2](<lib/Google\_OAuth\_03.png>)
 
-1. Open your email account.
-1. Search for an email with the subject related to activity review.
-1. Click on **Check Activity** within the email.
-1. Complete the review as instructed.
+**Figure 2: Google consent screen showing the Allow button to grant Meeting Schedule Assistant access to your Google Calendar.**
 
-![taskbar](<lib/Google\_OAuth\_04.png>)
+## **Step 4 — Security Notification Email**
 
-## Step 5
+After authorising access, Google sends a confirmation email to your account.
 
-*Meeting Schedule Assistant* will now indicate that the authorization process is finished, and you should receive the following message:
+This message simply informs you that *Public Talks and Meeting Schedule Assistant Calendar Interface* has been granted access.
 
-![Calendar List populated](<lib/Google\_OAuth\_05.png>)
+If you did not initiate the process, click **Check activity** to review and secure your account.
 
-Once the authentication procedure is complete, you will be able to utilize the calendar synchronization features within *Meeting Schedule Assistant*.
+![Google Calendar — Step 4](<lib/Google\_OAuth\_04.png>)
 
-## Calendar List
+Figure 3: Example of a Google security notification email confirming that Meeting Schedule Assistant Calendar Interface has been granted access to your Google Account.
 
-Only calendars that you own (can write to) will be shown in the calendar list. From now on you should not need to authenticate. The rest of the options are all explained in the [Google Calendar](<msa-options-calendars>) help topic.
+## **Step 5 — Confirmation**
+
+Once authorisation is complete, *Meeting Schedule Assistant* displays a confirmation message.
+
+This indicates that you are now connected and have access to your Google Calendar list.
+
+You can safely close the Google redirection page in your browser.
+
+![Google - Step 5](<lib/Google\_OAuth\_05.png>)
+
+Figure 4: Confirmation message in Meeting Schedule Assistant indicating successful Google Calendar authorisation.
+
+## **Calendar List**
+
+After authorisation, *Meeting Schedule Assistant* displays your available calendars.
+
+Only calendars that you own (and can write to) appear in this list.
+
+Select the calendar you want to use for synchronisation.
 
 ![Google Calendar — Calendar List](<lib/Google\_OAuth\_CalendarList.png>)
 
-***
+Figure 5: Calendar Options window showing the list of available Google Calendars after authorisation.
 
-## Revoking Access
+## **Revoking Access**
 
-To **revoke** authorization at any point in the future all you need to do in this dialogue screen is press **CTRL+R**. You will need access to the internet and it will remove access from your Google account and reset the calendar list. You can also check the Google pages on this subject [https://support.google.com/accounts/answer/3466521](<https://support.google.com/accounts/answer/3466521>), which also provides a direct link to revoke access to applications.
+To revoke authorisation at any time, press **CTRL + R** or click **Revoke** in the Calendar Options window.
+
+You’ll need internet access; the process removes access from your Google Account and resets the calendar list.
 
 ![Google Calendar — Revoke Access](<lib/Google\_OAuth\_Revoke.png>)
 
-If you get an error message when trying to revoke, then just try authenticating a second time, and then revoking.
+Figure 6: Confirmation message indicating that Google access has been revoked.
 
-This completes the overview of the authorization process and how you manually revoke access.
+If you encounter an error while revoking, try authenticating again and then repeat the revocation.
 
-* **Press CTRL+R**: To revoke authorization, simply press **CTRL+R** in this dialogue screen or click the **Revoke** button.
-* **Internet Access Required**: Ensure you have internet access. The process will remove access from your Google account and reset the calendar list.
-* **Google Support Page**: For additional guidance, you can visit Google’s support page on this topic: [https://support.google.com/accounts/answer/3466521](<https://support.google.com/accounts/answer/3466521>). This page also provides a direct link to revoke access.
-* **Error Message? Try Again**: If you encounter an error message during the revocation process, try authenticating a second time and then proceed with revoking.
+For additional guidance, visit Google’s support page: https://support.google.com/accounts/answer/3466521 [(support.google.com in Bing)](<https://www.bing.com/search?q=%22https://support.google.com/accounts/answer/3466521%22\&utm\_source=copilot.com> "www.bing.com").
 
-This concludes the overview of the authorization process and how you can manually revoke access.
+## Navigation
+
+* Back to: [Google Calendar](<msa-options-calendars-google>)
