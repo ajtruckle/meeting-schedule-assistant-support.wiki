@@ -1,58 +1,69 @@
 # Outlook Calendar
 
-**Calendar** **Options** is available from the **Options** menu.
+![Calendars window showing the Outlook tab. The user is signed in and has selected “Calendar” from a list of available Outlook calendars, including Bible Reading, KW Accounts, UK Holidays, and Your family. Options for synchronization mode and privacy sensitivity are visible.](<lib/IMG\_Options\_Calendars\_Outlook.png>)
 
-![Image](<lib/NewItem 9.png>)
+Figure 1: The Outlook Calendar settings window
 
-***
+The Outlook tab lets you connect Meeting Schedule Assistant to your Microsoft account so that your meeting and duty assignments can be synchronised directly to an Outlook calendar. This integration ensures your schedule stays up to date across devices.
 
-![Image](<lib/NewItem 12.png>)
+## **How to Access**
 
-## Connect to Outlook
+You can access this feature from:
 
-Before you can sync your schedule, you must **grant permission** for the utilities to access your Microsoft account.
+* **Options — Calendars**
+* **Toolbar — Calendars**
 
-1. Click **Sign In**.\
-![Image](<lib/DLG\_CalendarOptions\_SignOut.png>)\
-A pop-up window will appear for you to sign in to your Microsoft account.\
-*(See the dedicated help topic for more details about the [authentication process*](<msa-calendars-outlook-auth>)*.)*
-1. Once connected, a **list of available calendars** will appear.
-1. You can disconnect at any time by clicking **Sign Out**.
+After opening the Calendars window, select the **Outlook** tab.
 
-**Note:** Signing out does **not** remove the application from your online profile.\
-To fully remove access, you must manually log in to your Google or Microsoft account and revoke the permission.
+## **Using the Outlook Calendar Settings**
 
-## Synchronization mode
+Once connected, you can choose which calendar to use, decide how synchronisation behaves, and control the visibility of events created in your Outlook calendar. The following options explain how Meeting Schedule Assistant interacts with your Microsoft account.
 
-There are three synchronization modes available:
+### **Connect to Outlook**
 
-![Sync Mode](<lib/DLG\_CalendarOptions\_SyncMode.png>)
+Before you can synchronise your schedule, you must grant permission for Meeting Schedule Assistant to access your Microsoft account.
 
-* **None**\
-Turns off synchronization completely.
-* **Automatic**\
-Keeps your calendar automatically up to date whenever you save a **Sound Rota Report (SRR)** or a **Meeting Workbook (MWB)** schedule.
-* **Prompt**\
-Asks you each time you save a report whether to send updates to your calendar.
+1. Click **Sign In**.
+1. A Microsoft sign‑in window will appear.
+1. Complete the authentication process.\
+*(See the dedicated [*Outlook Authorisation](<msa-calendars-outlook-auth>) *topic for more details.)*
+1. Once connected, your available calendars will be listed.
+1. You may disconnect at any time by clicking **Sign Out**.
 
-## Calendar to Use
+**⚠️ Important:** Signing out does not remove the application from your online Microsoft profile. To fully revoke access, you must sign in to your Microsoft account online&nbsp; and remove the permission manually.
 
-Once signed in, you’ll see a list of available calendars.
+### **Synchronization Mode**
 
-![Image](<lib/DLG\_CalendarOptions\_CalendarToUse.png>)
+Choose how Meeting Schedule Assistant updates your Outlook calendar:
 
-Choose the one you want **Meeting Schedule Assistant** to use — all scheduled events will be added to this calendar.
+* **None** — Disables calendar synchronisation.
+* **Automatic** — Updates your calendar automatically whenever you save a Sound Rota Report (SRR) or Meeting Workbook (MWB) schedule.
+* **Prompt** — Asks each time you save a report whether to send updates to your calendar.
 
-## Set sensitivity to private
+### **Calendar to Use**
 
-This setting affects the **visibility** of the events when they are added into your calendar.
+After signing in, you will see a list of calendars associated with your Microsoft account.
 
-![Image](<lib/DLG\_CalendarOptions\_Sensitivity.png>)
+Select the calendar you want Meeting Schedule Assistant to use. All meeting and duty events will be added to this calendar.
 
-If you are using **Outlook.com**, it would look like this:
+### **Set Sensitivity to Private**
 
-![Outlook privacy](<lib/DLG\_CalendarOptions\_Visibility\_Outlook.gif>)
+This option controls how your events appear to others when viewed in Outlook.
 
-## Saving Your Changes
+If you are using Outlook.com, the privacy setting appears similar to this:
 
-You must click **OK** to save any changes made in this window.
+![Image](<lib/DLG\_CalendarOptions\_Visibility\_Outlook.gif>)
+
+*Figure 2: Outlook.com event editor showing the Private checkbox used to hide event details.*
+
+Setting events to **Private** hides details from others who have access to your calendar.
+
+## **Related Topics**
+
+* [Outlook Authorisation](<msa-calendars-outlook-auth>) (child topic)
+
+## Navigation
+
+* Back to: [Calendars](<msa-options-calendars>)
+* Previous: [Common](<msa-options-calendars-common>)
+* Next: [Google Calendar](<msa-options-calendars-google>)
