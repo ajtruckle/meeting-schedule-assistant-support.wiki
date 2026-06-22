@@ -11,9 +11,9 @@ Google Calendar synchronisation uses a one‑time **OAuth2** sign‑in process
 
 Press the **Authorise** button to start the process.
 
-*(Screenshot placeholder for Authorise button — same framing as Outlook Step 1)*
+![Google Calendar — Step 1](<lib/Google\_OAuth\_01.png>)
 
-**Figure 1:** Calendar Options window showing the Google tab with the **Authorise** button highlighted
+Figure 1: Google tab showing the Authorise button.
 
 ## **Step 2 — Choose an Account**
 
@@ -21,9 +21,9 @@ Your browser opens the Google sign‑in page.
 
 Select the account you want to use for calendar synchronisation.
 
-![Google Calendar — Step 2](<lib/Google\_OAuth\_02.png>)
+![Google sign‑in page displaying a list of available accounts. One account, “Paul Atreides (paul.atreides@gmail.com)](<lib/Google\_OAuth\_02.png>)
 
-**Figure 1: Google sign‑in page showing the Choose an account screen.**
+**Figure 2: Google sign‑in page.**
 
 ## **Step 3 — Grant Permission**
 
@@ -33,7 +33,7 @@ Review the information carefully, then click **Allow** to continue.
 
 ![Google Calendar — Step 2](<lib/Google\_OAuth\_03.png>)
 
-**Figure 2: Google consent screen showing the Allow button to grant Meeting Schedule Assistant access to your Google Calendar.**
+**Figure 3: Google consent screen.**
 
 ## **Step 4 — Security Notification Email**
 
@@ -45,7 +45,7 @@ If you did not initiate the process, click **Check activity** to review and se
 
 ![Google Calendar — Step 4](<lib/Google\_OAuth\_04.png>)
 
-Figure 3: Example of a Google security notification email confirming that Meeting Schedule Assistant Calendar Interface has been granted access to your Google Account.
+Figure 4: Google security notification email.
 
 ## **Step 5 — Confirmation**
 
@@ -57,7 +57,7 @@ You can safely close the Google redirection page in your browser.
 
 ![Google - Step 5](<lib/Google\_OAuth\_05.png>)
 
-Figure 4: Confirmation message in Meeting Schedule Assistant indicating successful Google Calendar authorisation.
+Figure 5: Authorisation confirmation message.
 
 ## **Calendar List**
 
@@ -69,7 +69,7 @@ Select the calendar you want to use for synchronisation.
 
 ![Google Calendar — Calendar List](<lib/Google\_OAuth\_CalendarList.png>)
 
-Figure 5: Calendar Options window showing the list of available Google Calendars after authorisation.
+Figure 6: Google calendar list.
 
 ## **Revoking Access**
 
@@ -79,7 +79,7 @@ You’ll need internet access; the process removes access from your Google Acc
 
 ![Google Calendar — Revoke Access](<lib/Google\_OAuth\_Revoke.png>)
 
-Figure 6: Confirmation message indicating that Google access has been revoked.
+Figure 7: Google access revoked message.
 
 If you encounter an error while revoking, try authenticating again and then repeat the revocation.
 
