@@ -1,60 +1,68 @@
 # Google Calendar
 
-**Calendar** **Options** is available from the **Options** menu.
+![Calendars window showing the Google tab. The user is signed in and has selected a calendar from the list. Synchronisation mode and privacy options are visible.](<lib/IMG\_Options\_Calendars\_Google.png>)
 
-![Image](<lib/NewItem 13.png>)
+Figure 1: The Google Calendar settings window
 
-***
+The **Google** tab lets you connect Meeting Schedule Assistant to your Google account so that your meeting and duty assignments can be synchronised directly to a Google Calendar. This integration ensures your schedule stays up to date across all your devices.
 
-![Image](<lib/NewItem 11.png>)
+## **How to Access**
 
-## Connect to Google
+You can access this feature from:
 
-Before you can sync your schedule, you must **grant permission** for the utilities to access your Microsoft account.
+* **Options — Calendars**
+* **Toolbar — Calendars**
 
-1. Click **Authenticate**.\
-![Image](<lib/DLG\_CalendarOptions\_Revoke.png>)\
-A pop-up window will appear for you to sign in to your Google account.\
-*(See the dedicated help topic for more details about the [*authentication process](<msa-calendars-google-auth>)*.)*
+After opening the Calendars window, select the **Google** tab.
+
+## **Using the Google Calendar Settings**
+
+Once connected, you can choose which calendar to use, decide how synchronisation behaves, and control the visibility of events created in your Google Calendar. The following options explain how Meeting Schedule Assistant interacts with your Google account.
+
+## **Connect to Google**
+
+Before you can synchronise your schedule, you must grant permission for Meeting Schedule Assistant to access your Google account.
+
+1. Click **Authenticate**.
+1. A Google sign‑in window will appear.
+1. Complete the authentication process.\
+(See the dedicated [Authorisation](<msa-calendars-google-auth>) topic for more details.)
 1. Once connected, a **list of available calendars** will appear.
-1. You can disconnect at any time by clicking **Revoke**.
+1. You may disconnect at any time by clicking **Revoke**.
 
-**Note:** Signing out does **not** remove the application from your online profile.\
-To fully remove access, you must manually log in to your Google or Microsoft account and revoke the permission.
+⚠️ **Note:** Signing out does **not** remove the application from your online Google profile. To fully revoke access, you must sign in to your Google Account online and remove the permission manually.
 
-## Synchronization mode
+## **Synchronization Mode**
 
-There are three synchronization modes available:
+Choose how Meeting Schedule Assistant updates your Google calendar:
 
-![Sync Mode](<lib/DLG\_CalendarOptions\_SyncMode.png>)
+* **None** — Disables calendar synchronisation.
+* **Automatic** — Updates your calendar automatically whenever you save a Sound Rota Report (SRR) or Meeting Workbook (MWB) schedule.
+* **Prompt** — Asks each time you save a report whether to send updates to your calendar.
 
-* **None**\
-Turns off synchronization completely.
-* **Automatic**\
-Keeps your calendar automatically up to date whenever you save a **Sound Rota Report (SRR)** or a **Meeting Workbook (MWB)** schedule.
-* **Prompt**\
-Asks you each time you save a report whether to send updates to your calendar.
+## **Calendar to Use**
 
-## Calendar to use
+After signing in, you will see a list of calendars associated with your Google account.
 
-Once signed in, you’ll see a list of available calendars.
+Select the calendar you want Meeting Schedule Assistant to use. All meeting and duty events will be added to this calendar.
 
-![Image](<lib/DLG\_CalendarOptions\_CalendarToUse.png>)
+## **Set Sensitivity to Private**
 
-Choose the one you want **Meeting Schedule Assistant** to use — all scheduled events will be added to this calendar.
+This setting controls how your events appear to others when viewed in Google Calendar.
 
-## Set sensitivity to private
+If the setting is **off**, then the **Privacy** section of the event in Google Calendar will appear like this:
 
-This setting affects the **visibility** of the events when they are added into your calendar.
+![Image](<lib/DLG\_CalendarOptions\_Visibility\_Google.gif>)
 
-![Image](<lib/DLG\_CalendarOptions\_Sensitivity.png>)
+There are times when the privacy setting will be shown as **Calendar default**. This is normal — it means your calendar **is already private**.
 
-For example, if the setting is **off**, then the **Privacy** section of the event in **Google** will be set thus:
+💡 **Important:** If you intend to **share** your calendar with other brothers, ensure this setting is **unchecked**, otherwise they will only see “busy” instead of event details.
 
-![Google privacy](<lib/DLG\_CalendarOptions\_Visibility\_Google.gif>)
+## **Related Topics**
 
-![Note Icon](<lib/IMG\_Note.png>)There are times when it will be set to **Calendar default**. Don't be alarmed if it is set to that. It means that your calendar **is** private. Also, this setting will need to be unchecked if you wish to share the calendar with other brothers, otherwise it will simply show "busy" when they try to view your calendar.
+* [Google Authorisation](<msa-calendars-google-auth>) (child topic)
 
-## Saving Your Changes
+## Navigation
 
-You must click **OK** to save any changes made in this window.
+* Back to: [Calendars](<msa-options-calendars>)
+* Previous: [Outlook Calendar](<msa-options-calendars-outlook>)
