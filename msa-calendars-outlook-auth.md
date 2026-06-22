@@ -1,28 +1,25 @@
 # Authorisation
 
-To utilize the **Outlook Calendar** feature, you’ll need an existing valid **Outlook / Hotmail account**. Afterwards, you’ll **authorize** my application to access your calendars. Typically, this authorization process only needs to be completed **once**.&nbsp;
+To use the **Outlook Calendar** feature, you’ll need a valid Outlook or Hotmail account. Meeting Schedule Assistant must be authorised to access your calendars, and this process normally only needs to be completed once.
 
-![Note Icon](<lib/IMG\_Note.png>)To proceed, ensure that you have **internet access**. Additionally, if you have a **software firewall** installed, be prepared to encounter pop-up windows requesting permission to access the internet. Please **grant permission** when prompted.
+⚠️ **Internet access required:**\
+If you use a software firewall, you may see prompts asking whether to allow the application to connect to the internet. Choose **Allow** when prompted.
 
-The way Google has set up synchronizing to your calendars requires **authorization** using a mechanism called **OAuth2**. Please follow these steps:
-
-* Step 1: [Sign In](<msa-calendars-outlook-auth#STEP1>)
-* Step 2: [Enter Code](<msa-calendars-outlook-auth#STEP2>)
-* Step 3: [Sign into Email Account](<msa-calendars-outlook-auth#STEP3>)
-* Step 4: [Consent to agreement](<msa-calendars-outlook-auth#STEP4>)
-* Step 5: [Security Notification](<msa-calendars-outlook-auth#STEP5>)
-
-***
+Outlook Calendar synchronisation uses a one‑time **OAuth2** sign‑in process. Once authorised, Meeting Schedule Assistant can create and update events in your Outlook calendars.
 
 ## Step 1
 
 Press the **Sign In** button to begin the process:
 
-![Outlook — Step 1](<lib/Outlook\_OAuth\_01.png>)
+![Screenshot of the Calendar Options window. The Outlook tab is selected, and the Sign In button is highlighted in red to indicate where to begin the authorisation process.](<lib/Outlook\_OAuth\_01.png>)
 
-![Notes Icon](<lib/IMG\_Note.png>)Please pay close attention to the displayed popup message.
+Figure 1: Calendar Options window showing the Outlook tab with the Sign In button highlighted.
+
+⚠️ **Important:** Review the message carefully before continuing.
 
 ![Outlook — Step 1 Message](<lib/Outlook\_OAuth\_01\_Message.png>)
+
+Figure 2: Popup message displayed after selecting Sign In, explaining that a code will be copied to the clipboard.
 
 ## Step 2
 
@@ -30,47 +27,58 @@ The form below will appear in your browser. Simply paste the **code** (which is 
 
 ![Outlook — Step 2](<lib/Outlook\_OAuth\_02.png>)
 
+Figure 3: Microsoft authorisation screen prompting the user to enter the code copied to the clipboard.
+
 ## Step 3
 
-Sign into the **email account** that you want to use for calendar synchronization and then click **Next**. Then, key-in your password and click **Sign in**.
+Sign in using the Outlook / Hotmail account you want to synchronise. Enter your password when prompted and continue.
 
 ![Outlook — Step 3](<lib/Outlook\_OAuth\_03.png>)
 
+Figure 4: Microsoft sign‑in and password screens used to authenticate your Outlook or Hotmail account.
+
 ## Step 4
 
-This is the consent screen being verified by Outlook at the moment. Click **Next**:
+Review the consent screen and click **Next** to continue.
 
 ![Outlook — Step 4](<lib/Outlook\_OAuth\_04.png>)
 
-Please click **Accept** to grant permission for the indicated actions:
+Figure 5: Microsoft verification screen asking the user to confirm the sign‑in to the MSA Tools app.
+
+Click **Accept** to grant the required permissions.
 
 ![Outlook — Step 4 Consent](<lib/Outlook\_OAuth\_04\_Consent.png>)
+
+Figure 6: Microsoft consent screen requesting permission for MSA Tools to access profile and calendar data.
 
 You should now see this window, indicating that the sign-in process has been completed:
 
 ![Outlook — Step 4 Completed](<lib/Outlook\_OAuth\_04\_Completed.png>)
 
+Figure 7: Microsoft confirmation screen indicating that the sign‑in to MSA Tools has been successfully completed.
+
 Once the authentication procedure is complete, you will be able to utilize the calendar synchronization features within *Meeting Schedule Assistant*.
 
 ## Step 5
 
-Please follow these steps to review your activity:
-
-1. Open your email account.
-1. Search for an email with the subject related to activity review.
+After completing authorisation, Outlook may send you a security notification email confirming the activity. This is normal and requires no action.
 
 ![Outlook — Step 5](<lib/Outlook\_OAuth\_05.png>)
 
+Figure 8: Example of a Microsoft security notification email confirming that MSA Tools has been granted access to your account.
+
 ## Calendar List
 
-Only calendars that you own (can write to) will be shown in the calendar list. From now on you should not need to authenticate. The rest of the options are all explained in the [Google Calendar](<msa-options-calendars>) help topic.
+Only calendars that you own (can write to) will be shown in the calendar list. From now on you should not need to authenticate. The rest of the options are all explained in the [Outlook Calendar](<msa-options-calendars-outlook>) help topic.
 
 ![Outlook — Calendars List](<lib/Outlook\_OAuth\_CalendarsList.png>)
 
-***
+Figure 9: Calendar Options window displaying the list of available Outlook calendars after authorisation.
 
 ## Revoking Access
 
-Just click **Sign out** if you need to **revoke** authorization at any point in the future
+Click **Sign out** to revoke authorisation at any time. You will need to repeat the authorisation process if you want to reconnect later.
 
-This concludes the overview of the authorization process and how you can manually revoke access.
+## Navigation
+
+* Back to: [Outlook Calendar](<msa-options-calendars-outlook>)
