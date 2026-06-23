@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.0 - 2026 Edition (xx.07.2026)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.0 - 2026 Edition (23.06.2026)
 
 * ![Image](<lib/IMG\_New.png>) Improved the existing **MSA** and **PTS** congregation importers for better accuracy and consistency
 * ![Image](<lib/IMG\_New.png>) Improved the recently added **NWS Desktop** and **KHS** publisher **importers** for greater reliability
@@ -17,6 +17,8 @@
 * ![Image](<lib/IMG\_New.png>) Replaced the RSS Feed icon on the Social Icons Panel with a new Start Live Chat button, providing direct access to real‑time support via Tawk.to
 * ![Image](<lib/IMG\_New.png>) Completed a major review and restructuring of the **online help documentation**, including improved navigation, updated menu topics, and clearer explanations throughout
 * ![Image](<lib/IMG\_New.png>) Moved the [Reminders](<msa-options-reminders>) feature from the Options menu to the Database menu to better reflect that reminders are congregation data stored in the XML file.
+* ![Image](<lib/IMG\_Bug.png>) Fixed: Minor issues.
+* ![Image](<lib/IMG\_Bug.png>) Fixed: Cosmetic issues.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.5.1 - 2026 Edition (06.06.2026)
 
