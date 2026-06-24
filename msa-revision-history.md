@@ -8,6 +8,8 @@
 * ![Image](<lib/IMG\_New.png>) Added support for importing **congregations** from **PTS (CSV)**
 * ![Image](<lib/IMG\_New.png>) Added support for importing **congregations** from **NWS Desktop (CSV)**
 * ![Image](<lib/IMG\_New.png>) Added support for importing **publishers** from **Deckhand (CSV)**
+* ![Image](<lib/IMG\_New.png>) Added support for importing **publishers** from **Hourglass (JSON)**
+* ![Image](<lib/IMG\_New.png>) Added support for importing **speakers** from **Hourglass (CSV)**
 * ![Image](<lib/IMG\_New.png>) Added support for importing **speakers** from **NWS Desktop (CSV)**
 * All importers are now grouped together on a dedicated **Import menu** in the **main application window** (see [Importing Data](<msa-import-menu>))
 * ![Image](<lib/IMG\_New.png>) The importers available in the **Publishers Database** window can now also be accessed from its own **Import menu**
