@@ -1,6 +1,6 @@
 # Import Menu
 
-![Image](<lib/MAP\_MNU\_Import.png>)
+![Screenshot of the Import menu in Meeting Schedule Assistant. The menu lists four items with icons: Congregations, Publishers, Speakers, and About importing data…. The first three items have right‑pointing arrows indicating submenus, and the last item includes a blue question‑mark icon representing help or information.](<lib/MAP\_MNU\_Import.png>)
 
 Figure 1: The Import menu.
 
