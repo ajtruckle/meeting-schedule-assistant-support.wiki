@@ -1,115 +1,108 @@
 # Field Service Group Manager
 
-Access the [Field Service Group Manager](<msa-database-menu#GROUP\_MANAGER>) by clicking on the **Database** menu. Alternatively, you can click the [Manage](<msa-database-publishers#MANAGE>) button within the **Publishers Database** window or find it on the toolbar.
-
-![Field Service Group Manager menu item](<lib/DLG\_CongDb\_GroupManager\_MenuItem.png>)
-
-*Figure 1: Display the manager from the Database menu*
-
-***
-
 ![Field Service Group Manager](<lib/DLG\_GroupManager.png>)
 
-*Figure 2: Field Service Group Manager window*
+*Figure 1: Field Service Group Manager window*
 
-The **Field Service Group Manager** is a powerful tool designed to efficiently manage and organize your field service groups. Whether you’re assigning publishers to specific groups or creating new ones, this feature streamlines the process.
+The **Field Service Group Manager** allows you to organise and maintain your congregation’s field service groups. You can create new groups, assign publishers, and designate a Group Overseer and Assistant. This tool provides a clear, structured interface that makes managing group arrangements straightforward and efficient.
 
-![Notes Icon](<lib/IMG\_Note.png>)To save all your changes to the publishers database, make sure to close the Group Manager window by clicking the **OK** button.
+## **How to Access**
 
-## Assign Publishers to Groups
+You can **access this feature** in any of the following ways:
 
-At the top of the interface (on the left), you’ll find a drop-down menu labelled **“Field Service Group”**.
+* **Database → Field Service Group Manager**
+* **Publishers Database → Manage**
+* **Toolbar → Field Service Group Manager**
 
-### Filter by Group
+## **Using the Field Service Group Manager**
 
-Click the drop-down arrow on the right to display a drop-down **group**&nbsp; menu to fine tune which publishers are displayed.
+The Field Service Group Manager provides a clear, two‑panel layout that allows you to view available publishers, assign them to groups, and manage group roles.&nbsp;
+
+💡 *Remember to press* **OK** *to save your changes. They’ll remain in effect until you modify your application settings again.*
+
+### Assign Publishers to Groups
+
+At the top of the window, use the **Field Service Group** dropdown to select the group you want to work with. The list on the left shows available publishers, and the list on the right shows those already assigned to the selected group.
+
+### Filter Publishers
+
+You can filter the list of available publishers using the group filter dropdown.
+
+| **Filter Option** | **Description** |
+| --- | --- |
+| *(empty)* | Shows all publishers except those already assigned to the selected group. |
+| **Unassigned** | Shows publishers who are not assigned to any group. |
+| **Group Name** | Shows only publishers belonging to that specific group. |
+
 
 ![Image](<lib/DLG\_GroupManager\_GroupFilter.png>)
 
-*Figure 3: Filter by Group*
+*Figure 2: Filtering publishers by group*
 
-You can filter by:
+### Adding and Removing Publishers
 
-* The **empty** option at the top will **include** **everyone** in the publishers database (apart from those already assigned to the group on the right-hand side).
-* The **Unassigned** option at the bottom will include those who are **not assigned** to any field service group.
-* All other options will only include publishers for the respective field service group.
+To assign publishers to the selected group, select one or more names in the left list and click **Add \>\>**.\
+To remove publishers from the group, select names in the right list and click **\<\< Remove**.
 
-### Adding Publishers to the Group
-
-On the left panel, you’ll see a list of available publishers.
-
-* Select one or multiple members by clicking on their names.
-* Click the **“Add \>\>”** button to move them to the selected group on the right panel.
-
-### Removing Publishers from the Group
-
-In the right panel, you’ll find the members assigned to the currently selected group.
-
-* Select one or multiple members by clicking on their names.
-* Click the **“\<\< Remove”** button to move them back to the selected group on the left.
+This workflow is identical for single or multiple selections.
 
 ### Assigning a Group Overseer and Assistant
 
-Each Field Service Group can have a designated **Group Overseer** and **Group Assistant**. These roles help organize and manage group responsibilities.
+Each group can have a **Group Overseer** and a **Group Assistant**. These roles are selected from dropdown lists that only include appointed brothers who are already assigned to the group.
 
-* **Group Overseer**: This is typically the brother responsible for shepherding the group and coordinating its activities. Use the dropdown menu to assign an overseer from the current group members.
-* **Group Assistant**: You can assign another group member as an assistant..
+To assign these roles:
 
-To assign either role:
+1. Select a Field Service Group.
+1. Choose a name from the **Group Overseer** dropdown.
+1. Choose a name from the **Group Assistant** dropdown.
 
-1. Select a Field Service Group from the dropdown.
-1. Choose a name from the respective drop-downs under “Group Overseer” and “Group Assistant”.
-1. Only appointed brothers who are already added to the group will appear in these dropdown lists.
+💡 *If a name is missing, add the publisher to the group first using* **Add \>\>***.*
 
-💡 Tip: If you don’t see the desired name, make sure the person has been added to the group list first (use the **“Add \>\>”** button to include them).
-
-If no Group Overseer / Assistant is selected, the field will be highlighted with a red border as a visual warning. This indicates that the selection is mandatory and must be completed before saving the group. Ensure you choose an overseer from the list to proceed.
+If either role is left unassigned, the field is highlighted in red as a visual warning.
 
 ![Visual warning - Missing overseer](<lib/DLG\_GroupManager\_VisualWarning.png>)
 
-*Figure 4: Visual warning - Missing overseer*
+*Figure 3: Visual warning when Overseer and Assistant fields are missing.*
 
-Changes to overseers and assistants are saved when you click **OK**.
+### Creating, Editing, and Deleting Groups
 
-## Creating, Editing, and Deleting Groups
+Use the buttons below the group selector to manage your groups.
 
-Use the following buttons:
+| **Action** | **Description** |
+| --- | --- |
+| **Add Group** | Opens a dialog where you can enter a new group name. Duplicate names are not allowed. |
+| **Edit Group** | Enabled when a group is selected. Opens a dialog to rename the group. Duplicate names are not allowed. |
+| **Delete Group** | Enabled when a group is selected. You must confirm the deletion, and the group must have no assigned publishers. |
+
 
 ![Add / Edit / Delete Group buttons](<lib/DLG\_GroupManager\_AddEditDelete.png>)
 
-### Add Group
-
-Opens a popup window where you can enter the name for the new group.
-
-![Notes Icon](<lib/IMG\_Note.png>)Remember that duplicate group names are not allowed.
-
-### Edit Group
-
-To enable the **Edit Group** button, choose a group from the left-hand dropdown list:
-
-![Selected Field Service Group](<lib/DLG\_GroupManager\_EditGroup\_Select.png>)
-
-Clicking the button opens a popup window where you can modify the group’s name.
-
-![Notes Icon](<lib/IMG\_Note.png>)Remember that duplicate group names are not allowed.
-
-### Delete Group
-
-To enable the **Delete Group** button, choose a group from the left-hand dropdown list:
-
-![Selected Field Service Group](<lib/DLG\_GroupManager\_EditGroup\_Select.png>)
-
-You are asked to confirm that you want to delete the group from the database.
-
-![Notes Icon](<lib/IMG\_Note.png>)To delete a group, ensure that no publishers are still assigned to the group.
+*Figure 4: Add, Edit, and Delete group buttons*
 
 ## View Menu —Report Viewer
 
-The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. Here’s what you can do with it:
+The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. It provides flexible templates and formatting options to suit different congregation needs.
 
-* **Select Reports**: When you open the Report Viewer, you’ll find a list of available reports. Choose the one that suits your needs — whether it’s congregation statistics, public talk summaries, or other relevant information.
-* **Custom Templates**: In version 24.0.0, several custom templates were moved from the **Meeting Editor** to the **Report Viewer**. These templates provide flexibility in formatting and content. You can tailor them to your specific requirements.
-* **Field Service Group Template**: Additionally, a brand-new template was added specifically for displaying Field Service Group information. This template ensures that group details are presented in a visually appealing report format.
-* **Field Ministry Assignments Template**: Another new template allows you to display Field Ministry arrangements in a clear, visually appealing report format.
+### Select Reports
 
-Feel free to explore the reports and templates available in the Report Viewer.
+When you open the Report Viewer, you’ll find a list of available reports. Choose the one that suits your purpose — whether it’s congregation statistics, public talk summaries, or other relevant information.
+
+### Custom Templates
+
+Starting with version 24.0.0, several custom templates were moved from the **Meeting Editor** to the **Report Viewer**. These templates offer greater flexibility in layout and content, allowing you to tailor reports to your specific requirements.
+
+### Field Service Group Template
+
+A dedicated template was added for displaying **Field Service Group** information. It presents group details in a clear, visually appealing report format.
+
+### Field Ministry Assignments Template
+
+Another new template allows you to display **Field Ministry arrangements** in a structured, easy‑to‑read report layout.
+
+Feel free to explore the available reports and templates to find the ones that best meet your congregation’s needs.
+
+## Navigation
+
+* Back to: [Database Menu](<msa-database-menu>)
+* Previous: [Field Ministry Manager](<msa-field-ministry-manager>)
+* Next: [Meeting Attendance](<msa-meeting-attendance>)

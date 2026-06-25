@@ -243,14 +243,25 @@ Do you include information from the [Assignments Editor](<srr-editor>) on your s
 
 ## View Menu —Report Viewer
 
-The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. Here’s what you can do with it:
+The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. It provides flexible templates and formatting options to suit different congregation needs.
 
-* **Select Reports**: When you open the Report Viewer, you’ll find a list of available reports. Choose the one that suits your needs — whether it’s congregation statistics, public talk summaries, or other relevant information.
-* **Custom Templates**: In version 24.0.0, several custom templates were moved from the **Meeting Editor** to the **Report Viewer**. These templates provide flexibility in formatting and content. You can tailor them to your specific requirements.
-* **Field Service Group Template**: Additionally, a brand-new template was added specifically for displaying Field Service Group information. This template ensures that group details are presented in a visually appealing report format.
-* **Field Ministry Assignments Template**: Another new template allows you to display Field Ministry arrangements in a clear, visually appealing report format.
+### Select Reports
 
-Feel free to explore the reports and templates available in the Report Viewer.
+When you open the Report Viewer, you’ll find a list of available reports. Choose the one that suits your purpose — whether it’s congregation statistics, public talk summaries, or other relevant information.
+
+### Custom Templates
+
+Starting with version 24.0.0, several custom templates were moved from the **Meeting Editor** to the **Report Viewer**. These templates offer greater flexibility in layout and content, allowing you to tailor reports to your specific requirements.
+
+### Field Service Group Template
+
+A dedicated template was added for displaying **Field Service Group** information. It presents group details in a clear, visually appealing report format.
+
+### Field Ministry Assignments Template
+
+Another new template allows you to display **Field Ministry arrangements** in a structured, easy‑to‑read report layout.
+
+Feel free to explore the available reports and templates to find the ones that best meet your congregation’s needs.
 
 ## Options Menu — Labels
 
