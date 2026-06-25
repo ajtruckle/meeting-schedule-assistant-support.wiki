@@ -1,80 +1,50 @@
 # Field Ministry Manager
 
-You can access the [Field Ministry Manager](<msa-database-menu#MINISTRY\_MANAGER>) by selecting it from the Database menu in the main application window or through the Meeting Editor.
+![Screenshot of the Field Ministry Manager window showing two meeting tabs. Meeting 2 is selected, with Monday chosen as the day of week, time set to 12:30, location “Fairytale Residences, Beverly Hills, California,” and conductor Billy Rosewood. The window includes OK, Cancel, and Help buttons.](<lib/DLG\_MinistryManager.png>)
 
-![Image](<lib/DLG\_Database\_MinistryManager\_MenuItem.png>)
+Figure 1: Field Ministry Manager window.
 
-***
+The **Field Ministry Manager** allows you to organise and maintain your congregation’s field ministry meeting arrangements. You can create multiple meetings for different days, set times and locations, and assign conductors.
 
-## Overview
+## **How to Access**
 
-The **Field Ministry Manager** window allows you to organize and manage field ministry meeting arrangements. You can schedule multiple meetings for different days, specify times, locations, and assign conductors. The meetings are displayed and managed using a **tab control bar**, where each meeting is automatically assigned a sequential number (e.g., *Meeting 1, Meeting 2*).
+You can access this feature in two ways:
 
-![Image](<lib/DLG\_MinistryManager.png>)
+* **Database → Field Ministry Manager**
+* **Toolbar → Field Ministry Manager**
 
-### **Field Descriptions**:
+## **Using the Field Ministry Manager**
 
-1. **Day of Week**
+The Field Ministry Manager displays your meeting arrangements using a **tab control bar**, with each tab representing a separate meeting (e.g., *Meeting 1*, *Meeting 2*). Meeting numbers are assigned automatically and cannot be edited.
 
-   * A list box that allows you to select the day for which you want to schedule a meeting.
-   * Options include: *Sunday, Monday, Tuesday, Wednesday, Thursday, Friday,* and *Saturday*.
+### **Field Descriptions**
 
-1. **Meeting Tabs** (Tab Control Bar)
+The following fields are available in the **Field Ministry Manager**:
 
-   * Each tab represents a separate meeting (e.g., *Meeting 1, Meeting 2*).
-   * Use the + (Add Meeting) button to create a new meeting.
-   * Use the - (Remove Meeting) button to delete the currently selected meeting tab.
-   * Meeting numbers are automatically assigned in sequence and cannot be edited manually.
+| **Field** | **Description** |
+| --- | --- |
+| **Day of Week** | Select the day for the meeting (Sunday through Saturday). |
+| **Meeting Tabs** | Each tab represents a meeting. Use **+** to add a meeting and **–** to remove the selected one. Tabs are numbered automatically. |
+| **Time of Day** | Set the meeting time using the spinner control. |
+| **Location** | Enter or edit the meeting location. |
+| **Conductor** | Choose a conductor from the dropdown list or type custom text. |
+| **Location Map** | Opens additional location‑related options, such as map details. |
 
-1. **Time of Day**
 
-   * Use this field to set the time for the selected meeting.
-   * Adjust the time using the spinner control (up/down arrows).
+### **Additional Features**
 
-1. **Location**
+You can optionally enable **Save as default arrangements**, which stores the current meeting configuration as the default layout for future use.
 
-   * A text box displaying the meeting location.
-   * Edit the location as needed or enter a custom location.
+## **How to Add and Manage Meetings**
 
-1. **Conductor**
+1. Click **+** to add a new meeting tab.
+1. Switch between meetings by selecting the appropriate tab.
+1. Adjust the **Day of Week**, **Time of Day**, **Location**, and **Conductor** as needed.
+1. Enter custom conductor names directly into the field if required.
+1. Use **–** to remove any meeting you no longer need.
 
-   * A dropdown list that allows you to:
+## Navigation
 
-     * Select a conductor from the dropdown list.
-     * Or type custom text as needed.
-
-1. **Location Map**
-
-   * A button providing access to location-specific details, such as a map or additional location options.
-
-***
-
-### **Buttons and Their Functions**:
-
-* **\+ (Add Meeting)**:\
-Creates a new meeting tab and automatically assigns it the next sequential number (e.g., *Meeting 2*).
-* **\- (Remove Meeting)**:\
-Deletes the currently selected meeting tab.
-* **OK**:\
-Saves all changes and closes the window.
-* **Cancel**:\
-Discards any changes made and closes the window.
-* **Help**:\
-Opens this help topic to provide guidance.
-
-***
-
-### **Additional Features**:
-
-* **Save as default arrangements** (Optional):\
-If enabled, the current meeting settings will be saved as the default configuration for future use.
-
-***
-
-### **How to Add and Manage Meetings**:
-
-1. Use the **+** button to add a new meeting. Each meeting will appear as a new tab with a sequential number.
-1. To switch between meetings, click on the respective tab (e.g., *Meeting 1* or *Meeting 2*).
-1. Adjust the settings (e.g., **Day of Week**, **Time of Day**, **Location**, **Conductor**) for each tab as needed.
-1. Use the **Conductor** field to either select from the dropdown list or type custom text.
-1. Use the **-** button to remove unwanted meetings.
+* Back to: [Database Menu](<msa-database-menu>)
+* Previous: [Publishers](<msa-database-publishers>)
+* Next: [Field Service Group Manager](<msa-group-manager>)
