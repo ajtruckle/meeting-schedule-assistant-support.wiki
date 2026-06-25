@@ -1,84 +1,91 @@
 # Report Viewer
 
-**Report Viewer** is available from **Database** menu:
-
-![Database menu - Report Viewer](<lib/MNU\_ReportViewer.png>)
-
-*Figure 1: Database menu - Report Viewer*
-
-***
-
 ![Report Viewer window](<lib/MAP\_DLG\_ReportViewer.png>)
 
-*Figure 2: Screengrab of the Report Viewer, with the Congregations tab selected.*
+Figure 1: Report Viewer with the Congregations tab selected.
 
-The **Report Viewer** is automatically resized to fit your monitor when it is displayed to give you the best user experience.
+## How to Access
 
-![Notes Icon](<lib/IMG\_Note.png>)To learn more about the features of this window, glance down the table below or highlight the control you are interested in by clicking on the screenshot above.
+You can access it directly from:
 
-## Style
+* **Database → Report Viewer**
 
-Use the dropdown list to select the report **style** (template) that you want to use.
+You can open the **Report Viewer** from several locations throughout *Meeting Schedule Assistant*. It is available from the **View** menu on the following windows:
 
-* **CongDB**\
-prefixed templates are designed to display information from the [Congregations](<msa-database-congregations#REPORT\_VIEWER>) database.
-* **PublisherDB**\
-prefixed templates are designed to display information from the [Publishers](<msa-database-publishers#REPORT\_VIEWER>) database.
-* **TalkDB**\
-prefixed templates are designed to display information from the [Public Talks](<msa-database-publishers#REPORT\_VIEWER>) database.
-* **AttendDB**\
-prefixed templates are designed to display [Meeting Attendance](<msa-meeting-attendance>) information.
+* **Main Application Window**
+* **Congregation Manager**
+* **Speakers Manager**
+* **Publishers Database Manager**
+* **Field Service Group Manager**
+* **Meeting Attendance**
+* **Weekend Meeting Editor**
+* **Public Talk Manager**
 
-## Import
+## **Using the Report Viewer**
 
-Click this button to display a **file selection** window. You can then select **CSS/XSL** files or a **ZIP Archive** and import them directly into the application. The list of files is filtered to display those with the right file names.
+The Report Viewer displays your selected report in a preview area. You can choose different templates, import new styles, and print or export the report.
 
-* Do you have an idea for a new report? Then consider asking about it in the [Meeting Editor — Templates](<https://www.publictalksoftware.co.uk/support-forums/forum/meeting-schedule-assistant/midweek-editor-styles/> "target=\"\_blank\"") support forum.
-* Have you designed your own report and want to share it with other users of *Meeting Schedule Assistant*? Then consider making it available in the [Meeting Editor — Template Samples](<https://www.publictalksoftware.co.uk/support-forums/forum/meeting-schedule-assistant/sample-midweek-editor-styles/> "target=\"\_blank\"") support forum.
+### **Style**
 
-![Note Icon](<lib/IMG\_Note.png>)It is beyond the scope of this help topic to explain the fundamentals of writing CUSTOM XSL templates. Disclaimer: import and use third-party XSL/CSS files at your own risk.
+Use the **Style** dropdown list to select the report template you want to use.
 
-## Setup
+| **Prefix** | **Description** |
+| --- | --- |
+| **CongDB** | Templates for the [Congregations](<msa-database-congregations#REPORT\_VIEWER>) database. |
+| **PublisherDB** | Templates for the [Publishers](<msa-database-publishers#REPORT\_VIEWER>) database. |
+| **TalkDB** | Templates for the the [Public Talks](<msa-database-publishers#REPORT\_VIEWER>) database. |
+| **AttendDB** | Templates for [Meeting Attendance](<msa-meeting-attendance>) reports. |
 
-Use this window to specify the type of report to create and what information to include. The window that gets displayed depends upon which report view mode you are using:
 
-* **Congregations**: Displays the **Congregations** [Setup](<msa-congdb-report-viewer-setup>) window.&nbsp;
-* **Publishers**: Displays the **Publishers** [Setup](<msa-pubdb-report-viewer-setup>) window.
-* **Public Talks**: Displays the **Public Talks** [Setup](<msa-talkdb-report-viewer-setup>) window.&nbsp;
-* **Meeting Attendance**: Displays the **Meeting Attendance** [Setup](<msa-attend-report-viewer-setup>) window.
+### **Import**
 
-## Print
+Click **Import** to open a file selection window. You can import **CSS**, **XSL**, or **ZIP** archives containing report templates.
 
-Displays the familiar Microsoft Edge Print user interface for you to print the report to a printer or save it as a PDF file.
+* Share your custom templates in the [Meeting Editor — Templates](<https://www.publictalksoftware.co.uk/support-forums/forum/meeting-schedule-assistant/midweek-editor-styles/> "target=\"\_blank\"") supportforum.
+* Browse sample templates in the [Meeting Editor — Template Samples](<https://www.publictalksoftware.co.uk/support-forums/forum/meeting-schedule-assistant/sample-midweek-editor-styles/> "target=\"\_blank\"") support forum.
 
-## Context Menu
+⚠️ *Importing third‑party templates is at your own risk. This topic does not cover writing custom XSL templates.*
 
-Did you know that you can right-click the preview area to display this context menu? This menu provides the following shortcuts:
+### **Setup**
+
+Use the **Setup** button to define what information appears in your report. The setup window displayed depends on the selected view mode:
+
+| **Report Type** | **Setup Window** |
+| --- | --- |
+| **Congregations** | Displays the **Congregations** [Setup](<msa-congdb-report-viewer-setup>) window.&nbsp; |
+| **Publishers** | Displays the **Publishers** [Setup](<msa-pubdb-report-viewer-setup>) window. |
+| **Public Talks** | Displays the **Public Talks** [Setup](<msa-talkdb-report-viewer-setup>) window.&nbsp; |
+| **Meeting Attendance** | Displays the **Meeting Attendance** [Setup](<msa-attend-report-viewer-setup>) window. |
+
+
+### **Print**
+
+Displays the familiar **Microsoft Edge Print** interface, allowing you to print the report or save it as a PDF.
+
+## **Context Menu**
+
+Right‑click the preview area to open the **Context Menu**, which provides shortcuts for common tasks:
 
 ![Context menu](<lib/MNU\_IE\_Context\_Menu.png>)
 
-* **Refresh** the schedule view.
-* **Export** the schedule to CSV, HTML or PDF.
-* [Print](<msa-congdb-report-viewer#PRINT>) the schedule (you can also save as PDF this way).
-* **Screenshot**\
-The [Screenshot](<https://www.groovypost.com/howto/use-the-web-capture-tool-in-microsoft-edge-for-screenshots/> "target=\"\_blank\"") tool allows you to take screenshots of the schedule. You can use it to take sections of the schedule or the entire schedule itself. You can also use the tool to annotate your shot with comments or highlights, for example.
-* **View \> CSS**\
-View the underlying **CSS stylesheets** used in conjunction with the XSL transformation template to format the schedule's appearance.
+Figure 2: Report Viewer context menu
 
-- **View \> XML**\
-Access the raw **XML data** that, along with the XSL transformation template, is used to generate the schedule..
-- **View \> XSL**\
-View the **XSL transformation** template that processes the XML data to create the schedule.
-- **View \> View Source**\
-View the underlying **HTML** code used to render the schedule on the page.
+| **Option** | **Description** |
+| --- | --- |
+| **Refresh** | Reload the schedule view |
+| **Export** | Save as CSV, HTML, or PDF |
+| **Print** | Print or save as PDF |
+| More Tools → Share | Opens the Windows Share dialog to share the exported report through apps such as Outlook, Teams, WhatsApp, or Nearby Sharing. |
+| **View → CSS / XML / XSL / Source** | Inspect or customise the underlying template files |
+| **Find** | Search for specific words or phrases |
+| **Open File Location** | Open the working data folder in File Explorer |
+| **Inspect** | Analyse the report structure using [Edge DevTools](<https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/css/inspect> "target=\"\_blank\"") |
 
-![Notes Icon](<lib/IMG\_Note.png>)The *View CSS / XML / XSL / Source* features are used to **customize** or **create templates**.
 
-* **Find**\
-Quickly **search** for specific words or phrases within the schedule.
-* **Open File Location**\
-Open the working data folder in **File Explorer** and automatically highlight the active schedule template file.
-* **Inspect**\
-Analyse the schedule's structure and content using the [Inspect](<https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/css/inspect> "target=\"\_blank\"") tool for a deeper understanding.
+💡 *The “View” options are useful for creating or customising templates.*
 
-Click on the respective links to learn more about each of these features.
+## Navigation
+
+* Back to: [Database Menu](<msa-database-menu>)
+* Previous: [Special Events](<msa-database-special-events>)
+* Next: [Options](<msa-database-options>)
