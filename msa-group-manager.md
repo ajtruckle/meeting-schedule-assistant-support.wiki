@@ -18,7 +18,7 @@ You can **access this feature** in any of the following ways:
 
 The Field Service Group Manager provides a clear, two‑panel layout that allows you to view available publishers, assign them to groups, and manage group roles.&nbsp;
 
-💡 *Remember to press* **OK** *to save your changes. They’ll remain in effect until you modify your application settings again.*
+💡 *Remember to press OK to save your changes. Your updates are stored immediately and remain active until you modify them.*
 
 ### Assign Publishers to Groups
 
@@ -70,7 +70,7 @@ Use the buttons located between the left and right panels to manage your groups.
 
 | **Action** | **Description** |
 | --- | --- |
-| **Add Group** | Opens a dialog where you can enter a new group name. Duplicate names are not allowed. |
+| **Add Group** | Opens a window where you can enter a new group name. Duplicate names are not allowed. |
 | **Edit Group** | Enabled when a group is selected. Opens a dialog to rename the group. Duplicate names are not allowed. |
 | **Delete Group** | Enabled when a group is selected. You must confirm the deletion, and the group must have no assigned publishers. |
 
