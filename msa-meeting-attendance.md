@@ -17,7 +17,7 @@ You can **access this feature** in any of the following ways:
 
 ## **Using the Meeting Attendance Window**
 
-The Meeting Attendance window provides a simple, two‑panel layout for selecting meeting dates and entering attendance figures.
+The Meeting Attendance window provides a simple, two‑panel layout for selecting meeting dates and entering attendance figures.&nbsp; You can also adjust attendance figures from the [Week Overview panel](<msa-week-overview#UPDATING\_MEETING\_ATTENDANCE>) on the main application window if you prefer to work directly from the weekly schedule.
 
 * **Left panel** – Calendar, meeting days, and date selection
 * **Right panel** – Attendance entry and calculated totals
@@ -77,6 +77,10 @@ No manual calculations required.
 ## View Menu —Report Viewer
 
 You can open the [Report Viewer](<msa-congdb-report-viewer>) from the **View** menu on this window. The Report Viewer allows you to generate and export Meeting Attendance reports. For full details on available report types and templates, see the **Report Viewer** topic.
+
+## Related Topics
+
+* [Week Overview — Updating Meeting Attendance](<msa-week-overview#UPDATING\_MEETING\_ATTENDANCE>)
 
 ## Navigation
 
