@@ -66,7 +66,7 @@ If either role is left unassigned, the field is highlighted in red as a visual w
 
 ### Creating, Editing, and Deleting Groups
 
-Use the buttons below the group selector to manage your groups.
+Use the buttons located between the left and right panels to manage your groups.
 
 | **Action** | **Description** |
 | --- | --- |
