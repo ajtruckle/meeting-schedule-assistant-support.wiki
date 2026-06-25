@@ -1,4 +1,4 @@
-# Report Viewer — File Menu
+# Menu Bar — File Menu
 
 ![Image](<lib/FileMenu.png>)
 

@@ -84,24 +84,29 @@ Figure 2: Report Viewer context menu
 
 💡 *The “View” options are useful for creating or customising templates.*
 
-## *Related Topics*
+## Related Topics
 
-* [Report Viewer — File Menu](<msa-report-viewer-menu-file>)\
-This help topic provides details about the Report Viewer's File menu.
-* [Report Viewer — Edit Menu](<msa-report-viewer-menu-edit>)\
-This help topic provides details about the Report Viewer's Edit menu.
-* [Report Viewer — View Menu](<msa-report-viewer-menu-view>)\
-This help topic provides details about the Report Viewer's View menu.
-* [Report Viewer — Help Menu](<msa-report-viewer-menu-help>)\
-This help topic provides details about the Report Viewer's Help menu.
+### Menus
+
+* [Menu Bar — File Menu](<msa-report-viewer-menu-file>)\
+Learn how to use the File menu to export reports, preview them in your browser, or print them.
+* [Menu Bar — Edit Menu](<msa-report-viewer-menu-edit>)\
+Use the Edit menu to copy report content, select all text, or search within the preview.
+* [Menu Bar — View Menu](<msa-report-viewer-menu-view>)\
+Adjust how reports are displayed using the View menu, including refresh and zoom controls.
+* [Menu Bar — Help Menu](<msa-report-viewer-menu-help>)\
+Access help resources, documentation, and sample scripts through the Help menu.
+
+### Setup
+
 * [Setup - Congregations](<msa-congdb-report-viewer-setup>)\
-This help topic explains how to use the "Setup" window to configure the "Congregation Database" reports in Meeting Schedule Assistant.
-* [Setup - Public Talks](<msa-talkdb-report-viewer-setup>)\
-This help topic explains how to use the "Setup" window to configure the "Public Talks" database reports in Meeting Schedule Assistant.
+Configure which congregation details, contacts, and notes appear in Congregation Database reports.
 * [Setup - Publishers](<msa-pubdb-report-viewer-setup>)\
-This help topic explains how to use the "Setup" window to configure the "Publisher" database reports in Meeting Schedule Assistant.
+Choose publisher fields, activity information, and filtering options for Publisher Database reports.
+* [Setup - Public Talks](<msa-talkdb-report-viewer-setup>)\
+Select talk outlines, speakers, and scheduling details for Public Talks database reports.
 * [Setup - Meeting Attendance](<msa-attend-report-viewer-setup>)\
-Configure the Database Report Viewer Setup options for Meeting Attendance reports, including date range selection, custom date formats, and built-in average reports.
+Configure Meeting Attendance reports, including date ranges, attendance fields, and average calculations.
 
 ## Navigation
 
