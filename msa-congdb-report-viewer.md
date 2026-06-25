@@ -50,19 +50,19 @@ Click **Import** to open a file selection window. You can import **CSS**, **XSL*
 
 Use the **Setup** button to define what information appears in your report. The setup window displayed depends on the selected view mode:
 
-| **Report Type** | **Setup Window** |
+| **Report Type** | **What You Configure** |
 | --- | --- |
-| **Congregations** | Displays the **Congregations** [Setup](<msa-congdb-report-viewer-setup>) window.&nbsp; |
-| **Publishers** | Displays the **Publishers** [Setup](<msa-pubdb-report-viewer-setup>) window. |
-| **Public Talks** | Displays the **Public Talks** [Setup](<msa-talkdb-report-viewer-setup>) window.&nbsp; |
-| **Meeting Attendance** | Displays the **Meeting Attendance** [Setup](<msa-attend-report-viewer-setup>) window. |
+| **Congregations** | Choose which congregation details, contacts, and notes to include in the report. See: [Setup - Congregations](<msa-congdb-report-viewer-setup>) |
+| **Publishers** | Select publisher fields, activity information, and filtering options. See: [Setup - Publishers](<msa-pubdb-report-viewer-setup>) |
+| **Public Talks** | Configure talk outlines, speakers, and scheduling details for the report. See: [Setup - Public Talks](<msa-talkdb-report-viewer-setup>) |
+| **Meeting Attendance** | Choose the date range, meeting types, and attendance fields to include. See: [Setup - Meeting Attendance](<msa-attend-report-viewer-setup>) |
 
 
 ### **Print**
 
 Displays the familiar **Microsoft Edge Print** interface, allowing you to print the report or save it as a PDF.
 
-## **Context Menu**
+### **Context Menu**
 
 Right‑click the preview area to open the **Context Menu**, which provides shortcuts for common tasks:
 
@@ -83,6 +83,25 @@ Figure 2: Report Viewer context menu
 
 
 💡 *The “View” options are useful for creating or customising templates.*
+
+## *Related Topics*
+
+* [Report Viewer — File Menu](<msa-report-viewer-menu-file>)\
+This help topic provides details about the Report Viewer's File menu.
+* [Report Viewer — Edit Menu](<msa-report-viewer-menu-edit>)\
+This help topic provides details about the Report Viewer's Edit menu.
+* [Report Viewer — View Menu](<msa-report-viewer-menu-view>)\
+This help topic provides details about the Report Viewer's View menu.
+* [Report Viewer — Help Menu](<msa-report-viewer-menu-help>)\
+This help topic provides details about the Report Viewer's Help menu.
+* [Setup - Congregations](<msa-congdb-report-viewer-setup>)\
+This help topic explains how to use the "Setup" window to configure the "Congregation Database" reports in Meeting Schedule Assistant.
+* [Setup - Public Talks](<msa-talkdb-report-viewer-setup>)\
+This help topic explains how to use the "Setup" window to configure the "Public Talks" database reports in Meeting Schedule Assistant.
+* [Setup - Publishers](<msa-pubdb-report-viewer-setup>)\
+This help topic explains how to use the "Setup" window to configure the "Publisher" database reports in Meeting Schedule Assistant.
+* [Setup - Meeting Attendance](<msa-attend-report-viewer-setup>)\
+Configure the Database Report Viewer Setup options for Meeting Attendance reports, including date range selection, custom date formats, and built-in average reports.
 
 ## Navigation
 

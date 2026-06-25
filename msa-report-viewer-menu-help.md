@@ -1,4 +1,4 @@
-# Help Menu
+# Report Viewer — Help Menu
 
 The **Help** menu provides access to resources and guidance for using the Report Viewer.
 

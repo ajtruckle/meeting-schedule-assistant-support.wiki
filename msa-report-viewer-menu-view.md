@@ -1,4 +1,4 @@
-# View Menu
+# Report Viewer — View Menu
 
 The **View** menu allows you to refresh the current display and adjust the zoom level for on-screen readability. These features help tailor the viewing experience without affecting how information prints.
 
