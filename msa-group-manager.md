@@ -70,8 +70,8 @@ Use the buttons located between the left and right panels to manage your groups.
 
 | **Action** | **Description** |
 | --- | --- |
-| **Add Group** | Opens a window where you can enter a new group name. Duplicate names are not allowed. |
-| **Edit Group** | Enabled when a group is selected. Opens a dialog to rename the group. Duplicate names are not allowed. |
+| **Add Group** | Opens a popup window where you can enter a new group name. Duplicate names are not allowed. |
+| **Edit Group** | Enabled when a group is selected. Opens a popup window to rename the group. Duplicate names are not allowed. |
 | **Delete Group** | Enabled when a group is selected. You must confirm the deletion, and the group must have no assigned publishers. |
 
 
