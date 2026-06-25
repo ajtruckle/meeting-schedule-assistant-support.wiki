@@ -199,25 +199,7 @@ Shows all speakers who give this talk, including:
 
 ## Report Viewer (View → Report Viewer)
 
-The [Report Viewer](<msa-congdb-report-viewer>) is a powerful tool that allows you to select from a variety of reports for printing or saving as PDF. It provides flexible templates and formatting options to suit different congregation needs.
-
-### Select Reports
-
-When you open the Report Viewer, you’ll find a list of available reports. Choose the one that suits your purpose — whether it’s congregation statistics, public talk summaries, or other relevant information.
-
-### Custom Templates
-
-Starting with version 24.0.0, several custom templates were moved from the **Meeting Editor** to the **Report Viewer**. These templates offer greater flexibility in layout and content, allowing you to tailor reports to your specific requirements.
-
-### Field Service Group Template
-
-A dedicated template was added for displaying **Field Service Group** information. It presents group details in a clear, visually appealing report format.
-
-### Field Ministry Assignments Template
-
-Another new template allows you to display **Field Ministry arrangements** in a structured, easy‑to‑read report layout.
-
-Feel free to explore the available reports and templates to find the ones that best meet your congregation’s needs.
+You can open the [Report Viewer](<msa-congdb-report-viewer>) from the **View** menu on this window. The Report Viewer allows you to generate and export Meeting Attendance reports. For full details on available report types and templates, see the **Report Viewer** topic.
 
 ## Search (Find)
 
