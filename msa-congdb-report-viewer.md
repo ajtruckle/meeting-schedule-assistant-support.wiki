@@ -86,6 +86,8 @@ Figure 2: Report Viewer context menu
 
 ## Related Topics
 
+These topics provide additional details about the Report Viewer’s menus and setup options.
+
 ### Menus
 
 * [Menu Bar — File Menu](<msa-report-viewer-menu-file>)\
