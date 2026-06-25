@@ -10,16 +10,24 @@ You can access it directly from:
 
 * **Database → Report Viewer**
 
-You can open the **Report Viewer** from several locations throughout *Meeting Schedule Assistant*. It is available from the **View** menu on the following windows:
+You can open the Report Viewer from several locations throughout *Meeting Schedule Assistant*. It is available from the **View** menu on the following windows:
 
 * **Main Application Window**
-* **Congregation Manager**
-* **Speakers Manager**
-* **Publishers Database Manager**
-* **Field Service Group Manager**
-* **Meeting Attendance**
-* **Weekend Meeting Editor**
-* **Public Talk Manager**
+* **Managers**
+
+  * Congregation Manager
+  * Speakers Manager
+  * Publishers Database Manager
+  * Field Service Group Manager
+  * Public Talk Manager
+
+* **Editors**
+
+  * Weekend Meeting Editor
+
+* Other Windows
+
+  * Meeting Attendance
 
 ## **Using the Report Viewer**
 
