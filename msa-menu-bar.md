@@ -76,4 +76,4 @@ It also includes the **Check for Latest Schedule Information** feature, which le
 
 * Back to: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
 * Previous: [Overview](<msa-overview>)
-* Next: [Assignments Editor](<srr-editor>)
+* Next: [Editors](<msa-editors>)
