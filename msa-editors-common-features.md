@@ -1,8 +1,8 @@
 # Common Features
 
-The editors share a number of tools and behaviours that work consistently across all schedule-editing windows. Rather than documenting these features separately for each editor, this section brings them together in one place.
+The editors share a number of tools and features that work consistently across all schedule-editing windows. Rather than documenting these features separately for each editor, this section brings them together in one place.
 
-Choose a topic below to learn more about a shared feature.
+Select a topic below to learn more about a shared feature.
 
 ## Available Features
 
