@@ -10,9 +10,9 @@ The **Tools menu** provides quick access to built‑in features and companion ap
 
 ### **Report Viewer**
 
-Opens the [Report Viewer](<msa-congdb-report-viewer>), a built‑in tool for reviewing congregation, publisher, and public talk information in a tabbed interface.
+Opens the [Report Viewer](<msa-congdb-report-viewer>), a built‑in tool for reviewing congregation, publisher, and public talk, and meeting attendance information in a tabbed interface.
 
-The viewer allows you to inspect data without opening the individual editors and is also available from the **View** menu.
+The viewer allows you to inspect data without opening the individual **database managers**.
 
 ### Public Talks
 
