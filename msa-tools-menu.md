@@ -10,7 +10,7 @@ The **Tools menu** provides quick access to built‑in features and companion ap
 
 ### **Report Viewer**
 
-Opens the [Report Viewer](<msa-congdb-report-viewer>), a built‑in tool for reviewing congregation, publisher, and public talk, and meeting attendance information in a tabbed interface.
+Opens the [Report Viewer](<msa-tools-report-viewer>), a built‑in tool for reviewing congregation, publisher, and public talk, and meeting attendance information in a tabbed interface.
 
 The viewer allows you to inspect data without opening the individual **database managers**.
 
@@ -52,7 +52,7 @@ Learn more about [Center Cursor on Screen](<https://www.publictalksoftware.co.uk
 
 ## Related Topics
 
-* [Report Viewer](<msa-congdb-report-viewer>)
+* [Report Viewer](<msa-tools-report-viewer>)
 * [Public Talks](<https://www.publictalksoftware.co.uk/public-talks/> "target=\"\_blank\"")
 * [Visits Rota](<https://www.publictalksoftware.co.uk/visits-rota/> "target=\"\_blank\"")
 * [Center Cursor on Screen](<https://www.publictalksoftware.co.uk/sdm\_downloads/center-cursor-on-screen/> "target=\"\_blank\"")

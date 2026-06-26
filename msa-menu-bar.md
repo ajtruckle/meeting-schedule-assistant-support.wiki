@@ -20,7 +20,7 @@ The [Tools](<msa-tools-menu>) menu provides quick access to built‑in utilities
 
 Common tools include:
 
-* **Report Viewer** — Opens the built‑in [Report Viewer](<msa-congdb-report-viewer>), which provides tabbed views of congregation, publisher, public talk, and meeting attendance data.
+* **Report Viewer** — Opens the built‑in [Report Viewer](<msa-tools-report-viewer>), which provides tabbed views of congregation, publisher, public talk, and meeting attendance data.
 * **Public Talks** — now discontinued but still available for download\
 (*link:* [https://www.publictalksoftware.co.uk/public-talks/](<https://www.publictalksoftware.co.uk/public-talks/>))
 * **Visits Rota** — a simple application for managing visits to the elderly, infirm, and those needing shepherding\

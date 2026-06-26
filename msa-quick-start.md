@@ -54,7 +54,7 @@ Track:
 * digital media availability
 * excluded outlines
 
-You can review congregation, publisher, and public talk information using the [Report Viewer](<msa-congdb-report-viewer>), available from the Tools menu.
+You can review congregation, publisher, and public talk information using the [Report Viewer](<msa-tools-report-viewer>), available from the Tools menu.
 
 ## Step 3 — Other Settings
 

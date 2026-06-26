@@ -98,14 +98,8 @@ These topics provide additional details about the Report Viewer’s menus and se
 
 ### Menus
 
-* [Menu Bar — File Menu](<msa-report-viewer-menu-file>)\
-Learn how to use the File menu to export reports, preview them in your browser, or print them.
-* [Menu Bar — Edit Menu](<msa-report-viewer-menu-edit>)\
-Use the Edit menu to copy report content, select all text, or search within the preview.
-* [Menu Bar — View Menu](<msa-report-viewer-menu-view>)\
-Adjust how reports are displayed using the View menu, including refresh and zoom controls.
-* [Menu Bar — Help Menu](<msa-report-viewer-menu-help>)\
-Access help resources, documentation, and sample scripts through the Help menu.
+* [Menu Bar](<msa-tools-report-viewer-menu-bar>)\
+Provides an overview of the Menu Bar in the Report Viewer, including commands for exporting, printing, editing, viewing, and accessing help.
 
 ### Setup
 
