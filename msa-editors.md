@@ -4,7 +4,7 @@ Meeting Schedule Assistant includes several editors for creating and managing co
 
 ## Assignments Editor
 
-**Find out more:** [Assignments Editor](<srr-editor>)
+**Learn more:** [Assignments Editor](<srr-editor>)
 
 The **Assignments Editor** is a spreadsheet-style editor, similar to Microsoft Excel, used to prepare congregation duty schedules. It provides a fast and familiar way to enter, review, and adjust assignments across multiple weeks.
 
@@ -22,7 +22,7 @@ Figure 1: Assignments Editor for preparing congregation duty schedules.
 
 ## Meeting Editor
 
-**Find out more:** [Meeting Editor](<mwb-editor>)
+**Learn more:** [Meeting Editor](<mwb-editor>)
 
 The **Meeting Editor** is used to prepare congregation meeting schedules, including the **Our Christian Life and Ministry Meeting**. It provides the tools needed to enter meeting details, assign participants, and produce accurate, well-formatted schedules.
 
@@ -34,7 +34,7 @@ Figure 2: Meeting Editor for preparing congregation meeting schedules.
 
 ## Advanced Customization
 
-**Find out more:** [Advanced Customization](<msa-advanced>)
+**Learn more:** [Advanced Customization](<msa-advanced>)
 
 The *Advanced Customization* tools let you tailor the appearance of generated schedules directly from within the editors. You can customise report templates, headings, layout, and other formatting options so printed and exported schedules match your congregation's preferred style.
 
