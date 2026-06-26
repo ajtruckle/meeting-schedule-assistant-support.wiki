@@ -8,7 +8,7 @@ Figure 1: Report Viewer with the Congregations tab selected.
 
 You can access it directly from:
 
-* **Database → Report Viewer**
+* **Tools → Report Viewer**
 
 You can open the Report Viewer from several locations throughout *Meeting Schedule Assistant*. It is available from the **View** menu on the following windows:
 
@@ -120,6 +120,4 @@ Configure Meeting Attendance reports, including date ranges, attendance fields, 
 
 ## Navigation
 
-* Back to: [Database Menu](<msa-database-menu>)
-* Previous: [Special Events](<msa-database-special-events>)
-* Next: [Options](<msa-database-options>)
+* Back to: [Tools Menu](<msa-tools-menu>)

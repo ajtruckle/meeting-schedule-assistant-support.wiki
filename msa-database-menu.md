@@ -1,6 +1,6 @@
 # Database Menu
 
-![Database Menu](<lib/MAP\_MNU\_Database.png>)
+![Screenshot of the Database menu in Meeting Schedule Assistant. The menu lists nine items with icons: Congregations, Publishers, Field Service Group Manager, Field Ministry Manager, Meeting Attendance, Public Talks, Reminders, Special Events (checked), and Options.](<lib/MAP\_MNU\_Database.png>)
 
 Figure 1: The Database menu.
 
@@ -35,10 +35,6 @@ Opens the Reminders window for configuring application reminders.
 ### Special Events
 
 Opens the Special Events Manager for managing congregation events.
-
-### Report Viewer
-
-Opens the Report Viewer for viewing, printing, and exporting reports.
 
 ### Options
 

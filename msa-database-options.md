@@ -115,5 +115,5 @@ Figure 5: Example of a Confirm Status pop‑up listing unconfirmed public talk
 ## Navigation
 
 * Back to: [Database Menu](<msa-database-menu>)
-* Previous: [Report Viewer](<msa-congdb-report-viewer>)
+* Previous: [Special Events](<msa-database-special-events>)
 * Next: [Find Entries](<msa-database-find>)

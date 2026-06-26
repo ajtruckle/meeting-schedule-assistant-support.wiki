@@ -6,7 +6,13 @@ Figure 1: The Tools menu.
 
 ***
 
-The Tools Menu provides quick access to companion applications and utilities that can be used alongside Meeting Schedule Assistant. Some tools integrate with MSA, while others are provided as convenient shortcuts.
+The **Tools menu** provides quick access to built‑in features and companion applications that can be used alongside Meeting Schedule Assistant. Items at the top of the menu are part of MSA itself, while the remaining entries launch optional external tools.
+
+### **Report Viewer**
+
+Opens the [Report Viewer](<msa-congdb-report-viewer>), a built‑in tool for reviewing congregation, publisher, and public talk information in a tabbed interface.
+
+The viewer allows you to inspect data without opening the individual editors and is also available from the **View** menu.
 
 ### Public Talks
 
@@ -46,6 +52,7 @@ Learn more about [Center Cursor on Screen](<https://www.publictalksoftware.co.uk
 
 ## Related Topics
 
+* [Report Viewer](<msa-congdb-report-viewer>)
 * [Public Talks](<https://www.publictalksoftware.co.uk/public-talks/> "target=\"\_blank\"")
 * [Visits Rota](<https://www.publictalksoftware.co.uk/visits-rota/> "target=\"\_blank\"")
 * [Center Cursor on Screen](<https://www.publictalksoftware.co.uk/sdm\_downloads/center-cursor-on-screen/> "target=\"\_blank\"")

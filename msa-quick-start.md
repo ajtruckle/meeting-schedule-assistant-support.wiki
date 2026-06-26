@@ -42,8 +42,6 @@ You can manage:
 * Field Service Group
 * other publisher details
 
-This database also includes its own report viewer.
-
 ### Public Talks
 
 Open the [Public Talks](<msa-talkdb-manage-public-talks>) database manager.
@@ -55,6 +53,8 @@ Track:
 * requested talk outlines
 * digital media availability
 * excluded outlines
+
+You can review congregation, publisher, and public talk information using the [Report Viewer](<msa-congdb-report-viewer>), available from the Tools menu.
 
 ## Step 3 — Other Settings
 

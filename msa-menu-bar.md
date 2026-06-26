@@ -16,10 +16,11 @@ From here you can:
 
 ## **Tools**
 
-The [Tools](<msa-tools-menu>) menu provides quick access to companion applications that integrate with Meeting Schedule Assistant. These additional scheduling tools—if installed on your computer—allow you to manage related congregation schedules alongside your main meeting assignments.
+The [Tools](<msa-tools-menu>) menu provides quick access to built‑in utilities and companion applications that can be used alongside Meeting Schedule Assistant. Items at the top of the menu are part of MSA itself, while the remaining entries launch optional external tools.
 
-Common companion tools include:
+Common tools include:
 
+* **Report Viewer** — Opens the built‑in [Report Viewer](<msa-congdb-report-viewer>), which provides tabbed views of congregation, publisher, public talk, and meeting attendance data.
 * **Public Talks** — now discontinued but still available for download\
 (*link:* [https://www.publictalksoftware.co.uk/public-talks/](<https://www.publictalksoftware.co.uk/public-talks/>))
 * **Visits Rota** — a simple application for managing visits to the elderly, infirm, and those needing shepherding\
@@ -29,14 +30,20 @@ These tools work alongside Meeting Schedule Assistant to support a wider range o
 
 ## **Database**
 
-The [Database](<msa-database-menu>) menu provides access to all congregation‑related data used throughout Meeting Schedule Assistant. From here you can manage congregations, publishers, field service groups, field ministry arrangements, public talk outlines, and special events You can also access [Database Options](<msa-database-options>) for configuring data‑related settings. These tools ensure that the information used in schedules and editors is accurate, organised, and kept up to date..
-
-You can also open the [Report Viewer](<msa-congdb-report-viewer>), which provides four tabbed viewing modes of your data:
+The [Database](<msa-database-menu>) menu provides access to all congregation‑related data used throughout Meeting Schedule Assistant. From here you can manage:
 
 * **Congregations**
+* **Field Ministry Arrangements**
+* **Field Service Groups**
+* **Meeting Attendance**
 * **Publishers**
 * **Public Talks**
-* **Meeting Attendance**
+* **Reminders**
+* **Special Events**
+
+You can also access [Database Options](<msa-database-options>) for configuring data‑related settings. These tools ensure that the information used in schedules and editors is accurate, organised, and kept up to date..
+
+*💡 Tip: The Report Viewer is now available from the* **Tools** *menu.*
 
 ## **Import**
 
