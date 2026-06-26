@@ -14,9 +14,9 @@ You can use it to prepare schedules for:
 * Weekend meeting duties
 * Other custom assignment schedules
 
-When your schedule is complete, you can preview, print, or export it using your preferred report layout.
+When your schedule is complete, you can preview, print, or export it.
 
-![Image](<lib/IMG\_Assignments\_Editor.png>)
+![Assignments Editor showing a spreadsheet-style duty schedule with publisher assignments.](<lib/IMG\_Assignments\_Editor.png>)
 
 Figure 1: Assignments Editor for preparing congregation duty schedules.
 
@@ -24,11 +24,11 @@ Figure 1: Assignments Editor for preparing congregation duty schedules.
 
 **Find out more:** [Meeting Editor](<mwb-editor>)
 
-The **Meeting Editor** is used to prepare meeting schedules, including the **Our Christian Life and Ministry Meeting**. It provides the tools needed to enter meeting details, assign participants, and produce accurate, well-formatted schedules.
+The **Meeting Editor** is used to prepare congregation meeting schedules, including the **Our Christian Life and Ministry Meeting**. It provides the tools needed to enter meeting details, assign participants, and produce accurate, well-formatted schedules.
 
 Once complete, schedules can be previewed, printed, exported, or copied to Microsoft Word.
 
-![Image](<lib/IMG\_Meeting\_Editor.png>)
+![Meeting Editor showing the meeting editing workspace alongside a formatted meeting schedule preview.](<lib/IMG\_Meeting\_Editor.png>)
 
 Figure 2: Meeting Editor for preparing congregation meeting schedules.
 
@@ -36,7 +36,7 @@ Figure 2: Meeting Editor for preparing congregation meeting schedules.
 
 **Find out more:** [Advanced Customization](<msa-advanced>)
 
-The *Advanced Customization* tools let you tailor the appearance of meeting schedules directly from within the editors. You can customise report templates, headings, layout, and other formatting options so printed and exported schedules match your congregation's preferred style.
+The *Advanced Customization* tools let you tailor the appearance of generated schedules directly from within the editors. You can customise report templates, headings, layout, and other formatting options so printed and exported schedules match your congregation's preferred style.
 
 ## Navigation
 
