@@ -1,34 +1,21 @@
 # Common Features
 
-The editors share a number of tools and behaviours that work the same across all schedule‑editing windows. These features help you preview, search, export, and adjust the display of your schedules with consistency and ease.
+The editors share a number of tools and behaviours that work consistently across all schedule-editing windows. Rather than documenting these features separately for each editor, this section brings them together in one place.
 
-This section groups together the shared functionality so you can quickly find guidance that applies to any editor.
+Choose a topic below to learn more about a shared feature.
 
 ## Available Features
 
-### Printing \& Exporting
-
-Learn how to print schedules, export them to HTML or PDF, and understand how different output methods affect layout and formatting.
-
-### PDF Settings
-
-Detailed control over layout, margins, scaling, and paper size when exporting to PDF.
-
-### Preview in Browser
-
-Open your schedule in a web browser to check layout and page flow before printing or exporting.
-
-### Zoom \& View Controls
-
-Adjust the on‑screen display scale, use preset zoom levels, or enter a custom zoom percentage.
-
-### Find \& Search Tools
-
-Search within the visible schedule to quickly locate names, assignments, dates, or other text.
-
-***
-
-These features behave consistently across all editors, making it easier to learn once and use everywhere.
+* [Printing and Exporting](<msa-editors-common-print-export>)\
+Print schedules or export them to HTML and PDF.
+* [PDF Settings](<msa-editors-common-pdf-settings>)\
+Control page size, margins, scaling, and other PDF output options.
+* [Preview in Browser](<msa-editors-common-preview-brows>)\
+Preview schedules in your web browser before printing or exporting.
+* [Zoom and View Controls](<msa-editors-common-zoom-view>)\
+Adjust the editor's zoom level to make schedules easier to view.
+* [Find and Search Tools](<msa-editors-common-find>)\
+Search the current schedule to quickly locate names, assignments, dates, or other text.
 
 ## Navigation
 
