@@ -36,7 +36,7 @@ Figure 2: Meeting Editor for preparing congregation meeting schedules.
 
 **See also:** [Advanced Customization](<msa-advanced>)
 
-The *Advanced Customization* tools let you tailor the appearance of generated schedules directly from within the editors. You can customise report templates, headings, layout, and other formatting options so printed and exported schedules match your congregation's preferred style.
+The **Advanced Customization** tools let you tailor the appearance of generated schedules directly from within the editors. You can customise report templates, headings, layout, and other formatting options so printed and exported schedules match your congregation's preferred style.
 
 ## Related Topics
 
