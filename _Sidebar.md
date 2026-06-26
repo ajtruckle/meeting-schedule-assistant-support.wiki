@@ -13,6 +13,7 @@
 
 ### 2.2 Tools Menu
 - [Tools Menu](msa-tools-menu)
+  - [Report Viewer](msa-congdb-report-viewer)
 
 ### 2.3 Database Menu
 - [Database Menu](msa-database-menu)
@@ -20,7 +21,7 @@
   - [Publishers](msa-database-publishers) *(Generic Importing, CLM Explorer, Date Formats)*
   - [Public Talks](msa-database-publictalks) *(Manager, Filters, Talk Updates)*
   - [Special Events](msa-database-special-events) *(Bethel Speaker, Memorial, Videoconferencing)*
-  - [Report Viewer](msa-congdb-report-viewer) & [Options](msa-database-options)
+  - [Options](msa-database-options)
   - **Managers**
     - [Field Ministry](msa-field-ministry-manager)
     - [Field Service Group](msa-group-manager)
@@ -46,55 +47,41 @@
 
 ---
 
-## 3. Assignments Editor
+## 3. Editors
+- [Editors](msa-editors)
 
-### 3.1 Overview
+### 3.1 Assignments Editor
 - [Overview & Preview](srr-editor)
   - [Availability Report](srr-editor-availability-report)
-
-### 3.2 Editor Menus
 - [Editor Menus](srr-editor-menus) *(File, Auto Assign, Database, Edit, View, Options, Help, Context)*
 
----
-
-## 4. Meeting Editor
-
-### 4.1 Overview
+### 3.2 Meeting Editor
 - [Overview](mwb-editor-overview)
 - [Sections Guide](mwb-editor-sections)
 - [Foreign-Language Group Mode](mwb-editor-foreign-lg)
-
-### 4.2 Editor Menus
 - [Editor Menus](mwb-editor-menus) *(File, Auto Assign, Database, Edit, View, Options, Tools, Help)*
+- **Schedules**
+  - [Exporting](mwb-editor-file-export)
+  - [Printing](mwb-editor-file-print)
+  - [Weekend Meeting Editor](mwb-editor-weekend-meeting)
+- **Utilities**
+  - [Notes and Images](mwb-editor-notes-images)
+  - [Email S‑89 Slips](mwb-editor-send-s89-email)
+  - [Student Selector](mwb-editor-selecting-students)
+  - [Workbook Data – Volunteering](mwb-editor-data-volunteering)
 
-### 4.3 Schedules
-- [Exporting](mwb-editor-file-export)
-- [Printing](mwb-editor-file-print)
-- [Weekend Meeting Editor](mwb-editor-weekend-meeting)
-
-### 4.4 Utilities
-- [Notes and Images](mwb-editor-notes-images)
-- [Email S‑89 Slips](mwb-editor-send-s89-email)
-- [Student Selector](mwb-editor-selecting-students)
-- [Workbook Data – Volunteering](mwb-editor-data-volunteering)
-
----
-
-## 5. Advanced Customization
-
-### 5.1 Editors & Tutorials
+### 3.3 Advanced Customization
 - [Script Editor](msa-advanced-editor)
 - [How‑To Tutorials](msa-advanced-howto)
-
-### 5.2 Configuration Guides
-- [Assignments Editor](msa-advanced-srr)
-- [Meeting Editor](msa-advanced-mwb)
-- [Report Viewer](msa-advanced-report-viewer)
-- [Special Events](msa-advanced-events)
-- [Labels Database](msa-advanced-labelsinfo)
+- **Configuration Guides**
+  - [Assignments Editor](msa-advanced-srr)
+  - [Meeting Editor](msa-advanced-mwb)
+  - [Report Viewer](msa-advanced-report-viewer)
+  - [Special Events](msa-advanced-events)
+  - [Labels Database](msa-advanced-labelsinfo)
 
 ---
 
-## 6. Other
+## 4. Other
 - [Revision History](msa-revision-history)
 - [Contacting Me](contact-form)
