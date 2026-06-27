@@ -8,7 +8,7 @@ Press **Ctrl+F** or choose **Edit → Find** to open the **Find** bar in the upp
 
 ![Screengrab showing rows of names and dates. The search bar at the top displays the term ‘Atreides,’ with one of two results highlighted in orange within the table. The highlighted cell is in the row for ‘Leto I Atreides,’ surrounded by other names and date entries.](<lib/EditMenu\_Find.png>)
 
-Figure 1. Find bar showing highlighted search results.
+*Figure 1. Find bar showing highlighted search results.*
 
 * Enter the text you want to find.
 * Matching text is highlighted as you type.
@@ -16,7 +16,7 @@ Figure 1. Find bar showing highlighted search results.
 * The match counter shows the current match and the total number of matches found.
 * Select **Close** to hide the Find bar.
 
-### You can search for:
+The Find tool can search for:
 
 * Names
 * Assignments
@@ -28,7 +28,7 @@ Figure 1. Find bar showing highlighted search results.
 
 * Searches only the currently displayed schedule or report.
 * Use the **Previous** and **Next** buttons to move between search results.
-* The Find bar remains available until you close it.
+* The Find bar remains open until you close it.
 
 The Find tool is especially useful when reviewing long schedules or locating names, assignments, dates, and other information.
 
