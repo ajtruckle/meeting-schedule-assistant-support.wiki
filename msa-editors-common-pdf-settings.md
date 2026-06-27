@@ -1,6 +1,8 @@
 # PDF Settings
 
-The **PDF Settings** window allows you to fine‑tune the appearance of exported PDF files. These settings apply only when exporting via **File → Export → PDF**.
+The **PDF Settings** window lets you choose how exported PDF files will appear, including page orientation, paper size, scaling, margins, and background graphics. These settings apply only when exporting via **File → Export → PDF**.
+
+Your selected settings are saved automatically and will be used as the default for future PDF exports.
 
 ![PDF Settings window](<lib/MNU\_Item\_Export\_Pdf\_Settings.png>)
 
@@ -9,14 +11,14 @@ The **PDF Settings** window allows you to fine‑tune the appearance of exported
 ## Available Options
 
 * **Layout** — Choose portrait or landscape orientation.
-* **Paper Size** — Select from standard paper formats.
+* **Paper Size** — Select the paper size to use for the exported PDF (for example, A4 or Letter).
 * **Scale** — Adjust the overall size of the content.
 * **Margins** — Set custom page margins.
-* **Background Graphics** — Enable or disable background elements.
+* **Background Graphics** — Include or exclude background colours and graphics in the exported PDF.
 
-Clicking **Export** in this window produces the same result as selecting **PDF** from the Export submenu.
+Clicking **Export** creates the PDF using the current settings, just as selecting **File → Export → PDF** does.
 
-ℹ️ **Note:** PDF settings do *not* apply when printing. Printing uses the printer’s own settings and preview.
+ℹ️ **Note:** These settings affect **PDF exports only**. They are not used when printing, which uses your printer's own settings and print preview.
 
 ## Navigation
 
