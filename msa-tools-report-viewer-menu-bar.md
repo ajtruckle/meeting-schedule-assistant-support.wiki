@@ -1,6 +1,6 @@
 # Menu Bar
 
-The **Menu Bar** provides access to the Report Viewer's core commands. These commands let you export, print, search, adjust the display, and access help resources.
+The Menu Bar provides access to the Report Viewer's primary commands for working with reports, including exporting, printing, searching, viewing, and accessing help resources.
 
 The available commands are grouped into four menus:
 
@@ -11,7 +11,7 @@ The available commands are grouped into four menus:
 
 ## File Menu
 
-The **File** menu contains commands for exporting, previewing, and printing the current report.
+The **File** menu contains commands for exporting, configuring PDF output, previewing, and printing the current report.
 
 ### Export
 
@@ -61,7 +61,7 @@ The **View** menu contains commands for refreshing the display and adjusting the
 
 ### Refresh (F5)
 
-Reloads the current report to ensure you are viewing the latest information.
+Reloads the current report in the viewer.
 
 ### Zoom
 
@@ -81,7 +81,7 @@ Opens the online help documentation.
 
 ### Sample Scripts
 
-Displays links to additional report templates that can be downloaded to extend the Report Viewer's capabilities.
+Opens the **GitHub Discussions** page where you can browse sample report scripts, templates, and other community-contributed resources.
 
 ## Navigation
 
