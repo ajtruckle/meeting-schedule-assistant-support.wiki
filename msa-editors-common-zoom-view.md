@@ -12,11 +12,11 @@ The editors include flexible zoom controls to help you adjust the on‑screen di
 
 ![Image](<lib/ViewMenu\_Zoom.png>)
 
-*Figure 1: Zoom submenu with preset levels*
+*Figure 1. Zoom submenu with preset levels*
 
 ![Image](<lib/ViewMenu\_Zoom\_Custom.png>)
 
-*Figure 2: Custom Zoom window*
+*Figure 2. Custom Zoom window*
 
 ## Behaviour
 

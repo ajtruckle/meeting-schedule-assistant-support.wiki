@@ -2,7 +2,7 @@
 
 ![Image](<lib/MAP\_DLG\_PublisherDB\_Setup.png>)
 
-*Figure 1: Screengrab of the publishers Setup window on the Report Viewer*
+*Figure 1. Screengrab of the publishers Setup window on the Report Viewer*
 
 This dialog allows you to configure how the **Publisher - Full History (Midweek Meeting)** report is generated. The options you select determine which publishers are included and how information is displayed.
 
@@ -48,7 +48,7 @@ Filter publishers by their assigned congregation group.
 
 ![Image](<lib/MAP\_DLG\_PublisherDB\_Setup\_SelectGroup.png>)
 
-*Figure 2: Filter by group (if required)*
+*Figure 2. Filter by group (if required)*
 
 * **Highlight Future Dates**\
 Emphasizes any upcoming assignments.

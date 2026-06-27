@@ -11,7 +11,7 @@ From here, you can:
 
 ![Meeting Schedules - Active Schedule Type](<lib/DLG\_MSA\_SRR.png>)
 
-Figure 1: The Assignment Schedules panel.
+Figure 1. The Assignment Schedules panel.
 
 ## Creating a New Schedule
 
@@ -33,7 +33,7 @@ You can also:
 
 ![Example: Selecting a recently opened assignment schedule.](<lib/DLG\_MSA\_SRR\_MRU.png>)
 
-Figure 2: The recent assignment schedules list.
+Figure 2. The recent assignment schedules list.
 
 ## Active Schedule Type
 
@@ -44,7 +44,7 @@ Schedule Types can be created, renamed, or removed from the **Settings** window.
 
 ![Example: Choosing a schedule type for assignment rotas.](<lib/DLG\_MSA\_ACTIVE\_SCHEDULE\_TYPE.png>)
 
-Figure 3: The Schedule Type selection dropdown.
+Figure 3. The Schedule Type selection dropdown.
 
 ## Navigation
 

@@ -4,7 +4,7 @@ This section of the main window helps you stay informed and connected with the w
 
 ![Social Icons panel and News \& Articles Feed showing pinned updates, including volunteer requests, feedback invitations, and version 26.5.0 news. The Refresh icon appears at the top‑right of the feed, and the RSS button now opens the live support chat window.](<lib/DLG\_MSA\_NewsAndArticlesFeed.png>)
 
-Figure 1: The News \& Articles Feed.
+Figure 1. The News \& Articles Feed.
 
 ## Social Icons Panel
 

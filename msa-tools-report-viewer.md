@@ -2,7 +2,7 @@
 
 ![Report Viewer window](<lib/MAP\_DLG\_ReportViewer.png>)
 
-Figure 1: Report Viewer with the Congregations tab selected.
+Figure 1. Report Viewer with the Congregations tab selected.
 
 ## How to Access
 
@@ -76,7 +76,7 @@ Right‑click the preview area to open the **Context Menu**, which provides sh
 
 ![Context menu](<lib/MNU\_IE\_Context\_Menu.png>)
 
-Figure 2: Report Viewer context menu
+Figure 2. Report Viewer context menu
 
 | **Option** | **Description** |
 | --- | --- |

@@ -2,7 +2,7 @@
 
 ![Image](<lib/MAP\_DLG\_AttendDB\_Setup.png>)
 
-*Figure 1: Screengrab of the meeting attendance Setup window on the Report Viewer*
+*Figure 1. Screengrab of the meeting attendance Setup window on the Report Viewer*
 
 This window allows you to configure how the **Meeting Attendance** report is generated and how information is displayed.
 

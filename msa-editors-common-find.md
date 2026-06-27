@@ -16,7 +16,7 @@ You can search for:
 
 ![Image](<lib/EditMenu\_Find.png>)
 
-Figure 1: Using the Find feature in the Report Viewer
+Figure 1. Using the Find feature in the Report Viewer
 
 ## Behaviour
 

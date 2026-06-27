@@ -38,7 +38,7 @@ During the backup process, a progress bar is displayed to show the current statu
 
 ![Progress bar showing the backup process in Meeting Schedule Assistant. The bar is at 68% and displays the current file being processed (“AssignmentSlips\\2020\\s‑89‑ptg.css”). The local congregation name is shown on the right side of the window.](<lib/DLG\_MSA\_ProgressMonitoring.png>)
 
-*Figure 1: The backup progress window showing the current status.*
+*Figure 1. The backup progress window showing the current status.*
 
 ## Video Tutorial
 
