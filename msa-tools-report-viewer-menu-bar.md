@@ -1,90 +1,87 @@
 # Menu Bar
 
-The **Menu Bar** provides access to the Report Viewer’s core commands. These options allow you to export, print, search, adjust the display, and access help resources. The commands are grouped into four menus: **File**, **Edit**, **View**, and **Help**.
+The **Menu Bar** provides access to the Report Viewer's core commands. These commands let you export, print, search, adjust the display, and access help resources.
 
-## **File Menu**
+The available commands are grouped into four menus:
+
+* **File**
+* **Edit**
+* **View**
+* **Help**
+
+## File Menu
 
 The **File** menu contains commands for exporting, previewing, and printing the current report.
 
-### **Export**
+### Export
 
-Exports the report in a chosen format. Available formats include:
+Exports the current report in one of the supported formats, including **HTML** and **PDF**.
 
-* **HTML** — Creates an HTML version of the report.
-* **PDF** — Saves the report as a PDF file.
+### PDF Settings
 
-### **PDF Settings**
+Opens the **PDF Settings** dialog where you can configure options used when exporting PDF reports.
 
-Opens the PDF Settings window, where you can adjust:
+### Preview in Browser
 
-* Layout
-* Paper size
-* Scale
-* Margins
-* Background graphics
+Opens the current report in your default web browser for on-screen preview.
 
-These settings apply when exporting to PDF from the **Export** submenu.
+### Print
 
-### **Preview in Browser**
+Opens the print dialog for printing the current report.
 
-Opens the report in your default web browser for on‑screen preview. Useful for checking layout before exporting or printing.
+### Related Topics
 
-### **Print**
+* [Printing and Exporting](<msa-editors-common-print-export>)
+* [PDF Settings](<msa-editors-common-pdf-settings>)
+* [Preview in Browser](<msa-editors-common-preview-brows>)
 
-Opens the print dialog with a live preview of the report. You can print directly or choose a PDF printer to create a PDF.
+## Edit Menu
 
-## **Edit Menu**
+The **Edit** menu provides commands for copying, selecting, and searching report content.
 
-The **Edit** menu provides basic text‑interaction commands.
+### Copy (Ctrl+C)
 
-### **Copy (Ctrl+C)**
+Copies the selected text to the clipboard.
 
-Copies the selected text or content to the clipboard.
+### Select All (Ctrl+A)
 
-### **Select All (Ctrl+A)**
+Selects all report content.
 
-Selects all content in the current view.
+### Find (Ctrl+F)
 
-### **Find (Ctrl+F)**
+Searches for text within the current report.
 
-Opens the search bar, allowing you to locate specific words or phrases within the report.
+### Related Topics
 
-## **View Menu**
+* [Find and Search Tools](<msa-editors-common-find>)
 
-The **View** menu allows you to refresh the display and adjust the zoom level.
+## View Menu
 
-### **Refresh (F5)**
+The **View** menu contains commands for refreshing the display and adjusting the zoom level.
 
-Reloads the visible data to ensure you are viewing the most up‑to‑date information.
+### Refresh (F5)
 
-### **Zoom**
+Reloads the current report to ensure you are viewing the latest information.
 
-Adjusts the on‑screen display scale. Options include:
+### Zoom
 
-* **Zoom In**
-* **Zoom Out**
-* **Reset Zoom**
-* **Preset Levels** (50%–400%)
-* **Custom…** — Enter an exact zoom percentage (10%–500%)
+Changes the zoom level used to display the report on screen. Zoom affects only the on-screen view and does not change printed or exported output.
 
-Zoom affects only the on‑screen view and does not change printed output.
+### Related Topics
 
-## **Help Menu**
+* [Zoom and View Controls](<msa-editors-common-zoom-view>)
 
-The **Help** menu provides access to documentation and online resources.
+## Help Menu
 
-### **Help**
+The **Help** menu provides access to documentation and additional resources.
 
-Opens this help documentation.
+### Help
 
-### **Sample Scripts**
+Opens the online help documentation.
 
-Provides links to additional report templates available online:
+### Sample Scripts
 
-* Publishers
-* Public Talks
-
-These optional scripts can be downloaded to extend the Report Viewer’s capabilities.
+Displays links to additional report templates that can be downloaded to extend the Report Viewer's capabilities.
 
 ## Navigation
 
