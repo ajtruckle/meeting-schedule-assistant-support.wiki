@@ -1,30 +1,36 @@
 # Find and Search Tools
 
-The editors include a built‑in search bar that helps you quickly locate text within the schedule.
+The editors include a built-in **Find** bar that lets you quickly search for text in the currently displayed schedule or report. Matches are highlighted as you type, making it easy to locate specific information.
 
 ## Using Find
 
-Press **Ctrl+F** or choose **Edit → Find** to open the search bar.
+Press **Ctrl+F** or choose **Edit → Find** to open the **Find** bar in the upper-right corner of the editor.
 
-You can search for:
+![Image](<lib/EditMenu\_Find.png>)
+
+Figure 1. Find bar showing highlighted search results.
+
+* Enter the text you want to find.
+* Matching text is highlighted as you type.
+* Use the **Previous** and **Next** buttons to move between matches.
+* The match counter shows the current match and the total number of matches found.
+* Select **Close** to hide the Find bar.
+
+### You can search for:
 
 * Names
 * Assignments
 * Dates
 * Notes
-* Any other visible text
-
-![Image](<lib/EditMenu\_Find.png>)
-
-Figure 1. Using the Find feature in the Report Viewer
+* Any visible text
 
 ## Behaviour
 
-* Matches are highlighted as you type.
-* You can navigate between results using the arrow buttons.
-* The search applies only to the currently visible report or schedule.
+* Searches only the currently displayed schedule or report.
+* Use the **Previous** and **Next** buttons to move between search results.
+* The Find bar remains available until you close it.
 
-This tool is especially helpful when reviewing long schedules or verifying specific assignments.
+The Find tool is especially useful when reviewing long schedules or locating names, assignments, dates, and other information.
 
 ## Navigation
 
