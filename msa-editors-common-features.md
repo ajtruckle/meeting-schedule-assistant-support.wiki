@@ -9,7 +9,7 @@ Select a topic below to learn more about a shared feature.
 * [Printing and Exporting](<msa-editors-common-print-export>)\
 Print schedules or export them to HTML and PDF.
 * [PDF Settings](<msa-editors-common-pdf-settings>)\
-Control page size, margins, scaling, and other PDF output options.
+Configure page size, margins, scaling, and other PDF export settings.
 * [Preview in Browser](<msa-editors-common-preview-brows>)\
 Preview schedules in your web browser before printing or exporting.
 * [Zoom and View Controls](<msa-editors-common-zoom-view>)\
