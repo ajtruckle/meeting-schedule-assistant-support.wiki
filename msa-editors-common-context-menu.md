@@ -23,4 +23,4 @@ Most commands are shared with the **Common Features** section, including Copy, F
 ## Navigation
 
 * Back to: [Common Features](<msa-editors-common-features>)
-* Next: [Printing and Exporting](<msa-editors-common-print-export>)
+* Next: [Exporting Schedules](<msa-editors-common-export>)
