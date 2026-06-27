@@ -1,31 +1,18 @@
 # Context Menu
 
-The editors and Report Viewer include a context menu that provides quick access to commands related to the current view. To open the context menu, right-click anywhere within the editor or report.
+The editors and Report Viewer provide a context menu for quick access to commonly used commands. Right-click anywhere within the editor or report to open it.
 
-The available commands are **context-sensitive**, meaning they vary depending on the current editor, report, or the item you right-click.
+The menu is **context-sensitive** and adapts based on the current editor, report type, or selected item.
 
-![Context menu](<lib/MNU\_IE\_Context\_Menu.png>)
+Most commands are shared with the **Common Features** section, including Copy, Find, Zoom, Print, Export, and Preview in Browser. Some editors may include additional view-specific commands.
 
-*Figure 1. Report Viewer context menu*
+Some editors may also include additional commands that are specific to that view.
 
-## Common Commands
+## Availability
 
-Depending on the current view, the context menu may include commands such as:
-
-* **Copy** — Copy the selected text or content.
-* **Find** — Open the **Find** bar to search the current document.
-* **Zoom** — Adjust the on-screen zoom level.
-* **Print** — Print the current schedule or report.
-* **Export** — Export the current document using one of the available formats.
-* **Preview in Browser** — Open the current document in your default web browser.
-
-Some editors and reports may provide additional commands that are specific to that view.
-
-## Behaviour
-
-* The context menu displays only the commands that are available for the current editor or report.
-* Commands that are not supported by the current view are omitted.
-* The available options may change depending on where you right-click.
+* Available in all editors
+* Available in the Report Viewer
+* Available in other data and schedule windows
 
 ## Related Topics
 
