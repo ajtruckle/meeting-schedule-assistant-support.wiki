@@ -12,9 +12,9 @@ Your selected settings are saved automatically and will be used as the default f
 
 * **Layout** — Choose portrait or landscape orientation.
 * **Paper Size** — Select the paper size to use for the exported PDF (for example, A4 or Letter).
-* **Scale** — Adjust the overall size of the content.
+* **Scale** — Adjusts the overall size of the printed page content. All elements (text, images, and layout) scale proportionally.
 * **Margins** — Set custom page margins.
-* **Background Graphics** — Include or exclude background colours and graphics in the exported PDF.
+* **Background Graphics** — Include or exclude background colours and images in the exported PDF.
 
 Clicking **Export** creates the PDF using the current settings, just as selecting **File → Export → PDF** does.
 
