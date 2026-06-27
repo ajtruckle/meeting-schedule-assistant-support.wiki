@@ -99,7 +99,7 @@ These topics provide additional details about the Report Viewer’s menus and se
 ### Menus
 
 * [Menu Bar](<msa-tools-report-viewer-menu-bar>)\
-Provides an overview of the Menu Bar in the Report Viewer, including commands for exporting, printing, editing, viewing, and accessing help.
+Provides an overview of the Report Viewer Menu Bar and its commands for exporting, printing, editing, viewing, and accessing help.
 
 ### Setup
 
