@@ -1,27 +1,27 @@
 # Preview in Browser
 
-The editors allow you to preview your schedule in a web browser before exporting or printing. This is useful for checking layout, spacing, and page flow.
+Each editor includes a built-in preview pane for viewing schedules and reports. If you prefer, you can also open the current schedule or report in an external web browser.
+
+Select **File \> Preview in Browser**, then choose one of the installed web browsers from the submenu. The current schedule or report opens in the selected browser.
+
+![Report Viewer window showing the File → Export → Preview in Browser menu. A submenu lists available browsers for previewing reports: Firefox (152.0), Google Chrome (149.0), Internet Explorer (11.0), Microsoft Edge (149.0), and Opera Internet Browser (132.0). The Preview in Browser option is highlighted with a pointer.](<lib/MNU\_Item\_PreviewInBrowser.png>)
+
+*Figure 1. Selecting a web browser from the Preview in Browser submenu.*
 
 ## Supported Browsers
+
+Meeting Schedule Assistant supports the following web browsers when they are installed:
 
 * Firefox
 * Google Chrome
 * Microsoft Edge
 * Opera
-* Internet Explorer
 
-![Browser Preview](<lib/NewItem 45.png>)\
-*Figure: Previewing a schedule in a web browser*
+## Page Layout
 
-## Page Break Behaviour
+Web browsers do not always render HTML in exactly the same way, so spacing and page breaks may vary between browsers.
 
-Each browser handles **page breaks** differently.\
-If you notice unexpected spacing or page splits:
-
-* Try a different browser, **or**
-* Use a customised XSL template for precise control.
-
-If you need help with customisation, please contact me.
+If you require precise control over the layout, you can customise the XSL template used to generate the schedule or report. If you need assistance with customisation, please contact me.
 
 ## Navigation
 
