@@ -49,6 +49,7 @@
 
 ## 3. Editors
 - [Editors](msa-editors)
+  - [Common Features](msa-editors-common-features)
 
 ### 3.1 Assignments Editor
 - [Overview & Preview](srr-editor)
