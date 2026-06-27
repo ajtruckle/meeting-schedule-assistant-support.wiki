@@ -70,27 +70,13 @@ Use the **Setup** button to define what information appears in your report. The 
 
 Displays the familiar **Microsoft Edge Print** interface, allowing you to print the report or save it as a PDF.
 
-### **Context Menu**
+## **Context Menu**
 
-Right‑click the preview area to open the **Context Menu**, which provides shortcuts for common tasks:
+Right-click anywhere in the report to open the context menu.
 
-![Context menu](<lib/MNU\_IE\_Context\_Menu.png>)
+The available commands depend on the type of report and the item you right-click. Common commands include copying text, printing, exporting, and other actions supported by the current report.
 
-Figure 2. Report Viewer context menu
-
-| **Option** | **Description** |
-| --- | --- |
-| **Refresh** | Reload the schedule view |
-| **Export** | Save as CSV, HTML, or PDF |
-| **Print** | Print or save as PDF |
-| More Tools → Share | Opens the Windows Share dialog to share the exported report through apps such as Outlook, Teams, WhatsApp, or Nearby Sharing. |
-| **View → CSS / XML / XSL / Source** | Inspect or customise the underlying template files |
-| **Find** | Search for specific words or phrases |
-| **Open File Location** | Open the working data folder in File Explorer |
-| **Inspect** | Analyse the report structure using [Edge DevTools](<https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/css/inspect> "target=\"\_blank\"") |
-
-
-💡 *The “View” options are useful for creating or customising templates.*
+**See also:** [Context Menu](<msa-editors-common-context-menu>) in the **Common Features** section.
 
 ## Related Topics
 

@@ -6,6 +6,8 @@ Select a topic below to learn more about a shared feature.
 
 ## Available Features
 
+* [Context Menu](<msa-editors-common-context-menu>)\
+Use the Context Menu to quickly access commands such as Find, Zoom, Print, Export, and other editor features.
 * [Printing and Exporting](<msa-editors-common-print-export>)\
 Print schedules or export them to HTML and PDF.
 * [PDF Settings](<msa-editors-common-pdf-settings>)\

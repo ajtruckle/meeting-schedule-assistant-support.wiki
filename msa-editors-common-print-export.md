@@ -37,4 +37,5 @@ TO BE PROVIDED\
 ## Navigation
 
 * Back to: [Common Features](<msa-editors-common-features>)
+* Previous: [Context Menu](<msa-editors-common-context-menu>)
 * Next: [PDF Settings](<msa-editors-common-pdf-settings>)
