@@ -1,6 +1,6 @@
 # Exporting Schedules
 
-The editors allow schedules to be exported to different file formats.
+The editors provide export options for saving schedules in different file formats.
 
 Export options are available from the **File menu** or by right-clicking a schedule and selecting **Export**.
 
