@@ -13,7 +13,7 @@
 
 ### 2.2 Tools Menu
 - [Tools Menu](msa-tools-menu)
-  - [Report Viewer](msa-congdb-report-viewer)
+  - [Report Viewer](msa-tools-report-viewer)
 
 ### 2.3 Database Menu
 - [Database Menu](msa-database-menu)
