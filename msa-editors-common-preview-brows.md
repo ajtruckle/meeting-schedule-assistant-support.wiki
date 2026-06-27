@@ -1,6 +1,6 @@
 # Preview in Browser
 
-Each editor includes a built-in preview pane for viewing schedules and reports. If you prefer, you can also open the current schedule or report in an external web browser.
+Each editor includes a built-in preview pane for viewing schedules and reports. If you want to use your preferred web browser or compare how the layout is rendered, you can also open the current schedule or report in an external browser.
 
 Select **File \> Preview in Browser**, then choose one of the installed web browsers from the submenu. The current schedule or report opens in the selected browser.
 
@@ -10,18 +10,12 @@ Select **File \> Preview in Browser**, then choose one of the installed web brow
 
 ## Supported Browsers
 
-Meeting Schedule Assistant supports the following web browsers when they are installed:
+The **Preview in Browser** submenu lists any of the following browsers that are installed on your computer:
 
 * Firefox
 * Google Chrome
 * Microsoft Edge
 * Opera
-
-## Page Layout
-
-Web browsers do not always render HTML in exactly the same way, so spacing and page breaks may vary between browsers.
-
-If you require precise control over the layout, you can customise the XSL template used to generate the schedule or report. If you need assistance with customisation, please contact me.
 
 ## Navigation
 
