@@ -6,8 +6,6 @@ The menu is **context-sensitive** and adapts based on the current editor, report
 
 Most commands are shared with the **Common Features** section, including Copy, Find, Zoom, Print, Export, and Preview in Browser. Some editors may include additional view-specific commands.
 
-Some editors may also include additional commands that are specific to that view.
-
 ## Availability
 
 * Available in all editors
