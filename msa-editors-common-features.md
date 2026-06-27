@@ -15,7 +15,7 @@ Preview schedules in your web browser before printing or exporting.
 * [Zoom Controls](<msa-editors-common-zoom>)\
 Adjust the on-screen display using Zoom Controls, including preset levels, custom zoom, and reset options.
 * [Find and Search Tools](<msa-editors-common-find>)\
-Use Find and Search Tools to quickly locate names, assignments, dates, notes, and other text in the current schedule.
+Use Find and Search Tools to quickly locate names, assignments, dates, notes, and other text in the current schedule or report.
 
 ## Navigation
 
