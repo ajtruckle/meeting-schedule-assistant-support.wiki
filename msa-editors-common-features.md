@@ -9,7 +9,7 @@ Select a topic below to learn more about a shared feature.
 * [Context Menu](<msa-editors-common-context-menu>)\
 Access context-sensitive commands in editors and the Report Viewer using the right-click context menu.
 * [Exporting Schedules](<msa-editors-common-export>)\
-Export schedules in multiple formats.
+Export schedules in multiple formats for sharing, editing, or external use.
 * [PDF Settings](<msa-editors-common-pdf-settings>)\
 Configure page size, margins, scaling, and other PDF export settings.
 * [Preview in Browser](<msa-editors-common-preview-brows>)\
