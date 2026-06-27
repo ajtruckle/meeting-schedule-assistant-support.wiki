@@ -29,4 +29,4 @@ This tool is especially helpful when reviewing long schedules or verifying speci
 ## Navigation
 
 * Back to: [Common Features](<msa-editors-common-features>)
-* Previous: [Zoom and View Controls](<msa-editors-common-zoom-view>)
+* Previous: [Zoom Controls](<msa-editors-common-zoom>)

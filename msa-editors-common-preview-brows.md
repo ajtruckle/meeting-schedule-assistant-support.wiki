@@ -27,4 +27,4 @@ If you need help with customisation, please contact me.
 
 * Back to: [Common Features](<msa-editors-common-features>)
 * Previous: [PDF Settings](<msa-editors-common-pdf-settings>)
-* Next: [Zoom and View Controls](<msa-editors-common-zoom-view>)
+* Next: [Zoom Controls](<msa-editors-common-zoom>)

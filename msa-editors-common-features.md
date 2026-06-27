@@ -12,8 +12,8 @@ Print schedules or export them to HTML and PDF.
 Configure page size, margins, scaling, and other PDF export settings.
 * [Preview in Browser](<msa-editors-common-preview-brows>)\
 Preview schedules in your web browser before printing or exporting.
-* [Zoom and View Controls](<msa-editors-common-zoom-view>)\
-Adjust the editor's zoom level to make schedules easier to view.
+* [Zoom Controls](<msa-editors-common-zoom>)\
+Adjust the on-screen display using Zoom Controls, including preset levels, custom zoom, and reset options.
 * [Find and Search Tools](<msa-editors-common-find>)\
 Search the current schedule to quickly locate names, assignments, dates, or other text.
 

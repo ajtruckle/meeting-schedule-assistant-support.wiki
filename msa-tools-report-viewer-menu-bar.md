@@ -69,7 +69,7 @@ Changes the zoom level used to display the report on screen. Zoom affects only t
 
 ### Related Topics
 
-* [Zoom and View Controls](<msa-editors-common-zoom-view>)
+* [Zoom Controls](<msa-editors-common-zoom>)
 
 ## Help Menu
 
