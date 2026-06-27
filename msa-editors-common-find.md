@@ -6,7 +6,7 @@ The editors include a built-in **Find** bar that lets you quickly search for tex
 
 Press **Ctrl+F** or choose **Edit → Find** to open the **Find** bar in the upper-right corner of the editor.
 
-![Image](<lib/EditMenu\_Find.png>)
+![Screengrab showing rows of names and dates. The search bar at the top displays the term ‘Atreides,’ with one of two results highlighted in orange within the table. The highlighted cell is in the row for ‘Leto I Atreides,’ surrounded by other names and date entries.](<lib/EditMenu\_Find.png>)
 
 Figure 1. Find bar showing highlighted search results.
 
