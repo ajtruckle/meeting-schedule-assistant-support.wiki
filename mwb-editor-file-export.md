@@ -1,4 +1,4 @@
-# Exporting Schedules
+# Exporting Meeting Schedules
 
 **Export** the schedule from the **File** menu or right-click the schedule and select **Export** on the **context menu**.
 
