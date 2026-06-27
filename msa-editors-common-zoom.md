@@ -24,7 +24,7 @@ The editors include **Zoom Controls** that let you adjust how your schedule is d
 * The zoom level is saved and restored the next time you open the editor.
 * Printed and exported output is unaffected.
 
-This feature is especially useful when working on high‑resolution displays or when you need a precise zoom level not included in the presets.
+This feature is especially useful when working on high-resolution displays or when you need a zoom level that isn't available in the preset options.
 
 ## Navigation
 
