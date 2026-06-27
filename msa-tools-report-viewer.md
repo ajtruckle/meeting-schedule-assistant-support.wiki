@@ -76,7 +76,7 @@ Right-click anywhere in the report to open the context menu.
 
 The available commands depend on the type of report and the item you right-click. Common commands include copying text, printing, exporting, and other actions supported by the current report.
 
-**See also:** [Context Menu](<msa-editors-common-context-menu>) in the **Common Features** section.
+See also: [Context Menu](<msa-editors-common-context-menu>) in the Common Features section.
 
 ## Related Topics
 
