@@ -14,7 +14,7 @@
 ### 2.2 Tools Menu
 - [Tools Menu](msa-tools-menu)
   - [Report Viewer](msa-tools-report-viewer)
-    - [Export Options](msa-tools-report-viewer-export)
+    - [Export Reports](msa-tools-report-viewer-export)
     - [Menu Bar](msa-tools-report-viewer-menu-bar) *(File, Edit, View, Help)*
 
 ### 2.3 Database Menu
