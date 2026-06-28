@@ -12,7 +12,7 @@ You can open the Publishers Setup window from:
 
 This window allows you to configure how the **Publisher – Full History (Midweek Meeting)** report is generated. Your selections determine which publishers are included and how their assignment history is displayed.
 
-⚠️ **Important:** Settings are applied only when you press **OK** in the Report Viewer.
+⚠️ **Important:** Your changes are only applied when you press **OK** on the setup window.
 
 ## Gender Filter
 
