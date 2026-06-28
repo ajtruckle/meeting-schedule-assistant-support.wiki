@@ -10,13 +10,13 @@ You can open the Publishers Setup window from:
 
 *Figure 1. Publishers Database Report Setup window*
 
-This window allows you to configure how the **Publisher – Full History (Midweek Meeting)** report is generated. Your selections determine which publishers are included and how their assignment history is displayed.
+This window lets you configure how the **Publisher – Full History (Midweek Meeting)** report is generated. Your selections determine which publishers are included and how the report is presented.
 
 ⚠️ **Important:** Click **OK** to apply your changes. Clicking **Cancel** discards them.
 
 ## Gender Filter
 
-Choose which publishers to include based on gender:
+Choose which publishers to include:
 
 * **Brother**
 * **Sister**
@@ -25,7 +25,7 @@ Choose which publishers to include based on gender:
 
 ## Serving As Filter
 
-Filter publishers by their current service status:
+Choose which publishers to include based on their current service status:
 
 * **Unbaptised Publisher**
 * **Publisher**
@@ -38,7 +38,7 @@ If none are selected, all publishers are included.
 
 ## Appointed As Filter
 
-This filter is only available when **Brother** is selected. Choose from:
+This filter is available only when **Brother** is selected. Choose from:
 
 * **Ministerial Servant**
 * **Elder**
@@ -51,7 +51,7 @@ Leave both unchecked to include all brothers.
 
 ### Field Service Group
 
-Filter publishers by their assigned congregation group.
+Limit the report to publishers assigned to a particular field service group.
 
 ![Image](<lib/MAP\_DLG\_PublisherDB\_Setup\_SelectGroup.png>)
 
@@ -59,13 +59,13 @@ Filter publishers by their assigned congregation group.
 
 ### Highlight Future Dates
 
-Emphasises any upcoming assignments.
+Highlights assignments scheduled for future dates.
 
-### Include School in Parenthesis
+### Include School in Parentheses
 
-Displays the location of each student item (e.g., *Main Hall*, *Class 1*, *Class 2*) in parentheses next to the assignment.
+Displays the location of each student assignment (for example, *Main Hall*, *Class 1* or *Class 2*) in parentheses after the assignment.
 
-💡 **Tip:** Helps quickly identify where each assignment took place or is scheduled.
+💡 **Tip:** Helps identify where each assignment took place or is scheduled.
 
 ## Date Format
 
