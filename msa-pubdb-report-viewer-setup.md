@@ -12,7 +12,7 @@ You can open the Publishers Setup window from:
 
 This window allows you to configure how the **Publisher – Full History (Midweek Meeting)** report is generated. Your selections determine which publishers are included and how their assignment history is displayed.
 
-⚠️ **Important:** Your changes are only applied when you press **OK** on the setup window.
+⚠️ **Important:** Click **OK** to apply your changes. Clicking **Cancel** discards them.
 
 ## Gender Filter
 
@@ -69,13 +69,13 @@ Displays the location of each student item (e.g., *Main Hall*, *Class 1*, *Class
 
 ## Date Format
 
-Control how dates appear on your reports.
+These options control how dates are displayed on your reports.
 
 * **Use Custom Date** — Enable custom formatting.
 * **Sample** — Shows a live preview of the current format.
 * **User Defined** — Enter your own format when custom formatting is enabled.
 
-**💡 Tip:** For available formatting codes, see: [Custom Date Formats](<msa-options-settings-dateformat>)
+**💡 Tip:** See [Custom Date Formats](<msa-options-settings-dateformat>) for the available formatting codes.
 
 ## Navigation
 

@@ -10,13 +10,13 @@ You can open the Public Talks Setup window from:
 
 *Figure 1. Public Talks Database Report Setup window*
 
-This window allows you to configure how the **Public Talks Database Report** is generated. Your selections determine which talks are included and how information is displayed.
+This window lets you configure how the **Public Talks Database Report** is generated. Your selections determine which talks are included and how the report is presented.
 
-⚠️ **Important:** Your changes are only applied when you press **OK** on the setup window.
+⚠️ **Important:** Click **OK** to apply your changes. Clicking **Cancel** discards them.
 
 ## Report Mode
 
-You can generate three types of report, each referred to as a **report mode**.
+Three report modes are available:
 
 ### List
 
@@ -26,7 +26,7 @@ The **List** report produces a complete list of all public talks. Options allow 
 
 *Figure 2. List options tab.*
 
-Each talk includes:
+Each entry includes:
 
 * Talk number
 * Theme
@@ -52,7 +52,7 @@ Each talk includes:
 * Talk number
 * Theme
 
-And for each selected year:
+For each selected year, the report can also include:
 
 * Date delivered
 * Number of occasions delivered (optional)
@@ -71,19 +71,19 @@ The **Summary** report produces a combined list of home and away talks for the s
 This report is useful for:
 
 * Keeping annual records up to date
-* Planning future talks, including dates not yet assigned (blank entries allow you to write in details before entering them into the program)
+* Planning future talks, including dates not yet assigned (blank entries allow you to write in details before adding them to the program)
 
 💡 **Tip:** This report lists talk numbers only, allowing it to fit neatly on a **portrait A4** page.
 
 ## Date Format
 
-Control how dates appear on your reports.
+These options control how dates are displayed on your reports.
 
 * **Use Custom Date** — Enable custom formatting.
 * **Sample** — Shows a live preview of the current format.
 * **User Defined** — Enter your own format when custom formatting is enabled.
 
-**💡 Tip:** For available formatting codes, see: [Custom Date Formats](<msa-options-settings-dateformat>)
+**💡 Tip:** See [Custom Date Formats](<msa-options-settings-dateformat>) for the available formatting codes.
 
 ## Navigation
 

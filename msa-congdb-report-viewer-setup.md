@@ -12,7 +12,7 @@ You can open the Congregations Setup window from:
 
 The **Setup** window allows you to define how the **Congregation Database Report** is generated. Your choices determine which congregations appear, how they are sorted, and how dates are displayed.
 
-⚠️ **Important:** Your changes are only applied when you press **OK** on the setup window.
+⚠️ **Important:** Click **OK** to apply your changes. Clicking **Cancel** discards them.
 
 ## Report Mode
 
@@ -55,13 +55,13 @@ The **date range** determines how much information is included from the **assign
 
 ## Date Format
 
-Control how dates appear on your reports.
+These options control how dates are displayed on your reports.
 
 * **Use Custom Date** — Enable custom formatting.
 * **Sample** — Shows a live preview of the current format.
 * **User Defined** — Enter your own format when custom formatting is enabled.
 
-**💡 Tip:** For available formatting codes, see: [Custom Date Formats](<msa-options-settings-dateformat>)
+**💡 Tip:** See [Custom Date Formats](<msa-options-settings-dateformat>) for the available formatting codes.
 
 ## Selection List
 
