@@ -1,24 +1,30 @@
 # Exporting Reports
 
-The **Report Viewer** allows reports to be exported to different file formats.
+## How to Access
 
-Export options are available from the **File menu** or the report context menu.
+* **File** → **Export**
+* Right-click a schedule and select **Export**
 
-The available formats are:
+![Image](<lib/MNU\_ReportViewer\_Export.png>)
+
+Figure 1. Export menu showing the available export formats.
+
+## Available Export Formats
+
+Reports can be exported in the following formats:
+
+* [HTML](<msa-tools-report-viewer-export#HTML>)
+* [PDF](<msa-tools-report-viewer-export#PDF>)
 
 ## HTML
 
-Exports the report to an HTML file.
-
-HTML reports can be viewed in a web browser or opened in applications such as Microsoft Word for editing.
+All built-in schedule templates can be directly exported to **HTML** . But, there are some steps you need follow if you are using a customized template or your own template. Find out more in the [Exporting to HTML](<msa-advance-mwb-export-html>) help topic in the **Advanced Customization** section of the help.
 
 ## PDF
 
-Exports the report to a PDF file.
+Exports the schedule as a **PDF** file. PDF output is controlled using the [PDF Settings](<msa-editors-common-pdf-settings>) in **Common Features**.
 
-PDF output uses the settings defined in the **PDF Settings** window.
-
-**See also:** [PDF Settings](<msa-editors-common-pdf-settings>)&nbsp;
+💡 You can also generate a PDF using print preview to visually check the layout before exporting.
 
 ## Navigation
 

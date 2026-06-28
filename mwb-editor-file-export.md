@@ -1,19 +1,24 @@
 # Exporting Meeting Schedules
 
-Export meeting schedules from the **File** menu or by right-clicking a schedule and selecting **Export** on the context menu.
+## How to Access
+
+* **File** → **Export**
+* Right-click a schedule and select **Export**
 
 ![Export menu item](<lib/MNU\_Item\_Export.png>)
 
+Figure 1. Export menu showing the available export formats.
+
 ## Available Export Formats
 
-Meeting schedules can be exported in several formats depending on how the data will be used:
+Meeting schedules can be exported in the following formats:
 
 * [ICS](<mwb-editor-file-export#ICS>)
 * [HTML](<mwb-editor-file-export#HTML>)
 * [PDF](<mwb-editor-file-export#PDF>)
 * [S89 Data](<mwb-editor-file-export#S89\_DATA>)
 
-💡S-89 x1\|x4 Data: Use these export formats if you want to use third-party software (e.g. [PDF-XChange Editor](<https://www.tracker-software.com/product/pdf-xchange-editor> "target=\"\_blank\"")) to create individual S-89 slips in bulk. See the help topic [S-89 Assignment Slip Data](<mwb-editor-export-s89-data>) for more information about exporting slip data.&nbsp;
+💡**S-89 x1\|x4 Data:** Use these export formats if you want to use third-party software (e.g. [PDF-XChange Editor](<https://www.tracker-software.com/product/pdf-xchange-editor> "target=\"\_blank\"")) to create individual S-89 slips in bulk. See the help topic [S-89 Assignment Slip Data](<mwb-editor-export-s89-data>) for more information about exporting slip data.&nbsp;
 
 ## iCalendar (ICS)
 

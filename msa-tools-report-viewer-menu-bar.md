@@ -15,7 +15,9 @@ The **File** menu contains commands for exporting, configuring PDF output, previ
 
 ### Export
 
-Exports the current report in one of the supported formats, including **HTML** and **PDF**.
+Opens the export options for the current report.
+
+See also: [Exporting Reports](<msa-tools-report-viewer-export>)
 
 ### PDF Settings
 
@@ -31,7 +33,6 @@ Opens the print dialog for printing the current report.
 
 ### Related Topics
 
-* [Printing and Exporting](<msa-editors-common-export>)
 * [PDF Settings](<msa-editors-common-pdf-settings>)
 * [Preview in Browser](<msa-editors-common-preview-brows>)
 
