@@ -44,7 +44,7 @@ The official S-89 Assignment Slip PDF template files available in the JW.ORG log
 * Meeting Editor → [Exporting Meeting Schedules](<mwb-editor-file-export>)
 * Report Viewer → [Exporting Reports](<msa-tools-report-viewer-export>)
 
-### Common Features:
+### Common Features
 
 * [Exporting Schedules](<msa-editors-common-export>)
 * [PDF Settings](<msa-editors-common-pdf-settings>)
