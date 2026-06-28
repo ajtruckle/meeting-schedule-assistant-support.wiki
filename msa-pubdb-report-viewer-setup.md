@@ -21,9 +21,7 @@ Choose which publishers to include based on gender:
 * **Brother**
 * **Sister**
 
-If neither option is selected, all publishers are included.
-
-ℹ️ **Note:** Leaving both unchecked includes everyone.
+ℹ️ **Note:** If neither option is selected, all publishers are included.
 
 ## Serving As Filter
 
