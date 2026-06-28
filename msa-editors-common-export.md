@@ -8,7 +8,7 @@ The available formats depend on the editor you are using.
 
 ## Related Topics
 
-* Assignments Editor → [Exporting Assignment Schedules](<srr-editor-file-menu#EXPORT>)
+* Assignments Editor → [Exporting Assignment Schedules ](<srr-editor-file-export>)
 * Meeting Editor → [Exporting Meeting Schedules](<mwb-editor-file-export>)
 * Report Viewer → [Exporting Reports](<msa-tools-report-viewer-export>)
 

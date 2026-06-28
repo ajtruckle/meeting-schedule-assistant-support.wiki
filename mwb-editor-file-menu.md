@@ -55,7 +55,7 @@ Please read the associated help topic about **swapping assignments and using ref
 
 ## Export
 
-You can export the schedule in several different formats. Find out more in the [Exporting Schedules](<mwb-editor-file-export>) help topic.
+You can export the schedule in several different formats. Find out more in the [Exporting Meeting Schedules](<mwb-editor-file-export>) help topic.
 
 ## Save / Save As File...
 

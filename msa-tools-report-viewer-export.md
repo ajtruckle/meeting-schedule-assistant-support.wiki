@@ -18,7 +18,7 @@ Reports can be exported in the following formats:
 
 ## HTML
 
-All built-in schedule templates can be directly exported to **HTML** . But, there are some steps you need follow if you are using a customized template or your own template. Find out more in the [Exporting to HTML](<msa-advance-mwb-export-html>) help topic in the **Advanced Customization** section of the help.
+All built-in schedule templates can be exported directly to HTML. If you are using a custom or modified template, additional configuration may be required. See the [Exporting to HTML](<msa-advance-mwb-export-html>) help topic for more information.
 
 ## PDF
 

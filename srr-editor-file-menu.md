@@ -33,33 +33,7 @@ This allows you to **automatically** fill-in selected assignments on your schedu
 
 ## Export
 
-You can export the schedule to several different file formats depending on how you intend to use the data:
-
-### **iCalendar (ICS)**
-
-Exports the schedule to an **iCalendar (.ics)** file.\
-This format is a universal calendar standard that can be imported into many popular calendar applications, such as **Thunderbird**, **Google Calendar**, **Microsoft Outlook**, and **Yahoo Calendar**.
-
-### **HTML**
-
-Exports the schedule to an **HTML (.html)** file.\
-This format is ideal if you want to create a visually formatted version of your schedule.
-
-* The HTML file can be opened directly in **Microsoft Word** for editing, which is useful if you want to add notes or additional details.
-* The appearance of the HTML report can be customized via [Report Settings](<srr-editor-settings>) on the **Edit** menu.
-
-### **Comma Separated Values (CSV)**
-
-Exports the schedule to a **CSV (.csv)** file.\
-This format provides a simple, text-based representation of your data.
-
-* Each text value is enclosed in quotes and separated by commas.
-* CSV files can be opened in **Microsoft Excel** or used in **Microsoft Word** for **mail merge** operations.
-
-> **Note:**
-
-> * Export to CSV is **not available** when the application is in [Duty Slip](<srr-editor#DUTY\_SLIP>) mode.
-> * When exporting while in Duty Slip mode, the settings dialog will differ (see below for details).
+You can export the schedule in several different formats. Find out more in the [Exporting Assignment Schedules](<srr-editor-file-export>) help topic.
 
 ## Preview in Browser
 

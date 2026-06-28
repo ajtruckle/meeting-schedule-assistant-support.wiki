@@ -22,11 +22,11 @@ Meeting schedules can be exported in the following formats:
 
 ## iCalendar (ICS)
 
-Exports one or more meeting dates to an **iCalendar** (ICS) file. These files can be imported into many calendar applications (e.g. Thunderbird, Google Calendar, Outlook or Yahoo) because the format is a universal standard.
+Exports selected data to an **iCalendar** (ICS) file. These files can be imported into many calendar applications (e.g. Thunderbird, Google Calendar, Outlook, or Yahoo) because the format is a universal standard.
 
 ## HTML
 
-All built-in schedule templates can be directly exported to **HTML** . But, there are some steps you need follow if you are using a customized template or your own template. Find out more in the [Exporting to HTML](<msa-advance-mwb-export-html>) help topic in the **Advanced Customization** section of the help.
+All built-in schedule templates can be exported directly to HTML. If you are using a custom or modified template, additional configuration may be required. See the [Exporting to HTML](<msa-advance-mwb-export-html>) help topic for more information.
 
 ## PDF
 
