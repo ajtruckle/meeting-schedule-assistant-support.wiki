@@ -61,7 +61,7 @@ Control how dates appear on your reports.
 * **Sample** — Shows a live preview of the current format.
 * **User Defined** — Enter your own format when custom formatting is enabled.
 
-**💡 Tip:** For available formatting codes, see: [Custom Date Formats](<msa-options-settings-dateformat>)z
+**💡 Tip:** For available formatting codes, see: [Custom Date Formats](<msa-options-settings-dateformat>)
 
 ## Selection List
 
