@@ -54,17 +54,11 @@ Click **Import** to open a file selection window. You can import **CSS**, **XSL*
 
 ⚠️ *Importing third‑party templates is at your own risk. This topic does not cover writing custom XSL templates.*
 
-### **Setup**
+### Setup
 
-Use the **Setup** button to define what information appears in your report. The setup window displayed depends on the selected view mode:
+Use the **Setup** button to choose which information appears in the report. The options available depend on the selected report type.
 
-| **Report Type** | **What You Configure** |
-| --- | --- |
-| **Congregations** | Choose which congregation details, contacts, and notes to include in the report. See: [Setup - Congregations](<msa-congdb-report-viewer-setup>) |
-| **Publishers** | Select publisher fields, activity information, and filtering options. See: [Setup - Publishers](<msa-pubdb-report-viewer-setup>) |
-| **Public Talks** | Configure talk outlines, speakers, and scheduling details for the report. See: [Setup - Public Talks](<msa-talkdb-report-viewer-setup>) |
-| **Meeting Attendance** | Choose the date range, meeting types, and attendance fields to include. See: [Setup - Meeting Attendance](<msa-attend-report-viewer-setup>) |
-
+For detailed configuration instructions, see the Setup topics listed in the **Related Topics** section below.
 
 ### **Print**
 
