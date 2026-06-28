@@ -1,69 +1,80 @@
 # Setup - Congregations
 
-Click **Setup** the [Report Viewer](<msa-tools-report-viewer>) window.
+## How to Access
 
-![Congregation database report setup button](<lib/DLG\_CongDB\_Setup\_Button.png>)
+You can open the Congregations Setup window from:
 
-***
+* **Report Viewer → Setup** (when the Congregations tab is selected)
 
 ![Congregation database report setup window](<lib/MAP\_DLG\_CongDB\_Setup.png>)
 
-The **Setup** window allows you to specify how the **Congregation Database Report** will be created.
+*Figure 1. Congregation Database Report Setup window*
 
-The **Sort by**, **Sort order** and **Date Format** settings are saved when you dismiss the window by pressing the **OK** button. It always defaults to the **Simple report** mode.
+The **Setup** window allows you to define how the **Congregation Database Report** is generated. Your choices determine which congregations appear, how they are sorted, and how dates are displayed.
 
-![Note Icon](<lib/IMG\_Note.png>)To learn more about the features of this window, glance down the table below or highlight the control you are interested in by clicking on the screenshot above.
+The **Sort by**, **Sort order**, and **Date Format** settings are saved when you press **OK**.
 
-## Report mode
+ℹ️ **Note:** The window always defaults to **Simple report** mode.
 
-You can create several different types of report. Each is referred to as a **report mode**:
+## Report Mode
 
-![Congregation database report setup - report mode](<lib/DLG\_CongDB\_Setup\_ReportMode.png>)
+Choose the type of report you want to generate:
 
 * **Hospitality List**\
-This displays a list of visiting speakers to your congregation for the chosen date range and indicates who is providing hospitality.
+Shows visiting speakers for the selected date range and who is providing hospitality.
 * **Report by congregation**\
-This displays a list of congregations (including the summary information from the simple report) along with its speakers and their talk outline numbers. It also shows which ones are each speaker's favourite.
+Lists congregations along with speakers, talk outline numbers, and favourite outlines.
 * **Report by talk number**\
-This displays a list of speakers within each congregation who give the talk numbers you have selected.
+Lists speakers (grouped by congregation) who give the selected talk numbers.
 * **Simple report**\
-This simply shows a list of all the congregations and when they were last invited, the meeting time and who the talk coordinator is.
+Shows all congregations, their last invitation date, meeting time, and talk coordinator.
 
-## Sort by
+## Sort By
 
-You can choose how you want to sort the information:
+Choose how the information should be sorted:
 
-* Congregation
-* Last invited date
+* **Congregation**
+* **Last invited date**
 
-![Note Icon](<lib/IMG\_Note.png>)This setting is only enabled when the **Simple report** mode is selected.
+**💡 Tip:** Sorting is only available when **Simple report** mode is selected.
 
 ## Order
 
-You can choose in which direction the information should be sorted:
+Choose the sort direction:
 
-* Ascending
-* Descending
+* **Ascending**
+* **Descending**
 
-![Note Icon](<lib/IMG\_Note.png>)This setting is only enabled when the **Simple report** mode is selected.
+**💡 Tip:** Sorting direction is only available when **Simple report** mode is selected.
 
 ## Date Range
 
-The **date range** determines how much information is included from the **assignment history** database. This information is available for you to use in any of your report temples.
+The **date range** determines how much information is included from the **assignment history** database. This data can be used by any of your report templates.
 
-![Note Icon](<lib/IMG\_Note.png>)The **Hospitality List** report mode make use of the assignment history.
+**💡 Tip:** The **Hospitality List** mode uses assignment history information.
 
 ## Date Format
 
-**Control how dates are displayed on your reports.**
+Control how dates appear on your reports.
 
-* **Use Custom Date** — Turn this on to specify a custom date format.
-* **Sample** — Displays a live preview of the current format.
-* **User Defined** — Lets you enter your own format when custom formatting is enabled.
+* **Use Custom Date** — Enable custom formatting.
+* **Sample** — Shows a live preview of the current format.
+* **User Defined** — Enter your own format when custom formatting is enabled.
 
-For more information on available formatting codes, see the [Custom Date Formats](<msa-options-settings-dateformat>) help topic.
+**💡 Tip:** For available formatting codes, see: [Custom Date Formats](<msa-options-settings-dateformat>)z
 
-| Selection list The information displayed in the list depends upon the selected [report mode](<msa-congdb-report-viewer-setup#REPORT\_MODE>). Select which **congregations** / **talk numbers** to include in the report. ![Congregation database report setup - selection list](<lib/DLG\_CongDB\_Setup\_SelectionListCheck.png>) Check All Press this button to automatically **check all** the entries in the list. Uncheck All Press this button to automatically **uncheck** **all** highlighted entries in the selection list box. |
-| --- |
+## Selection List
 
+Select which **congregations** or **talk numbers** to include in the report.\
+The contents of the list depend on the selected **report mode**.
 
+Available actions:
+
+* **Check All** — Select all items.
+* **Uncheck All** — Clear all selections.
+
+## Navigation
+
+* Back to: [Report Viewer](<msa-tools-report-viewer>)
+* Previous: [Menu Bar](<msa-tools-report-viewer-menu-bar>)
+* Next: [Setup - Publishers](<msa-pubdb-report-viewer-setup>)

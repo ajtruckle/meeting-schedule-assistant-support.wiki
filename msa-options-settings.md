@@ -36,13 +36,13 @@ The list of days comes from the application’s interface language you’ve sele
 
 ## Date Format
 
-**Control how dates are displayed on your reports.**
+Control how dates appear on your reports.
 
-* **Use Custom Date** — Turn this on to specify a custom date format.
-* **Sample** — Displays a live preview of the current format.
-* **User Defined** — Lets you enter your own format when custom formatting is enabled.
+* **Use Custom Date** — Enable custom formatting.
+* **Sample** — Shows a live preview of the current format.
+* **User Defined** — Enter your own format when custom formatting is enabled.
 
-For more information on available formatting codes, see the [Custom Date Formats](<msa-options-settings-dateformat>) help topic.
+**💡 Tip:** For available formatting codes, see: [Custom Date Formats](<msa-options-settings-dateformat>)
 
 ## Report Columns
 
