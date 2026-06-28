@@ -18,6 +18,11 @@ Assignment schedules can be exported in the following formats:
 * [HTML](<msa-tools-report-viewer-export#HTML>)
 * [PDF](<msa-tools-report-viewer-export#PDF>)
 
+### Availability
+
+* Editor tab: CSV and ICS exports&nbsp;
+* Preview tab: All export formats (CSV, ICS, HTML, PDF)
+
 ## CSV
 
 Exports the schedule to a CSV (.csv) file.
@@ -26,9 +31,6 @@ This format provides a simple, text-based representation of your data.
 
 * Each value is enclosed in quotes and separated by commas.
 * CSV files can be opened in Microsoft Excel or used in Microsoft Word for mail merge operations.
-
-💡 **Note:**\
-CSV export is not available when the application is in [Duty Slips](<srr-editor-settings-duty-slips>) mode. In this mode, the export settings dialog is also different.
 
 ## iCalendar (ICS)
 
