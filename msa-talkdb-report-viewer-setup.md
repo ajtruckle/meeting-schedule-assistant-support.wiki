@@ -1,71 +1,79 @@
 # Setup - Public Talks
 
-Click **Setup** the [Report Viewer](<msa-tools-report-viewer>) window.
+## How to Access
 
-![Congregation database report setup button](<lib/DLG\_CongDB\_Setup\_Button.png>)
+You can open the Public Talks Setup window from:
 
-***
+* **Report Viewer → Setup** (when the Public Talks tab is selected)
 
 ![Public Talks database report setup window](<lib/MAP\_DLG\_TalkDB\_Setup.png>)
 
-The **Setup** window allows you to specify how the **Public Talks Database Report** will be created.
+*Figure 1. Public Talks Database Report Setup window*
 
-![Notes Icon](<lib/IMG\_Note.png>)To learn more about the features of this window, glance down the table below or highlight the control you are interested in by clicking on the screenshot above.
+This window allows you to configure how the **Public Talks Database Report** is generated. Your selections determine which talks are included and how information is displayed.
 
-## Report mode
+⚠️ **Important:** Your changes are only applied when you press **OK** on the setup window.
 
-You can create three different types of report. Each is referred to as a **report mode**:
+## Report Mode
+
+You can generate three types of report, each referred to as a **report mode**.
 
 ### List
 
-The **List** report produces a list of all the public talks. Options specify how the talks are sorted.
+The **List** report produces a complete list of all public talks. Options allow you to choose how the talks are sorted.
 
 ![List report settings](<lib/MAP\_DLG\_TalkDB\_Setup\_List.png>)
 
-The following information is generated for each public talk:
+*Figure 2. List options tab.*
 
-* *Talk number*
-* *Theme of talk*
-* *Category of talk*
-* *Media classification*
-* *Outline Date*
-* *Date the talk was last heard at your Kingdom Hall*
-* *Date the talk is next to be heard at your Kingdom Hall*
-* *How many times the talk has been heard at your Kingdom Hall*
+Each talk includes:
 
-![Notes Icon](<lib/IMG\_Note.png>)This report has been designed to assist you in deciding what public talks you would like heard next at your Kingdom Hall.
+* Talk number
+* Theme
+* Category
+* Media classification
+* Outline date
+* Last delivered date at your Kingdom Hall
+* Next scheduled date
+* Number of times delivered at your Kingdom Hall
+
+💡 **Tip:** This report helps you decide which talks to schedule next.
 
 ### Annual Review
 
-The **Annual Review** report lists in tabular format the public talks given in selected years. Options specify the amount of detail included for each talk.
+The **Annual Review** report lists public talks delivered in selected years. Options allow you to choose how much detail is included.
 
 ![Annual Review report settings](<lib/MAP\_DLG\_TalkDB\_Setup\_AnnualReview.jpg>)
 
-The report lists the following information for the range of public talks selected:
+*Figure 3. Annual Review options tab.*
 
-* *Talk number*
-* *Theme of talk*
+Each talk includes:
 
-And then for each year selected:
+* Talk number
+* Theme
 
-* *Date the talk was delivered*
-* *Number of occasions the talk was heard in the year (**optional**)*
-* *Names of speaker and his congregation (**optional**)*
+And for each selected year:
 
-![Notes Icon](<lib/IMG\_Note.png>)This report corresponds in purpose, style and content with the **S-99 form** entitled **"Public Meeting Talk Titles"** and issued by your local Branch Office. It will help you to identify at a glance those talks, which your congregation has heard less frequently than some others. Please understand that this report **is not intended to replace** the form *S-99*.
+* Date delivered
+* Number of occasions delivered (optional)
+* Speaker name and congregation (optional)
+
+ℹ️ **Note:** This report corresponds in purpose and layout to the **S‑99 Public Meeting Talk Titles** form. It is intended as a helpful companion, not a replacement.
 
 ### Summary
 
-The **Summary** report produces a summary of both home and away talks for the specified date range.
+The **Summary** report produces a combined list of home and away talks for the selected date range.
 
 ![Summary report settings](<lib/MAP\_DLG\_TalkDB\_Setup\_Summary.jpg>)
 
-The report has been designed for two main reasons:
+*Figure 4. Summary options tab.*
 
-* Produces a summary of all the talks for a given year (good for keeping records up-to-date).
-* The report includes dates in the future which have not yet been assigned. Such entries will show as a blank entry. This allows you to write in the new details (perhaps whilst on the phone) and then add them into the program later. This feature is also useful for planning the whole year, since you will have all the dates worked out for you automatically.
+This report is useful for:
 
-![Note Icon](<lib/IMG\_Note.png>)This report **doesn't** include the themes, **just** the talk numbers, hence you should find that all the information should fit widthways on a **portrait A4** piece of paper.
+* Keeping annual records up to date
+* Planning future talks, including dates not yet assigned (blank entries allow you to write in details before entering them into the program)
+
+💡 **Tip:** This report lists talk numbers only, allowing it to fit neatly on a **portrait A4** page.
 
 ## Date Format
 
@@ -76,3 +84,9 @@ Control how dates appear on your reports.
 * **User Defined** — Enter your own format when custom formatting is enabled.
 
 **💡 Tip:** For available formatting codes, see: [Custom Date Formats](<msa-options-settings-dateformat>)
+
+## Navigation
+
+* Back to: [Report Viewer](<msa-tools-report-viewer>)
+* Previous: [Setup - Publishers](<msa-pubdb-report-viewer-setup>)
+* Next: [Setup - Meeting Attendance](<msa-attend-report-viewer-setup>)
