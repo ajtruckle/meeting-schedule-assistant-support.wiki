@@ -12,9 +12,7 @@ You can open the Congregations Setup window from:
 
 The **Setup** window allows you to define how the **Congregation Database Report** is generated. Your choices determine which congregations appear, how they are sorted, and how dates are displayed.
 
-The **Sort by**, **Sort order**, and **Date Format** settings are saved when you press **OK**.
-
-ℹ️ **Note:** The window always defaults to **Simple report** mode.
+⚠️ **Important:** Your changes are only applied when you press **OK** on the setup window.
 
 ## Report Mode
 
@@ -28,6 +26,8 @@ Lists congregations along with speakers, talk outline numbers, and favourite out
 Lists speakers (grouped by congregation) who give the selected talk numbers.
 * **Simple report**\
 Shows all congregations, their last invitation date, meeting time, and talk coordinator.
+
+ℹ️ **Note:** The window always defaults to **Simple report** mode.
 
 ## Sort By
 
