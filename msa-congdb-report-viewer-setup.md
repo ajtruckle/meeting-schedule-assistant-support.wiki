@@ -10,18 +10,18 @@ You can open the Congregations Setup window from:
 
 *Figure 1. Congregation Database Report Setup window*
 
-The **Setup** window allows you to define how the **Congregation Database Report** is generated. Your choices determine which congregations appear, how they are sorted, and how dates are displayed.
+The **Setup** window lets you configure how the **Congregation Database Report** is generated. Depending on the selected report mode, you can choose which congregations or talk numbers are included, control the sort order, and configure date formatting.
 
 ⚠️ **Important:** Click **OK** to apply your changes. Clicking **Cancel** discards them.
 
 ## Report Mode
 
-Choose the type of report you want to generate:
+Choose one of the following report modes:
 
 * **Hospitality List**\
-Shows visiting speakers for the selected date range and who is providing hospitality.
+Lists visiting speakers for the selected date range together with their hospitality arrangements.
 * **Report by congregation**\
-Lists congregations along with speakers, talk outline numbers, and favourite outlines.
+Lists each congregation together with its speakers, their talk outline numbers, and favourite outlines.
 * **Report by talk number**\
 Lists speakers (grouped by congregation) who give the selected talk numbers.
 * **Simple report**\
@@ -49,9 +49,9 @@ Choose the sort direction:
 
 ## Date Range
 
-The **date range** determines how much information is included from the **assignment history** database. This data can be used by any of your report templates.
+The **date range** limits the assignment history data used when generating reports.
 
-**💡 Tip:** The **Hospitality List** mode uses assignment history information.
+**💡 Tip:** Only the **Hospitality List** report mode uses assignment history data.
 
 ## Date Format
 
@@ -65,8 +65,7 @@ These options control how dates are displayed on your reports.
 
 ## Selection List
 
-Select which **congregations** or **talk numbers** to include in the report.\
-The contents of the list depend on the selected **report mode**.
+Select the congregations or talk numbers to include in the report. The contents of the list depend on the selected report mode.
 
 Available actions:
 
