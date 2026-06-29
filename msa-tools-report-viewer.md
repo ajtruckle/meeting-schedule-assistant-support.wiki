@@ -8,7 +8,7 @@ The Report Viewer displays your selected report in a preview area. You can choos
 
 ## How to Access
 
-You can open the Report Viewer from:
+You can open the Report Viewer from the following locations:
 
 * **Tools → Report Viewer**
 * the **View** menu on the following windows:
@@ -22,8 +22,6 @@ You can open the Report Viewer from:
   * Meeting Attendance
 
 ## **Using the Report Viewer**
-
-The Report Viewer displays your selected report in a preview area. You can choose different templates, import new styles, and print or export the report.
 
 ### **Style**
 
