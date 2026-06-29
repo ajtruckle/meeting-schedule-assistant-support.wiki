@@ -4,7 +4,7 @@ Dates in reports normally follow your computer’s **short date format**, as def
 
 ![Custom date format](<lib/DLG\_DateFormat.png>)
 
-*Figure 93. Use custom formatting for dates*
+*Figure 97. Use custom formatting for dates*
 
 ## Enabling Custom Dates
 

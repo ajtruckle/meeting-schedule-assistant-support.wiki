@@ -3,7 +3,7 @@
 ![  
 “About window showing the Meeting Schedule Assistant version number, copyright notice, developer attribution, and hyperlinks for email support, the website, the GitHub issue tracker, and video tutorials. Tabs for Acknowledgements and buttons for System Info and View Log are visible.](<lib/IMG\_About.png>)
 
-*Figure 137. About window for Meeting Schedule Assistant.*
+*Figure 141. About window for Meeting Schedule Assistant.*
 
 The **About** window displays essential details about the software, including version information and a collection of helpful hyperlinks.
 
@@ -27,7 +27,7 @@ Click **System Info** to display detailed information about your computer and th
 
 ![System Info window showing application and computer details. The Application section lists architecture (64‑bit), installation date, installation folder, and version numbers for Meeting Schedule Assistant and supporting components such as Google Sync, Lexilla, MSATools, and Scintilla. The Computer section includes processor and operating system information, with a Copy button at the bottom.](<lib/IMG\_About\_System\_Info.png>)
 
-*Figure 138. System Info window.*
+*Figure 142. System Info window.*
 
 The information is divided into two sections:
 

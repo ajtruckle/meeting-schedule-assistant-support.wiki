@@ -49,7 +49,7 @@ You can include optional text before and after the image on the schedule.
 * **Text Before Image** – Appears above the image.
 * **Text After Image** – Appears below the image.
 
-💡 **Tip:** Use **CTRL + ENTER** to insert a new line in either box.
+💡 You can use basic HTML syntax in these text fields if needed.
 
 ## Image Settings
 
