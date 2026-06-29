@@ -58,7 +58,7 @@ The right panel lets you select and preview the image that appears on the schedu
 * **Image Path** – Click **Browse** to select an image file (BMP, GIF, JPG, PNG, TIF).
 * **Image Width** – Adjust the slider to set the image width between 50 % and 100 %. The default is 80 %.
 
-![Image information](<lib/DLG\_Memorial\_ImageInfo.png>)
+![Image settings section showing the file path field and width slider set to 80 %.](<lib/DLG\_Memorial\_ImageInfo.png>)
 
 *Figure 59. Adjusting image width and selecting the image file*
 
@@ -69,7 +69,7 @@ The right panel lets you select and preview the image that appears on the schedu
 You can also edit Memorial details directly in the **Meeting Editor**.\
 Click the **Calendar** button and choose **Edit Memorial Info** from the context menu.
 
-![Edit Memorial Info](<lib/DLG\_Memorial\_ContextMenu.png>)
+![Meeting Editor showing the Special Events context menu with the option Edit Memorial Info highlighted.](<lib/DLG\_Memorial\_ContextMenu.png>)
 
 *Figure 60. Calendar menu showing the Memorial option.*
 
