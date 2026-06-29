@@ -1,90 +1,64 @@
 # Setup - Meeting Attendance
 
+## How to Access
+
+You can open the Meeting Attendance Setup window from:
+
+* **Report Viewer → Setup** (when the Meeting Attendance tab is selected)
+
 ![Image](<lib/MAP\_DLG\_AttendDB\_Setup.png>)
 
-*Figure 1. Screengrab of the meeting attendance Setup window on the Report Viewer*
+*Figure 1. Meeting Attendance Report Setup window*
 
-This window allows you to configure how the **Meeting Attendance** report is generated and how information is displayed.
+This window lets you choose how the **Meeting Attendance** report is generated and how attendance data is displayed. Your selections determine the reporting period, how averages are calculated, and how dates appear in the final output.
 
-## Built-in Reports
+⚠️ **Important:** Click **OK** to apply your changes. Clicking **Cancel** discards them.
 
-The Report Viewer includes three built-in reports that determine how attendance data is grouped and averaged:
+## Built‑in Reports
 
-* **Averages by Month**\
-This report displays all attendance figures for the selected month and calculates **separate averages for each meeting** within that month.
-* **Averages by Period**\
-This report summarizes attendance **totals for each month** across the selected period and calculates **one combined average per meeting** for the entire period.
-* **Trends Chart**\
-This report provides a visual timeline of attendance across the selected period. It features an interactive line graph where you can hover over data points to see specific figures.
+The Report Viewer includes three built‑in reports that determine how attendance is grouped and averaged:
 
-These reports use the date range and formatting options defined in the **Setup** window.
+### Averages by Month
+
+Displays all attendance figures for the selected month and calculates **separate averages for each meeting**.
+
+### Averages by Period
+
+Summarises attendance **totals for each month** across the selected period and calculates **one combined average per meeting**.
+
+### Trends Chart
+
+Shows a visual timeline of attendance across the selected period, with an interactive line graph that reveals exact values when hovering over data points.
+
+💡 **Tip:** All three reports use the date range and formatting options you set below.
 
 ## Select Year
 
-Use the **Select Year** drop-down list to choose the starting year for the report period.
+Choose the starting year for the reporting period. The selected year defines the calendar year in which the report begins.
 
-* The selected year determines the calendar year in which the report begins.
-* This works together with **Starting Month** and **No. of months** to define the full reporting range.
+This works together with **Starting Month** and **No. of Months** to determine the full reporting range.
 
 ## Starting Month
 
-The **Starting Month** drop-down allows you to select the first month of the reporting period.
-
-* The report will begin on the first day of the selected month.
-* The final date is calculated automatically based on the number of months selected.
+Select the first month of the reporting period. The report begins on the first day of this month, and the final date is calculated automatically based on the number of months selected.
 
 ## No. of Months
 
-Use **No. of months** to specify how long the reporting period should be.
+Specify how long the reporting period should be. You can type a value directly or use the up/down arrows.
 
-* You can type a value directly or use the up/down arrows.
-* The reporting period will extend forward from the selected year and starting month.
-* Example:
-
-  * Starting Month: *January*
-  * No. of months: *12*
-  * Result: A full calendar year report.
+The reporting period extends forward from the selected year and starting month.
 
 ## Date Format
 
-The **Date Format** section controls how dates are displayed in the report output.
+These options control how dates are displayed on your reports.
 
-### Use Custom Date
+* **Use Custom Date** — Enable custom formatting.
+* **Sample** — Shows a live preview of the current format.
+* **User Defined** — Enter your own format when custom formatting is enabled.
 
-When **Use Custom Date** is checked, you can define your own date format string.
+**💡 Tip:** See [Custom Date Formats](<msa-options-settings-dateformat>) for the available formatting codes.
 
-* Enter a format string using standard date format specifiers.
-* Example:
+## Navigation
 
-%a, %b %d
-
-This produces dates such as:
-
-Sun, Dec 21
-
-📌 Tip\
-Find out more about [Custom Date Formats](<msa-options-settings-dateformat>).
-
-### Date Preview
-
-Below the format field, a preview drop-down shows how dates will appear using the selected format.
-
-* This preview updates automatically when the format string changes.
-* It helps confirm the formatting before generating the report.
-
-## Buttons
-
-### OK
-
-Click **OK** to apply the selected settings and close the dialog.
-
-* The report viewer will refresh using the new date range and formatting.
-
-### Cancel
-
-Click **Cancel** to close the dialog without saving any changes.
-
-## Notes
-
-* Custom date formats allow you to match local preferences or publication styles.
-* If **Use Custom Date** is unchecked, the application’s default date format will be used.
+* Back to: [Report Viewer](<msa-tools-report-viewer>)
+* Previous: [Setup - Public Talks](<msa-talkdb-report-viewer-setup>)
