@@ -152,11 +152,11 @@ If the button changes to **Close**, all changes have already been saved and can 
 ## Related Topics
 
 * [Bethel Speaker Service Talk](<msa-database-specialevents-bspkr>)\
-This help topic provides details about the extra information you can display on your schedules for Bethel Speaker Service Talk Special Events.
+Learn how to include speaker details, congregation information, and special instructions for Bethel Speaker Service Talk events on your schedules.
 * [Memorial](<msa-database-specialevents-mem>)\
-This help topic provides details about the extra information you can display on your schedules for Memorial Special Events.
+Configure Memorial event settings including date, time, location, and how this special occasion appears on your published schedules.
 * [Videoconferencing](<msa-database-specialevents-vconf>)\
-This help topic provides details about the extra information you can display on your schedules for Videoconferencing Special Events.
+Set up videoconference details for assemblies and conventions, including connection info and how they're displayed differently in the Meeting Editor.
 
 ## Navigation
 
