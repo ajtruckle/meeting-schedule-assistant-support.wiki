@@ -11,7 +11,7 @@
 
 The **Special Events** window lets you manage special meetings and events throughout the year. When you create a schedule, Meeting Schedule Assistant automatically includes any events that fall within the selected date range.
 
-Special events are stored in your database and are included when you backup or restore your data.
+Special events are stored in your database and are included when you back up or restore your data.
 
 💡 **Note:** Past events are automatically excluded to keep the file size small.\
 Changes are only saved permanently when you press **OK** or **Close**.
@@ -74,7 +74,7 @@ Including a location is especially useful when exporting events to **Google Cale
 
 ![Image](<lib/DLG\_Events\_Location3.png>)
 
-Figure 6. Example of map view for an Assembly Hall location
+*Figure 6. Example of map view for an Assembly Hall location*
 
 You can also set a default meeting location in **Google Settings**.
 
@@ -93,7 +93,7 @@ Specify the **start** and **end** times for your event.
 
 *Figure 7. Duration and reminder settings*
 
-These options are disabled for all‑day events. They affect how events appear in **Google Calendar** and allow you to override default reminder settings.
+These options are unavailable for all‑day events. They affect how events appear in **Google Calendar** and allow you to override default reminder settings.
 
 ## Include As
 
@@ -101,7 +101,7 @@ The available options depend on the type of schedule you are creating.
 
 ![Event type](<lib/DLG\_Events\_EventType.png>)
 
-Figure 8. Include As options
+*Figure 8. Include As options*
 
 ### Sound Rota Schedules
 
@@ -141,13 +141,22 @@ The **date** field is always disabled — to change it, delete and re‑add the 
 
 💡 **Tip:** Use **Copy Event** to duplicate an event to the correct date, then delete the original.
 
-After changing an event, use **Apply Changes** to save the edits or **Cancel Changes** to discard them before selecting another event.
+After changing an event, click **Apply Changes** to save your edits, or **Cancel Changes** to discard them before selecting another event.
 
 ## Cancel
 
 Press **Cancel** to close the window without saving any unapplied changes.
 
 If the button changes to **Close**, all changes have already been saved and can no longer be undone.
+
+## Related Topics
+
+* [Bethel Speaker Service Talk](<msa-database-specialevents-bspkr>)\
+This help topic provides details about the extra information you can display on your schedules for Bethel Speaker Service Talk Special Events.
+* [Memorial](<msa-database-specialevents-mem>)\
+This help topic provides details about the extra information you can display on your schedules for Memorial Special Events.
+* [Videoconferencing](<msa-database-specialevents-vconf>)\
+This help topic provides details about the extra information you can display on your schedules for Videoconferencing Special Events.
 
 ## Navigation
 
