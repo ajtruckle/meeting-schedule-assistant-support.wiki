@@ -2,7 +2,7 @@
 
 ![Settings window showing the General tab with options for report mode, excluded custom assignments, user counts, date format, and schedule types. The left panel displays tabs for General, Email, Monthly Workbook Data, Automatic Backup, and Check for Update.](<lib/IMG\_Settings\_Window.png>)
 
-Figure 83. The Settings window showing the General tab.
+Figure 84. The Settings window showing the General tab.
 
 The Settings window allows you to configure how Meeting Schedule Assistant behaves across a variety of areas, including schedule formatting, email behaviour, workbook data handling, backups, and update checks.
 

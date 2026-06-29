@@ -1,66 +1,66 @@
 # Bethel Speaker Service Talk
 
-The **Bethel Speaker Service Talk** window is available from the **Special Events Manager**.
+## How to Access
 
-You must specify the **Bethel Speaker Service Talk** special event for this button to be enabled.
-
-You can also access this window from within the [Meeting Editor](<msa-database-specialevents-bspkr#EDIT\_IN\_EDITOR>) via the **Special Events** context menu.
-
-![Special events by by Bethel Speaker - Button](<lib/DLG\_BethelSpeaker\_Button.png>)
-
-***
+* Special Events → Bethel Speaker Service Talk
+* Meeting Editor → Special Events → Edit Bethel Speaker Service Talk Info
 
 ![Bethel Speaker Service Talk popup window](<lib/MAP\_DLG\_BethelSpeaker\_Window.png>)
 
-## Overview
+*Figure 55. Bethel Speaker Service Talk window*
 
-From time to time a congregation has the privilege of a **Bethel Speaker Visit**. Under normal circumstances they would visit the congregation and spend time with them in the ministry and at the meetings over the weekend. In some circumstances these visits have been done remotely via videoconference.
+From time to time, congregations receive a **Bethel Speaker** visit. The speaker may join the congregation for ministry and weekend meetings, or occasionally by videoconference. The **Bethel Speaker Service Talk** window lets you enter speaker information, assignments, and song details for these visits.
 
-## Sample Schedule
-
-Here is an example of how these events look like on the schedule when you use the customized **Workbook-S-140-PublicTalk-WatchtowerStudy-ServiceTalk-Videoconference** template (supplied with the installer).
-
-![Bethel Speaker Service Talk sample](<lib/DLG\_BethelSpeaker\_Sample.png>)
-
-Feel free to copy the supplied template and adjust the **look and feel** as required to suit your taste. Information about [customization](<msa-database-specialevents-vconf#CUSTOMIZATION>) can be found at the end of this help topic.
-
-## Configuration
-
-This window can be broken down into two sections:
-
-* [Assignments](<msa-database-specialevents-bspkr#ASSIGNMENTS>)
-* [Bethel Speaker](<msa-database-specialevents-bspkr#BETHEL\_SPEAKER>)
+The window is divided into two parts: the upper section lists the assignments, and the lower section contains the Bethel Speaker details.
 
 ## Assignments
 
-| **Chairman** | Select who is to be assigned at the **Chairman** for this special event. The list will include all the same names as the **Chairman** assignment on the [Managing Weekend Meeting Information](<mwb-editor-weekend-meeting#ASSIGNMENTS>) window. See the note below about **dynamic** lists. |
-| :---: | --- |
-| **Opening Prayer** | Select who is to be assigned at the **Opening Prayer** for this special event. The list will include all the same names as the **Opening Prayer** assignment on the [Managing Weekend Meeting Information](<mwb-editor-weekend-meeting#ASSIGNMENTS>) window. See the note below about **dynamic** lists. |
-| **Host** | Select who is to be assigned as the **Host** for this special event. The list will include all those with the **Host** assignment in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>). |
-| **Co-host** | Select who is to be assigned as the **Co-host** for this special event. The list will include all those with the **Co-host** assignment in the [Publishers Database](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>). |
+| **Field** | **Description** |
+| --- | --- |
+| **Chairman** | Select the brother assigned as Chairman. This list matches the Weekend Meeting Information window. |
+| **Opening Prayer** | Select the brother assigned for the Opening Prayer. Dynamic list behaviour applies. |
+| **Host** | Select the assigned Host. Names come from the Publishers Database. |
+| **Co-host** | Select the assigned Co-host. Names come from the Publishers Database. |
 
 
-![Notes Icon](<lib/IMG\_Note.png>)The **Chairman** and **Opening Prayer** dropdown lists are **dynamic**. Typing in a new name and closing the window with OK will cause that name to become available in the dropdown list next time. Likewise, hovering the mouse over a name in the dropdown list and pressing DEL will cause it to be permanently removed (as long as you subsequently close the window with OK\!).
+💡 **Tip:** The **Chairman** and **Opening Prayer** lists are *dynamic*.\
+Typing a new name and closing with **OK** adds it permanently.\
+Hovering over a name and pressing **DEL** removes it (again, only when closing with **OK**).
 
 ## Bethel Speaker
 
+| **Field** | **Description** |
+| --- | --- |
 | **Speaker** | Enter the name of the Bethel Speaker. |
-| :---: | --- |
-| **Theme** | Enter the theme for the service talk which was provided to you from the Bethel Speaker. |
-| **Opening Song** | Use the dropdown list to specify the **opening song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100. Select the first (blank) entry if you do not want to include any song information on the schedule. |
-| **Closing Song** | Use the dropdown list to specify the **closing song**. Note that you can type the first 3 digits to quickly jump to the song in the list. E.g: 001, 010, 100. Select the first (blank) entry if you do not want to include any song information on the schedule. |
+| **Theme** | Enter the theme of the service talk provided by the speaker. |
+| **Opening Song** | Select the opening song. Type the first three digits to jump quickly (e.g., 001, 010, 100). Choose the blank entry to omit song information. |
+| **Closing Song** | Select the closing song using the same method as above. |
 
 
 ## Editing from within Meeting Editor
 
-As already mentioned, it is possible to manage the videoconferencing details from within the **Meeting Editor**.
-
-Click the **Calendar** button to display the context menu and select [Edit Bethel Speaker Service Talk Info](<mwb-editor-section1#SPECIAL\_EVENTS>) from the menu.
+You can also adjust Bethel Speaker details directly in the **Meeting Editor**.\
+Click the **Calendar** button to open the context menu and choose **Edit Bethel Speaker Service Talk Info**.
 
 ![Edit Bethel Speaker Talk Info](<lib/DLG\_BethelSpeaker\_ContextMenu.png>)
 
-This makes it a bit easier for fine-tuning how the image and text will display as you will seen your changes straight-away.
+This makes fine-tuning easier because you can see the results immediately on the schedule.
 
-## Customization
+## Sample Schedule
 
-Read this [help topic](<msa-advanced-events-css>) if you are interested in changing the look and feel of how the **Bethel Speaker Service Talk** event is displayed on your schedules. Only perform this kind of advanced customization if you are happy working with the underlying template files.
+Here is an example of how Bethel Speaker events appear when using the supplied **Workbook‑S‑140‑PublicTalk‑WatchtowerStudy‑ServiceTalk‑Videoconference** template:
+
+![Bethel Speaker Service Talk sample](<lib/DLG\_BethelSpeaker\_Sample.png>)
+
+You may copy and customise the template to suit your preferred layout. See the **Customization** section for more details.
+
+## Related Topics
+
+* [Meeting Editor](<mwb-editor>)
+* [Weekend Meeting Editor](<mwb-editor-weekend-meeting>)
+* [Publishers](<msa-database-publishers>)
+
+## Navigation
+
+* Back to: [Special Events](<msa-database-special-events>)
+* Next: [Memorial](<msa-database-specialevents-mem>)

@@ -18,7 +18,7 @@ Choose the method that best suits the recipient:
 
 ![Image](<lib/IMG\_Sharing\_PDF\_Export.png>)
 
-**Figure 173. Saving the worksheet as a PDF for easy sharing.**
+**Figure 174. Saving the worksheet as a PDF for easy sharing.**
 
 ### Steps
 
@@ -48,7 +48,7 @@ You need two supporting files (CSS and JS) from the worksheet’s source folder.
 
 ![Image](<lib/IMG\_Sharing\_Open\_File\_Location.png>)
 
-**Figure 174. Opening the source folder to access the CSS and JS files.**
+**Figure 175. Opening the source folder to access the CSS and JS files.**
 
 To open the folder:
 
