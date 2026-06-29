@@ -2,31 +2,23 @@
 
 ![Report Viewer window](<lib/MAP\_DLG\_ReportViewer.png>)
 
-Figure 1. Report Viewer with the Congregations tab selected.
+*Figure 1. Report Viewer with the Congregations tab selected.*
+
+The Report Viewer displays your selected report in a preview area. You can choose different templates, import new styles, and print or export the report.
 
 ## How to Access
 
-You can access it directly from:
+You can open the Report Viewer from:
 
 * **Tools → Report Viewer**
-
-You can open the Report Viewer from several locations throughout *Meeting Schedule Assistant*. It is available from the **View** menu on the following windows:
-
-* **Main Application Window**
-* **Managers**
+* the **View** menu on the following windows:
 
   * Congregation Manager
   * Speakers Manager
   * Publishers Database Manager
   * Field Service Group Manager
   * Public Talk Manager
-
-* **Editors**
-
   * Weekend Meeting Editor
-
-* Other Windows
-
   * Meeting Attendance
 
 ## **Using the Report Viewer**
@@ -41,15 +33,15 @@ Use the **Style** dropdown list to select the report template you want to use.
 | --- | --- |
 | **CongDB** | Templates for the [Congregations](<msa-database-congregations#REPORT\_VIEWER>) database. |
 | **PublisherDB** | Templates for the [Publishers](<msa-database-publishers#REPORT\_VIEWER>) database. |
-| **TalkDB** | Templates for the the [Public Talks](<msa-database-publishers#REPORT\_VIEWER>) database. |
+| **TalkDB** | Templates for the [Public Talks](<msa-database-publictalks>) database. |
 | **AttendDB** | Templates for [Meeting Attendance](<msa-meeting-attendance>) reports. |
 
 
 ### **Import**
 
-Click **Import** to open a file selection window. You can import **CSS**, **XSL**, or **ZIP** archives containing report templates.
+Click **Import** to select one or more **CSS**, **XSL**, or **ZIP** template files.
 
-* Share your custom templates in the [Meeting Editor — Templates](<https://www.publictalksoftware.co.uk/support-forums/forum/meeting-schedule-assistant/midweek-editor-styles/> "target=\"\_blank\"") supportforum.
+* Share your custom templates in the [Meeting Editor — Templates](<https://www.publictalksoftware.co.uk/support-forums/forum/meeting-schedule-assistant/midweek-editor-styles/> "target=\"\_blank\"") support forum.
 * Browse sample templates in the [Meeting Editor — Template Samples](<https://www.publictalksoftware.co.uk/support-forums/forum/meeting-schedule-assistant/sample-midweek-editor-styles/> "target=\"\_blank\"") support forum.
 
 ⚠️ *Importing third‑party templates is at your own risk. This topic does not cover writing custom XSL templates.*
@@ -68,13 +60,13 @@ Displays the familiar **Microsoft Edge Print** interface, allowing you to pr
 
 Right-click anywhere in the report to open the context menu.
 
-The available commands depend on the type of report and the item you right-click. Common commands include copying text, printing, exporting, and other actions supported by the current report.
+The available commands depend on the report being viewed and the item you right-click. Common commands include copying text, printing, exporting, and other actions supported by the current report.
 
 See also: [Context Menu](<msa-editors-common-context-menu>) in the Common Features section.
 
 ## Related Topics
 
-These topics provide additional details about the Report Viewer’s menus and setup options.
+These topics provide more detailed information about the Report Viewer and its features.
 
 ### Menus
 
