@@ -12,7 +12,7 @@ You can open the Congregations Setup window from:
 
 The **Setup** window lets you configure how the **Congregation Database Report** is generated. Depending on the selected report mode, you can choose which congregations or talk numbers are included, control the sort order, and configure date formatting.
 
-⚠️ **Important:** Click **OK** to apply your changes. Clicking **Cancel** discards them.
+⚠️ **Important:** Click **OK** to save and apply your changes. Clicking **Cancel** discards them.
 
 ## Report Mode
 
@@ -59,7 +59,7 @@ These options control how dates are displayed on your reports.
 
 * **Use Custom Date** — Enable custom formatting.
 * **Sample** — Shows a live preview of the current format.
-* **User Defined** — Enter your own format when custom formatting is enabled.
+* **User Defined** — Enter a custom date format when **Use Custom Date** is enabled.
 
 **💡 Tip:** See [Custom Date Formats](<msa-options-settings-dateformat>) for the available formatting codes.
 

@@ -10,13 +10,13 @@ You can open the Meeting Attendance Setup window from:
 
 *Figure 1. Meeting Attendance Report Setup window*
 
-This window lets you choose how the **Meeting Attendance** report is generated and how attendance data is displayed. Your selections determine the reporting period, how averages are calculated, and how dates appear in the final output.
+This window lets you choose how the **Meeting Attendance** report is generated. Your selections determine the reporting period, how averages are calculated, and how dates appear in the final output.
 
-⚠️ **Important:** Click **OK** to apply your changes. Clicking **Cancel** discards them.
+⚠️ **Important:** Click **OK** to save and apply your changes. Clicking **Cancel** discards them.
 
-## Built‑in Reports
+## Built-in Reports
 
-The Report Viewer includes three built‑in reports that determine how attendance is grouped and averaged:
+The Report Viewer includes three built-in reports that determine how attendance is grouped and averaged:
 
 ### Averages by Month
 
@@ -28,7 +28,7 @@ Summarises attendance **totals for each month** across the selected period and c
 
 ### Trends Chart
 
-Shows a visual timeline of attendance across the selected period, with an interactive line graph that reveals exact values when hovering over data points.
+Shows a visual timeline of attendance across the selected period. Hover over a data point to see the exact attendance value.
 
 💡 **Tip:** All three reports use the date range and formatting options you set below.
 
@@ -54,7 +54,7 @@ These options control how dates are displayed on your reports.
 
 * **Use Custom Date** — Enable custom formatting.
 * **Sample** — Shows a live preview of the current format.
-* **User Defined** — Enter your own format when custom formatting is enabled.
+* **User Defined** — Enter a custom date format when **Use Custom Date** is enabled.
 
 **💡 Tip:** See [Custom Date Formats](<msa-options-settings-dateformat>) for the available formatting codes.
 

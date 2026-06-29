@@ -12,7 +12,7 @@ You can open the Public Talks Setup window from:
 
 This window lets you configure how the **Public Talks Database Report** is generated. Your selections determine which talks are included and how the report is presented.
 
-⚠️ **Important:** Click **OK** to apply your changes. Clicking **Cancel** discards them.
+⚠️ **Important:** Click **OK** to save and apply your changes. Clicking **Cancel** discards them.
 
 ## Report Mode
 
@@ -81,7 +81,7 @@ These options control how dates are displayed on your reports.
 
 * **Use Custom Date** — Enable custom formatting.
 * **Sample** — Shows a live preview of the current format.
-* **User Defined** — Enter your own format when custom formatting is enabled.
+* **User Defined** — Enter a custom date format when **Use Custom Date** is enabled.
 
 **💡 Tip:** See [Custom Date Formats](<msa-options-settings-dateformat>) for the available formatting codes.
 
