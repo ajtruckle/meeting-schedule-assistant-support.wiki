@@ -37,7 +37,7 @@ These must match exactly as written in the CSV header.
 
 ![Image](<lib/IMG\_Import\_Speakers\_NWS\_Hourglass.png>)
 
-*Figure 78. Selecting the Hourglass importer.*
+*Figure 82. Selecting the Hourglass importer.*
 
 ## Import Steps
 
@@ -53,7 +53,7 @@ If your CSV contains additional columns, you may map them to memo fields.
 
 ![Image](<lib/IMG\_Import\_Speaker\_Field\_Mappings\_Hourglass.png>)
 
-Figure 79. The memo‑field mapping window.
+Figure 83. The memo‑field mapping window.
 
 Use these to map CSV columns to the appropriate memo fields.
 

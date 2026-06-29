@@ -60,7 +60,7 @@ You may copy and customise the template to suit your preferred layout. See the *
 
 ## Related Topics
 
-* [Meeting Editor](<mwb-editor>)
+* [Meeting Editor ](<mwb-editor>)
 * [Weekend Meeting Editor](<mwb-editor-weekend-meeting>)
 * [Publishers](<msa-database-publishers>)
 

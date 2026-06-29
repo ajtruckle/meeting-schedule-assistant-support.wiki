@@ -1,111 +1,98 @@
 # Memorial
 
-The **Memorial** window is available from the **Special Events Manager**.
+## How to Access
 
-You must specify the **Memorial** special event for this button to be enabled.
-
-You can also access this window from within the [Meeting Editor](<msa-database-specialevents-mem#EDIT\_IN\_EDITOR>) via the **Special Events** context menu.
-
-![Memorial Button](<lib/DLG\_Memorial\_Button.png>)
-
-***
+* Special Events → Memorial
+* Meeting Editor → Special Events → Edit Memorial Info
 
 ![Memorial popup information window](<lib/MAP\_Memorial\_Window.png>)
 
-## Overview
+*Figure 58. Memorial window*
 
-We look forward to commemorating the death of Jesus every year. Use this window to manage all the information for this special event.
+Each year, congregations gather to commemorate the death of Jesus.\
+This window allows you to record the assignments, speaker details, prayers, songs, and image information for the Memorial event.
 
-## Sample Schedule
+The window is divided into two panels.\
+The left panel lists the **event details** such as assignments, prayers, songs, and text fields.\
+The right panel contains the **image settings**, where you can select and preview the image displayed on the schedule.
 
-Here is an example of how these events look like on the schedule when you use any of the **Workbook-S-140** templates (supplied with the installer).
+## Assignments
 
-![Memorial sample preview](<lib/DLG\_Memorial\_SamplePreview.png>)
+The upper section of the left panel contains the assignments for the Memorial event.
 
-Feel free to copy the supplied templates and adjust the **look and feel** as required to suit your taste. Information about [customization](<msa-database-specialevents-mem#CUSTOMIZATION>) can be found at the end of this help topic.
+* **Chairman** – Select the brother assigned as Chairman.
+* **Opening Prayer** – Select the brother assigned to offer the Opening Prayer.
+* **Closing Prayer** – Select the brother assigned to offer the Closing Prayer.
+* **Host** – Select the assigned Host.
+* **Co‑host** – Select the assigned Co‑host.
+* **Zoom Attendant** – Select the brother assigned as Zoom Attendant.
 
-***
+## Memorial Details
 
-## Configuration
+Below the assignments are the fields for the Memorial itself.
 
-There are several things that you can specify for the Memorial event:
+### Speaker and Theme
 
-1. [Assignments](<msa-database-specialevents-mem#ASSIGNMENTS>)
-1. [Memorial](<msa-database-specialevents-mem#MEMORIAL>)
-1. [Text Before Image](<msa-database-specialevents-mem#TEXT\_BEFORE\_IMAGE>)
-1. [Text After Image](<msa-database-specialevents-mem#TEXT\_AFTER\_IMAGE>)
-1. [Image Details](<msa-database-specialevents-mem#IMAGE\_DETAILS>)
+* **Speaker** – Enter the name of the brother delivering the Memorial talk.
+* **Theme** – Select or enter the Memorial outline theme.
 
-### Step 1 — Assignments
+### Prayers and Songs
 
-* **Chairman:** Select the brother assigned as Chairman for this special event.
-* **Opening Prayer:** Select the brother assigned to offer the Opening Prayer for this special event.
-* **Closing Prayer:** Select the brother assigned to offer the Closing Prayer for this special event.
-* **Host:** Select the brother assigned as Host for this special event.
-* **Co-host:** Select the brother assigned as Co-host for this special event.
-* **Zoom Attendant:** Select the brother assigned as Zoom Attendant for this special event.
+* **Prayer (Bread)** – Enter the name of the brother offering the prayer over the Bread emblem.
+* **Prayer (Wine)** – Enter the name of the brother offering the prayer over the Wine emblem.
+* **Opening Song** – Select the opening song. Type the first three digits to jump quickly (e.g., 001, 010, 100).
+* **Closing Song** – Select the closing song using the same method.
 
-### Step 2 — Memorial
+💡 **Tip:** The **Theme**, **Opening Song**, and **Closing Song** are preselected according to the **S‑31** outline.\
+Theme is chosen automatically.\
+Opening Song **#25** and Closing Song **#18** are preselected.
 
-* **Speaker:** Enter the name of the brother who will be handling the Memorial commemoration.
-* **Theme:** Select the Memorial outline theme from the dropdown list or enter it manually.
-* **Prayer (Bread)**: Enter the name of the brother assigned to say the prayer over the Bread emblem.
-* **Prayer (Wine)**: Enter the name of the brother assigned to say the prayer over the Wine emblem.
-* **Opening Song:** Select the opening song from the dropdown list. You can also type the first three digits of the song number to quickly locate it (e.g., 001, 010, 100).
-* **Closing Song:** Select the closing song from the dropdown list. You can also type the first three digits of the song number to quickly locate it (e.g., 001, 010, 100).
+### Text Fields
 
-#### Notes:
+You can include optional text before and after the image on the schedule.
 
-* The theme is automatically selected by default based on the S-31 outline.
-* Opening Song #25 is preselected according to the S-31 outline.
-* Closing Song #18 is preselected according to the S-31 outline.
+* **Text Before Image** – Appears above the image.
+* **Text After Image** – Appears below the image.\
+Use **CTRL + ENTER** to insert a new line in either box.
 
-### Step 3 — Text Before Image
+## Image Settings
 
-![Text before image](<lib/DLG\_VideoConf\_TextBefore.png>)
+The right panel lets you select and preview the image that appears on the schedule.
 
-You can type in some text that you would like to appear before the image on the schedule The default wording is:
-
-*Please now watch the following video from JW Stream:*
-
-But you can use whatever text you like.
-
-![Notes Icon](<lib/IMG\_Note.png>)You can insert a new line (in either of the text boxes) by using **CTRL + ENTER**.
-
-### Step 4 — Text After Image
-
-![Text after image](<lib/DLG\_VideoConf\_TextAfter.png>)
-
-You can likewise provide multiline text that is displayed after the image on the schedule. The default wording is:
-
-*Please conclude with a prayer.*
-
-![Notes Icon](<lib/IMG\_Note.png>)The template that has been provided will display this text *after* the **Description** of the special event. The **Description** is maintained on the [Special Events Manager](<msa-database-special-events#EVENT\_DETAILS>).
-
-### Step 5 — Image Details
-
-Click on the **Browse** button to select a suitable image to display on the schedule. Support is provided for all popular image types (BMP, GIF, JPG, PNG, TIF).
-
-Where can you find a suitable image? One thing you can do is navigate to the JW.ORG website and locate the program for the Memorial. Usually this page will have a graphic at the top. You can save that graphic to your PC and select it.
-
-![Notes Icon](<lib/IMG\_Note.png>)We do not intend to provide any tools to automatically download the images. This is because they are copyrighted material and software should not "scrape" data from the website. So obtaining the image is something you must do manually.
+* **Image Path** – Click **Browse** to select an image file (BMP, GIF, JPG, PNG, TIF).
+* **Image Width** – Adjust the slider to set the image width between 50 % and 100 %. The default is 80 %.
 
 ![Image information](<lib/DLG\_Memorial\_ImageInfo.png>)
 
-A slider has been provided for you to specify the width of the image on the schedule. You can select a percentage within the range 50% - 100% and the default is 80% which gives a nice margin on either side. You can [adjust](<msa-database-specialevents-vconf#CUSTOMIZATION>) the template script if you desire a percentage outside of this range.
+*Figure 59. Adjusting image width and selecting the image file*
 
-![Notes Icon](<lib/IMG\_Note.png>)The image is displayed from the **path** you select. So if you delete the image, rename it or move it, it will no longer be visible on the schedule.
+* **Image Preview** – Displays the selected image as it will appear on the schedule.
 
 ## Editing from within Meeting Editor
 
-As already mentioned, it is possible to manage the Memorial details from within the **Meeting Editor**.
-
-Click the **Calendar** button to display the context menu and select [Edit Memorial Info](<mwb-editor-section1#SPECIAL\_EVENTS>) from the menu.
+You can also adjust Memorial details directly in the **Meeting Editor**.\
+Click the **Calendar** button to open the context menu and choose **Edit Memorial Info**.
 
 ![Edit Memorial Info](<lib/DLG\_Memorial\_ContextMenu.png>)
 
-This makes it a bit easier for fine-tuning how the image and text will display as you will seen your changes straight-away.
+*Figure 60. Calendar menu showing the Memorial option.*
 
-## Customization
+This makes fine-tuning easier because you can see the results immediately on the schedule.
 
-Read this [help topic](<msa-advanced-events>) if you are interested in changing the look and feel of how the **Memorial** event is displayed on your schedules. Only perform this kind of advanced customization if you are happy working with the underlying template files.
+## Sample Schedule
+
+Here is an example of how Memorial events appear when using the supplied **Workbook‑S‑140** templates:
+
+![Memorial sample preview](<lib/DLG\_Memorial\_SamplePreview.png>)
+
+*Figure 61. Sample Memorial layout.*
+
+## Related Topics
+
+* [Meeting Editor](<mwb-editor>)
+
+## Navigation
+
+* Back to: [Special Events](<msa-database-special-events>)
+* Previous: [Bethel Speaker Service Talk](<msa-database-specialevents-bspkr>)
+* Next: [Videoconferencing](<msa-database-specialevents-vconf>)

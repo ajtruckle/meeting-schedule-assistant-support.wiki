@@ -7,7 +7,7 @@
 
 ![Menu showing the Export submenu in the Assignments Editor. Export options include CSV, HTML, ICS, PDF, and PDF Settings.](<lib/MNU\_AssignmentsEditor\_Export.png>)
 
-Figure 141. Export menu showing the available export formats.
+Figure 145. Export menu showing the available export formats.
 
 ## Available Export Formats
 
