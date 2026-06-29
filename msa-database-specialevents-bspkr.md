@@ -44,6 +44,8 @@ Click the **Calendar** button to open the context menu and choose **Edit Bethel 
 
 ![Edit Bethel Speaker Talk Info](<lib/DLG\_BethelSpeaker\_ContextMenu.png>)
 
+*Figure 56. Calendar menu showing the Bethel Speaker option.*
+
 This makes fine-tuning easier because you can see the results immediately on the schedule.
 
 ## Sample Schedule
@@ -51,6 +53,8 @@ This makes fine-tuning easier because you can see the results immediately on the
 Here is an example of how Bethel Speaker events appear when using the supplied **Workbook‑S‑140‑PublicTalk‑WatchtowerStudy‑ServiceTalk‑Videoconference** template:
 
 ![Bethel Speaker Service Talk sample](<lib/DLG\_BethelSpeaker\_Sample.png>)
+
+*Figure 57. Sample Bethel Speaker Service Talk layout.*
 
 You may copy and customise the template to suit your preferred layout. See the **Customization** section for more details.
 

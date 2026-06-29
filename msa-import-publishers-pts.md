@@ -28,7 +28,7 @@ This importer does not modify existing publishers, assignments, or meeting sched
 
 ![Image](<lib/IMG\_Import\_Publishers\_PTS.png>)
 
-Figure 72. Selecting the PTS importer.
+Figure 74. Selecting the PTS importer.
 
 ## **Importer Window Example**
 
@@ -40,7 +40,7 @@ You can tick the names you want to import and adjust their gender, serving role,
 
 ![Import Publishers](<lib/DLG\_ImportPublishers.png>)
 
-Figure 73. The PTS Publisher importer showing new publishers and editable details.
+Figure 75. The PTS Publisher importer showing new publishers and editable details.
 
 ## **Import Steps**
 

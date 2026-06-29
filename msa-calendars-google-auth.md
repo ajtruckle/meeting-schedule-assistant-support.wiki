@@ -13,7 +13,7 @@ Press the **Authorise** button to start the process.
 
 ![Meeting Schedule Assistant Calendar Options window displaying the Google tab. The Authorise button is highlighted, ready to begin the Google Calendar authorisation process.](<lib/Google\_OAuth\_01.png>)
 
-Figure 123. Google tab showing the Authorise button.
+Figure 125. Google tab showing the Authorise button.
 
 ## **Step 2 — Choose an Account**
 
@@ -23,7 +23,7 @@ Select the account you want to use for calendar synchronisation.
 
 ![Google sign‑in page displaying a list of available accounts. One account, “Paul Atreides (paul.atreides@gmail.com)](<lib/Google\_OAuth\_02.png>)
 
-**Figure 124. Google sign‑in page.**
+**Figure 126. Google sign‑in page.**
 
 ## **Step 3 — Grant Permission**
 
@@ -33,7 +33,7 @@ Review the information carefully, then click **Allow** to continue.
 
 ![Google Calendar — Step 2](<lib/Google\_OAuth\_03.png>)
 
-**Figure 125. Google consent screen.**
+**Figure 127. Google consent screen.**
 
 ## **Step 4 — Security Notification Email**
 
@@ -45,7 +45,7 @@ If you did not initiate the process, click **Check activity** to review and se
 
 ![Google Calendar — Step 4](<lib/Google\_OAuth\_04.png>)
 
-Figure 126. Google security notification email.
+Figure 128. Google security notification email.
 
 ## **Step 5 — Confirmation**
 
@@ -57,7 +57,7 @@ You can safely close the Google redirection page in your browser.
 
 ![Meeting Schedule Assistant dialog box displaying the message “You are now authorised and have access to the calendar list. You can now close down the Google redirection page in the browser.”](<lib/Google\_OAuth\_05.png>)
 
-Figure 127. Authorisation confirmation message.
+Figure 129. Authorisation confirmation message.
 
 ## **Calendar List**
 
@@ -69,7 +69,7 @@ Select the calendar you want to use for synchronisation.
 
 ![Screenshot of the Calendar Options window with the Google tab selected. The “Calendar to use” list shows several calendar options, including Anno Domini, Imperial Calendar, Stardate, and Galactic Standard, with Galactic Standard highlighted. The Sign Out button indicates that authorisation is complete.](<lib/Google\_OAuth\_CalendarList.png>)
 
-Figure 128. Google calendar list.
+Figure 130. Google calendar list.
 
 ## **Revoking Access**
 
@@ -79,7 +79,7 @@ You’ll need internet access; the process removes access from your Google Acc
 
 ![Google Calendar — Revoke Access](<lib/Google\_OAuth\_Revoke.png>)
 
-Figure 129. Google access revoked message.
+Figure 131. Google access revoked message.
 
 For additional guidance, you can visit Google’s support page:
 
