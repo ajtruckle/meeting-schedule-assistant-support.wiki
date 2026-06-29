@@ -9,9 +9,9 @@
 
 *Figure 1. Special Events Manager window*
 
-The **Special Events** window lets you manage all special meetings that occur during the year. Any events you add here are automatically included in new schedules. When creating schedules, the program checks which events fall within the selected range and inserts them for you.
+The **Special Events** window lets you manage special meetings and events throughout the year. When you create a schedule, Meeting Schedule Assistant automatically includes any events that fall within the selected date range.
 
-All special events are saved to your computer and included in any **backup** or **restore** operations.
+Special events are stored in your database and are included when you backup or restore your data.
 
 💡 **Note:** Past events are automatically excluded to keep the file size small.\
 Changes are only saved permanently when you press **OK** or **Close**.
@@ -22,7 +22,7 @@ Press **Add Event** to open the **Special Event** window.\
 After entering the details, press **OK** to save or **Cancel** to discard.\
 If you try to add an event on the same day as another, a warning appears.
 
-The Add Event window contains the same fields shown on the right side of the Event Manager.
+The **Add Event** window contains the same fields that appear in the details pane of the Special Events window.
 
 ## Copy Event
 
@@ -33,8 +33,9 @@ A window appears for you to choose the new date.
 
 *Figure 2. Copy Event date selection window*
 
-All event details are copied to the new entry.\
-This button is disabled if there are unsaved changes.
+The new event contains the same details as the original, with only the date changed.
+
+💡 **Note:** This button is disabled if there are unsaved changes.
 
 ## Delete Event
 
@@ -51,8 +52,7 @@ Select the **date** for the special event (disabled when editing an existing eve
 
 *Figure 3. Event details window*
 
-Enter a **description** for the event or choose one from the dropdown list.\
-See below for details about specifying the **location**.
+Enter a **description** for the event or choose one from the dropdown list.
 
 ## Location
 
@@ -80,7 +80,7 @@ You can also set a default meeting location in **Google Settings**.
 
 ## Foreign‑Language Group
 
-Assign the event to a specific **foreign‑language group** if applicable. This affects which events appear in the **Meeting Editor**.
+Assign the event to a specific **foreign‑language group** if applicable. This determines which events appear when using the **Meeting Editor** in standard or foreign-language mode.
 
 * Events with group set to **None** appear in standard mode.
 * Events with a group selected appear only when using foreign‑language mode.
@@ -97,7 +97,7 @@ These options are disabled for all‑day events. They affect how events appear i
 
 ## Include As
 
-Schedules can include events in different ways depending on the type of schedule being prepared.
+The available options depend on the type of schedule you are creating.
 
 ![Event type](<lib/DLG\_Events\_EventType.png>)
 
@@ -119,19 +119,14 @@ Figure 8. Include As options
 * **Include as Bethel Speaker Service Talk** — enables the Bethel Speaker Service Talk button.
 * **Exclude from schedule** — suppresses the event from midweek schedules.
 
-> &nbsp;
-
 > **More Information:**
 
 > * [Assignments Editor](<srr-editor-context-menu#SPECIAL\_EVENTS>)
 > * [Meeting Editor](<mwb-editor-section1#SPECIAL\_EVENTS>)
 
-***
-
 ## Videoconferencing
 
-Since March 2020, videoconferencing has been used for meetings and special events.\
-This feature was introduced in version 20.2.9 to handle these events differently in the **Meeting Editor**.
+The **Videoconferencing** option is used for meetings or events held by videoconference. It was introduced to allow these events to be handled differently in the **Meeting Editor**.
 
 Hover over the **Videoconferencing** button to view details in a tooltip.
 
@@ -144,19 +139,15 @@ Hover over the **Videoconferencing** button to view details in a tooltip.
 When you select an event, its details appear for editing.\
 The **date** field is always disabled — to change it, delete and re‑add the event or use **Copy Event**.
 
-> 💡 **Tip:** Use **Copy Event** to duplicate an event to the correct date, then delete the original.
+💡 **Tip:** Use **Copy Event** to duplicate an event to the correct date, then delete the original.
 
-If you modify the description or location, the **Apply Changes** and **Cancel Changes** buttons become active.\
-You must apply or cancel changes before adding or deleting other events.
-
-## OK / Close
-
-Press **OK** or **Close** to save all event information to your computer.
+After changing an event, use **Apply Changes** to save the edits or **Cancel Changes** to discard them before selecting another event.
 
 ## Cancel
 
-Press **Cancel** to exit without saving.\
-If the button label changes to **Close**, it means changes have already been applied and can no longer be undone.
+Press **Cancel** to close the window without saving any unapplied changes.
+
+If the button changes to **Close**, all changes have already been saved and can no longer be undone.
 
 ## Navigation
 
