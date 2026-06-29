@@ -26,7 +26,7 @@ The upper section of the left panel contains the assignments for the Memorial ev
 
 ## Memorial Details
 
-Below the assignments are the Memorial details..
+Below the assignments are the Memorial details.
 
 ### Speaker and Theme
 
@@ -38,7 +38,7 @@ Below the assignments are the Memorial details..
 * **Prayer (Bread)** – Enter the name of the brother offering the prayer over the Bread emblem.
 * **Prayer (Wine)** – Enter the name of the brother offering the prayer over the Wine emblem.
 * **Opening Song** – Select the opening song. Type the first three digits to jump quickly (e.g., 001, 010, 100).
-* **Closing Song** – Select the closing song using the same method.
+* **Closing Song** – Select the closing song.
 
 💡 **Tip:** The **Theme**, **Opening Song**, and **Closing Song** are automatically preselected according to the **S-31** outline. The default songs are **#25** and **#18**.
 
@@ -66,7 +66,7 @@ The right panel lets you select and preview the image that appears on the schedu
 
 ## Editing from within Meeting Editor
 
-You can also adjust Memorial details directly in the **Meeting Editor**.\
+You can also edit Memorial details directly in the **Meeting Editor**.\
 Click the **Calendar** button and choose **Edit Memorial Info** from the context menu.
 
 ![Edit Memorial Info](<lib/DLG\_Memorial\_ContextMenu.png>)
