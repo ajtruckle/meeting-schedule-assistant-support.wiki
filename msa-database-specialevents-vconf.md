@@ -9,11 +9,9 @@
 
 *Figure 62. Videoconferencing window*
 
-There are occasions when certain meetings might be replaced by special videoconference events such as Circuit Assemblies or Regional Conventions.
+On occasion, congregation meetings may be replaced by special videoconference events, such as Circuit Assemblies or Regional Conventions. The Videoconferencing window lets you configure the text and image displayed for these events.
 
-The window is divided into two panels.\
-The left panel lists the **event details** such as text fields and type selection.\
-The right panel contains the **image settings**, where you can select and preview the image displayed on the schedule.
+The window is divided into two panels. The left panel lists the **event details** such as text fields and type selection. The right panel contains the **image settings**, where you can select and preview the image displayed on the schedule.
 
 ## Videoconference Type
 
@@ -35,7 +33,7 @@ Default wording: *Please now watch the following video from JW Stream:*
 * **Text After Image** – Appears below the image.\
 Default wording: *Please conclude with a prayer.*
 
-💡 **Tip:** You can use basic HTML syntax in these text fields if needed.
+💡 **Tip:** You can use basic HTML formatting in these text fields.
 
 ## Image Settings
 
@@ -44,7 +42,7 @@ The right panel lets you select and preview the image that appears on the schedu
 * **Image Path** – Click **Browse** to select an image file (BMP, GIF, JPG, PNG, TIF).
 * **Image Width** – Adjust the slider to set the image width between 50 % and 100 %. The default is 80 %.
 
-![Image](<lib/DLG\_VideoConf\_ImageInfo.png>)
+![Image settings section showing the file path field and width slider set to 80 %.](<lib/DLG\_VideoConf\_ImageInfo.png>)
 
 *Figure 63. Adjusting image width and selecting the image file*
 
@@ -55,7 +53,7 @@ The right panel lets you select and preview the image that appears on the schedu
 You can also edit Videoconferencing details directly in the **Meeting Editor**.\
 Click the **Calendar** button and choose **Edit Videoconferencing Info** from the context menu.
 
-![Image](<lib/DLG\_VideoConf\_ContextMenu.png>)
+![Meeting Editor showing the Special Events context menu with the option Edit Videoconferencing Info highlighted.](<lib/DLG\_VideoConf\_ContextMenu.png>)
 
 *Figure 64. Calendar menu showing the Videoconferencing option.*
 
@@ -63,7 +61,7 @@ This makes fine-tuning easier because you can see the results immediately on the
 
 ## Sample Schedule
 
-Here is an example of how videoconference events appear when using the supplied **Workbook‑S‑140** templates:
+Here is an example of a videoconference event using the supplied **Workbook-S-140** templates:
 
 ![Videoconference Sample Schedule](<lib/DLG\_VideoConf\_Sample.png>)
 
