@@ -42,7 +42,7 @@ Hovering over a name and pressing **DEL** removes it (again, only when closing w
 You can also edit Bethel Speaker details directly in the **Meeting Editor**.\
 Click the **Calendar** button and choose **Edit Bethel Speaker Service Talk Info** from the context menu.
 
-![Edit Bethel Speaker Talk Info](<lib/DLG\_BethelSpeaker\_ContextMenu.png>)
+![Meeting Editor showing the calendar menu with the option Edit Bethel Speaker Service Talk Info selected.](<lib/DLG\_BethelSpeaker\_ContextMenu.png>)
 
 *Figure 56. Calendar menu showing the Bethel Speaker option.*
 
