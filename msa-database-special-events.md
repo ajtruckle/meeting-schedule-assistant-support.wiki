@@ -1,154 +1,165 @@
 # Special Events
 
-**Special Events** is available from the **Database** menu.
+## How to Access
 
-![Options - Special Events](<lib/MNU\_Item\_SpecialEvents.png>)
-
-***
+* **Database → Special Events**
+* **Toolbar → Special Events**
 
 ![Special Events Window Image Map](<lib/MAP\_Events.png>)
 
-The **Special Events** window is an easy way for you to manage all of the special meetings that occur during the year. All events that you add into this dialogue will automatically be included on any new schedules that you produce. When creating new schedules, the program will determine which (if any) of the events need to be included, and it will insert them automatically for you. All your special events get saved to a file on your computer and is included in any [backup](<msa-backup>) / [restore](<msa-restore>) that you perform.
+*Figure 1. Special Events Manager window*
 
-Every time the window is displayed, the program will automatically list all existing events that you have entered. However, it will always **exclude** any events from the past. This is to ensure that the file which holds the event details does not get too large. It is assumed that all events that have already happened are no longer required.
+The **Special Events** window lets you manage all special meetings that occur during the year. Any events you add here are automatically included in new schedules. When creating schedules, the program checks which events fall within the selected range and inserts them for you.
 
-![Notes Icon](<lib/IMG\_Note.png>)Your changes to the event details are not actually made permanent until you click **OK** or **Close** on the Special Event Manager window\!
+All special events are saved to your computer and included in any **backup** or **restore** operations.
+
+💡 **Note:** Past events are automatically excluded to keep the file size small.\
+Changes are only saved permanently when you press **OK** or **Close**.
 
 ## Add Event
 
-Press **Add Event** to display the **Special Event** window. Once the details have been set, press the **OK** button. A warning displays if you try to add an event on the **same day** as another event. Otherwise, the event gets added into the event list and is automatically selected for you. Press the **Cancel** button if you decide you want to back out of the operation.
+Press **Add Event** to open the **Special Event** window.\
+After entering the details, press **OK** to save or **Cancel** to discard.\
+If you try to add an event on the same day as another, a warning appears.
 
-The window that is displayed contains the **same details** as those on the right in the event manager (see below).
+The Add Event window contains the same fields shown on the right side of the Event Manager.
 
 ## Copy Event
 
-Press **Copy Event** to duplicate the selected event on another date.
-
-A window is displayed for you to **specify the date** for the duplicated event.
+Press **Copy Event** to duplicate the selected event on another date.\
+A window appears for you to choose the new date.
 
 ![Copy Event Window](<lib/DLG\_Events\_CopyEvent\_Date.jpg>)
 
-All information will be copied over to the new event.
+*Figure 2. Copy Event date selection window*
 
-The button is disabled if you have unsaved changes for the current event.
+All event details are copied to the new entry.\
+This button is disabled if there are unsaved changes.
 
 ## Delete Event
 
-Press **Delete Event** to delete the currently selected event from the list. You are asked to confirm your actions as you might have pressed the button by mistake and deleting an event will be permanent. This button is disabled when there are no events in the list or no event is actually selected.
+Press **Delete Event** to remove the selected event permanently.\
+You’ll be asked to confirm before deletion.
 
-![Notes Icon](<lib/IMG\_Note.png>)You can also press the **Delete** key to delete the selected special event.
+💡 **Tip:** You can also press the **Delete** key to remove the selected event.
 
 ## Event Details
 
-Select the **date** for the special event (this is disabled if you are editing an **existing** event).
+Select the **date** for the special event (disabled when editing an existing event).
 
 ![Image](<lib/DLG\_Events\_Details.png>)
 
-* Type in the **description** for the event (or use the dropdown list to choose one of the predefined choices).
-* See notes below about the [location](<msa-database-special-events#LOCATION>) details.
+*Figure 3. Event details window*
+
+Enter a **description** for the event or choose one from the dropdown list.\
+See below for details about specifying the **location**.
 
 ## Location
 
-You can specify the **location** of the special event by using the drop down list or typing in the address:
+Specify the **location** using the dropdown list or by typing an address.
 
 ![Location](<lib/DLG\_Events\_Location1.png>)
 
-![Note Icon](<lib/IMG\_Note.png>)Note that this is a **dynamic** dropdown list. This means that you can select locations in the drop list and press the **DELETE** key to remove them from the list. Also, you can **type** new locations into the edit box and they will be displayed in the drop list the next time the window is displayed (you must close the dialogue with **OK** or **Close** for these changes to be made permanent).
+*Figure 4. Location field with dynamic dropdown list*
 
-Why specify a **location**? It is particularly useful for when you send your event information to your **Google Calendar**.
+💡 **Note:** The location list is dynamic.\
+You can press **Delete** to remove entries or type new ones to add them.\
+Changes become permanent only after closing the window with **OK** or **Close**.
 
-For example, here is a snapshot taken from **Google Calendar**. The location has been specified as you can see here:
+Including a location is especially useful when exporting events to **Google Calendar**, where the map button displays the event location.
 
 ![Google location](<lib/DLG\_Events\_Location2.png>)
 
-Can you see the **map** button (highlighted in yellow)? This will display the location on a map. For example, this is the location of our **Assembly Hall**.
+*Figure 5. Example of location displayed in Google Calendar*
 
 ![Image](<lib/DLG\_Events\_Location3.png>)
 
-This information is going to be more useful for others with whom you **share** the calendar with.
+Figure 6. Example of map view for an Assembly Hall location
 
-Note that there is a facility to specify the default location for your meeting events too. This can be found in [Google settings](<msa-options-calendars#LOCATION>).
+You can also set a default meeting location in **Google Settings**.
 
-## Foreign-Language Group
+## Foreign‑Language Group
 
-The special event can be assigned to a specific [foreign-language group](<mwb-editor-foreign-lg>). This information is taken into account when you use the [Meeting Editor](<mwb-editor>).
+Assign the event to a specific **foreign‑language group** if applicable. This affects which events appear in the **Meeting Editor**.
 
-The editor decides which special events to include. Either:
-
-* All events where the foreign-language group **is** set to **None**. (i.e. You **are** **not** using the foreign-language group mode).
-* All events where the foreign-language group **is not** set to **None**. (i.e. You **are** using the foreign-language group mode).
+* Events with group set to **None** appear in standard mode.
+* Events with a group selected appear only when using foreign‑language mode.
 
 ## Duration and Reminders
 
-You can specify the *start* / *end* times for your special event:
+Specify the **start** and **end** times for your event.
 
 ![Duration and Reminder](<lib/DLG\_Events\_DurationReminder.png>)
 
-These options are disabled when the *All day event* option is set. These options affect the events created in your [Google Calendar](<msa-options-calendars>).
+*Figure 7. Duration and reminder settings*
 
-You can override the default [reminder](<msa-options-calendars#REMINDER\_ALERTS>) settings for each event created in your **Google Calendar**.
-
-***
+These options are disabled for all‑day events. They affect how events appear in **Google Calendar** and allow you to override default reminder settings.
 
 ## Include As
 
-Schedules are created for a variety of reasons. So we have to cater for several scenarios and it depends upon what you are assigning and what type of schedule you are preparing.
+Schedules can include events in different ways depending on the type of schedule being prepared.
 
 ![Event type](<lib/DLG\_Events\_EventType.png>)
 
-### Sound Rota schedules
+Figure 8. Include As options
 
-* *Include as a meeting*\
-This event will be treated like a **normal row** on your schedule.
-* *Include as a special event*\
-This event will cause all cells to be **merged** for the row on the schedule and the event details will be displayed.
+### Sound Rota Schedules
 
-### Christian Life and Ministry schedules
+* **Include as a meeting** — treated as a normal row.
+* **Include as a special event** — merges all cells for that row and displays event details.
 
-* *Include as a meeting*\
-This event will get added as a **regular meeting**. It will show the event symbol next to the date and the event details will be displayed in the notes section.
-* *Include as a Circuit Overseer meeting*\
-This will automatically set the **circuit overseer** setting in the editor and thus adjust the order of assignments on the schedule.
-* *Include as Memorial*\
-This will cause the schedule to show just the event **details** and **location** for the event. However, it will still show the other meeting for the week on your schedule.
-* *Include as a special event*\
-This will cause the schedule to show just the event **details** and **location** for the event.
-* *Include as Circuit Assembly by videoconferencing*\
-This will enable the [Videoconferencing](<msa-database-special-events#VIDEOCONFERENCING>) button to allow you to provide extra information to display on the schedule.
-* *Include as Regional Convention by videoconferencing*\
-This will display the [Videoconferencing](<msa-database-special-events#VIDEOCONFERENCING>) button to allow you to provide extra information to display on the schedule.
-* *Include as Bethel Speaker Service Talk*\
-This will display the [Bethel Speaker Service Talk](<msa-database-specialevents-bspkr>) button to allow you to provide extra information to display on the schedule.
-* *Exclude from schedule*\
-There may be some events that you want included only on sound rota schedules. This setting will **suppress** them from being included in the midweek schedules.
+### Christian Life and Ministry Schedules
 
-More Information:
+* **Include as a meeting** — added as a regular meeting with event details in notes.
+* **Include as Circuit Overseer meeting** — adjusts assignments automatically.
+* **Include as Memorial** — shows only event details and location.
+* **Include as a special event** — displays only event details and location.
+* **Include as Circuit Assembly by videoconferencing** — enables the Videoconferencing button for extra details.
+* **Include as Regional Convention by videoconferencing** — same as above.
+* **Include as Bethel Speaker Service Talk** — enables the Bethel Speaker Service Talk button.
+* **Exclude from schedule** — suppresses the event from midweek schedules.
 
-* [Assignments Editor](<srr-editor-context-menu#SPECIAL\_EVENTS>)
-* [Meeting Editor](<mwb-editor-section1#SPECIAL\_EVENTS>)
+> &nbsp;
+
+> **More Information:**
+
+> * [Assignments Editor](<srr-editor-context-menu#SPECIAL\_EVENTS>)
+> * [Meeting Editor](<mwb-editor-section1#SPECIAL\_EVENTS>)
+
+***
 
 ## Videoconferencing
 
-Since March 2020 we have been using videoconferencing for our Meetings and Special Events. This is due to the COVID-19 pandemic and at the time of writing we do not know when we will be able to return to our normal routine.
+Since March 2020, videoconferencing has been used for meetings and special events.\
+This feature was introduced in version 20.2.9 to handle these events differently in the **Meeting Editor**.
 
-The way these videoconferencing events work and how they affect the Midweek Meeting is a bit different to regular events. As a result this new feature was implemented in version 20.2.9. Please read this [help topic](<msa-database-specialevents-vconf>) to find out about videoconferencing events and how they work in the Meeting Editor.
-
-You can hover your mouse over the Videoconferencing button to temporarily display the current information in a tooltip:
+Hover over the **Videoconferencing** button to view details in a tooltip.
 
 ![Videoconference tooltip](<lib/DLG\_Events\_VideoConf\_Tooltip.jpg>)
 
-## Apply / Cancel Changes
+*Figure 9. Tooltip showing videoconference details*
 
-Each time you select an event in the list, the date, description and location get revised. Note that the **date** is **always** disabled. So if you want to change the event date, you must delete the existing event and add the revised event with the modified date.
+## Apply or Cancel Changes
 
-![Notes Icon](<lib/IMG\_Note.png>)Or, you can use the [Copy Event](<msa-database-special-events#COPYEVENT>) to copy it to the correct date and then delete the original.
+When you select an event, its details appear for editing.\
+The **date** field is always disabled — to change it, delete and re‑add the event or use **Copy Event**.
 
-The description / location of the event can be changed to whatever you like. As soon as you change either of them, the **Apply Changes** and **Cancel Changes** buttons become enabled. So, if you want to back out, press **Cancel Changes**. You will not be able to add or delete events until you have either applied or cancelled your changes.
+> 💡 **Tip:** Use **Copy Event** to duplicate an event to the correct date, then delete the original.
+
+If you modify the description or location, the **Apply Changes** and **Cancel Changes** buttons become active.\
+You must apply or cancel changes before adding or deleting other events.
 
 ## OK / Close
 
-Press **OK** or **Close** to save the updated special event information to your computer.
+Press **OK** or **Close** to save all event information to your computer.
 
 ## Cancel
 
-Press **Cancel** if you want to abort the dialogue. If the Cancel button has changed to **Close**, then you can't undo any changes that you have already "applied". Note that whilst changes are not yet permanent (saved to disk) until you press OK / Close you can't undo them after "Apply Changes" has been pressed. Thus this button will change to Close to indicate that you can no longer back out of the changes already made
+Press **Cancel** to exit without saving.\
+If the button label changes to **Close**, it means changes have already been applied and can no longer be undone.
+
+## Navigation
+
+* Back to: [Database Menu](<msa-database-menu>)
+* Previous: [Reminders](<msa-options-reminders>)
+* Next: [Options](<msa-database-options>)
