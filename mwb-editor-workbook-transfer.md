@@ -58,5 +58,3 @@ A file window is displayed for you to select the MWT transfer file to import. An
 | **Where to save images** | Use the **Browse** icon on the right to select where to save any special event media. It defaults to the applications working data folder. ![Notes Icon](<lib/IMG\_Note.png>)Existing special event data will be **automatically added** (or **overwritten**) with the imported special event data. **This operation can't be undone.** |
 | **Import** | Click this button to import MWT transfer file into your active schedule. ![Notes Icon](<lib/IMG\_Note.png>)At-least **one week** and **one section** needs to be selected for the **Import** button to be enabled. |
 | **Cancel** | Click this button to abort the MWT transfer. |
-
-

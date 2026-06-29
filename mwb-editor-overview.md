@@ -82,5 +82,3 @@ If you made changes to the schedule and did not save it, then you will be prompt
 | --- | --- |
 | ALT + SHIFT + S | Performs a **Quick Save**. A quick save will only prompt to update the assignment history and does not sync with online calendars. ![Notes Icon](<lib/IMG\_Note.png>)The file needs to have been saved at-least once with [Save / Save As](<mwb-editor-file-menu#SAVE>) before you can use Quick Save (i.e. it already has a filename). |
 | ALT + SHIFT + W | Displays the working data folder in **File Explorer** and automatically selects the active schedule template file. Or you can select [Open File Location](<mwb-editor-section7#CONTEXT\_MENU>) from the context menu. |
-
-

@@ -17,4 +17,3 @@ Use this file as your starting point and populate with your assignment history i
 
 * [Assignment History](<msa-import-gen-assign-hist>)\
 This help topic provides all the information you will need to **populate** the Assignment History text file.
-

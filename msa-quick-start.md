@@ -92,7 +92,7 @@ Create your schedule using either:
 
 ![Create schedule](<lib/MAP\_QuickStart.png>)
 
-Figure 1. The Create buttons for Meeting and Assignment schedules.
+Figure 2. The Create buttons for Meeting and Assignment schedules.
 
 ## ![Teacup Icon](<lib/IMG\_Teacup.png>)And that’s it\!
 

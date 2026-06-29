@@ -366,7 +366,4 @@
 \- Finnish\
 \- Portuguese
 
-&nbsp;
-
 [Meeting Schedule Assistant 15.0 - 10.0](<msa-revision-history-v15>)
-

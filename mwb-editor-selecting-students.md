@@ -53,5 +53,3 @@ Click the drop-down arrow to display a small menu with extra navigation.
 | **Previous Publisher** | Selects the **previously** suggested publisher. It will restart from the end when you have reached the beginning of the suggestions list in a continuous loop. |
 | **First Publisher** | Selects the **first** publisher in the suggestions list. |
 | **Last Publisher** | Selects the **last** publisher in the suggestions list. |
-
-

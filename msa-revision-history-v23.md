@@ -344,7 +344,4 @@
   * Internal: Updated **Outlook Calendar Interface** NuGet Packages.
   * Internal: Updated **MSA Tools Library** NuGet Packages.
 
-[](<MARKDOWN>)
-
 [Meeting Schedule Assistant 22.0](<msa-revision-history-v22>)
-

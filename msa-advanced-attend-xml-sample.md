@@ -6,8 +6,6 @@ This document provides a complete sample of the **MeetingAttendance** XML struct
 
 The following sample shows a MeetingAttendance document with detailed data for September 2024 presented in chronological order:
 
-&nbsp;
-
 \<?xml version="1.0" encoding="UTF-8"?\>
 
 \<?xml-stylesheet type="text/xsl" href="AttendDB--AveragesByMonth.xsl"?\>
@@ -165,8 +163,6 @@ The following sample shows a MeetingAttendance document with detailed data for S
 &nbsp; &nbsp; \</Period\>
 
 \</MeetingAttendance\>
-
-&nbsp;
 
 ## Key Features Demonstrated in This Sample
 

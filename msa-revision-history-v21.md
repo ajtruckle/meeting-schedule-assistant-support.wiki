@@ -418,7 +418,4 @@ Any [Custom](<mwb-editor-options-menu#CUSTOMIZE\_LISTS>) Student Assignment Type
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) Several new **validation error checks** have been added to the [Monthly Workbook data - Validation](<mwb-editor-data-validation>)&nbsp; process. This system is used by our monthly workbook data volunteers.
   * ![Image](<lib/IMG\_Bug.png>) The **context menu** used on the **HTML Preview** was always showing in **English**.
 
-[](<MARKDOWN>)
-
 [Meeting Schedule Assistant 20.0](<msa-revision-history-v20>)
-

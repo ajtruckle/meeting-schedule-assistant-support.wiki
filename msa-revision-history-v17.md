@@ -364,7 +364,4 @@ Copy the above files to the **%appdata%\\Meeting Schedule Assistant** folder.
 \- Croatian\
 \- Greek
 
-&nbsp;
-
 [Meeting Schedule Assistant 16.0](<msa-revision-history-v16>)
-

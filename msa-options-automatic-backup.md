@@ -2,7 +2,7 @@
 
 ![Settings window showing the Automatic Backup tab with sections for What to backup, How to backup, and Where to backup. The selected options are Only make an essential backup when the program shuts down and Prompt the user when the program shuts down. A dropdown menu shows Never prompt to backup, and the backup folder path is F:\\My Backups\\MSA. The left panel displays other tabs: General, Email, Monthly Workbook Data, Automatic Backup, and Check For Update.](<lib/DLG\_AutomaticBackup.png>)
 
-*Figure 1. The Automatic Backup settings page.*
+*Figure 98. The Automatic Backup settings page.*
 
 The **Automatic Backup** settings allow Meeting Schedule Assistant to create backups of your data automatically, helping you avoid data loss and ensuring your schedules and preferences are safely preserved.
 
@@ -55,7 +55,7 @@ When a reminder appears, clicking it starts the backup using your current settin
 
 ![Image](<lib/DLG\_AutomaticBackup\_Notify.png>)
 
-**Figure 2. Backup reminder notification**
+**Figure 99. Backup reminder notification**
 
 ## **Where to Back Up**
 

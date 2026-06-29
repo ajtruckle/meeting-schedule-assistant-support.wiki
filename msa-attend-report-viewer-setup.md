@@ -8,7 +8,7 @@ You can open the Meeting Attendance Setup window from:
 
 ![Image](<lib/MAP\_DLG\_AttendDB\_Setup.png>)
 
-*Figure 1. Meeting Attendance Report Setup window*
+*Figure 34. Meeting Attendance Report Setup window*
 
 This window lets you choose how the **Meeting Attendance** report is generated. Your selections determine the reporting period, how averages are calculated, and how dates appear in the final output.
 

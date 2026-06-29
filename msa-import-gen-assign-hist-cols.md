@@ -88,5 +88,3 @@ Here is a complete list of the column headings along with any required values:
 | Weekend\_WT\_BibleVersesReader | Name or empty |  |
 | Weekend\_PrayerClose | Name or empty |  |
 | Weekend\_Misc |  |  |
-
-

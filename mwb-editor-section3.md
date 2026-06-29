@@ -30,5 +30,3 @@ The brothers listed here are those who have the [Student - Bible Reading](<msa-d
 
 | Bible Reading Material Input the information as provided in the [Meeting Workbook](<https://www.jw.org/en/library/jw-meeting-workbook/> "target=\"\_blank\"") for the *Bible Reading* assignment. Enter the **portion** of the Bible the student will be reading (can be pasted from the *Meeting Workbook*). Choose the correct *Teaching* brochure **study reference** from the drop-list. ![Notes Icon](<lib/IMG\_Note.png>)The **duration** (in *minutes*) is fixed and stays at the value of *four minutes*. Study Number The study number can't be changed for **Bible Reading** items on this window. It can be adjusted on the [Student Material](<mwb-editor-section4#EDIT\_STUDENT\_MATERIAL>) window. |
 | --- |
-
-

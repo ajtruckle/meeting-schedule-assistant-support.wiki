@@ -34,5 +34,3 @@ There are two reasons for using this feature:
 | --- | --- |
 | **Name** | This displays the name of the publisher who had the specified assignment on that date. ![Note Icon](<lib/IMG\_Note.png>)Selecting this name in the history list will automatically set them as the [Starting Name](<mwb-editor-auto-assign-names#STARTING\_NAME>) for the specified assignment. |
 | **Lookup** | Click the **Lookup** button to display all available history the publisher has for the specified assignment. This includes: All previous dates. All future dates (within the Meeting Editor). All future dates (held in the database, beyond the schedule date range). ![Note Icon](<lib/IMG\_Note.png>)Learn more about the **Lookup** window [here](<mwb-editor-weekend-meeting#LOOKUP>). |
-
-

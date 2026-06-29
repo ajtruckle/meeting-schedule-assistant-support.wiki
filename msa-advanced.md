@@ -1,23 +1,23 @@
 # Advanced Customization
 
-* [Script Editor ](<msa-advanced-editor>)\
+- [Script Editor ](<msa-advanced-editor>)\
 Get started with writing scripts in the built-in Script Editor.
 
-- [Assignments Editor ](<msa-advanced-srr>)\
+* [Assignments Editor ](<msa-advanced-srr>)\
 This help topic provides advanced information about the custom scripting concept (XML files).
 
-* [Meeting Editor ](<msa-advanced-mwb>)\
+- [Meeting Editor ](<msa-advanced-mwb>)\
 This help topic provides advanced information about the custom scripting concept.
 
-- [Report Viewer ](<msa-advanced-report-viewer>)
+* [Report Viewer ](<msa-advanced-report-viewer>)
 
-* [Special Events ](<msa-advanced-events>)\
+- [Special Events ](<msa-advanced-events>)\
 This help topic provides advanced information about the custom scripting concept for Special Events.
 
-- [Labels Database ](<msa-advanced-labelsinfo>)\
+* [Labels Database ](<msa-advanced-labelsinfo>)\
 The LabelsInfo database provides default text for assignments and titles, allowing for consistency in labeling.
 
-* [How To Tutorials ](<msa-advanced-howto>)\
+- [How To Tutorials ](<msa-advanced-howto>)\
 Here are some tutorials that show you how to do advanced customization of the templates.
 
 ***
@@ -41,5 +41,3 @@ CSS is the language we use to style an HTML document. It describes how HTML elem
 
 | Additional Resources There are many tutorials that are freely available on the internation that teach you the basic concepts of CSS, XML and XSL files. Here are some examples: [CSS Tutorial](<https://www.w3schools.com/css/default.asp> "target=\"\_blank\"") [CSS Overview](<https://www.w3.org/Style/CSS/Overview.en.html> "target=\"\_blank\"") [XML Tutorial](<https://www.w3schools.com/xml/default.asp> "target=\"\_blank\"") [XSLT Elements Reference](<https://www.w3schools.com/xml/xsl\_elementref.asp> "target=\"\_blank\"") [What is XSL?](<https://www.w3.org/Style/XSL/WhatIsXSL.html> "target=\"\_blank\"") If you are still not sure about anything then please use the [Contact Form](<contact-form>) to get in touch and we will do our best to assist you. |
 | --- |
-
-

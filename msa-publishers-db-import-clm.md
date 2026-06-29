@@ -98,4 +98,3 @@ The following are set to defaults:
 * **Available Weekend:**&nbsp; Yes
 
 ![Notes Icon](<lib/IMG\_Note.png>)You will need to review the imported students and adjust their settings as required.
-

@@ -6,7 +6,7 @@ The toolbar offers convenient shortcuts to many of the most frequently used feat
 
 ![Example: The toolbar showing shortcuts to commonly used features.](<lib/DLG\_MSA\_Toolbar.png>)
 
-Figure 1. The main toolbar.
+Figure 4. The main toolbar.
 
 ## Toolbar Buttons
 

@@ -32,5 +32,3 @@ You had to follow several steps as you can see. This is no longer the case\! Now
 | **Assignments** | This grid displays the available assignments from the report file for the selected meeting date. Each row on this grid represents a column in the **Assignments Editor**. So the list of assignments displayed is based on the information in your report file. Use the dropdown lists to select different names, or type in a new name, just like you can in the **Assignments Editor**. ![Notes Icon](<lib/IMG\_Note.png>)Is one or more drop-lists **blank**? This happens if the assignment has been [excluded](<srr-editor-context-menu#EXCLUDE\_ASSIGNMENT\_FOR\_DATE>) in the **Assignments Editor**. The same applies if there is no meeting during the week due to a special event. |
 | **Save** | Click this button to save all your changes to the report file. It will update the [Duty Assignment History](<msa-advanced-srr-duty-hist>) automatically for you and close the window. Then, it will refresh the display in the **Meetings Editor**. |
 | **Cancel** | Click this button to close the window. You will be prompted to save you changes if required. |
-
-

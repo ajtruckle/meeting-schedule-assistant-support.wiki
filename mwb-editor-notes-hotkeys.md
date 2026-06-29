@@ -40,5 +40,3 @@ Wraps the selected text with **\<font color="#nnnnnn"\>** ... **\</font\>** tags
 
 | Pressing **CTRL + F** will display this **Colour Selection** window: ![Colour Selection Window](<lib/DLG\_Notes\_TextColour\_Popup1.jpg>) There are three ways to select the colour you want: Click on any of the **standard colours** and click OK. Click **Select** to pick an **existing colour** from somewhere on the display and then click OK. See: ![Pick an existing colour](<lib/DLG\_Notes\_TextColour\_Popup2.jpg>) Select the **Custom** tab to manually specify the colour to use and then click OK. See: ![Colours window Custom tab](<lib/DLG\_Notes\_TextColour\_Popup3.jpg>) |
 | --- |
-
-

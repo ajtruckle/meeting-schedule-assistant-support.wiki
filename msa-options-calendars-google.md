@@ -2,7 +2,7 @@
 
 ![Calendars window showing the Google tab. The user is signed in and has selected a calendar from the list. Synchronisation mode and privacy options are visible.](<lib/IMG\_Options\_Calendars\_Google.png>)
 
-Figure 1. The Google Calendar settings window
+Figure 121. The Google Calendar settings window
 
 The **Google** tab lets you connect Meeting Schedule Assistant to your Google account so that your meeting and duty assignments can be synchronised directly to a Google Calendar. This integration ensures your schedule stays up to date across all your devices.
 

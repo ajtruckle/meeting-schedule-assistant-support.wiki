@@ -179,5 +179,3 @@ You will notice that as you click on each row, you will see a **reminder** telli
 | **Hotkey** | **What it does** |
 | --- | --- |
 | ALT + SHIFT + W | Displays the working data folder in **File Explorer** and automatically selects the active schedule template file. |
-
-

@@ -58,5 +58,3 @@ Click **Undo** to reverse previous selections made. Note: The undo memory list i
 
 | Repeat the above steps for each brother needing exclusions associated with his circumstances. Please note some other matters to be aware of when using this feature: The **exclusions** are only applied to the current **active schedule type**. For most users, this will be the default schedule type. **Schedule types** are managed on the program [options](<msa-options-settings#SCHEDULE\_TYPES>) dialogue. You must close the dialogue with **OK** for the exclusion requests you have made to become permanent. **Default exclusions** are managed using the [Publishers Database](<msa-database-publishers#EXCLUSION\_DEFAULTS>) and they are only applied when creating **new** schedules. |
 | --- |
-
-

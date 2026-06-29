@@ -29,5 +29,3 @@ Here is a breakdown of the CSS classes and elements:
 | thumb | Container for the *image thumbnail* |
 | thumb img | Image thumbnail |
 | thumb img:hover | Image thumbnail (when mouse hover over) |
-
-

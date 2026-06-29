@@ -44,5 +44,3 @@ Here is an explanation of all the student abbreviations.
 | DDI | Discussion with Demonstration(s) and Interview(s) |
 | DV | Discussion with Video |
 | DVS | Discussion with Videos |
-
-

@@ -39,7 +39,7 @@ If you received the interactive version, you will have **three files**, or a **Z
 
 ![Image](<lib/IMG\_Worksheet\_Edit\_Button.png>)
 
-Figure 1. The Edit button appears in each notes section. Click it to open the rich text editor.
+Figure 175. The Edit button appears in each notes section. Click it to open the rich text editor.
 
 * Each section has an **Edit** button.
 * Click it to open the rich text editor.
@@ -50,7 +50,7 @@ Figure 1. The Edit button appears in each notes section. Click it to open the ri
 
 ![Image](<lib/IMG\_Worksheet\_Storage\_Manager\_Panel.png>)
 
-Figure 2. The Storage Manager organizes your notes by meeting date.
+Figure 176. The Storage Manager organizes your notes by meeting date.
 
 * Click the **Storage Manager** button to view or manage your notes.
 * Notes are grouped by meeting date.
@@ -76,5 +76,3 @@ Figure 2. The Storage Manager organizes your notes by meeting date.
 | Storage Manager shows nothing | You may not have saved any notes yet, or your browser data was cleared |
 | Edit button doesn’t work | Refresh the page |
 | Worksheet looks unstyled | Make sure the HTML, CSS, and JS files are all in the same folder |
-
-

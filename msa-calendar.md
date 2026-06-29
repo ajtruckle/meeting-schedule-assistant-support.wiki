@@ -14,7 +14,7 @@ Your chosen range is highlighted on the calendar.
 
 ![Example: Selecting a date range using drag or Shift‑click.](<lib/DLG\_MSA\_Calendars.png>)
 
-Figure 1. Selecting a date range on the calendar.
+Figure 5. Selecting a date range on the calendar.
 
 ## Special Events
 
@@ -22,7 +22,7 @@ If a date includes a Special Event, hovering your mouse over it will display the
 
 ![Example: Hovering over a date to view a Special Event.](<lib/DLG\_MSA\_Calendars\_Special\_Events.png>)
 
-Figure 2. Viewing Special Event details by hovering over a date.
+Figure 6. Viewing Special Event details by hovering over a date.
 
 ## When a Date Range Is Required
 

@@ -12,5 +12,3 @@ Let’s explore its essential features:
 
 | Help Select this menu item to display this help topic. |
 | --- |
-
-

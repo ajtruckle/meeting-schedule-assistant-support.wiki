@@ -125,4 +125,4 @@ Copy the **actual function** and paste it towards the bottom of the XSL file:
 Help Topics
 
 * [Duty Assignment History](<msa-advanced-srr-duty-hist>)
-* [Script Builder](<mwb-editor-script-builder>)
+* [Script Builder](<mwb-editor-script-builder>) 

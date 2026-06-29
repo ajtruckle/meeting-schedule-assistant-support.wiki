@@ -2,7 +2,7 @@
 
 ![Report Viewer window](<lib/MAP\_DLG\_ReportViewer.png>)
 
-*Figure 1. Report Viewer with the Congregations tab selected.*
+*Figure 25. Report Viewer with the Congregations tab selected.*
 
 The Report Viewer displays your selected report in a preview area. You can choose different templates, import new styles, and print or export the report.
 

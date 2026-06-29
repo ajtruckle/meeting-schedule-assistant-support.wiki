@@ -8,7 +8,7 @@ You can open the Publishers Setup window from:
 
 ![Screengrab of the publishers setup window](<lib/MAP\_DLG\_PublisherDB\_Setup.png>)
 
-*Figure 1. Publishers Database Report Setup window*
+*Figure 28. Publishers Database Report Setup window*
 
 This window lets you configure how the **Publisher – Full History (Midweek Meeting)** report is generated. Your selections determine which publishers are included and how the report is presented.
 
@@ -55,7 +55,7 @@ Limit the report to publishers assigned to a particular field service group.
 
 ![Image](<lib/MAP\_DLG\_PublisherDB\_Setup\_SelectGroup.png>)
 
-*Figure 2. Filter by group (if required)*
+*Figure 29. Filter by group (if required)*
 
 ### Highlight Future Dates
 

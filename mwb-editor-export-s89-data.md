@@ -155,7 +155,4 @@ For the **multi** 11/23 PDF template the field names are similar.
 
 Please watch this short video tutorial (no audio) to see how easy it is to export the S-89 Data and create all of your PDF assignment slips:
 
-&nbsp;
-
 Video - Bulk Export S-89 PDF with PDF-XChange
-
