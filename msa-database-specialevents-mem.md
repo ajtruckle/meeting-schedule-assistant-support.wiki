@@ -49,7 +49,7 @@ You can include optional text before and after the image on the schedule.
 * **Text Before Image** – Appears above the image.
 * **Text After Image** – Appears below the image.
 
-💡 You can use basic HTML syntax in these text fields if needed.
+💡 **Tip:** You can use basic HTML formatting in these text fields.
 
 ## Image Settings
 
