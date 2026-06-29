@@ -9,12 +9,9 @@
 
 *Figure 58. Memorial window*
 
-Each year, congregations gather to commemorate the death of Jesus.\
-This window allows you to record the assignments, speaker details, prayers, songs, and image information for the Memorial event.
+Each year, congregations gather to commemorate the death of Jesus. The Memorial window lets you record the assignments, speaker details, prayers, songs, and image information for the Memorial event.
 
-The window is divided into two panels.\
-The left panel lists the **event details** such as assignments, prayers, songs, and text fields.\
-The right panel contains the **image settings**, where you can select and preview the image displayed on the schedule.
+The window is divided into two panels. The left panel contains the event details, including assignments, prayers, songs, and text fields. The right panel contains the image settings, where you can select and preview the image displayed on the schedule.
 
 ## Assignments
 
@@ -29,7 +26,7 @@ The upper section of the left panel contains the assignments for the Memorial ev
 
 ## Memorial Details
 
-Below the assignments are the fields for the Memorial itself.
+Below the assignments are the Memorial details..
 
 ### Speaker and Theme
 
@@ -43,17 +40,16 @@ Below the assignments are the fields for the Memorial itself.
 * **Opening Song** – Select the opening song. Type the first three digits to jump quickly (e.g., 001, 010, 100).
 * **Closing Song** – Select the closing song using the same method.
 
-💡 **Tip:** The **Theme**, **Opening Song**, and **Closing Song** are preselected according to the **S‑31** outline.\
-Theme is chosen automatically.\
-Opening Song **#25** and Closing Song **#18** are preselected.
+💡 **Tip:** The **Theme**, **Opening Song**, and **Closing Song** are automatically preselected according to the **S-31** outline. The default songs are **#25** and **#18**.
 
 ### Text Fields
 
 You can include optional text before and after the image on the schedule.
 
 * **Text Before Image** – Appears above the image.
-* **Text After Image** – Appears below the image.\
-Use **CTRL + ENTER** to insert a new line in either box.
+* **Text After Image** – Appears below the image.
+
+💡 **Tip:** Use **CTRL + ENTER** to insert a new line in either box.
 
 ## Image Settings
 
@@ -71,7 +67,7 @@ The right panel lets you select and preview the image that appears on the schedu
 ## Editing from within Meeting Editor
 
 You can also adjust Memorial details directly in the **Meeting Editor**.\
-Click the **Calendar** button to open the context menu and choose **Edit Memorial Info**.
+Click the **Calendar** button and choose **Edit Memorial Info** from the context menu.
 
 ![Edit Memorial Info](<lib/DLG\_Memorial\_ContextMenu.png>)
 
@@ -81,7 +77,7 @@ This makes fine-tuning easier because you can see the results immediately on the
 
 ## Sample Schedule
 
-Here is an example of how Memorial events appear when using the supplied **Workbook‑S‑140** templates:
+Here is an example of a Memorial event using the supplied **Workbook-S-140** templates:
 
 ![Memorial sample preview](<lib/DLG\_Memorial\_SamplePreview.png>)
 
