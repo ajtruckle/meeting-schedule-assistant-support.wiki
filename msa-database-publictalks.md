@@ -2,7 +2,7 @@
 
 ## Overview
 
-The **Public Talks** menu provides access to the tools used to manage and update the Public Talks database.
+The **Public Talks** menu provides access to tools for managing and updating the Public Talks database.
 
 ![Screenshot showing the Database menu open in Meeting Schedule Assistant. The Public Talks submenu is highlighted, displaying two options: Manage and Update.](<lib/MNU\_TalkDB.png>)
 
@@ -10,7 +10,7 @@ The **Public Talks** menu provides access to the tools used to manage and update
 
 ## Manage
 
-Opens the **Public Talks Manager**, where you can view and maintain information for each talk outline.
+Opens the **Public Talk Manager**, where you can view and manage information for each talk outline.
 
 You can see:
 
@@ -18,13 +18,13 @@ You can see:
 * Speakers who can give the talk
 * How many times the talk has been assigned locally
 
-You can also manage additional details, such as marking an outline as excluded.
+You can also manage additional details, such as whether an outline is excluded.
 
 See also: [Public Talk Manager](<msa-talkdb-manage-public-talks>)
 
 ## Update
 
-Downloads and applies the latest Public Talks database update from the website.
+Downloads and applies the latest updates to the Public Talks database..
 
 The following information is refreshed:
 
@@ -32,7 +32,8 @@ The following information is refreshed:
 * **Outline Date**
 * **Media Classification**
 
-ℹ️ **Info:** *An internet connection is required for this feature.*
+**> [!NOTE]
+> An internet connection is required for this feature.**
 
 ## Navigation
 
