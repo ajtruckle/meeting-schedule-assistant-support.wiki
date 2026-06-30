@@ -1,69 +1,83 @@
-# Find Entries
+# Finding Entries
 
-Open the **Find** window from the **Search** menu or by pressing **Ctrl+F**.
+## How to Access
 
-![Search menu](<lib/DLG\_Find\_Menu.png>)
+In a database manager, open the **Find** window by:
 
-***
+* Search → Find
+* Press **Ctrl+F**
 
-## Overview
+## ![Find window](<lib/DLG\_Database\_Find.png>)
 
-Use this Find window to search for specific information within the currently open window, such as the Congregation Manager or Public Talks Manager. Enter text, numbers, or dates to locate the desired details quickly and efficiently.
+*Figure 71. Find window*
 
-## ![Image](<lib/DLG\_Find.png>)
+Use the **Find** window to search for information in the currently open database window. Search for **text**, **numbers**, or **dates** to quickly locate the information you need.
 
-### Search Criteria
+## Search Criteria
 
-* **Find this text:**\
-Enable this option to search for a text string across all fields. Enter the desired text in the input box.
-* **Find this number:**\
-Enable this option to search for a number in numerical fields only. Use the spinner to select or input the desired number.
+### Text
 
-  * When this option is selected, the *Match* dropdown displays the number match options, with the default being "Must Be".
+* **Find this text** – Search all text fields for the specified text.\
+Enter the text you want to locate.
 
-* **Find this date:**\
-Enable this option to search for a specific date in date fields only. Use the calendar control or type the date manually.
+### Number
 
-  * When this option is selected, the *Match* dropdown displays the date match options, with the default being "Exact Date".
+* **Find this number** – Search only numeric fields.\
+Use the spinner or type the number directly.\
+When enabled, the **Match** dropdown shows number‑specific match options.
 
-### Buttons
+### Date
 
-* **Find Next**: Searches for the next occurrence based on the criteria provided.
-* **Close**: Closes the dialog box.
-* **Help**: Opens this help guide for additional information.
+* **Find this date** – Search only in date fields.\
+Select a date from the calendar or type it manually..\
+When enabled, the **Match** dropdown shows date‑specific match options.
 
-### Match Options
+## Buttons
 
-Select how the search should match entries.
+* **Find Next** – Finds the next matching entry.
+* **Close** – Closes the window.
+* **Help** – Opens this help topic.
 
-#### Text Matching Options
+## Match Options
 
-* **Whole Field**: Matches the entire field.&nbsp;
-* **Any Part of Field**: Matches if the search term appears anywhere in the field.
-* **Start of Field**: Matches if the search term appears at the beginning of the field.
+### Text Matching
 
-#### Number Matching Options
+* **Whole Field** – Matches the entire field.
+* **Any Part of Field** – Finds the next matching entry.
+* **Start of Field** – Matches the beginning of the field.
 
-* **Must Be**: Matches numbers that are exactly equal to the specified value.
-* **Must Not Be**: Excludes numbers that are exactly equal to the specified value.
-* **Must Be Less Than**: Matches numbers that are less than the specified value.
-* **Must Be, or Be Less Than**: Matches numbers that are equal to or less than the specified value.
-* **Must Be More Than**: Matches numbers that are greater than the specified value.
-* **Must Be, or Be More Than**: Matches numbers that are equal to or greater than the specified value.
-* **Must Be Multiple Of**: Matches numbers that are exact multiples of the specified value.
+### Number Matching
 
-#### **Date Matching Options**
+* **Must Be** – Matches numbers exactly equal to the value.
+* **Must Not Be** – Excludes numbers equal to the value.
+* **Must Be Less Than** – Matches numbers below the value.
+* **Must Be, or Be Less Than** – Matches numbers equal to or below the value.
+* **Must Be More Than** – Matches numbers above the value.
+* **Must Be, or Be More Than** – Matches numbers equal to or above the value.
+* **Must Be Multiple Of** – Matches numbers that are exact multiples of the value.
 
-* **Exact Date:** Matches the exact date entered.
-* **Before Date:** Matches any date before the entered date.
-* **After Date:** Matches any date after the entered date.
+### Date Matching
 
-### Performing the Search
+* **Exact Date** – Matches the exact date entered.
+* **Before Date** – Matches dates earlier than the entered date.
+* **After Date** – Matches dates later than the entered date.
 
-1. Choose the type of data to find (text, number, or date).
-1. Enter the value in the corresponding field.
-1. Adjust the match criteria if needed.
-1. Click Find Next to begin the search.
+## Performing the Search
 
-   * If the input is invalid (e.g., an empty string), a beep will sound, and feedback will be displayed in the status bar.
-   * If a match is found, it will be highlighted or displayed accordingly.
+1. Choose whether to search for **text**, **number**, or **date**.
+1. Enter the value you want to find.
+1. Adjust the **Match** criteria if needed.
+1. Click **Find Next** to find the first matching entry.
+
+If the input is invalid (for example, an empty value), a beep will sound and feedback will appear in the status bar.\
+When a match is found, it will be highlighted in the current window.
+
+## Related Topics
+
+* [Congregation Manager](<msa-database-congregations>)
+* [Public Talks Manager](<msa-database-publictalks>)
+
+## Navigation
+
+* Back to: [Database Menu](<msa-database-menu>)
+* Previous: [Options](<msa-database-options>)

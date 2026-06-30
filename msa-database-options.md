@@ -116,4 +116,4 @@ Figure 70. Example of a Confirm Status pop‑up listing unconfirmed public tal
 
 * Back to: [Database Menu](<msa-database-menu>)
 * Previous: [Special Events](<msa-database-special-events>)
-* Next: [Find Entries](<msa-database-find>)
+* Next: [Finding Entries](<msa-database-find>)

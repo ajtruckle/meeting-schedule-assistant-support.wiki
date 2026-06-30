@@ -1,4 +1,4 @@
-# Manager
+# Public Talk Manager
 
 To display:
 

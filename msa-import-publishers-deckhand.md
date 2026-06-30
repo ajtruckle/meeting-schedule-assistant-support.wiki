@@ -43,7 +43,7 @@ Deckhand exports publishers as an Excel workbook containing a single **Publisher
 
 ![Image](<lib/IMG\_Import\_Publishers\_Deckhand.png>)
 
-*Figure 77. Selecting the Deckhand importer.*
+*Figure 78. Selecting the Deckhand importer.*
 
 ## Import Steps
 
@@ -51,7 +51,7 @@ When you choose **Publishers → From Deckhand**, the Deckhand Import window ope
 
 ![Screengrab of the Import from Deckhand window](<lib/DLG\_Import\_From\_Deckhand.png>)
 
-Figure 78. The Deckhand Publisher importer window.
+Figure 79. The Deckhand Publisher importer window.
 
 ### &#49;. Select the Deckhand CSV file
 
