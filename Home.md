@@ -2,7 +2,7 @@
 
 ![Image](<lib/IMG\_Splash\_Screen.png>)
 
-Figure 1. Meeting Schedule Assistant — helping you organise congregation meetings with ease.
+*Figure 1. Meeting Schedule Assistant — helping you organise congregation meetings with ease.*
 
 Meeting Schedule Assistant helps you create a variety of schedules for meetings held at the Kingdom Hall. It includes tools to track who has handled each assignment and when. You can sync schedule information with Google or Outlook calendars, and the application provides a rich set of default report templates that you can customise as needed.
 
