@@ -118,6 +118,8 @@ The script includes these templates:
 
 The main template has been designed to display all of the chairman's comments on the worksheet in the same way. This template is called wherever you want a specific comment to be displayed. For example:
 
+```xsl
 <xsl:apply-templates select="ChairmanNotes/OpeningComments" mode="ChairmanNotes"/>
+```
 
 You will find similar lines of code in the **Worksheet** script that displays the other comments.
