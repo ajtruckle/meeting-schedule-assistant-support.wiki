@@ -10,9 +10,28 @@ This HTML is designed to work with the&nbsp; "Worksheet-S-140-Weekend Meeting" f
 
 Here is an example:
 
-| **\<div** **class=**"thumbnailsContainer"**\>** &nbsp; &nbsp; **\<div** **class=**"thumbContainer"**\>** &nbsp; &nbsp; &nbsp; &nbsp; **\<span\>**&#8202;CIG\_IMG074.jpg#8202;**\</span\>** &nbsp; &nbsp; &nbsp; &nbsp; **\<div** **class=**"thumb"**\>** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **\<img** **src=**"D:\\My Photos\\2018-07-19 The Wild Place Project\\CIG\_IMG074.jpg"**/\>** &nbsp; &nbsp; &nbsp; &nbsp; **\</div\>** &nbsp; &nbsp; **\</div\>** &nbsp; &nbsp; **\<div** **class=**"thumbContainer"**\>** &nbsp; &nbsp; &nbsp; &nbsp; **\<span\>**&#8202;CIG\_IMG088.jpg#8202;**\</span\>** &nbsp; &nbsp; &nbsp; &nbsp; **\<div** **class=**"thumb"**\>** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **\<img** **src=**"D:\\My Photos\\2018-07-19 The Wild Place Project\\CIG\_IMG088.jpg"**/\>** &nbsp; &nbsp; &nbsp; &nbsp; **\</div\>** &nbsp; &nbsp; **\</div\>** &nbsp; &nbsp; **\<div** **class=**"thumbContainer"**\>** &nbsp; &nbsp; &nbsp; &nbsp; **\<span\>**&#8202;CIG\_IMG113.jpg#8202;**\</span\>** &nbsp; &nbsp; &nbsp; &nbsp; **\<div** **class=**"thumb"**\>** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **\<img** **src=**"D:\\My Photos\\2018-07-19 The Wild Place Project\\CIG\_IMG113.jpg"**/\>** &nbsp; &nbsp; &nbsp; &nbsp; **\</div\>** &nbsp; &nbsp; **\</div\>** **\</div\>**&nbsp; |
-| --- |
-
+```html
+<div class="thumbnailsContainer">
+	<div class="thumbContainer">
+&nbsp;	<span>CIG_IMG074.jpg</span>
+&nbsp;	<div class="thumb">
+	&nbsp;	<img src="D:\My Photos\2018-07-19 The Wild Place Project\CIG_IMG074.jpg"/>
+&nbsp;	</div>
+	</div>
+	<div class="thumbContainer">
+&nbsp;	<span>CIG_IMG088.jpg</span>
+&nbsp;	<div class="thumb">
+	&nbsp;	<img src="D:\My Photos\2018-07-19 The Wild Place Project\CIG_IMG088.jpg"/>
+&nbsp;	</div>
+	</div>
+	<div class="thumbContainer">
+&nbsp;	<span>CIG_IMG113.jpg</span>
+&nbsp;	<div class="thumb">
+	&nbsp;	<img src="D:\My Photos\2018-07-19 The Wild Place Project\CIG_IMG113.jpg"/>
+&nbsp;	</div>
+	</div>
+</div> 
+```
 
 If you are comfortable with editing HTML code then you can customize the HTML as you see fit.
 
