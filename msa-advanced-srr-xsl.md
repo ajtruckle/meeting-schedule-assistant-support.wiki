@@ -4,5 +4,158 @@
 
 The default style sheet template installed with the application is called **SRRSchedule.XSL**.
 
-| \<?xml version="1.0" encoding="utf-8"?\> \<**xsl:stylesheet** version="**1.0**" xmlns:xsl="**http://www.w3.org/1999/XSL/Transform**" xmlns="**http://www.w3.org/1999/xhtml**"\> &nbsp; \<**xsl:output** method="**html**" indent="**yes**" version="**4.01**" &nbsp; &nbsp; doctype-system="**http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd**" &nbsp; &nbsp; doctype-public="**//W3C//DTD XHTML 1.0 Transitional//EN**"/\> &nbsp; \<**xsl:template** match="**/**"\> &nbsp; &nbsp; \<**html** xmlns="**http://www.w3.org/1999/xhtml**"\> &nbsp; &nbsp; &nbsp; \<**xsl:attribute** name="**lang**"\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**/SRRScheduleData/@LanguageCode**"/\> &nbsp; &nbsp; &nbsp; \</**xsl:attribute**\> &nbsp; &nbsp; &nbsp; \<**xsl:attribute** name="**dir**"\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**/SRRScheduleData/@Direction**"/\> &nbsp; &nbsp; &nbsp; \</**xsl:attribute**\> &nbsp; &nbsp; &nbsp; \<**head**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**meta** content="**text/html; charset=utf-8**" http-equiv="**Content-Type**" /\> &nbsp; &nbsp; &nbsp; &nbsp; \<**link** rel="**stylesheet**" type="**text/css**" href="**SRRSchedule.css**"/\> &nbsp; &nbsp; &nbsp; &nbsp; \<**title**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**SRRScheduleData/Schedule\[1\]/ReportTitle**"/\> &nbsp; &nbsp; &nbsp; &nbsp; \</**title**\> &nbsp; &nbsp; &nbsp; \</**head**\> &nbsp; &nbsp; &nbsp; \<**body**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**div**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:for-each** select="**SRRScheduleData/Schedule**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**div**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:if** test="**position() \!= 1**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**br** style="**page-break-before: always;**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:if**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**ReportTitle**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**table**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:if** test="**/SRRScheduleData/@TableWidthPercent='true'**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**colgroup**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**/SRRScheduleData/Columns/Heading**" mode="**ColumnWidths**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**colgroup**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:if**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**MonthAssignments**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**Note**"/\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**table**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**div**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:for-each**\> &nbsp; &nbsp; &nbsp; &nbsp; \</**div**\> &nbsp; &nbsp; &nbsp; \</**body**\> &nbsp; &nbsp; \</**html**\> &nbsp; \</**xsl:template**\> &nbsp; \<**xsl:template** match="**ReportTitle**"\> &nbsp; &nbsp; \<**p** class="**textReportTitle**"\> &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**.**" disable-output-escaping="**yes**" /\> &nbsp; &nbsp; \</**p**\> &nbsp; \</**xsl:template**\> &nbsp; \<**xsl:template** match="**MonthAssignments**"\> &nbsp; &nbsp; \<**xsl:if** test="**@IncludeGap='true'**"\> &nbsp; &nbsp; &nbsp; \<**xsl:call-template** name="**GapRow**"/\> &nbsp; &nbsp; \</**xsl:if**\> &nbsp; &nbsp; \<**xsl:if** test="**@IncludeHeadings='true'**"\> &nbsp; &nbsp; &nbsp; \<**tr**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**/SRRScheduleData/Columns/Heading**"/\> &nbsp; &nbsp; &nbsp; \</**tr**\> &nbsp; &nbsp; \</**xsl:if**\> &nbsp; &nbsp; \<**xsl:apply-templates** select="**AssignmentRow**"/\> &nbsp; \</**xsl:template**\> &nbsp; \<**xsl:template** match="**Heading**"\> &nbsp; &nbsp; \<**td** class="**cellHeading**"\> &nbsp; &nbsp; &nbsp; \<**xsl:attribute** name="**style**"\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:text**\>**text-align:** \</**xsl:text**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**@TextAlign**"/\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:text**\>**;**\</**xsl:text**\> &nbsp; &nbsp; &nbsp; \</**xsl:attribute**\> &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**.**"/\> &nbsp; &nbsp; \</**td**\> &nbsp; \</**xsl:template**\> &nbsp; \<**xsl:template** match="**Heading**" mode="**ColumnWidths**"\> &nbsp; &nbsp; \<**col** width="**@ColumnWidth**"/\> &nbsp; \</**xsl:template**\> &nbsp; \<**xsl:template** match="**AssignmentRow**"\> &nbsp; &nbsp; \<**tr**\> &nbsp; &nbsp; &nbsp; \<**xsl:attribute** name="**class**"\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:choose**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:when** test="**@RowType='Even'**"\>**rowEven**\</**xsl:when**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:when** test="**@RowType='Odd'**"\>**rowOdd**\</**xsl:when**\> &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:choose**\> &nbsp; &nbsp; &nbsp; \</**xsl:attribute**\> &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**Date**"/\> &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**Name**"/\> &nbsp; &nbsp; &nbsp; \<**xsl:apply-templates** select="**SpecialEvent**"/\> &nbsp; &nbsp; \</**tr**\> &nbsp; \</**xsl:template**\> &nbsp; \<**xsl:template** match="**Date**"\> &nbsp; &nbsp; \<**td** class="**cellDate**"\> &nbsp; &nbsp; &nbsp; \<**xsl:attribute** name="**style**"\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:text**\>**text-transform:** \</**xsl:text**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**/SRRScheduleData/@DateTextCase**"/\> &nbsp; &nbsp; &nbsp; \</**xsl:attribute**\> &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**.**"/\> &nbsp; &nbsp; \</**td**\> &nbsp; \</**xsl:template**\> &nbsp; \<**xsl:template** match="**Name**"\> &nbsp; &nbsp; \<**xsl:choose**\> &nbsp; &nbsp; &nbsp; \<**xsl:when** test="**.=''**"\> &nbsp; &nbsp; &nbsp; &nbsp; \<**td** class="**cellEmpty**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:text**\> \</**xsl:text**\> &nbsp; &nbsp; &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; &nbsp; \</**xsl:when**\> &nbsp; &nbsp; &nbsp; \<**xsl:otherwise**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**td** class="**cellName**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:choose**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:when** test="**@Highlight='true'**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:attribute** name="**class**"\>**cellHighlight**\</**xsl:attribute**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:when**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:when** test="**@Conflict='true'**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:attribute** name="**class**"\>**cellConflict**\</**xsl:attribute**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:when**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:choose**\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**.**"/\> &nbsp; &nbsp; &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; &nbsp; \</**xsl:otherwise**\> &nbsp; &nbsp; \</**xsl:choose**\> &nbsp; \</**xsl:template**\> &nbsp; \<**xsl:template** match="**Note**"\> &nbsp; &nbsp; \<**tr**\> &nbsp; &nbsp; &nbsp; \<**td** class="**cellNote**"\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:attribute** name="**colspan**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**count(/SRRScheduleData/Columns/Heading)**"/\> &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:attribute**\> &nbsp; &nbsp; &nbsp; &nbsp; \<\!-- ***Why does this not apply the HTML syntax?*** --\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**.**" disable-output-escaping="**yes**"/\> &nbsp; &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; \</**tr**\> &nbsp; \</**xsl:template**\> &nbsp; \<**xsl:template** match="**SpecialEvent**"\> &nbsp; &nbsp; \<**td** class="**cellSpecialEvent**"\> &nbsp; &nbsp; &nbsp; \<**xsl:attribute** name="**colspan**"\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**count(/SRRScheduleData/Columns/Heading)-1**"/\> &nbsp; &nbsp; &nbsp; \</**xsl:attribute**\> &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**Description**"/\> &nbsp; &nbsp; \</**td**\> &nbsp; \</**xsl:template**\> &nbsp; \<**xsl:template** name="**GapRow**"\> &nbsp; &nbsp; \<\!-- ***Why is this row not showing as 5mm high?*** --\> &nbsp; &nbsp; \<**tr**\> &nbsp; &nbsp; &nbsp; \<**td** class="**cellGap**"\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:attribute** name="**colspan**"\> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**count(/SRRScheduleData/Columns/Heading)**"/\> &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:attribute**\> &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:text**\> \</**xsl:text**\> &nbsp; &nbsp; &nbsp; \</**td**\> &nbsp; &nbsp; \</**tr**\> &nbsp; \</**xsl:template**\> \</**xsl:stylesheet**\> |
-| --- |
+```xsl
+<?xml version="1.0" encoding="utf-8"?>
+<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="http://www.w3.org/1999/xhtml">
+  <xsl:output method="html" indent="yes" version="4.01"
+    doctype-system="http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"
+    doctype-public="//W3C//DTD XHTML 1.0 Transitional//EN"/>
+  <xsl:template match="/">
+    <html xmlns="http://www.w3.org/1999/xhtml">
+      <xsl:attribute name="lang">
+        <xsl:value-of select="/SRRScheduleData/@LanguageCode"/>
+      </xsl:attribute>
+      <xsl:attribute name="dir">
+        <xsl:value-of select="/SRRScheduleData/@Direction"/>
+      </xsl:attribute>
+      <head>
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+        <link rel="stylesheet" type="text/css" href="SRRSchedule.css"/>
+        <title>
+          <xsl:value-of select="SRRScheduleData/Schedule[1]/ReportTitle"/>
+        </title>
+      </head>
+      <body>
+        <div>
+          <xsl:for-each select="SRRScheduleData/Schedule">
+            <div>
+              <xsl:if test="position() != 1">
+                <br style="page-break-before: always;"/>
+              </xsl:if>
+              <xsl:apply-templates select="ReportTitle"/>
+              <table>
+                <xsl:if test="/SRRScheduleData/@TableWidthPercent='true'">
+                  <colgroup>
+                    <xsl:apply-templates select="/SRRScheduleData/Columns/Heading" mode="ColumnWidths"/>
+                  </colgroup>
+                </xsl:if>
+                <xsl:apply-templates select="MonthAssignments"/>
+                <xsl:apply-templates select="Note"/>
+              </table>
+            </div>
+          </xsl:for-each>
+        </div>
+      </body>
+    </html>
+  </xsl:template>
+  <xsl:template match="ReportTitle">
+    <p class="textReportTitle">
+      <xsl:value-of select="." disable-output-escaping="yes" />
+    </p>
+  </xsl:template>
+  <xsl:template match="MonthAssignments">
+    <xsl:if test="@IncludeGap='true'">
+      <xsl:call-template name="GapRow"/>
+    </xsl:if>
+    <xsl:if test="@IncludeHeadings='true'">
+      <tr>
+        <xsl:apply-templates select="/SRRScheduleData/Columns/Heading"/>
+      </tr>
+    </xsl:if>
+    <xsl:apply-templates select="AssignmentRow"/>
+  </xsl:template>
+  <xsl:template match="Heading">
+    <td class="cellHeading">
+      <xsl:attribute name="style">
+        <xsl:text>text-align: </xsl:text>
+        <xsl:value-of select="@TextAlign"/>
+        <xsl:text>;</xsl:text>
+      </xsl:attribute>
+      <xsl:value-of select="."/>
+    </td>
+  </xsl:template>
+  <xsl:template match="Heading" mode="ColumnWidths">
+    <col width="@ColumnWidth"/>
+  </xsl:template>
+  <xsl:template match="AssignmentRow">
+    <tr>
+      <xsl:attribute name="class">
+        <xsl:choose>
+          <xsl:when test="@RowType='Even'">rowEven</xsl:when>
+          <xsl:when test="@RowType='Odd'">rowOdd</xsl:when>
+        </xsl:choose>
+      </xsl:attribute>
+      <xsl:apply-templates select="Date"/>
+      <xsl:apply-templates select="Name"/>
+      <xsl:apply-templates select="SpecialEvent"/>
+    </tr>
+  </xsl:template>
+  <xsl:template match="Date">
+    <td class="cellDate">
+      <xsl:attribute name="style">
+        <xsl:text>text-transform: </xsl:text>
+        <xsl:value-of select="/SRRScheduleData/@DateTextCase"/>
+      </xsl:attribute>
+      <xsl:value-of select="."/>
+    </td>
+  </xsl:template>
+  <xsl:template match="Name">
+    <xsl:choose>
+      <xsl:when test=".=''">
+        <td class="cellEmpty">
+          <xsl:text> </xsl:text>
+        </td>
+      </xsl:when>
+      <xsl:otherwise>
+        <td class="cellName">
+          <xsl:choose>
+            <xsl:when test="@Highlight='true'">
+              <xsl:attribute name="class">cellHighlight</xsl:attribute>
+            </xsl:when>
+            <xsl:when test="@Conflict='true'">
+              <xsl:attribute name="class">cellConflict</xsl:attribute>
+            </xsl:when>
+          </xsl:choose>
+          <xsl:value-of select="."/>
+        </td>
+      </xsl:otherwise>
+    </xsl:choose>
+  </xsl:template>
+  <xsl:template match="Note">
+    <tr>
+      <td class="cellNote">
+        <xsl:attribute name="colspan">
+          <xsl:value-of select="count(/SRRScheduleData/Columns/Heading)"/>
+        </xsl:attribute>
+        <!-- Why does this not apply the HTML syntax? -->
+        <xsl:value-of select="." disable-output-escaping="yes"/>
+      </td>
+    </tr>
+  </xsl:template>
+  <xsl:template match="SpecialEvent">
+    <td class="cellSpecialEvent">
+      <xsl:attribute name="colspan">
+        <xsl:value-of select="count(/SRRScheduleData/Columns/Heading)-1"/>
+      </xsl:attribute>
+      <xsl:value-of select="Description"/>
+    </td>
+  </xsl:template>
+  <xsl:template name="GapRow">
+    <!-- Why is this row not showing as 5mm high? -->
+    <tr>
+      <td class="cellGap">
+        <xsl:attribute name="colspan">
+          <xsl:value-of select="count(/SRRScheduleData/Columns/Heading)"/>
+        </xsl:attribute>
+        <xsl:text> </xsl:text>
+      </td>
+    </tr>
+  </xsl:template>
+</xsl:stylesheet>
+```
+
+## Navigation
+
+* Back to: [Assignments Editor](<msa-advanced-srr>)
+* Previous: [Cascade Style Sheets](<msa-advanced-srr-css>)
+* Next: [Duty Assignment History](<msa-advanced-srr-duty-hist>)
