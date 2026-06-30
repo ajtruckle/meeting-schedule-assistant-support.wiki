@@ -41,7 +41,7 @@ Note: Deckhand exports speakers as an Excel workbook with two tabs (Speakers and
 
 ![Import menu open, showing Speakers → From Deckhand.](<lib/IMG\_Import\_Speakers\_NWS\_Deckhand.png>)
 
-*Figure 86. Selecting the Deckhand importer.*
+*Figure 87. Selecting the Deckhand importer.*
 
 ## Import Steps
 
@@ -57,7 +57,7 @@ If your CSV contains additional columns, you may map them to memo fields.
 
 ![Field mapping dialog showing memo fields available for speakers.](<lib/IMG\_Import\_Speaker\_Field\_Mappings.png>)
 
-*Figure 87. The memo‑field mapping window.*
+*Figure 88. The memo‑field mapping window.*
 
 Use these to map CSV columns to the appropriate memo fields.
 

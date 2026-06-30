@@ -2,7 +2,7 @@
 
 ![Database Options](<lib/DLG\_Database\_Options.png>)
 
-*Figure 67. Database Options window*
+*Figure 68. Database Options window*
 
 The **Database Options** window allows you to fine‑tune how Meeting Schedule Assistant handles congregation‑related data.
 
@@ -46,13 +46,13 @@ Use the drop‑down arrow to choose a colour.
 
 ![Colour selection palette showing a grid of preset colours used to customise text display. A pointer hovers over a medium grey square with the tooltip “Hex = {80, 80, 80}.” The currently selected colour above the palette is bright blue (hex 0000ff), and an “Other” button below opens the custom colour window.](<lib/DLG\_Database\_Options\_Colour.png>)
 
-*Figure 68. Choosing a preset or custom colour from the palette.*
+*Figure 69. Choosing a preset or custom colour from the palette.*
 
 You may also select **Other** to define a **custom colour** using the colour picker.
 
 ![Colours Window](<lib/DLG\_Database\_Options\_Custom\_Colour.png>)
 
-*Figure 69. Custom colour selection window used to define precise colour values.*
+*Figure 70. Custom colour selection window used to define precise colour values.*
 
 ## **Labels**
 
@@ -60,7 +60,7 @@ This section allows you to personalise the various label descriptions used throu
 
 ![Labels](<lib/DLG\_Database\_Options\_Labels.png>)
 
-*Figure 70. Example of how customised labels appear in related data‑entry fields.*
+*Figure 71. Example of how customised labels appear in related data‑entry fields.*
 
 Labels are grouped into three categories:
 
@@ -102,7 +102,7 @@ Sample pop‑up message:
 
 ![Example of Confirm Status pop-up window](<lib/DLG\_Database\_Options\_StartUp\_ConfirmStatus.png>)
 
-*Figure 71. Example of a Confirm Status pop‑up listing unconfirmed public talks.*
+*Figure 72. Example of a Confirm Status pop‑up listing unconfirmed public talks.*
 
 ## **Related Topics**
 

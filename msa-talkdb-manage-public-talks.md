@@ -1,18 +1,17 @@
 # Public Talk Manager
 
-To display:
+## How to Access
 
-Database \> Public Talks \> **Manage**
+You can open the **Public Talks Manager** by either:
 
-![Manage Public Talks menu button](<lib/DLG\_PublicTalks\_Manage\_MenuButton.png>)
-
-This window allows you to view, update, and maintain all public talk outlines, along with congregation‑specific history and speaker information.
-
-***
+* Selecting **Database \> Public Talks \> Manage**.
+* Clicking the **Public Talks** button on the toolbar.
 
 ![Manage Public Talks window](<lib/MAP\_DLG\_TalkDB\_Manage.png>)
 
-The main window is divided into several functional areas. You can click elements in the screenshot to highlight their descriptions.
+*Figure 45. Public Talks Manager window*
+
+This window allows you to view, update, and maintain all public talk outlines, along with congregation‑specific history and speaker information.
 
 ## Public Talks List
 
@@ -35,8 +34,9 @@ The Category Filter appears above the Public Talks list and allows you to quickl
 
 Use this filter to quickly locate talks within a particular category, such as *Family/Youth, Christian Living, Prophecy,* or any other category defined in the database.
 
-**Additional Filters**\
-The filter button above the talk list opens the **Additional Filters** menu.
+## Additional Filters
+
+The filter button above the talk list opens the Additional Filters menu.
 
 These toggle‑based filters let you refine the list further (e.g., Has Media, Booked, Never Given, Unassigned).
 
@@ -212,3 +212,7 @@ Supported fields:
 * **Date**: Outline, Last given, Exclude from
 
 **Find Next** (or **F3**) continues the search and wraps around automatically.
+
+## Navigation
+
+* Back to: [Public Talks](<msa-database-publictalks>)

@@ -2,7 +2,7 @@
 
 ![Custom Assignments Manager Window](<lib/DLG\_CustomAssignManager.png>)
 
-*Figure 93. The Custom Assignments Manager window.*
+*Figure 94. The Custom Assignments Manager window.*
 
 Custom assignments allow you to add new assignment types that are not included by default in Meeting Schedule Assistant. This is useful when your congregation has additional duties that need to appear on schedules.
 
@@ -33,7 +33,7 @@ Briefly describe the duty in the **Description** box, and specify how the **colu
 
 ![Assignment Details Window](<lib/DLG\_CustomAssign.png>)
 
-*Figure 94. The Custom Assignment dialog.*
+*Figure 95. The Custom Assignment dialog.*
 
 ## **Changing Report Heading Alignment**
 
@@ -41,7 +41,7 @@ You can change the alignment of the assignment’s **column heading** by pressin
 
 ![Screenshot showing three alignment buttons for left, centre, and right alignment under the Report Heading field.](<lib/CTRL\_Alignment.png>)
 
-**Figure 95. Alignment buttons for the assignment’s report heading.**
+**Figure 96. Alignment buttons for the assignment’s report heading.**
 
 After adjusting alignment, press **Apply Changes** as previously described.
 
