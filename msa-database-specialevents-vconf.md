@@ -5,7 +5,7 @@
 * Special Events → Videoconferencing
 * Meeting Editor → Special Events → Edit Videoconferencing Info
 
-![Special Event - Videoconference](<lib/MAP\_DLG\_VideoConf\_Window.jpg>)
+![Videoconference dialog for configuring a recorded or live videoconference, custom text, and an optional display image with preview and size controls.](<lib/MAP\_DLG\_VideoConf\_Window.jpg>)
 
 *Figure 62. Videoconferencing window*
 
