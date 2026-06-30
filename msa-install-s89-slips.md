@@ -6,7 +6,7 @@ Once you have the ZIP file, use the **Install S‑89 Assignment Slip Templates**
 
 ![Screenshot of the Meeting Editor showing the S‑89 Assignment Slip placeholder message and link to the online contact form for requesting templates.](<lib/IMG\_MeetingEditor\_Install\_S89\_Templates.png>)
 
-Figure 23. The Meeting Editor showing the S‑89 Assignment Slip placeholder message.
+*Figure 23. The Meeting Editor showing the S‑89 Assignment Slip placeholder message.*
 
 ## S‑89 Assignment Slip Versions and Supported Languages
 

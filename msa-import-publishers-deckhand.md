@@ -51,7 +51,7 @@ When you choose **Publishers → From Deckhand**, the Deckhand Import window ope
 
 ![Screengrab of the Import from Deckhand window](<lib/DLG\_Import\_From\_Deckhand.png>)
 
-Figure 79. The Deckhand Publisher importer window.
+*Figure 79. The Deckhand Publisher importer window.*
 
 ### &#49;. Select the Deckhand CSV file
 

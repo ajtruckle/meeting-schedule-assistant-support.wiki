@@ -2,7 +2,7 @@
 
 ![Screenshot of the Field Ministry Manager window showing two meeting tabs. Meeting 2 is selected, with Monday chosen as the day of week, time set to 12:30, location “Fairytale Residences, Beverly Hills, California,” and conductor Billy Rosewood. The window includes OK, Cancel, and Help buttons.](<lib/DLG\_MinistryManager.png>)
 
-Figure 36. Field Ministry Manager window.
+*Figure 36. Field Ministry Manager window.*
 
 The **Field Ministry Manager** allows you to organise and maintain your congregation’s field ministry meeting arrangements. You can create multiple meetings for different days, set times and locations, and assign conductors.
 

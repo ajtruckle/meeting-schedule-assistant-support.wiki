@@ -7,7 +7,7 @@
 
 ![Image](<lib/MNU\_ReportViewer\_Export.png>)
 
-Figure 26. Export menu showing the available export formats.
+*Figure 26. Export menu showing the available export formats.*
 
 ## Available Export Formats
 

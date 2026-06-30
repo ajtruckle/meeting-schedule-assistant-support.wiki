@@ -2,7 +2,7 @@
 
 ![Calendars window showing the Outlook tab. The user is signed in and has selected “Calendar” from a list of available Outlook calendars, including Bible Reading, KW Accounts, UK Holidays, and Your family. Options for synchronization mode and privacy sensitivity are visible.](<lib/IMG\_Options\_Calendars\_Outlook.png>)
 
-Figure 122. The Outlook Calendar settings window
+*Figure 122. The Outlook Calendar settings window*
 
 The Outlook tab lets you connect Meeting Schedule Assistant to your Microsoft account so that your meeting and duty assignments can be synchronised directly to an Outlook calendar. This integration ensures your schedule stays up to date across devices.
 

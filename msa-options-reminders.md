@@ -19,7 +19,7 @@ Reminders are often used for tasks such as:
 
 ![Reminders window](<lib/DLG\_Reminders.png>)
 
-Figure 44. Reminders window — manage reminders linked to meeting weeks.
+*Figure 44. Reminders window — manage reminders linked to meeting weeks.*
 
 ## **Reminders on the Calendar**
 

@@ -81,7 +81,7 @@ If this option remains unchecked, a confirmation popup appears each time you req
 
 ![Popup titled Meeting Schedule Assistant showing a message about submitting workbook request statistics. It explains that anonymous data is logged when requesting workbook data and offers Yes, No, and Stop displaying this message options, along with a Find out more link and a support email address.](<lib/DLG\_MWB\_SubmitData.png>)
 
-Figure 113. Confirmation popup asking whether to submit anonymous workbook request statistics.
+*Figure 113. Confirmation popup asking whether to submit anonymous workbook request statistics.*
 
 The popup includes:
 

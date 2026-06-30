@@ -56,7 +56,7 @@ The mapping window contains two tabs:
 
 ![Field mapping dialog showing two tabs: Congregation and Talk Coordinator.](<lib/IMG\_Import\_Congregation\_Field\_Mappings.png>)
 
-Figure 76. The memo‑field mapping window.
+*Figure 76. The memo‑field mapping window.*
 
 Use these to map CSV columns to the appropriate memo fields.
 

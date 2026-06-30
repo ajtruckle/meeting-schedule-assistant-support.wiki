@@ -61,7 +61,7 @@ The table below shows the common SMTP settings for popular providers, along with
 
 ![Server Information panel showing example Gmail configuration with smtp.gmail.com, port 587, SSL/TLS encryption, and a 1‑minute timeout.](<lib/DLG\_Email\_ServerInfo.png>)
 
-Figure 100. Server Information panel
+*Figure 100. Server Information panel*
 
 ## Step 4 — Logon Information
 

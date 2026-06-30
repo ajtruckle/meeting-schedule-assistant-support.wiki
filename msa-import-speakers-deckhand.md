@@ -57,7 +57,7 @@ If your CSV contains additional columns, you may map them to memo fields.
 
 ![Field mapping dialog showing memo fields available for speakers.](<lib/IMG\_Import\_Speaker\_Field\_Mappings.png>)
 
-Figure 86. The memo‑field mapping window.
+*Figure 86. The memo‑field mapping window.*
 
 Use these to map CSV columns to the appropriate memo fields.
 

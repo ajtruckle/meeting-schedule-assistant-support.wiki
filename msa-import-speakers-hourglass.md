@@ -53,7 +53,7 @@ If your CSV contains additional columns, you may map them to memo fields.
 
 ![Image](<lib/IMG\_Import\_Speaker\_Field\_Mappings\_Hourglass.png>)
 
-Figure 88. The memo‑field mapping window.
+*Figure 88. The memo‑field mapping window.*
 
 Use these to map CSV columns to the appropriate memo fields.
 
