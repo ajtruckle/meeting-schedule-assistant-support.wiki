@@ -8,6 +8,6 @@ I have a website dedicated to this program. You would already know about it, sin
 
 Use the form below and click on the **Send** button to send me an email or click on the image hyperlink at the very bottom if you want to send me a normal email.&nbsp;
 
-HTML\_ContactForm
+&nbsp;
 
 [![Contact Me](<lib/IMG\_Contact.gif>)](<mailto:support@publictalksoftware.co.uk?subject=Meeting%20Schedule%20Assistant%20Support>)
