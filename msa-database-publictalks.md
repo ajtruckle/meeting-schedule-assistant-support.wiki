@@ -1,31 +1,41 @@
 # Public Talks
 
-Overview of the **Public Talks Menu**:
+## Overview
 
-![Public Talks Database Menu](<lib/MNU\_TalkDB.png>)
+The **Public Talks** menu provides access to the tools used to manage and update the Public Talks database.
 
-***
+![Screenshot showing the Database menu open in Meeting Schedule Assistant. The Public Talks submenu is highlighted, displaying two options: Manage and Update.](<lib/MNU\_TalkDB.png>)
 
-Let’s explore its essential features:
+*Figure 44. Public Talks menu*
 
 ## Manage
 
-Displays the **Public Talks** [Manager](<msa-talkdb-manage-public-talks>) window where you can see a lot of information about each talk outline. For example:
+Opens the **Public Talks Manager**, where you can view and maintain information for each talk outline.
 
-* List of dates when the talk has been assigned at your congregation.
-* List of speakers who are able to give the talk.
-* How many times the talk has been give at your congregation.
+You can see:
 
-Manage other information too, such as indicating if the talk outline is excluded. Click the link to find out more.
+* Dates when the talk has been given in your congregation
+* Speakers who can give the talk
+* How many times the talk has been assigned locally
+
+You can also manage additional details, such as marking an outline as excluded.
+
+See also: [Public Talk Manager](<msa-talkdb-manage-public-talks>)
 
 ## Update
 
-Updates all the **Public Talk** database files. It does this by downloading the latest public talks installer from the website and automatically running it.
+Downloads and applies the latest Public Talks database update from the website.
 
-The following information is updated for each public talk:
+The following information is refreshed:
 
-* *Theme*
-* *Outline Date*
-* *Media Classification*
+* **Theme**
+* **Outline Date**
+* **Media Classification**
 
-![Notes Icon](<lib/IMG\_Note.png>)You need to be connected to the internet for this feature to work.
+ℹ️ **Info:** *An internet connection is required for this feature.*
+
+## Navigation
+
+* Back to: [Database Menu](<msa-database-menu>)
+* Previous: [Meeting Attendance](<msa-meeting-attendance>)
+* Next: [Reminders](<msa-options-reminders>)
