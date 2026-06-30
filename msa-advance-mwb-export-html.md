@@ -6,30 +6,32 @@ But, there are some things you need to be aware of if you are using a customized
 
 Example:
 
-\<?xml version="1.0" encoding="utf-8"?\>\
-\<**xsl:stylesheet** version="**1.0**" xmlns:xsl="**http://www.w3.org/1999/XSL/Transform**"\>\
-**&nbsp;** \<**xsl:output** method="**html**"/\>\
-**&nbsp;** \<**xsl:param** name="**CSSFile1**"\>\</**xsl:param**\>\
-**&nbsp;** \<**xsl:template** match="**/**"\>\
-**&nbsp;** &nbsp; \<**html**\>\
-**&nbsp;** &nbsp; &nbsp; \<**xsl:attribute** name="**lang**"\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**//Settings//LanguageCode**"/\>\
-**&nbsp;** &nbsp; &nbsp; \</**xsl:attribute**\>\
-**&nbsp;** &nbsp; &nbsp; \<**xsl:attribute** name="**dir**"\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**//Settings/Direction**"/\>\
-**&nbsp;** &nbsp; &nbsp; \</**xsl:attribute**\>\
-**&nbsp;** &nbsp; &nbsp; \<**head**\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; \<**meta** content="**text/html; charset=utf-8**" http-equiv="**Content-Type**" /\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; \<**xsl:choose**\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:when** test="**$CSSFile1 \!=''**"\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**style** type="**text/css**"\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**$CSSFile1**"/\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \</**style**\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:when**\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; &nbsp; \<**xsl:otherwise**\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \<**link** rel="**stylesheet**" type="**text/css**" href="**Workbook-S-140.css**"/\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; &nbsp; \</**xsl:otherwise**\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; \</**xsl:choose**\>
+```xsl
+<?xml version="1.0" encoding="utf-8"?>
+<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+  <xsl:output method="html"/>
+  <xsl:param name="CSSFile1"></xsl:param>
+  <xsl:template match="/">
+    <html>
+      <xsl:attribute name="lang">
+        <xsl:value-of select="//Settings//LanguageCode"/>
+      </xsl:attribute>
+      <xsl:attribute name="dir">
+        <xsl:value-of select="//Settings/Direction"/>
+      </xsl:attribute>
+      <head>
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+        <xsl:choose>
+          <xsl:when test="$CSSFile1 !=''">
+            <style type="text/css">
+              <xsl:value-of select="$CSSFile1"/>
+            </style>
+          </xsl:when>
+          <xsl:otherwise>
+            <link rel="stylesheet" type="text/css" href="Workbook-S-140.css"/>
+          </xsl:otherwise>
+        </xsl:choose>
+```
 
 ## Step 1
 
@@ -48,18 +50,20 @@ Just replace the line and sequentially number **CSSFile**.
 
 You would then adjust the choose logic if your template uses two style sheets. Example:
 
-\<**xsl:choose**\>\
-**&nbsp;** &nbsp; \<**xsl:when** test="**$CSSFile1 \!='' and $CSSFile2 \!=''**"\>\
-**&nbsp;** &nbsp; \<**style** type="**text/css**"\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**$CSSFile1**"/\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; \<**xsl:value-of** select="**$CSSFile2**"/\>\
-**&nbsp;** &nbsp; \</**style**\>\
-**&nbsp;** &nbsp; \</**xsl:when**\>\
-**&nbsp;** &nbsp; \<**xsl:otherwise**\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; \<**link** rel="**stylesheet**" type="**text/css**" href="**Workbook-S-140.css**"/\>\
-**&nbsp;** &nbsp; &nbsp; &nbsp; \<**link** rel="**stylesheet**" type="**text/css**" href="**Workbook-S-140-Extra.css**"/\>\
-**&nbsp;** &nbsp; \</**xsl:otherwise**\>\
-\</**xsl:choose**\>
+```xsl
+<xsl:choose>
+    <xsl:when test="$CSSFile1 !='' and $CSSFile2 !=''">
+    <style type="text/css">
+        <xsl:value-of select="$CSSFile1"/>
+        <xsl:value-of select="$CSSFile2"/>
+    </style>
+    </xsl:when>
+    <xsl:otherwise>
+        <link rel="stylesheet" type="text/css" href="Workbook-S-140.css"/>
+        <link rel="stylesheet" type="text/css" href="Workbook-S-140-Extra.css"/>
+    </xsl:otherwise>
+</xsl:choose>
+```
 
 You only need to make the above changes if you are using a **customized script**. If you are not sure then please [contact](<contact-form>) me.
 
