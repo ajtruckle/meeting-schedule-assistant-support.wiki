@@ -7,7 +7,7 @@ In a database manager, open the **Find** window by:
 * Search → Find
 * Press **Ctrl+F**
 
-## ![Find window](<lib/DLG\_Database\_Find.png>)
+![Find window](<lib/DLG\_Database\_Find.png>)
 
 *Figure 71. Find window*
 
@@ -29,7 +29,7 @@ When enabled, the **Match** dropdown shows number‑specific match options.
 ### Date
 
 * **Find this date** – Search only in date fields.\
-Select a date from the calendar or type it manually..\
+Select a date from the calendar or type it manually.\
 When enabled, the **Match** dropdown shows date‑specific match options.
 
 ## Buttons
@@ -43,7 +43,7 @@ When enabled, the **Match** dropdown shows date‑specific match options.
 ### Text Matching
 
 * **Whole Field** – Matches the entire field.
-* **Any Part of Field** – Finds the next matching entry.
+* **Any Part of Field** – Matches text anywhere within the field.
 * **Start of Field** – Matches the beginning of the field.
 
 ### Number Matching
@@ -69,8 +69,7 @@ When enabled, the **Match** dropdown shows date‑specific match options.
 1. Adjust the **Match** criteria if needed.
 1. Click **Find Next** to find the first matching entry.
 
-If the input is invalid (for example, an empty value), a beep will sound and feedback will appear in the status bar.\
-When a match is found, it will be highlighted in the current window.
+If the search value is invalid (for example, no value has been entered), a beep sounds and a message is displayed in the status bar.
 
 ## Related Topics
 
