@@ -42,6 +42,7 @@ Opens the Options window for customising application preferences.
 
 ## Related Topics
 
+* [Finding Entries](<msa-database-find>)
 * [Congregations](<msa-database-congregations>)
 * [Publishers](<msa-database-publishers>)
 * [Field Ministry Manager](<msa-field-ministry-manager>)
