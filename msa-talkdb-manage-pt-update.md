@@ -7,9 +7,13 @@
 * Or choose **Edit Update for This Talk…** for an existing pending update
 * Or click the **Talk Updates** menu button directly (equivalent to double‑clicking the selected talk)
 
+![Image](<lib/DLG\_PublicTalks\_TalkUpdatesMenuButton.png>)
+
+*Figure 47. Talk Updates menu button*
+
 ![Submit Update Window](<lib/DLG\_PublicTalks\_SubmitUpdate.png>)
 
-*Figure 47. Submit Update window*
+*Figure 48. Submit Update window*
 
 The **Talk Update** window is used to create or edit an update for a specific public talk outline.
 
@@ -66,6 +70,9 @@ Once you save an update:
 * The update becomes part of your **pending updates list**
 * You can review, edit, or remove it using the **Talk Updates** menu
 * When ready, choose **Send Pending Updates…** to submit all pending updates at once
+
+> [!NOTE]
+> Talks with pending updates are shown with a **pencil symbol** next to the outline title.
 
 ## Related Topics
 

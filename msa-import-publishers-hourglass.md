@@ -39,7 +39,7 @@ These sections must appear exactly as exported by Hourglass.
 
 ![Image](<lib/IMG\_Import\_Publishers\_Hourglass.png>)
 
-*Figure 84. Selecting the Hourglass importer.*
+*Figure 85. Selecting the Hourglass importer.*
 
 ## Import Steps
 

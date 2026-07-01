@@ -12,11 +12,11 @@ The editors include **Zoom Controls** that let you adjust how your schedule is d
 
 ![Zoom options menu showing percentage levels from 50% to 400%, with 100% selected. Keyboard shortcuts are listed: Ctrl + Plus to zoom in, Ctrl + Minus to zoom out, and Ctrl + 0 to reset to 100%. A ‘Custom…’ option appears at the bottom.](<lib/ViewMenu\_Zoom.png>)
 
-*Figure 196. Zoom submenu with preset levels*
+*Figure 197. Zoom submenu with preset levels*
 
 ![Dialog box titled ‘Custom Zoom’ with a brown title bar. It contains a label ‘Percentage zoom:’ beside a numeric input field set to 100, with up and down arrows to adjust the value. Below are two buttons: ‘OK’ and ‘Cancel.’ The background is white.](<lib/ViewMenu\_Zoom\_Custom.png>)
 
-*Figure 197. Custom Zoom window*
+*Figure 198. Custom Zoom window*
 
 ## Behaviour
 

@@ -7,7 +7,7 @@
 
 ![Memorial popup information window](<lib/MAP\_Memorial\_Window.png>)
 
-*Figure 62. Memorial window*
+*Figure 63. Memorial window*
 
 Each year, congregations gather to commemorate the death of Jesus. The Memorial window lets you record the assignments, speaker details, prayers, songs, and image information for the Memorial event.
 
@@ -60,7 +60,7 @@ The right panel lets you select and preview the image that appears on the schedu
 
 ![Image settings section showing the file path field and width slider set to 80 %.](<lib/DLG\_Memorial\_ImageInfo.png>)
 
-*Figure 63. Adjusting image width and selecting the image file*
+*Figure 64. Adjusting image width and selecting the image file*
 
 * **Image Preview** – Displays the selected image as it will appear on the schedule.
 
@@ -71,7 +71,7 @@ Click the **Calendar** button and choose **Edit Memorial Info** from the context
 
 ![Meeting Editor showing the Special Events context menu with the option Edit Memorial Info highlighted.](<lib/DLG\_Memorial\_ContextMenu.png>)
 
-*Figure 64. Calendar menu showing the Memorial option.*
+*Figure 65. Calendar menu showing the Memorial option.*
 
 This makes fine-tuning easier because you can see the results immediately on the schedule.
 
@@ -81,7 +81,7 @@ Here is an example of a Memorial event using the supplied **Workbook-S-140** tem
 
 ![Memorial sample preview](<lib/DLG\_Memorial\_SamplePreview.png>)
 
-*Figure 65. Sample Memorial layout.*
+*Figure 66. Sample Memorial layout.*
 
 ## Related Topics
 

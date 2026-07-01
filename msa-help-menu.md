@@ -2,7 +2,7 @@
 
 ![Help menu showing options for Help, About Meeting Schedule Assistant, Check for Latest Schedule Information, Check for Update, Subscribe to the Newsletter, Write a User Review, Start Live Chat, and the Support submenu.](<lib/MNU\_MSA\_Help.png>)
 
-*Figure 145. The Help menu.*
+*Figure 146. The Help menu.*
 
 ***
 
