@@ -11,7 +11,7 @@ Please follow this process to import your data from [CLM Explorer](<https://www.
 > [!IMPORTANT]
 > Please perform a complete backup before undertaking the steps below, as this operation cannot be undone.
 >
-> For more details, see the [Using the Right Date Format](<hnd-topic://2b0dcbc99dbf4f97837c3cdae8aec7ed>) help topic.
+> For more details, see the [Using the Right Date Format](msa-pub-db-import-date-format) help topic.
 
 
 ## Step 1
