@@ -3,9 +3,9 @@
 ## How to Access
 
 * From the menu: Database **→** Public Talks
-* From the toolbar: Click the Filter button above the talk list.
+* From the toolbar: Click the **Filter** button above the talk list.
 
-![Screenshot of the filtering panel showing a text filter set to “CONTAINS: future,” with a dropdown of additional filter options such as Has Media, No Media, Excluded, Included, Booked, Not Booked, Never Given, Unassigned, and Advanced. Below, a results list displays four matching items containing the word “future.”](<lib/DLG\_TalkDB\_Manage\_Talk\_Filter.png>)
+![Screenshot of the Additional Filters menu with Advanced mode enabled, showing the filter controls above the talk list.](<lib/DLG\_TalkDB\_Manage\_Talk\_Filter.png>)
 
 *Figure 46. Additional Filters menu with the Advanced filter controls enabled.*
 
@@ -91,27 +91,25 @@ The value control changes automatically based on the field type:
 
 ### &#53;. Apply the Filter
 
-After entering your value, click **Apply (✓)** to apply the filter..
+After entering your value, click **Apply (✓)** to apply the filter.
 
 The talk list updates when you click **Apply**.
 
 ### How Advanced Filters Interact with Other Filters
 
-Advanced Filters run **in addition to**:
+Advanced Filters work alongside the other filtering options. You can combine:
 
-* Category Filter
-* Additional Filters
+* One Category Filter
+* One or more Additional Filters
+* One optional Advanced Filter
 
-This allows very fine‑grained combinations, such as:
+The talk list displays only talks that match all active filters.
 
-* Category: *Christian Living*
-* Additional Filter: *Not Booked*
-* Advanced Filter: *Last Given Date* → *Before* → *1 Jan 2020*
-* Advanced Filter: *Title* → *Contains* → “family”
+For example, you could display only **Christian Living** talks that are **Not Booked**, then apply an Advanced Filter to show only those whose title contains **"family"**.
 
 ## Clearing the Filter
 
-To remove all advanced filtering and return to the full talk list, click the **Clear Filter** button.
+To remove the current advanced filter and return to the full talk list, click **Clear Filter**.
 
 ## Navigation
 
