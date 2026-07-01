@@ -1,4 +1,4 @@
-# Additional Filters
+# Filtering Options
 
 ## How to Access
 
@@ -110,6 +110,10 @@ For example, you could display only **Christian Living** talks that are **Not Bo
 ## Clearing the Filter
 
 To remove the current advanced filter and return to the full talk list, click **Clear Filter**.
+
+## Related Topics
+
+* [Finding Entries](<msa-database-find>)
 
 ## Navigation
 
