@@ -24,6 +24,18 @@ Each outline displays:
 * **Category** (bottom right)
 * **Has multimedia** indicator (bottom left)
 
+## Filtering Options
+
+The Public Talks Manager includes several filtering tools to help you narrow the list of outlines:
+
+* **Category Filter** — filter by outline category
+* **Additional Filters** — toggle‑based filters such as Has Media or Never Given
+* **Advanced Filters** — precise filtering using date, number, or text conditions
+
+Full details are documented in the dedicated topic: [Filtering Options](<msa-talkdb-manage-pt-filters>) .
+
+&nbsp;
+
 ## Category Filter
 
 The **Category Filter** appears above the **Public Talks** list and lets you quickly narrow the list by outline category.
