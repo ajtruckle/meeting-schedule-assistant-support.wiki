@@ -9,7 +9,21 @@
 
 *Figure 46. Additional Filters menu with the Advanced filter controls enabled.*
 
-The **Additional Filters** menu (opened from the filter button above the talk list) provides several toggle-based filters for refining the talk list. These filters can be combined with one another and with the Category Filter.
+Filtering in the **Public Talks** list is handled through three complementary tools: the **Category Filter**, the **Additional Filters** menu, and the **Advanced Filters** panel. Each filter type targets a different aspect of the talk data, and all three can be used together to narrow the list to exactly what you need. The sections below explain how each filtering method works and how they interact.
+
+## Category Filter
+
+The **Category Filter** lets you quickly narrow the list by outline category.
+
+* When **no category** is selected, all talks are displayed.
+* When you select a category, **only talks assigned to that category** are shown.
+* The filter is applied immediately and does **not** affect any congregation‑specific data (such as **Count**, **Notes**, and **Last Given**).
+
+Use the filter to quickly locate talks within a particular category, such as *Family/Youth*, *Christian Living*, *Prophecy*, or any other category defined in the database.
+
+## Additional Filters
+
+The **Additional Filters** menu (opened from the **Filter** button above the talk list) provides several toggle‑based filters for refining the talk list. These filters can be combined with one another and with the **Category Filter**.
 
 | **Filter** | **Options** | **Description** |
 | --- | --- | --- |
