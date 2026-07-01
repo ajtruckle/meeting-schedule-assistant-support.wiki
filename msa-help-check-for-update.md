@@ -16,7 +16,7 @@ When a newer version is available, the **Check for Update** window displays the 
 
 ![Image](<lib/IMG\_Check\_For\_Update\_New\_Version.png>)
 
-**Figure 147. Update available window showing the latest version and changelog.**
+**Figure 148. Update available window showing the latest version and changelog.**
 
 Occasionally, major changes may prevent older saved reports from opening in the new version. If this occurs, you will be notified before installation. Your data file is rarely affected, so re-entering information is unlikely to be necessary.
 
@@ -26,7 +26,7 @@ If you are already using the latest version, a confirmation window is displayed.
 
 ![Image](<lib/IMG\_Check\_For\_Update\_Reinstall.png>)
 
-**Figure 148. Up-to-date confirmation window.**
+**Figure 149. Up-to-date confirmation window.**
 
 The window also includes a **Download and re-install anyway** link. This can be useful if:
 

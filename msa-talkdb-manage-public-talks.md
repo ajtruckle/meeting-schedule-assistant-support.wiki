@@ -26,17 +26,17 @@ Each outline displays:
 
 ## Category Filter
 
-The Category Filter appears above the Public Talks list and allows you to quickly narrow the list by outline category.
+The **Category Filter** appears above the **Public Talks** list and lets you quickly narrow the list by outline category.
 
 * When **no category** is selected, all talks are displayed.
-* When you click a specific category, **only talks belonging to that category** are shown.
-* The filter applies instantly and does **not** affect any of your congregation‑specific data (Count, Notes, Last Given, etc.).
+* When you select a category, **only talks assigned to that category** are shown.
+* The filter is applied immediately and does **not** affect any congregation-specific data (such as **Count**, **Notes**, and **Last Given**).
 
-Use this filter to quickly locate talks within a particular category, such as *Family/Youth, Christian Living, Prophecy,* or any other category defined in the database.
+Use the filter to quickly locate talks within a particular category, such as *Family/Youth, Christian Living, Prophecy*, or any other category defined in the database.
 
 ## Additional Filters
 
-The filter button above the talk list opens the Additional Filters menu.
+The Filter button above the talk list opens the Additional Filters menu.
 
 These toggle‑based filters let you refine the list further (e.g., Has Media, Booked, Never Given, Unassigned).
 
@@ -44,7 +44,7 @@ Full details are documented in the dedicated topic: [Additional Filters](<msa-ta
 
 ## Advanced Filters
 
-The filter menu also includes an **Advanced** option.
+The Filter menu also includes an **Advanced** option.
 
 When enabled, an extra panel is enabled above the list, allowing precise filtering based on:
 

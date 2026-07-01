@@ -2,7 +2,7 @@
 
 ![Settings window showing the General tab with options for report mode, excluded custom assignments, user counts, date format, and schedule types. The left panel displays tabs for General, Email, Monthly Workbook Data, Automatic Backup, and Check for Update.](<lib/IMG\_Settings\_Window.png>)
 
-*Figure 98. The Settings window showing the General tab.*
+*Figure 99. The Settings window showing the General tab.*
 
 ## **How to Access**
 
@@ -99,7 +99,7 @@ Schedule Types store their own copy of the program’s settings. They let you 
 
 ![Schedule Types](<lib/DLG\_Options\_ScheduleTypes.png>)
 
-*Figure 99. Example of the Schedule Types panel in Meeting Schedule Assistant.*
+*Figure 100. Example of the Schedule Types panel in Meeting Schedule Assistant.*
 
 | **Control** | **Description** |
 | --- | --- |

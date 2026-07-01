@@ -10,7 +10,7 @@ The **Worksheet‑New‑Look** template lets you take rich, formatted notes dire
 
 ![Image](<lib/IMG\_Worksheet\_Edit\_Button.png>)
 
-*Figure 183. The Edit button appears in each notes section. Click it to open the rich text editor.*
+*Figure 184. The Edit button appears in each notes section. Click it to open the rich text editor.*
 
 ## ✨ What the Editor Does
 
@@ -18,7 +18,7 @@ Every section of the worksheet—Opening Comments, Treasures, Bible Reading, Stu
 
 ![Image](<lib/IMG\_Worksheet\_Rich\_Text\_Editor.png>)
 
-*Figure 184. The rich text editor includes tools for bold, italic, lists, and more.*
+*Figure 185. The rich text editor includes tools for bold, italic, lists, and more.*
 
 ### Formatting Options
 
@@ -42,7 +42,7 @@ After saving, your formatted notes appear in a shaded display area beneath the E
 
 ![Image](<lib/IMG\_Worksheet\_Saved\_Notes\_Display.png>)
 
-*Figure 185. Saved notes appear in the display area and can be edited anytime.*
+*Figure 186. Saved notes appear in the display area and can be edited anytime.*
 
 # **Storage Manager**
 
@@ -52,7 +52,7 @@ The **Storage Manager** lets you view, manage, and delete all your saved notes a
 
 ![Image](<lib/IMG\_Worksheet\_Storage\_Manager\_Panel.png>)
 
-*Figure 186. The Storage Manager organizes your notes by meeting date.*
+*Figure 187. The Storage Manager organizes your notes by meeting date.*
 
 ## 🔍 How to Access
 
