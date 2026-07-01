@@ -7,7 +7,7 @@
 
 ![Special Events Window Image Map](<lib/MAP\_Events.png>)
 
-*Figure 49. Special Events Manager window*
+*Figure 50. Special Events Manager window*
 
 The **Special Events** window lets you manage special meetings and events throughout the year. When you create a schedule, Meeting Schedule Assistant automatically includes any events that fall within the selected date range.
 
@@ -31,7 +31,7 @@ A window appears for you to choose the new date.
 
 ![Copy Event Window](<lib/DLG\_Events\_CopyEvent\_Date.jpg>)
 
-*Figure 50. Copy Event date selection window*
+*Figure 51. Copy Event date selection window*
 
 The new event contains the same details as the original, with only the date changed.
 
@@ -50,7 +50,7 @@ Select the **date** for the special event (disabled when editing an existing eve
 
 ![Image](<lib/DLG\_Events\_Details.png>)
 
-*Figure 51. Event details window*
+*Figure 52. Event details window*
 
 Enter a **description** for the event or choose one from the dropdown list.
 
@@ -60,7 +60,7 @@ Specify the **location** using the dropdown list or by typing an address.
 
 ![Location](<lib/DLG\_Events\_Location1.png>)
 
-*Figure 52. Location field with dynamic dropdown list*
+*Figure 53. Location field with dynamic dropdown list*
 
 💡 **Note:** The location list is dynamic.\
 You can press **Delete** to remove entries or type new ones to add them.\
@@ -70,11 +70,11 @@ Including a location is especially useful when exporting events to **Google Cale
 
 ![Google location](<lib/DLG\_Events\_Location2.png>)
 
-*Figure 53. Example of location displayed in Google Calendar*
+*Figure 54. Example of location displayed in Google Calendar*
 
 ![Image](<lib/DLG\_Events\_Location3.png>)
 
-*Figure 54. Example of map view for an Assembly Hall location*
+*Figure 55. Example of map view for an Assembly Hall location*
 
 You can also set a default meeting location in **Google Settings**.
 
@@ -91,7 +91,7 @@ Specify the **start** and **end** times for your event.
 
 ![Duration and Reminder](<lib/DLG\_Events\_DurationReminder.png>)
 
-*Figure 55. Duration and reminder settings*
+*Figure 56. Duration and reminder settings*
 
 These options are unavailable for all‑day events. They affect how events appear in **Google Calendar** and allow you to override default reminder settings.
 
@@ -101,7 +101,7 @@ The available options depend on the type of schedule you are creating.
 
 ![Event type](<lib/DLG\_Events\_EventType.png>)
 
-*Figure 56. Include As options*
+*Figure 57. Include As options*
 
 ### Sound Rota Schedules
 
@@ -132,7 +132,7 @@ Hover over the **Videoconferencing** button to view details in a tooltip.
 
 ![Videoconference tooltip](<lib/DLG\_Events\_VideoConf\_Tooltip.jpg>)
 
-*Figure 57. Tooltip showing videoconference details*
+*Figure 58. Tooltip showing videoconference details*
 
 ## Apply or Cancel Changes
 

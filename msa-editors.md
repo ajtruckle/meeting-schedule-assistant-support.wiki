@@ -18,7 +18,7 @@ When your schedule is complete, you can preview, print, or export it.
 
 ![Assignments Editor showing a spreadsheet-style duty schedule with publisher assignments.](<lib/IMG\_Assignments\_Editor.png>)
 
-*Figure 151. Assignments Editor for preparing congregation duty schedules.*
+*Figure 152. Assignments Editor for preparing congregation duty schedules.*
 
 ## Meeting Editor
 
@@ -30,7 +30,7 @@ Once complete, schedules can be previewed, printed, exported, or copied to Micro
 
 ![Meeting Editor showing the meeting editing workspace alongside a formatted meeting schedule preview.](<lib/IMG\_Meeting\_Editor.png>)
 
-*Figure 152. Meeting Editor for preparing congregation meeting schedules.*
+*Figure 153. Meeting Editor for preparing congregation meeting schedules.*
 
 ## Advanced Customization
 

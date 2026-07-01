@@ -1,45 +1,50 @@
-# Managing Talk Updates
+# Submitting Talk Updates
 
-## Managing Talk Updates
+## How to Access
 
-The **Talk Update** window is used to create or edit an update for a specific public talk outline. Updates are stored as pending until you choose to send them using the **Talk Updates \> Send Pending Updates…** option.
+* Double‑click a talk in the list
+* Or choose **Add Update for This Talk…** from the **Talk Updates** menu
+* Or choose **Edit Update for This Talk…** for an existing pending update
+* Or click the **Talk Updates** menu button directly (equivalent to double‑clicking the selected talk)
 
 ![Submit Update Window](<lib/DLG\_PublicTalks\_SubmitUpdate.png>)
 
-This window appears when you:
+*Figure 47. Submit Update window*
 
-* Double‑click a talk in the list, or
-* Choose **Add Update for This Talk…** or **Edit Update for This Talk…** from the **Talk Updates** menu button.
-* **Click the Talk Updates menu button directly** (equivalent to double‑clicking the selected talk)
+The **Talk Update** window is used to create or edit an update for a specific public talk outline.
 
-## Fields+
+> [!NOTE]
+> Updates remain pending until you send them using **Talk Updates → Send Pending Updates…**.
 
-**Talk Number**
 
-Displays the number of the outline you are updating.
+## How to Submit an Update
 
+Fill in all the relevant information for the update you are submitting.
+
+### Talk Number
+
+Displays the number of the outline you are updating.\
 This field is **read‑only**.
 
-**Language**
+### Language
 
 Shows the language of the outline.
 
-**Outline date**
+### Outline Date
 
 Displays the official issue date of the outline.
 
-**Category**
+### Category
 
 Shows the outline’s category as defined on the S‑99a document.
 
-**Theme**
+### Theme
 
 Displays the outline’s theme.
 
-**Message**
+### Message
 
-Use this field to describe the update you are submitting.
-
+Describe the update you are submitting.\
 Examples include:
 
 * A revised outline date
@@ -47,31 +52,26 @@ Examples include:
 * A change in category
 * Notes about an officially released revision
 
-If a new outline has been issued, please include the **new outline number** in this field.
+If a new outline has been issued, include the **new outline number** in this field.
 
-## Important Notes
+> [!IMPORTANT]
+> * Only submit updates after you have been **officially informed by the branch office**.
+> * Updates are sent by email, so ensure your [email settings](msa-options-email) are correctly configured.
 
-At the bottom of the window, a reminder explains:
-
-* Only submit updates after you have been **officially informed by the branch office**.
-* Updates are sent by email, so ensure your [email setting](<msa-options-email>) are correctly configured in the application preferences.
-
-## Buttons
-
-**Save Update**
-
-Saves the update as a pending update.
-
-You may create multiple pending updates before sending them.
-
-**Cancel**
-
-Closes the window without saving changes.
 
 ## After Saving
 
 Once you save an update:
 
-* The update becomes part of your **pending updates list**.
-* You can review, edit, or remove it using the **Talk Updates** menu.
-* When ready, choose **Send Pending Updates…** to submit all pending updates at once.
+* The update becomes part of your **pending updates list**
+* You can review, edit, or remove it using the **Talk Updates** menu
+* When ready, choose **Send Pending Updates…** to submit all pending updates at once
+
+## Related Topics
+
+* Database menu — [Public Talks](<msa-database-publictalks>)&nbsp;
+
+## Navigation
+
+* Back to: [Public Talk Manager](<msa-talkdb-manage-public-talks>)
+* Previous: [Filtering Options](<msa-talkdb-manage-pt-filters>)

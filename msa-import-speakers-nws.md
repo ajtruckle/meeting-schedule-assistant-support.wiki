@@ -38,7 +38,7 @@ These must match exactly as written in the CSV header.
 
 ![Image](<lib/IMG\_Import\_Speakers\_NWS\_Desktop.png>)
 
-*Figure 92. Selecting the NWS Desktop importer.*
+*Figure 93. Selecting the NWS Desktop importer.*
 
 **Recommended order of use**\
 For best results, import your congregations first using the NWS Desktop [Congregation](<msa-import-congregations-nws>) importer, and then import your **speakers**.
@@ -59,7 +59,7 @@ If your CSV contains additional columns, you may map them to memo fields.&nbsp;
 
 ![Field mapping dialog showing memo fields available for speakers.](<lib/IMG\_Import\_Speaker\_Field\_Mappings.png>)
 
-*Figure 93. The memo‑field mapping window.*
+*Figure 94. The memo‑field mapping window.*
 
 Use these to map CSV columns to the appropriate memo fields.
 
