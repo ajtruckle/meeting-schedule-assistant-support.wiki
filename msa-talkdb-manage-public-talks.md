@@ -15,7 +15,7 @@ This window allows you to view, update, and maintain all public talk outlines, a
 
 ## Public Talks List
 
-This list displays all available public talk outlines. Selecting a talk shows its details, history, and speakers.
+This list displays all available public talk outlines. Selecting a talk updates the Details Panel, Talk History, and Speakers List for that outline..
 
 Each outline displays:
 
@@ -23,6 +23,8 @@ Each outline displays:
 * **Outline date** (bottom left)
 * **Category** (bottom right)
 * **Has multimedia** indicator (bottom left)
+
+Double-clicking a talk opens the Talk Update workflow. If an update already exists, it is opened for editing; otherwise a new update is created.
 
 ## Filtering Options
 
@@ -33,62 +35,6 @@ The Public Talks Manager includes several filtering tools to help you narrow the
 * **Advanced Filters** — precise filtering using date, number, or text conditions
 
 Full details are documented in the dedicated topic: [Filtering Options](<msa-talkdb-manage-pt-filters>) .
-
-&nbsp;
-
-## Category Filter
-
-The **Category Filter** appears above the **Public Talks** list and lets you quickly narrow the list by outline category.
-
-* When **no category** is selected, all talks are displayed.
-* When you select a category, **only talks assigned to that category** are shown.
-* The filter is applied immediately and does **not** affect any congregation-specific data (such as **Count**, **Notes**, and **Last Given**).
-
-Use the filter to quickly locate talks within a particular category, such as *Family/Youth, Christian Living, Prophecy*, or any other category defined in the database.
-
-## Additional Filters
-
-The Filter button above the talk list opens the Additional Filters menu.
-
-These toggle‑based filters let you refine the list further (e.g., Has Media, Booked, Never Given, Unassigned).
-
-Full details are documented in the dedicated topic: [Additional Filters](<msa-talkdb-manage-pt-filters#ADDITIONAL\_FEATURES>)
-
-## Advanced Filters
-
-The Filter menu also includes an **Advanced** option.
-
-When enabled, an extra panel is enabled above the list, allowing precise filtering based on:
-
-* **Filter type** (Date, Number, or Text)
-* **Operator** (such as Equals, Contains, Before, Between, etc.)
-* **Value** to filter against
-
-Advanced Filters work alongside the Category Filter and Additional Filters, allowing very fine‑grained combinations.
-
-Full details are documented in the dedicated topic: [Advanced Filters](<msa-talkdb-manage-pt-filters#ADVANCED\_FILTERS>)
-
-### **How Filters Work Together**
-
-All filters are applied **at the same time:**
-
-For example, you can combine:
-
-* Category Filter
-* Additional Filters
-* Advanced Filters
-
-The talk list updates instantly as you adjust any of theme.
-
-### Double-click Behaviour
-
-Double‑clicking a talk in the list will:
-
-* Add a new update for that talk, or
-* Edit the existing update for that talk\
-(depending on whether an update already exists)
-
-This is equivalent to choosing **Add Update for This Talk…** or **Edit Update for This Talk…** from the **Talk Updates** menu button.
 
 ## Talk Updates Menu Button
 
@@ -109,11 +55,11 @@ Submit all pending updates you have created.
 * **Clear Pending Updates**\
 Remove all pending updates without sending.
 
-These options replace the older “Submit Update” button. The workflow is now more flexible and supports multiple pending updates before submission.
+These options replace the older “Submit Update” button. Updates are queued and can be submitted in batches.
 
 For full details about creating or editing a talk update, see the dedicated help topic:
 
-[Submitting Talk Submitting Talk Updates](<msa-talkdb-manage-pt-update>)
+[Submitting Talk Updates](<msa-talkdb-manage-pt-update>)
 
 ## Closing the Window With Unsaved Talk Updates
 
@@ -148,17 +94,13 @@ Indicates whether the outline includes official images or videos.\
 
 If you notice an official change, please use **Talk Updates \> Add Update for This Talk…** to notify us.
 
-### Category Filter
-
-When nothing is selected, all talks are displayed. When a specific filter is clicked, only talks within that category are shown
-
 ## Details Panel
 
 This information is stored locally in a secondary database and can be edited as needed.
 
 **Count**
 
-How many times this talk has been given in your congregation.
+Number of times this talk has been given in the congregation.
 
 **Notes**
 
@@ -192,7 +134,9 @@ Specify the date from which the talk should be excluded.
 
 Temporarily removes the talk from selection lists when managing talk exchanges.
 
-## Talk History
+## Supporting Tools
+
+### Talk History
 
 Shows all dates when the talk was given in your congregation, including:
 
@@ -202,18 +146,18 @@ Shows all dates when the talk was given in your congregation, including:
 
 This list is populated from your Assignment History database.
 
-## Speakers List
+### Speakers List
 
 Shows all speakers who give this talk, including:
 
 * Speaker name
 * Congregation
 
-## Report Viewer (View → Report Viewer)
+### Report Viewer (View → Report Viewer)
 
 You can open the [Report Viewer](<msa-tools-report-viewer>) from the **View** menu on this window. The Report Viewer allows you to generate and export Meeting Attendance reports. For full details on available report types and templates, see the **Report Viewer** topic.
 
-## Search (Find)
+### Search (Find)
 
 Use [Find](<msa-database-find>) to search by number, text, or date within the public talk database.
 
