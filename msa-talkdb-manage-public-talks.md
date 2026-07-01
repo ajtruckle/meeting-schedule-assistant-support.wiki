@@ -7,7 +7,7 @@ You can open the **Public Talks Manager** by either:
 * Selecting **Database \> Public Talks \> Manage**.
 * Clicking the **Public Talks** button on the toolbar.
 
-![Manage Public Talks window](<lib/MAP\_DLG\_TalkDB\_Manage.png>)
+![Window showing the Public Talks Database Manager with a list of talk outlines, category filter, and details panel displaying talk history and speaker information.](<lib/MAP\_DLG\_TalkDB\_Manage.png>)
 
 *Figure 45. Public Talks Manager window*
 
@@ -24,15 +24,11 @@ Each outline displays:
 * **Category** (bottom right)
 * **Has multimedia** indicator (bottom left)
 
-Double-clicking a talk opens the Talk Update workflow. If an update already exists, it is opened for editing; otherwise a new update is created.
+Double-clicking a talk opens the Talk Update workflow, creating a new update or opening the existing one for editing.
 
 ## Filtering Options
 
-The Public Talks Manager includes several filtering tools to help you narrow the list of outlines:
-
-* **Category Filter** — filter by outline category
-* **Additional Filters** — toggle‑based filters such as Has Media or Never Given
-* **Advanced Filters** — precise filtering using date, number, or text conditions
+The Public Talks Manager supports filtering to help you narrow the list of outlines.
 
 Full details are documented in the dedicated topic: [Filtering Options](<msa-talkdb-manage-pt-filters>) .
 
@@ -40,7 +36,9 @@ Full details are documented in the dedicated topic: [Filtering Options](<msa-tal
 
 The **Talk Updates** button provides access to all update‑related actions for the selected outline.
 
-![Image](<lib/DLG\_TalkDB\_Manage\_Talk\_Updates.png>)
+![Image](<lib/DLG\_PublicTalks\_TalkUpdatesMenuButton.png>)
+
+*Figure 46. Talk Updates menu button*
 
 Menu options include:
 
@@ -55,7 +53,7 @@ Submit all pending updates you have created.
 * **Clear Pending Updates**\
 Remove all pending updates without sending.
 
-These options replace the older “Submit Update” button. Updates are queued and can be submitted in batches.
+Updates are queued and can be submitted in batches using **Send Pending Updates…**
 
 For full details about creating or editing a talk update, see the dedicated help topic:
 
@@ -65,7 +63,7 @@ For full details about creating or editing a talk update, see the dedicated help
 
 If you attempt to close the **Manage Public Talks** window while you still have **pending talk updates**, a confirmation dialog will appear. This prevents accidental loss of work.
 
-![Image](<lib/DLG\_TalkDB\_Manage\_Close-Popup.png>)
+![Dialog box warning about unsent talk updates, offering options to send, keep editing, or close without sending.](<lib/DLG\_TalkDB\_Manage\_Close-Popup.png>)
 
 The dialog presents three choices:
 
@@ -122,13 +120,11 @@ When checked:
 
 The software refreshes **Count** and **Last given** automatically at startup, provided your Assignment History database is up‑to‑date.
 
-The following information is stored in a secondary database within the user application data folder. You can update this information as needed.
-
 ## Availability
 
 **Exclude from**
 
-Specify the date from which the talk should be excluded.
+Specify the date from which the talk is excluded from selection.
 
 **Exclude talk**
 
@@ -153,21 +149,15 @@ Shows all speakers who give this talk, including:
 * Speaker name
 * Congregation
 
-### Report Viewer (View → Report Viewer)
+### Report Viewer
 
 You can open the [Report Viewer](<msa-tools-report-viewer>) from the **View** menu on this window. The Report Viewer allows you to generate and export Meeting Attendance reports. For full details on available report types and templates, see the **Report Viewer** topic.
 
-### Search (Find)
+## Search (Find)
 
-Use [Find](<msa-database-find>) to search by number, text, or date within the public talk database.
+Use **Find** to search within the current database window.
 
-Supported fields:
-
-* **Number**: Talk number, Count
-* **Text**: Theme, Notes
-* **Date**: Outline, Last given, Exclude from
-
-**Find Next** (or **F3**) continues the search and wraps around automatically.
+For full search instructions, see [Finding Entries](<msa-talkdb-manage-pt-filters>).
 
 ## Navigation
 
