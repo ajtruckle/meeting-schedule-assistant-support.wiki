@@ -26,9 +26,15 @@ The **Export Publishers** menu item allows you to export a list of all the publi
 
 For example:
 
-| \<?xml version="1.0" encoding="utf-8" standalone="yes"?\> &nbsp; \<**Names** xmlns="**http://www.publictalksoftware.co.uk/msa**"\> &nbsp; \<**Name**\>**Publisher 1**\</**Name**\> &nbsp; \<**Name**\>**Publisher 2**\</**Name**\> &nbsp; \<**Name**\>**Publisher 3**\</**Name**\> &nbsp; \<**Name**\>**Publisher 4**\</**Name**\> \</**Names**\> |
-| --- |
-
+```xml
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+  <Names xmlns="http://www.publictalksoftware.co.uk/msa">
+  <Name>Publisher 1</Name>
+  <Name>Publisher 2</Name>
+  <Name>Publisher 3</Name>
+  <Name>Publisher 4</Name>
+</Names>
+```
 
 ## Import
 

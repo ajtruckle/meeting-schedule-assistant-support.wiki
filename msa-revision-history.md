@@ -1,5 +1,13 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.1 - 2026 Edition (xx.07.2026)
+
+* ![Image](<lib/IMG\_New.png>) The [Report Viewer](<msa-tools-report-viewer>) has been moved to the Tools menu.
+* ![Image](<lib/IMG\_New.png>) The [Videoconferencing](<msa-database-specialevents-vconf>) window has been updated to match the look and feel of the [Memorial](<msa-database-specialevents-mem>) window.
+* ![Image](<lib/IMG\_Bug.png>) Resolved an issue in the **Special Events database** where multiline formatting in the *Info Before* and *Info After* fields was being lost.
+* ![Image](<lib/IMG\_Bug.png>) All built-in workbook templates have been updated to correctly display **Videoconferencing** events..
+* ![Image](<lib/IMG\_Bug.png>) Fixed: Cosmetic issues.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.0 - 2026 Edition (23.06.2026)
 
 * ![Image](<lib/IMG\_New.png>) Improved the existing **MSA** and **PTS** congregation importers for better accuracy and consistency

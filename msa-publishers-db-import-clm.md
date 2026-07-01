@@ -8,8 +8,10 @@ Select **CLM Explorer** from the **Import** fly-out menu on the **Database** men
 
 Please follow this process to import your data from [CLM Explorer](<https://www.tmsware.com/> "target=\"\_blank\"").
 
-| ![Warning Icon](<lib/IMG\_Warning.png>) | Please perform a complete backup before undertaking the steps below as this operation cannot be undone. Please see this [help topic](<msa-pub-db-import-date-format>) before performing the steps below. |
-| :---: | --- |
+> [!IMPORTANT]
+> Please perform a complete backup before undertaking the steps below, as this operation cannot be undone.
+>
+> For more details, see the [Using the Right Date Format](<hnd-topic://2b0dcbc99dbf4f97837c3cdae8aec7ed>) help topic.
 
 
 ## Step 1
