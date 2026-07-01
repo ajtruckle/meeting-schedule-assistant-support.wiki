@@ -101,7 +101,7 @@ These options replace the older “Submit Update” button. The workflow is now 
 
 For full details about creating or editing a talk update, see the dedicated help topic:
 
-[Manage Talk Update](<msa-talkdb-manage-pt-update>)&nbsp;
+[Submitting Talk Submitting Talk Updates](<msa-talkdb-manage-pt-update>)
 
 ## Closing the Window With Unsaved Talk Updates
 
