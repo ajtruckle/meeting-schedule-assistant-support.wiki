@@ -1,7 +1,8 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.1 - 2026 Edition (xx.07.2026)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.1 - 2026 Edition (02.07.2026)
 
+* ![Image](<lib/IMG\_New.png>) The Meeting Editor has been updated to correctly display multiple S-89 assignment slips per page. The S-89 templates must be re-downloaded or requested again to take advantage of this improvement.
 * ![Image](<lib/IMG\_New.png>) The [Report Viewer](<msa-tools-report-viewer>) has been moved to the Tools menu.
 * ![Image](<lib/IMG\_New.png>) The [Videoconferencing](<msa-database-specialevents-vconf>) window has been updated to match the look and feel of the [Memorial](<msa-database-specialevents-mem>) window.
 * ![Image](<lib/IMG\_Bug.png>) Resolved an issue in the **Special Events database** where multiline formatting in the *Info Before* and *Info After* fields was being lost.
