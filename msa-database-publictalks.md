@@ -32,7 +32,8 @@ The following information is refreshed:
 * **Outline Date**
 * **Media Classification**
 
-ℹ️ **Info:** *An internet connection is required for this feature.*
+> [!NOTE]
+> An internet connection is required for this feature.
 
 ## Navigation
 
