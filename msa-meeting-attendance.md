@@ -2,7 +2,7 @@
 
 ![The Meeting Attendance window showing the calendar and attendance entry fields.](<lib/DLG\_Meeting\_Attendance.png>)
 
-*Figure 41. Meeting Attendance window.*
+*Figure 42. Meeting Attendance window.*
 
 The **Meeting Attendance** window makes it easy to record, review, and report attendance figures for your congregation’s meetings. It provides a clear calendar‑based layout, automatic totals, and seamless integration with reports.
 
@@ -34,7 +34,7 @@ These act as a **memory aid**, helping you confirm which days your congregation 
 
 ![Calendar with meeting days displayed in bold.](<lib/DLG\_Meeting\_Attendance\_Calendar.png>)
 
-*Figure 42. Calendar with meeting days displayed in bold.*
+*Figure 43. Calendar with meeting days displayed in bold.*
 
 * Meeting days appear in **bold**
 * Today’s date is highlighted
@@ -58,7 +58,7 @@ Both methods stay in sync:
 
 ![Fields for entering in-person and online attendance with automatic totals.](<lib/DLG\_Meeting\_Attendance\_Entering\_Attendance.png>)
 
-*Figure 43. Fields for entering in-person and online attendance with automatic totals.*
+*Figure 44. Fields for entering in-person and online attendance with automatic totals.*
 
 For each meeting week, you can enter:
 

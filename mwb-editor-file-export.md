@@ -7,7 +7,7 @@
 
 ![Export menu item](<lib/MNU\_Item\_Export.png>)
 
-*Figure 195. Export menu showing the available export formats.*
+*Figure 196. Export menu showing the available export formats.*
 
 ## Available Export Formats
 

@@ -1,22 +1,22 @@
 # Congregations
 
-Overview of the **Congregations Menu**:
+## Overview
 
-![Congregation Database menu](<lib/MNU\_CongDB.png>)
+The **Congregations** menu provides access to tools for managing congregation records, speakers, and importing or exporting congregation data.
 
-![Notes Icon](<lib/IMG\_Note.png>)The **Congregations Database** menu is also available on the [Weekend Meeting Editor](<mwb-editor-weekend-meeting>) **Database** menu.
+![Screenshot of the Database menu in Meeting Schedule Assistant. The Congregations submenu is open, showing three options: Manage, Export, and Overview.](<lib/MNU\_CongDB.png>)
 
-***
-
-Let’s explore its essential features:
+*Figure 36. Congregations menu*
 
 ## Manage
 
-Opens the [Congregation Manager](<msa-congdb-manage-congregations>) window, allowing you to add, edit, or delete congregations and their associated speakers in the database.
+Opens the **Congregation Manager**, where you can add, edit, or delete congregations and their associated speakers.
+
+See also: [Congregation Manager](<msa-congdb-manage-congregations>)
 
 ## Import
 
-Meeting Schedule Assistant supports several ways to import congregation information from external applications. The list below shows all congregation importers currently available in your installation.
+Provides access to all available **congregation importers**.
 
 #### Available importers:
 
@@ -24,33 +24,15 @@ Meeting Schedule Assistant supports several ways to import congregation informat
 * [From NWS Desktop](<msa-import-congregations-nws>)
 * [From PTS](<msa-import-congregations-pts>)
 
+See also: Importing **→** [Congregations](<msa-import-congregations>)
+
 ## Export
 
-Use the [Export](<msa-congdb-congregation-export>) feature if you want to send one or more congregations to another **Talk Coordinator**. You will be asked to provide the target database file name and location after dismissing the popup window with OK.
+Allows you to export one or more congregations for use by another **Talk Coordinator**.
 
-## Overview
+See also: Congregations **→** [Export](<msa-congdb-congregation-export>)
 
-The [Public Talks](<https://www.publictalksoftware.co.uk/public-talks/> "target=\"\_blank\"") software has been around for over 20 years (since 2002) and uses a Microsoft Access database to hold all the information. It has a powerful [Script Editor](<msa-advanced-editor>) for you to design your own reports. More and more brothers are starting to have issues with running the software due to database driver issues. I made the decision to start migrating some of the functionality in **Public Talks** to **Meeting Schedule Assistant** (beginning with version 24.0.0).
+## Navigation
 
-The **Congregation Database** is designed for the **Public Talk Coordinator**. From the menu you can:
-
-* **Add** congregations
-* **Edit** congregations
-* **Delete** congregations
-
-&nbsp;
-
-And, for each [Congregation](<msa-congdb-manage-congregations>) you can:
-
-* **Add** speakers
-* **Edit** speakers
-* **Delete** speakers
-* Use the [Time Changes Manager](<msa-congdb-times-manager>) to automatically handle the meeting times.
-
-&nbsp;
-
-For each [Speaker](<msa-congdb-manage-speakers>) you can:
-
-* Indicate **assigned** talk outlines.
-* Indicate which outlines are his **favourite**.
-* Indicate his **availability**.
+* Back to: [Database Menu](<msa-database-menu>)
+* Next: [Publishers](<msa-database-publishers>)

@@ -3,7 +3,7 @@
 ![Calendar Options window showing tabs for Common, Outlook, and Google.
 The Common tab displays fields for default location, reminder settings, and event descriptions for midweek and weekend meetings, plus duty assignment options.](<lib/DLG\_Calendar\_Common\_Settings.png>)
 
-*Figure 123. The Calendars window showing the Common tab.*
+*Figure 124. The Calendars window showing the Common tab.*
 
 The Calendars window lets you configure calendar integration and control how Meeting Schedule Assistant creates calendar events.
 

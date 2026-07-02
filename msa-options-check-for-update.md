@@ -2,7 +2,7 @@
 
 ![Check For Update Settings](<lib/DLG\_SettingsUpdate1.png>)
 
-*Figure 118. The Check for Update settings page.*
+*Figure 119. The Check for Update settings page.*
 
 The **Check for Update** settings control how Meeting Schedule Assistant checks for new versions of the software and whether it should also look for updated Meeting Workbook schedule data.
 
@@ -81,7 +81,7 @@ If this option remains unchecked, a confirmation popup appears each time you req
 
 ![Popup titled Meeting Schedule Assistant showing a message about submitting workbook request statistics. It explains that anonymous data is logged when requesting workbook data and offers Yes, No, and Stop displaying this message options, along with a Find out more link and a support email address.](<lib/DLG\_MWB\_SubmitData.png>)
 
-*Figure 119. Confirmation popup asking whether to submit anonymous workbook request statistics.*
+*Figure 120. Confirmation popup asking whether to submit anonymous workbook request statistics.*
 
 The popup includes:
 
