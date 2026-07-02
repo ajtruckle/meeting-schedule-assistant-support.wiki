@@ -16,7 +16,7 @@ See also: [Congregation Manager](<msa-congdb-manage-congregations>)
 
 ## Import
 
-Provides access to all available **congregation importers**.
+Importing provides a way to populate or update the database using data from other applications. Depending on the importer used, this may include **congregations** and/or **speakers**.
 
 #### Available importers:
 
@@ -24,13 +24,13 @@ Provides access to all available **congregation importers**.
 * [From NWS Desktop](<msa-import-congregations-nws>)
 * [From PTS](<msa-import-congregations-pts>)
 
-See also: Importing **→** [Congregations](<msa-import-congregations>)
+See also: [Import Menu](<msa-import-menu>)
 
 ## Export
 
-Allows you to export one or more congregations for use by another **Talk Coordinator**.
+Exports one or more congregations to a file for importing into another Meeting Schedule Assistant database.
 
-See also: Congregations **→** [Export](<msa-congdb-congregation-export>)
+See also: [Export](<msa-congdb-congregation-export>)
 
 ## Navigation
 
