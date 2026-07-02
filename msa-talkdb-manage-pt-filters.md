@@ -7,7 +7,7 @@
 
 ![Screenshot of the Additional Filters menu with Advanced mode enabled, showing the filter controls above the talk list.](<lib/DLG\_TalkDB\_Manage\_Talk\_Filter.png>)
 
-*Figure 48. Additional Filters menu with the Advanced filter controls enabled.*
+*Figure 51. Additional Filters menu with the Advanced filter controls enabled.*
 
 Filtering in the **Public Talks** list is handled through three complementary tools: the **Category Filter**, the **Additional Filters** menu, and the **Advanced Filters** panel. Each filter type targets a different aspect of the talk data, and all three can be used together to narrow the list to exactly what you need. The sections below explain how each filtering method works and how they interact.
 

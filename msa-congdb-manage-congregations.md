@@ -1,20 +1,24 @@
 # Congregation Manager
 
-Click [Manage](<msa-database-congregations#MANAGE>) on the **Congregations Database** menu.
+## How to Access
 
-![Congregations Database — Add](<lib/DLG\_CongDB\_Add.png>)
+You can open the **Congregation Manager** by either:
 
-This menu can also be found on the **Weekend Meeting Editor** window.
+* Selecting **Database \> Congregations \> Manage**.
+* Clicking the **Congregation Manager** button on the toolbar.
 
-***
+![Screenshot of the Congregation Manager window showing the congregation list on the left and the details panel on the right. The selected congregation is Arrakis, marked as local, with meeting days and times, coordinator, and speaker information displayed.](<lib/MAP\_DLG\_Congregation.png>)
 
-![Congregation window](<lib/MAP\_DLG\_Congregation.png>)
+*Figure 37. Congregation Manager window*
 
-This window allows you to add / edit **Congregations** in the database.
+The **Congregation Manager** gives you a clear, organised place to maintain all congregation details used throughout Meeting Schedule Assistant. From basic information and meeting times to coordinator notes and speaker assignments, everything is kept together so you can update records quickly and confidently.
 
-![Notes Icon](<lib/IMG\_Note.png>)You need to supply the **name** of the congregation as a minimum for it to be added to the database.
+> [!NOTE]
+> You must supply at least the **congregation name** for it to be added to the database.
 
-![Notes Icon](<lib/IMG\_Note.png>)To learn more about the features of this window, glance down the table below or highlight the control you are interested in by clicking on the screenshot above.
+## Congregation List
+
+The **Congregation List** on the left shows all congregations stored in your database. Selecting a congregation updates the details panel on the right, where you can review and edit its information. Use the buttons below the list to add new congregations or remove ones you no longer need.
 
 ### Add
 
@@ -24,93 +28,96 @@ Add a new congregation to the database.
 
 Removes the selected congregation from the database.
 
+## Details
+
+The **Details** panel shows all stored information for the selected congregation. Here you can update core details, meeting times, history, links, and any notes or memo fields.
+
 ### Congregation
 
-Enter the **name** for the Congregation here.
+Enter the **name** for the congregation.
 
 ### Local
 
-Set this option if the selected congregation is **your** local congregation. Note that there can be only **one** local congregation.
+Set this option if the selected congregation is **your** local congregation. Only one congregation can be marked as local.
 
-![Notes Icon](<lib/IMG\_Note.png>)It is important to **set this option correctly** as it is used to populate the list of [Away Speakers](<mwb-editor-weekend-meeting#ASSIGNMENTS>) on the **Weekend Meeting Editor** window.
+[!IMPORTANT]
+Setting this option correctly is important, as it is used to populate the list of **Away Speakers** on the Weekend Meeting Editor window.
 
 ### Talk Coordinator
 
-Enter the name of the Public Talk Coordinator here.
+Enter the name of the congregation’s **Public Talk Coordinator**.
 
 ### Meeting Day and Time
 
-Use the dropdown lists to choose which **days** of the week the meetings are held on for the congregation and the **start times**. You can use the **spin buttons** to alter the hours and minutes or you can enter the values manually. The time is expressed in **24 hour** format.
-
-![Note Icon](<lib/IMG\_Note.png>)**Weekend Meeting**: Use the [Time Changes Manager](<msa-congdb-times-manager>) if the congregation does not always meet at the same time. The weekend meeting time control will be **disabled** if you decide to use the **Time Changes Manager**.
+Select the congregation’s **meeting days** and **start times**. Times are entered in **24‑hour format**. If the congregation’s weekend meeting time varies, use the [Time Changes Manager](<msa-congdb-times-manager>). The weekend time field is disabled when time changes are enabled.
 
 ### Last Invited
 
-This shows when you **last** had a speaker from this congregation give a talk in your Kingdom Hall. You can change this date by pressing the arrow or by clicking on the separate parts of the date in the edit box and use the arrow keys to adjust the date.
-
-This date will be automatically updated whenever you have an exchange with the congregation. Please make sure that you update the [Assignment History](<mwb-editor-section6>) when [saving](<mwb-editor-file-menu#SAVE>) your **Meeting Editor** schedules&nbsp;
+Shows the date when a speaker from this congregation **last** gave a talk in your Kingdom Hall. This date is updated automatically when you record an exchange. Ensure your [Assignment History](<mwb-editor-section6>) is kept up to date when [saving](<mwb-editor-file-menu#SAVE>) **Meeting Editor** schedules.
 
 ### Location Map
 
+Use this menu button to manage the hyperlink associated with the congregation’s **location**. You can add, edit, or delete the link. Selecting **Add Hyperlink** opens the Hyperlinks window.
+
+![Location Map menu button showing options to add, edit, or delete a hyperlink.](<lib/DLG\_Congregation\_LocationMap.png>)
+
+*Figure 38. Location Map menu button*
+
+Once set, clicking the button opens the linked location. If no link is set, the tooltip displays **“Location Map”**.
+
+**See also:** [Hyperlinks](<msa-congdb-congregation-links>)
+
 ### Congregation Link
 
-You can associate **hyperlinks** with each congregation. To add a hyperlink:
+Use this menu button to manage a general **congregation hyperlink**. You can add, edit, or delete the link. Selecting **Add Hyperlink** opens the Hyperlinks window.
 
-1. Click the drop-down arrow and select **Add Hyperlink** from the context menu.
-1. This opens the [Hyperlinks](<msa-congdb-congregation-links>) window.
+Once set, clicking the button opens the linked page. If no link is set, the tooltip displays **“Congregation Link”**.
 
-Once a link is set, you can click it to navigate to the corresponding location. The current link will appear as a tooltip when hovering.
-
-* If no link has been set, the tooltip will display "Congregation Link" or "Location Map", depending on the context.
-
-For more information, click on the provided link.
+**See also:** [Hyperlinks](<msa-congdb-congregation-links>)
 
 ### Notes and Memo Information
 
-You may optionally use the note and memo fields to include any additional information about the:
+You can use the note and memo fields to record any additional information about the **congregation** or the **talk coordinator**.
 
-* **Congregation**
-* **Talk Coordinator**
+The descriptive labels used for these fields may vary depending on your configuration. You can customise them in the [Options](<msa-database-options>).
 
-![Note Icon](<lib/IMG\_Note.png>)The **descriptive labels** used for the notes / memos might be different on your version of this window. You can change them in the [Options](<msa-database-options#LABELS>).
+### Window Actions
 
-### Options
+Use the buttons at the bottom of the window to manage your changes:
 
-Displays the [Options](<msa-database-options>) window where you can customize various settings.
+* **Apply Changes** — Saves updates to the database. You must apply changes before adding or editing speaker information.
+* **Cancel Changes** — Reverts all unsaved edits since the last save.
+* **Close** — Closes the window and prompts you to save any pending changes.
+* **Options** — Opens the Options window, where you can customise various application settings.
 
-### Apply Changes
+## Supporting Tools
 
-Click **Apply Changes** to save your changes to the database. You will need to do this before you can add / edit the speaker information.
+### Managing Speakers
 
-### Cancel Changes
+Use the **Speakers** panel to add, edit, or remove public talk [Speakers](<msa-congdb-manage-speakers>) for the selected congregation.
 
-Click **Cancel Changes** to undo all changes made since the last save.
+![Speakers panel showing the list of speakers for the selected congregation, with options to add, edit, delete, or change congregation.](<lib/DLG\_Congregation\_Speakers.png>)
 
-### Close
+*Figure 39. Speakers panel*
 
-Closes the window and prompts you to saves your changes to the database (if required).
+You can move a speaker from one congregation to another within the database. When you do this, the **Choose Congregation** window appears, allowing you to select the target congregation. All of the speaker’s talk numbers are transferred automatically.
 
-## Managing Speakers
-
-Use this area of the Congregation Manager to add, edit or remove public talk [Speakers](<msa-congdb-manage-speakers>) from the database.
-
-![Image](<lib/DLG\_Congregation\_Speakers.png>)
-
-You can move a speaker from one congregation to another within the database. When doing so, the Choose Congregation window will appear, allowing you to select the target congregation. All of the speaker's talk numbers will be transferred automatically.
-
-Note:
+**Note:**
 
 * Duplicate speaker names are not permitted in the target congregation.
-* This option will be disabled if you have unsaved changes to the congregation information. To proceed, click Apply Changes to save your updates first.
+* This option is disabled if you have unsaved changes. Click **Apply Changes** before transferring a speaker.
 
-## View Menu —Report Viewer
+### View Menu —Report Viewer
 
 You can open the [Report Viewer](<msa-tools-report-viewer>) from the **View** menu on this window. The Report Viewer allows you to generate and export Meeting Attendance reports. For full details on available report types and templates, see the **Report Viewer** topic.
 
-## Search — Find
+## Search (Find)
 
-The [Find](<msa-database-find>) option allows you to search by number, text or date within the congregation database. When searching for a date, it specifically targets the *Last Invited* field. This feature helps you efficiently locate relevant information quickly and accurately.
+Use **Find** to search within the current database window.
 
-## Search — Find Next
+For full search instructions, see [Finding Entries](<msa-talkdb-manage-pt-filters>).
 
-The **Find Next** option, or pressing the **F3** key, continues the search from the current position. The search will continuously wrap around, meaning it will restart from the beginning if necessary, unless no matches are found. This ensures you don't miss any relevant information during your search.
+## Navigation
+
+* Back to: [Congregations](<msa-database-congregations>)
+* Next: [Speakers](<msa-congdb-manage-speakers>)
