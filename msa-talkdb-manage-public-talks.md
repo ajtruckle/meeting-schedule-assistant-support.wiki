@@ -157,7 +157,7 @@ You can open the [Report Viewer](<msa-tools-report-viewer>) from the **View** me
 
 Use **Find** to search within the current database window.
 
-For full search instructions, see [Finding Entries](<msa-talkdb-manage-pt-filters>).
+For full search instructions, see [Finding Entries](<msa-database-find>).
 
 ## Navigation
 
