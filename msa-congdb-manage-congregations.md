@@ -11,14 +11,14 @@ You can open the **Congregation Manager** by either:
 
 *Figure 37. Congregation Manager window*
 
-The **Congregation Manager** gives you a clear, organised place to maintain all congregation details used throughout Meeting Schedule Assistant. From basic information and meeting times to coordinator notes and speaker assignments, everything is kept together so you can update records quickly and confidently.
+The **Congregation Manager** provides a central place to maintain all congregation details used throughout Meeting Schedule Assistant. From basic information and meeting times to coordinator notes and speaker assignments, everything is kept together so you can update records quickly and confidently.
 
 > [!NOTE]
 > You must supply at least the **congregation name** for it to be added to the database.
 
 ## Congregation List
 
-The **Congregation List** on the left shows all congregations stored in your database. Selecting a congregation updates the details panel on the right, where you can review and edit its information. Use the buttons below the list to add new congregations or remove ones you no longer need.
+The **Congregation List** on the left shows all congregations stored in your database. Selecting a congregation updates the details panel on the right, where you can review and edit its information. Use the buttons below the list to add or remove congregations.
 
 ### Add
 
@@ -26,11 +26,11 @@ Add a new congregation to the database.
 
 ### Delete
 
-Removes the selected congregation from the database.
+Deletes the selected congregation from the database.
 
 ## Details
 
-The **Details** panel shows all stored information for the selected congregation. Here you can update core details, meeting times, history, links, and any notes or memo fields.
+The **Details** panel shows all stored information for the selected congregation. Here you can update congregation details, meeting times, history, hyperlinks, and notes.
 
 ### Congregation
 
@@ -40,8 +40,8 @@ Enter the **name** for the congregation.
 
 Set this option if the selected congregation is **your** local congregation. Only one congregation can be marked as local.
 
-[!IMPORTANT]
-Setting this option correctly is important, as it is used to populate the list of **Away Speakers** on the Weekend Meeting Editor window.
+> [!IMPORTANT]
+> Setting this option correctly is important, as it is used to populate the list of **Away Speakers** on the Weekend Meeting Editor window.
 
 ### Talk Coordinator
 
@@ -49,7 +49,7 @@ Enter the name of the congregation’s **Public Talk Coordinator**.
 
 ### Meeting Day and Time
 
-Select the congregation’s **meeting days** and **start times**. Times are entered in **24‑hour format**. If the congregation’s weekend meeting time varies, use the [Time Changes Manager](<msa-congdb-times-manager>). The weekend time field is disabled when time changes are enabled.
+Select the congregation’s **meeting days** and **start times**. Times are entered in **24‑hour format**. If the congregation's weekend meeting time **changes annually**, use the [Time Changes Manager](<msa-congdb-times-manager>). The weekend time field is disabled while **Time Changes** are enabled.
 
 ### Last Invited
 
@@ -63,7 +63,7 @@ Use this menu button to manage the hyperlink associated with the congregation’
 
 *Figure 38. Location Map menu button*
 
-Once set, clicking the button opens the linked location. If no link is set, the tooltip displays **“Location Map”**.
+Once a hyperlink has been added, clicking the button opens the linked location.
 
 **See also:** [Hyperlinks](<msa-congdb-congregation-links>)
 
@@ -71,13 +71,13 @@ Once set, clicking the button opens the linked location. If no link is set, the 
 
 Use this menu button to manage a general **congregation hyperlink**. You can add, edit, or delete the link. Selecting **Add Hyperlink** opens the Hyperlinks window.
 
-Once set, clicking the button opens the linked page. If no link is set, the tooltip displays **“Congregation Link”**.
+Once a hyperlink has been added, clicking the button opens the linked location.
 
 **See also:** [Hyperlinks](<msa-congdb-congregation-links>)
 
 ### Notes and Memo Information
 
-You can use the note and memo fields to record any additional information about the **congregation** or the **talk coordinator**.
+You can use the notes and memo fields to record any additional information about the **congregation** or the **talk coordinator**.
 
 The descriptive labels used for these fields may vary depending on your configuration. You can customise them in the [Options](<msa-database-options>).
 
@@ -85,7 +85,7 @@ The descriptive labels used for these fields may vary depending on your configur
 
 Use the buttons at the bottom of the window to manage your changes:
 
-* **Apply Changes** — Saves updates to the database. You must apply changes before adding or editing speaker information.
+* **Apply Changes** — Saves updates to the database. You must apply your changes before adding or editing speakers.
 * **Cancel Changes** — Reverts all unsaved edits since the last save.
 * **Close** — Closes the window and prompts you to save any pending changes.
 * **Options** — Opens the Options window, where you can customise various application settings.
@@ -100,11 +100,11 @@ Use the **Speakers** panel to add, edit, or remove public talk [Speakers](<msa-c
 
 *Figure 39. Speakers panel*
 
-You can move a speaker from one congregation to another within the database. When you do this, the **Choose Congregation** window appears, allowing you to select the target congregation. All of the speaker’s talk numbers are transferred automatically.
+You can move a speaker from one congregation to another within the database. When you do this, the **Choose Congregation**The speaker's assigned talk numbers are transferred automatically. All of the speaker’s talk numbers are transferred automatically.
 
 **Note:**
 
-* Duplicate speaker names are not permitted in the target congregation.
+* A speaker with the same name cannot already exist in the target congregation.
 * This option is disabled if you have unsaved changes. Click **Apply Changes** before transferring a speaker.
 
 ### View Menu —Report Viewer
@@ -115,7 +115,7 @@ You can open the [Report Viewer](<msa-tools-report-viewer>) from the **View** me
 
 Use **Find** to search within the current database window.
 
-For full search instructions, see [Finding Entries](<msa-talkdb-manage-pt-filters>).
+For full search instructions, see [Finding Entries](<msa-database-find>).
 
 ## Navigation
 
