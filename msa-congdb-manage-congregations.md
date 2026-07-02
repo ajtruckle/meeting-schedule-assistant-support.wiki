@@ -20,14 +20,6 @@ The **Congregation Manager** provides a central place to maintain all congregati
 
 The **Congregation List** on the left shows all congregations stored in your database. Selecting a congregation updates the details panel on the right, where you can review and edit its information. Use the buttons below the list to add or remove congregations.
 
-### Add
-
-Add a new congregation to the database.
-
-### Delete
-
-Deletes the selected congregation from the database.
-
 ## Details
 
 The **Details** panel shows all stored information for the selected congregation. Here you can update congregation details, meeting times, history, hyperlinks, and notes.
@@ -79,7 +71,7 @@ Once a hyperlink has been added, clicking the button opens the linked location.
 
 You can use the notes and memo fields to record any additional information about the **congregation** or the **talk coordinator**.
 
-The descriptive labels used for these fields may vary depending on your configuration. You can customise them in the [Options](<msa-database-options>).
+The descriptive labels used for these fields may vary depending on your configuration. You can customise them in the database&nbsp; [Options](<msa-database-options>).
 
 ### Window Actions
 
@@ -88,7 +80,7 @@ Use the buttons at the bottom of the window to manage your changes:
 * **Apply Changes** — Saves updates to the database. You must apply your changes before adding or editing speakers.
 * **Cancel Changes** — Reverts all unsaved edits since the last save.
 * **Close** — Closes the window and prompts you to save any pending changes.
-* **Options** — Opens the Options window, where you can customise various application settings.
+* **Options** — Opens the database Options window, where you can customise various application settings.
 
 ## Supporting Tools
 
