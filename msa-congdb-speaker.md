@@ -1,17 +1,19 @@
-# Speakers
+# Speaker
 
 ## How to Access
 
-You can open the **Speakers** window by either:
+You can open the **Speaker** window by either:
 
-* Selecting **Database → Congregations → Manage**, then choosing a speaker and clicking **Edit** (or **Add** to create a new one).
-* Using **Manage Speakers** from the context menu in the **Weekend Meeting Editor**.
+* Selecting **Database → Congregations → Manage**, then choosing a speaker.
+* In the **Weekend Meeting Editor**, clicking the **menu (☰) button next to the Speaker dropdown**, then selecting **Manage**.
+
+Then choose **Add** to create a new speaker or **Edit** to modify an existing one.
 
 ![Screenshot of the Speaker window in Meeting Schedule Assistant, showing sections for speaker details, availability, and assigned public talks.](<lib/MAP\_DLG\_Speaker.png>)
 
 *Figure 40. Speaker window*
 
-The **Speakers** window in the **Congregation Manager** lets you manage each public talk speaker's contact details, availability, and assigned talks.
+The **Speaker** window in the **Congregation Manager** lets you manage a public talk speaker's contact details, availability, and assigned talks.
 
 The window contains three main sections:
 
@@ -31,7 +33,7 @@ This section contains speaker information, including:
 
 ### Ministerial Servant
 
-Enable **Ministerial Servant** if the brother serves in this appointed capacity. The speaker's name appears in dropdown lists using the chosen text colour.
+Enable **Ministerial Servant** if the brother serves in this appointed capacity. In the **Weekend Meeting Editor**, the speaker’s name appears in dropdown lists using the chosen text colour.
 
 **See also:** [Options](<msa-database-options>)
 
@@ -43,7 +45,7 @@ You can record a speaker’s **availability** throughout the year. This is espec
 * Sickness
 * Temporary inactivity
 
-Unavailable speakers appear in dropdown lists using the chosen text colour.
+In the **Weekend Meeting Editor**, unavailable speakers are shown in the speaker dropdown lists using the chosen text colour.
 
 **💡 Tip:** The **Not Available** colour overrides the **Ministerial Servant** colour.
 
@@ -117,6 +119,5 @@ You can open the **Report Viewer** from the **View** menu on this window. The Re
 
 ## Navigation
 
-* Back to: [Congregations](<msa-database-congregations>)
-* Previous: [Congregation Manager](<msa-congdb-manage-congregations>)
+* Back to: [Congregation Manager](<msa-congdb-manage-congregations>)
 * Next: [Hyperlinks](<msa-congdb-congregation-links>)

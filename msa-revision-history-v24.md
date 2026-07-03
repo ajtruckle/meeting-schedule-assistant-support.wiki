@@ -84,8 +84,8 @@
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The Meeting Editor was displaying incorrect [student material information](<mwb-editor-section4#EDIT\_STUDENT\_ASSIGNMENTS>) and would cause the software to silently crash in certain scenarios.
 * ![Image](<lib/IMG\_Bug.png>) It was impossible to **reset** a speakers / publishers **availability** dates. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/96> "target=\"\_blank\""))
 * ![Image](<lib/IMG\_New.png>) The look and feel of the [Availability Dates](<msa-database-publishers#PUBLISHER\_AVAILABILITY>) checklist on the Publishers Database window is now consistent with the one on the **Speakers** window. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/95> "target=\"\_blank\""))
-* ![Image](<lib/IMG\_New.png>) The [Availability Dates](<msa-congdb-manage-speakers#SECTION2>) checklist on the **Speaker** window now functions similarly to the one in the **Publishers Database** window. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/95> "target=\"\_blank\""))
-* ![Image](<lib/IMG\_New.png>) A [Date Range](<msa-congdb-manage-speakers#DATE\_RANGE>) button has been added to the **Speaker** window to simplify managing a brother's availability. It functions the same way as the **Date Range** button in the **Publishers Database** window. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/95> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) The [Availability Dates](<msa-congdb-speaker#SECTION2>) checklist on the **Speaker** window now functions similarly to the one in the **Publishers Database** window. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/95> "target=\"\_blank\""))
+* ![Image](<lib/IMG\_New.png>) A [Date Range](<msa-congdb-speaker#DATE\_RANGE>) button has been added to the **Speaker** window to simplify managing a brother's availability. It functions the same way as the **Date Range** button in the **Publishers Database** window. (GitHub [discussion](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/95> "target=\"\_blank\""))
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.11.0 - 2024 Edition (16.07.2024)
 
@@ -321,7 +321,7 @@
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) The [Import](<mwb-editor-weekend-meeting#IMPORT>) (from [Public Talks](<https://www.publictalksoftware.co.uk/public-talks/> "target=\"\_blank\"") software application) now supports **more than two** away talks.
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The [Import from Database History](<mwb-editor-import-history>) too now includes the additional **Away Talk** information (eg. date).
 * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) The [Meeting Workbook Transfer](<mwb-editor-workbook-transfer>) tool now includes the required **Congregations** database information. Please note that MWT files created with older versions of the software are no longer supported and can't be used.
-* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Changes to **Speakers'** [availability](<msa-congdb-manage-speakers#NOT\_AVAILABLE>) was not getting saved to the **Congregations** database.
+* ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_MWB.png>) Changes to **Speakers'** [availability](<msa-congdb-speaker#NOT\_AVAILABLE>) was not getting saved to the **Congregations** database.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 24.1.0 - 2024 Edition (27.09.2023)
 

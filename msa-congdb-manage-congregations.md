@@ -86,7 +86,7 @@ Use the buttons at the bottom of the window to manage your changes:
 
 ### Managing Speakers
 
-Use the **Speakers** panel to add, edit, or remove public talk [Speakers](<msa-congdb-manage-speakers>) for the selected congregation.
+Use the **Speakers** panel to add, edit, or remove public talk [Speaker](<msa-congdb-speaker>) for the selected congregation.
 
 ![Speakers panel showing the list of speakers for the selected congregation, with options to add, edit, delete, or change congregation.](<lib/DLG\_Congregation\_Speakers.png>)
 
@@ -114,4 +114,4 @@ For full search instructions, see [Finding Entries](<msa-database-find>).
 ## Navigation
 
 * Back to: [Congregations](<msa-database-congregations>)
-* Next: [Speakers](<msa-congdb-manage-speakers>)
+* Next: [Export](<msa-congdb-congregation-export>)

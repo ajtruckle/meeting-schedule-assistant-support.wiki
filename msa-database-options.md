@@ -108,7 +108,7 @@ Sample pop‑up message:
 
 * [Congregation Manager](<msa-congdb-manage-congregations>)
 * [Public Talks Manager](<msa-talkdb-manage-public-talks>)
-* [Speakers Manager](<msa-congdb-manage-speakers>)
+* [Speakers Manager](<msa-congdb-speaker>)
 * [Publishers Manager](<msa-database-publishers>)
 * [Field Service Group Manager](<msa-group-manager>)
 

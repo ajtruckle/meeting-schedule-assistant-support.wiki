@@ -42,9 +42,9 @@ This menu is displayed when you click the **Manage** button:
 
 Here is a brief review of the available actions:
 
-* **Add**: add a new public talk [speaker](<msa-congdb-manage-speakers>) to the congregations database
-* **Edit**: edit an existing public talk [speaker](<msa-congdb-manage-speakers>) in the congregations database
-* **Delete**: delete an existing public talk [speaker](<msa-congdb-manage-speakers>) from the congregations database
+* **Add**: add a new public talk [speaker](<msa-congdb-speaker>) to the congregations database
+* **Edit**: edit an existing public talk [speaker](<msa-congdb-speaker>) in the congregations database
+* **Delete**: delete an existing public talk [speaker](<msa-congdb-speaker>) from the congregations database
 * **Change Congregation**: move the selected speaker from one congregation to another in the database
 
 ![Notes Icon](<lib/IMG\_Note.png>)Use these shortcuts to avoid navigating the [Congregations Database](<mwb-editor-weekend-meeting#CONGREGATIONS\_DATABASE>) menu.
