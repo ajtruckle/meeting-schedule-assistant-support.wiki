@@ -92,7 +92,7 @@ Use the **Speakers** panel to add, edit, or remove public talk [Speaker](<msa-co
 
 *Figure 39. Speakers panel*
 
-You can move a speaker from one congregation to another within the database. When you do this, the **Choose Congregation**The speaker's assigned talk numbers are transferred automatically. All of the speaker’s talk numbers are transferred automatically.
+You can move a speaker from one congregation to another within the database. When you do this, the **Choose Congregation** window is displayed, allowing you to select the target congregation. All of the speaker's assigned talk numbers are transferred automatically.
 
 **Note:**
 
