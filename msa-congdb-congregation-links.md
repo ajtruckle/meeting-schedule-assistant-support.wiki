@@ -16,8 +16,7 @@ Clicking any of these buttons opens the Hyperlinks window for the selected congr
 
 ## Overview
 
-The **Hyperlinks** window allows you to add or edit the hyperlink associated with the selected **congregation** or **speaker**.\
-Hyperlinks can point to files, websites, or email addresses.
+The **Hyperlinks** window allows you to add or edit the hyperlink associated with the selected **congregation** or **speaker**. Hyperlinks can point to files, websites, or email addresses. Use **OK** to save changes or **Cancel** to close without saving.
 
 ![Screenshot of the Hyperlink Setting window showing fields for Type and URL. The type is set to https://, and the URL field contains https://www.publictalksoftware.co.uk/. The Browse button is disabled, and OK and Cancel buttons appear at the bottom.](<lib/DLG\_Hyperlink\_Setting.png>)
 
@@ -41,13 +40,11 @@ Choose the appropriate type depending on the destination you want to link to.
 
 Enter the full URL or file path for the hyperlink.
 
-**💡 Note:** Click **OK** to save the hyperlink to the database.
-
 ### Browse
 
 Use the **Browse** button to navigate to a file on your computer and automatically insert its full path into the URL field.
 
-**💡 Note:** The button is only enabled when the file:// type is selected.
+**💡 Note:** Available only when file:// is selected.
 
 ## How Hyperlinks Can Be Useful
 
@@ -61,13 +58,6 @@ Depending on which hyperlink button you are using (Congregation Link, Location M
 | Email address for a coordinator or speaker | mailto:email@address.com | Contact them directly from the database. |
 | Local files with directions or notes | file://path\_to\_file.doc | Store travel details or background information you already have. |
 
-
-## Window Actions
-
-Use the buttons at the bottom of the window to manage your changes:
-
-* **OK** — Saves the hyperlink and closes the window.
-* **Cancel** — Closes the window without saving (you will be prompted if changes exist).
 
 ## Navigation
 
