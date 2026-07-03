@@ -56,7 +56,9 @@ Open the [Importing Students from CLM Explorer](<msa-publishers-db-import-clm>) 
 
 ## Report Viewer
 
-You can open the [Report Viewer](<msa-tools-report-viewer>) from the **View** menu on this window. The Report Viewer allows you to generate and export Meeting Attendance reports. For full details on available report types and templates, see the **Report Viewer** topic.
+You can open the **Report Viewer** from the **View** menu on this window. The Report Viewer lets you generate, preview, print, and export reports.
+
+**See also: [**Report Viewer](<msa-tools-report-viewer>)
 
 ***
 

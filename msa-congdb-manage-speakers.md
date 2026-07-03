@@ -7,17 +7,17 @@ You can open the **Speakers** window by either:
 * Selecting **Database → Congregations → Manage**, then choosing a speaker and clicking **Edit** (or **Add** to create a new one).
 * Using **Manage Speakers** from the context menu in the **Weekend Meeting Editor**.
 
-![Screenshot of the Speaker window in Meeting Schedule Assistant. The window is divided into three sections: Details for speaker information, Availability for managing dates when the speaker is unavailable, and Talk Numbers for selecting assigned or favourite public talks.](<lib/MAP\_DLG\_Speaker.png>)
+![Screenshot of the Speaker window in Meeting Schedule Assistant, showing sections for speaker details, availability, and assigned public talks.](<lib/MAP\_DLG\_Speaker.png>)
 
 *Figure 40. Speaker window*
 
-The **Speakers** window in the **Congregation Manager** lets you maintain all information for each public talk speaker. You can manage contact details, availability, and assigned talk outlines.
+The **Speakers** window in the **Congregation Manager** lets you manage each public talk speaker's contact details, availability, and assigned talks.
 
 The window is divided into three main sections.
 
 ## Details
 
-Use the left‑hand side to maintain the speaker’s **contact details**, including:
+Use the left-hand side to maintain speaker information, including:
 
 * Name
 * Notes
@@ -27,7 +27,9 @@ Use the left‑hand side to maintain the speaker’s **contact details**, includ
 
 ### Ministerial Servant
 
-Enable **Ministerial Servant** if the brother serves in this appointed capacity. His name will appear in dropdown lists using the configured text colour (see [Options](<msa-database-options>) for details).
+Enable **Ministerial Servant** if the brother serves in this appointed capacity. The speaker's name appears in dropdown lists using the configured text colour.
+
+**See also:** [Options](<msa-database-options>)
 
 ## Availability
 
@@ -47,15 +49,15 @@ Select **Not available at all** to mark the speaker unavailable until you manual
 
 ### Date Range
 
-Use **Date Range** to set availability across multiple weeks. Choose a start and end date and specify whether the speaker is available or unavailable.
+Use **Date Range** to set availability over a range of dates. Choose a start and end date and specify whether the speaker is available or unavailable.
 
 ### Reset
 
-Marks all dates as available.
+Click **Reset** to mark all dates as available.
 
 ## Assigned Talks
 
-Check all the public talks the speaker gives. Each checkbox has three states:
+Check each public talk the speaker is assigned.
 
 * **Checked** — assigned public talk
 * **Intermediate** — favourite public talk
@@ -63,13 +65,13 @@ Check all the public talks the speaker gives. Each checkbox has three states:
 
 ### Jump To
 
-Use **Jump To** to quickly locate talks. As you type, the list highlights the first match. Use the spinner to move to the next or previous match.
+Use **Jump To** to quickly locate talks. As you type, the list highlights the first match. Use the spinner buttons to move to the next or previous match.
 
 ### Update List
 
 You can type talk numbers directly into the text box or paste a comma‑separated list.
 
-![Screenshot of the Update List section in the Speaker window. A text box shows talk numbers entered as “49, 133, \*166, 190,” and a pointer hovers over the Update List button beside it.](<lib/DLG\_Speaker\_UpdateList.png>)
+![Screenshot of the Update List section showing talk numbers entered in the text box and the Update List button.](<lib/DLG\_Speaker\_UpdateList.png>)
 
 *Figure 41. Updating the speaker’s assigned and favourite talk numbers.*
 
@@ -86,7 +88,7 @@ Click **Update List** to synchronise the talk list after editing the text.
 
 #### Validation
 
-The program checks all numbers for validity. Invalid entries (e.g., 1,,5 or 1, xyz) trigger an error message.
+The program checks all numbers for validity. Invalid entries (for example, 1,,5 or 1, xyz) trigger an error message.
 
 ### Window Actions
 
@@ -102,7 +104,9 @@ Use the buttons at the bottom of the window to manage your changes:
 
 ### View Menu — Report Viewer
 
-You can open the [Report Viewer](<msa-tools-report-viewer>) from the **View** menu on this window. The Report Viewer allows you to generate and export Meeting Attendance reports. For full details on available report types and templates, see the **Report Viewer** topic.
+You can open the **Report Viewer** from the **View** menu on this window. The Report Viewer lets you generate, preview, print, and export reports.
+
+**See also: [**Report Viewer](<msa-tools-report-viewer>)
 
 ## Related Topics
 
