@@ -13,11 +13,15 @@ You can open the **Speakers** window by either:
 
 The **Speakers** window in the **Congregation Manager** lets you manage each public talk speaker's contact details, availability, and assigned talks.
 
-The window is divided into three main sections.
+The window contains three main sections:
+
+* **Details** — Speaker information and notes.
+* **Availability** — Dates when the speaker is available or unavailable.
+* **Assigned Talks** — The speaker's assigned and favourite public talks.
 
 ## Details
 
-Use the left-hand side to maintain speaker information, including:
+This section contains speaker information, including:
 
 * Name
 * Notes
@@ -27,7 +31,7 @@ Use the left-hand side to maintain speaker information, including:
 
 ### Ministerial Servant
 
-Enable **Ministerial Servant** if the brother serves in this appointed capacity. The speaker's name appears in dropdown lists using the configured text colour.
+Enable **Ministerial Servant** if the brother serves in this appointed capacity. The speaker's name appears in dropdown lists using the chosen text colour.
 
 **See also:** [Options](<msa-database-options>)
 
@@ -39,7 +43,7 @@ You can record a speaker’s **availability** throughout the year. This is espec
 * Sickness
 * Temporary inactivity
 
-Unavailable speakers appear in dropdown lists using the configured text colour.
+Unavailable speakers appear in dropdown lists using the chosen text colour.
 
 **💡 Tip:** The **Not Available** colour overrides the **Ministerial Servant** colour.
 
@@ -98,7 +102,6 @@ Use the buttons at the bottom of the window to manage your changes:
 * **Apply \& Add** — Saves updates and opens a new blank speaker record for immediate entry.
 * **OK** — Saves updates and closes the window.
 * **Cancel** — Reverts all unsaved edits since the last save and closes the window.
-* **Help** — Opens the help topic for the Speakers window.
 
 ## Supporting Tools
 
