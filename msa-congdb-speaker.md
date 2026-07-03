@@ -4,10 +4,8 @@
 
 You can open the **Speaker** window by either:
 
-* Selecting **Database → Congregations → Manage**, then choosing a speaker.
-* In the **Weekend Meeting Editor**, clicking the **menu (☰) button next to the Speaker dropdown**, then selecting **Manage**.
-
-Then choose **Add** to create a new speaker or **Edit** to modify an existing one.
+* Selecting **Database → Congregations → Manage**, then selecting a congregation and choosing a speaker to **Add** or **Edit**.
+* In the **Weekend Meeting Editor**, clicking the **menu (☰) button next to the Speaker dropdown**, then selecting **Manage**, followed by **Add** or **Edit**.
 
 ![Screenshot of the Speaker window in Meeting Schedule Assistant, showing sections for speaker details, availability, and assigned public talks.](<lib/MAP\_DLG\_Speaker.png>)
 

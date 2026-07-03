@@ -2,7 +2,7 @@
 
 ![Options menu showing commands for Custom Assignments, Settings, Headings, Reminders, Calendar Options, Language, Scrollbars, and Appearance.](<lib/MAP\_MNU\_Options.png>)
 
-*Figure 103. The Options menu.*
+*Figure 105. The Options menu.*
 
 ***
 

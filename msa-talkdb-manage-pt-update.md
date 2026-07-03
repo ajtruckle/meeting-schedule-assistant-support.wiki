@@ -9,11 +9,11 @@
 
 ![Image](<lib/DLG\_PublicTalks\_TalkUpdatesMenuButton.png>)
 
-*Figure 54. Talk Updates menu button*
+*Figure 56. Talk Updates menu button*
 
 ![Submit Update Window](<lib/DLG\_PublicTalks\_SubmitUpdate.png>)
 
-*Figure 55. Submit Update window*
+*Figure 57. Submit Update window*
 
 The **Talk Update** window is used to create or edit an update for a specific public talk outline.
 

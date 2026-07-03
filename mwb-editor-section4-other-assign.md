@@ -17,7 +17,7 @@ This resizable window allows you to assign brothers to handle the part in each l
 
 ![Discussion with Video](<lib/DLG\_DiscussionVideo\_Assign.png>)
 
-*Figure 172. The Discussion with Video window is used to assign brothers to handle the brochure-based video discussion.*
+*Figure 174. The Discussion with Video window is used to assign brothers to handle the brochure-based video discussion.*
 
 ## What Would You say?
 
@@ -31,7 +31,7 @@ it **includes a Part Details section** at the bottom, showing the WWYS theme and
 
 \[screenshot - alt text: What Would You Say? assignment window showing dropdown lists for Main Hall and Auxiliary Classrooms, with a Part Details section at the bottom.\]
 
-*Figure 173. The What Would You Say? window includes a Part Details section showing the WWYS theme and prompts.*
+*Figure 175. The What Would You Say? window includes a Part Details section showing the WWYS theme and prompts.*
 
 ## Making Manual Assignments
 
@@ -59,7 +59,7 @@ The number of times each brother has previously handled this assignment appears 
 
 ![Assignment History panel showing Main Hall and Full History tabs, previous assignment dates, and names highlighted in red to indicate future assignments.](<lib/DLG\_DiscussionVideo\_Assign\_Tabs.png>)
 
-*Figure 174. The Assignment History panel is available in both tabs and shows future assignments in bold text.*
+*Figure 176. The Assignment History panel is available in both tabs and shows future assignments in bold text.*
 
 You can also open the pop‑up [Assignment History](<mwb-editor-section6>) window if you prefer. This feature is currently available only in the Brochure window.
 
