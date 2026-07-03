@@ -1,116 +1,115 @@
 # Speakers
 
-In the [Congregation Manager](<msa-congdb-manage-congregations#MANAGE\_SPEAKERS>) window, you can add a speaker by clicking **Add** or edit an existing speaker by selecting them and clicking **Edit** (or by *double-clicking* their name). Alternatively, you can access the [Manage Speakers](<mwb-editor-weekend-meeting#MANAGE>) option via the context menu in the **Weekend Meeting Editor** window.
+## How to Access
 
-![Manage Speakers menu button](<lib/DLG\_Speakers\_MenuButton.png>)
+You can open the **Speakers** window by either:
 
-***
+* Selecting **Database → Congregations → Manage**, then choosing a speaker and clicking **Edit** (or **Add** to create a new one).
+* Using **Manage Speakers** from the context menu in the **Weekend Meeting Editor**.
 
-![Speaker window](<lib/MAP\_DLG\_Speaker.png>)
+![Screenshot of the Speaker window in Meeting Schedule Assistant. The window is divided into three sections: Details for speaker information, Availability for managing dates when the speaker is unavailable, and Talk Numbers for selecting assigned or favourite public talks.](<lib/MAP\_DLG\_Speaker.png>)
 
-Use this window to maintain all of the information for a specific speaker in the database. The window is split into three parts:
+*Figure 40. Speaker window*
 
-* **Section 1** is for the speaker contact details.
-* **Section 2** is for the speaker availability.
-* **Section 3** is for managing the speakers assigned talk numbers.
+The **Speakers** window in the **Congregation Manager** lets you maintain all information for each public talk speaker. You can manage contact details, availability, and assigned talk outlines.
 
-You must dismiss the window with **OK** in order that your changes get updated in the database\!
+The window is divided into three main sections.
 
-![Notes Icon](<lib/IMG\_Note.png>)Or you can click the drop-down arrow and select **Add...** to automatically save the changes and begin adding another speaker.
+## Details
 
-### Apply
-
-Click **Apply** to save your changes to the database.
-
-![Notes Icon](<lib/IMG\_Note.png>)Click the drop-down arrow and select **Apply \& Add** to automatically save the changes and begin adding another speaker.
-
-### OK
-
-Closes the window and prompts you to saves your changes to the database (if required).
-
-### Cancel
-
-Closes the window without saving anything to the database (but you will be prompted if you have unsaved changes).
-
-## Section 1
-
-Use the left hand side to maintain the **contact details** for the speaker. These include:
+Use the left‑hand side to maintain the speaker’s **contact details**, including:
 
 * Name
 * Notes
-* Memo 1 to 5
+* Memo 1–5
 
-![Note Icon](<lib/IMG\_Note.png>)The memo labels can be customized (as in this screen shot) using the application [Options](<msa-database-options#LABELS>).
+**Note:** Memo labels can be customised using **Options → Labels**.
 
 ### Ministerial Servant
 
-Set the **Ministerial Servant** option if the brother is serving in this appointed capacity. His name will be displayed in the dropdown lists using the specified text colour. See the [Options](<msa-database-options>) help topic for more information.
+Enable **Ministerial Servant** if the brother serves in this appointed capacity. His name will appear in dropdown lists using the configured text colour (see [Options](<msa-database-options>) for details).
 
-## Section 2
+## Availability
 
-You can set the **availability** for any speaker in any congregation. However, this feature is **primarily** designed to help you manage **your own speakers** during the year, as they are not always available for being assigned talks. Possible scenarios:
+You can record a speaker’s **availability** throughout the year. This is especially useful for managing your own congregation’s speakers when they are temporarily unavailable due to:
 
-* Going on holiday.
-* Extended period of sickness.
+* Holidays
+* Sickness
 * Temporary inactivity
 
-You can make note of their circumstances in the Congregations Database using this feature. This feature will make sure you avoid making talk assignments for brothers when they are not available. Simply check the dates as required.
+Unavailable speakers appear in dropdown lists using the configured text colour.
 
-Speakers who are not available on a given date will be displayed in the dropdown lists using the specified text colour. See the [Options](<msa-database-options>) help topic for more information.
+**Note:** The **Not Available** colour overrides the **Ministerial Servant** colour.
 
-![Note Icon](<lib/IMG\_Note.png>)The **Not Available** text colour will supersede the **Ministerial Servant** text colour.
+### Not Available at All
 
-### Not available at all
-
-You can also click **Not available at all**. This will make the speaker temporarily unavailable **until** you uncheck this setting.
+Select **Not available at all** to mark the speaker unavailable until you manually clear the setting.
 
 ### Date Range
 
-Sometimes, you may need to adjust dates across several weeks. To help with this, use the **Date Range** button. It opens a window where you can select the start and end dates, specifying when the someone is available or unavailable.
+Use **Date Range** to set availability across multiple weeks. Choose a start and end date and specify whether the speaker is available or unavailable.
 
 ### Reset
 
-Marks all dates in the list as checked, indicating the speaker's full availability.
+Marks all dates as available.
 
-## Section 3
+## Assigned Talks
 
-Check all the talks that the speaker gives. Note that these checkboxes have three states:
+Check all the public talks the speaker gives. Each checkbox has three states:
 
-* **Checked**\
-assigned public talk
-* **Intermediate**\
-favourite public talk
-* **Unchecked**\
-not assigned
+* **Checked** — assigned public talk
+* **Intermediate** — favourite public talk
+* **Unchecked** — not assigned
 
 ### Jump To
 
-Use the **Jump To** edit box at the top to quickly find talks in the list. As you type, the list automatically highlights the first matching talk. You can use the spinner control to move to the next or previous match in the list.
+Use **Jump To** to quickly locate talks. As you type, the list highlights the first match. Use the spinner to move to the next or previous match.
 
 ### Update List
 
-You can type the available talk numbers directly into the text box for convenience. Alternatively, you may copy and paste a comma-separated list into the text box, but make sure it adheres to the specified syntax rules.
+You can type talk numbers directly into the text box or paste a comma‑separated list.
 
-![Image](<lib/DLG\_Speaker\_UpdateList.png>)
+![Screenshot of the Update List section in the Speaker window. A text box shows talk numbers entered as “49, 133, \*166, 190,” and a pointer hovers over the Update List button beside it.](<lib/DLG\_Speaker\_UpdateList.png>)
+
+*Figure 41. Updating the speaker’s assigned and favourite talk numbers.*
 
 #### Syntax Rules
 
-* Enter talk numbers separated by commas.
-* Talk numbers can be listed in any order.
-* Mark favourite talk numbers with an asterisk (e.g., **1, 5, \*10, 50**).
-* Spaces are optional, so formats like **1,2,3,4,5** are also acceptable.
+* Separate talk numbers with commas
+* Any order is allowed
+* Mark favourites with an asterisk (e.g., 1, 5, \*10, 50)
+* Spaces are optional
 
 #### Updating the List
 
-The **Update List** button is enabled whenever changes are made in the text box.
-
-* To synchronize the talk list, click Update List after editing the text.
+Click **Update List** to synchronise the talk list after editing the text.
 
 #### Validation
 
-* The program verifies all specified talk numbers to ensure they are valid and present in the database.
-* If invalid entries are detected (e.g., **1,,5** or **1, xyz**), an error message will appear to inform you of the issue.
+The program checks all numbers for validity. Invalid entries (e.g., 1,,5 or 1, xyz) trigger an error message.
 
-## View Menu —Report Viewer
+### Window Actions
+
+Use the buttons at the bottom of the window to manage your changes:
+
+* **Apply** — Saves updates to the database without closing the window.
+* **Apply \& Add** — Saves updates and opens a new blank speaker record for immediate entry.
+* **OK** — Saves updates and closes the window.
+* **Cancel** — Reverts all unsaved edits since the last save and closes the window.
+* **Help** — Opens the help topic for the Speakers window.
+
+## Supporting Tools
+
+### View Menu — Report Viewer
 
 You can open the [Report Viewer](<msa-tools-report-viewer>) from the **View** menu on this window. The Report Viewer allows you to generate and export Meeting Attendance reports. For full details on available report types and templates, see the **Report Viewer** topic.
+
+## Related Topics
+
+* [Weekend Meeting Editor](<mwb-editor-weekend-meeting>)
+
+## Navigation
+
+* Back to: [Congregations](<msa-database-congregations>)
+* Previous: [Congregation Manager](<msa-congdb-manage-congregations>)
+* Next: [Hyperlinks](<msa-congdb-congregation-links>)

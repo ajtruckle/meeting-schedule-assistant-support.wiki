@@ -33,4 +33,4 @@ Click the **information symbol** to see the **type** and **material** for the se
 
 ![Spply Yourself to the Field Ministry](<lib/DLG\_StudentAssign.png>)
 
-*Figure 169. The Student Assignments window allows you to select students and assistants for each audience and view the related part details.*
+*Figure 171. The Student Assignments window allows you to select students and assistants for each audience and view the related part details.*

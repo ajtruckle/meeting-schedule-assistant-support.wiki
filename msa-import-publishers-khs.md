@@ -38,7 +38,7 @@ These must match exactly as written in the CSV header.
 
 ![Import menu open, showing Publishers → From KHS.](<lib/IMG\_Import\_Publishers\_KHS.png>)
 
-*Figure 91. Selecting the KHS importer.*
+*Figure 93. Selecting the KHS importer.*
 
 ## Import Steps
 
