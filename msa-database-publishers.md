@@ -58,7 +58,7 @@ Open the [Importing Students from CLM Explorer](<msa-publishers-db-import-clm>) 
 
 You can open the **Report Viewer** from the **View** menu on this window. The Report Viewer lets you generate, preview, print, and export reports.
 
-**See also: [**Report Viewer](<msa-tools-report-viewer>)
+**See also:** [Report Viewer](<msa-tools-report-viewer>)
 
 ***
 

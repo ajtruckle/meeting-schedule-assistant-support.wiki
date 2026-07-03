@@ -30,7 +30,7 @@ To protect against catastrophic data loss, it is recommended that you also creat
 
 This feature is also useful when sharing your data with another person who helps prepare schedules, or when handing over the assignment entirely.
 
-**Tip:** You can also configure Meeting Schedule Assistant to create backups automatically. For details, see [Automatic Backup](<msa-options-automatic-backup>).
+**💡 Tip:** You can also configure Meeting Schedule Assistant to create backups automatically. For details, see [Automatic Backup](<msa-options-automatic-backup>).
 
 ## Progress Monitoring
 

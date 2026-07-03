@@ -23,7 +23,7 @@ Use the left-hand side to maintain speaker information, including:
 * Notes
 * Memo 1–5
 
-**Note:** Memo labels can be customised using **Options → Labels**.
+**💡 Tip:** Memo labels can be customised using **Options → Labels**.
 
 ### Ministerial Servant
 
@@ -41,7 +41,7 @@ You can record a speaker’s **availability** throughout the year. This is espec
 
 Unavailable speakers appear in dropdown lists using the configured text colour.
 
-**Note:** The **Not Available** colour overrides the **Ministerial Servant** colour.
+**💡 Tip:** The **Not Available** colour overrides the **Ministerial Servant** colour.
 
 ### Not Available at All
 
@@ -57,7 +57,7 @@ Click **Reset** to mark all dates as available.
 
 ## Assigned Talks
 
-Check each public talk the speaker is assigned.
+Check each public talk assigned to the speaker.
 
 * **Checked** — assigned public talk
 * **Intermediate** — favourite public talk
@@ -106,7 +106,7 @@ Use the buttons at the bottom of the window to manage your changes:
 
 You can open the **Report Viewer** from the **View** menu on this window. The Report Viewer lets you generate, preview, print, and export reports.
 
-**See also: [**Report Viewer](<msa-tools-report-viewer>)
+**See also:** [Report Viewer](<msa-tools-report-viewer>)
 
 ## Related Topics
 
