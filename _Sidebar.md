@@ -45,7 +45,7 @@
 - [Field Service Group Manager](msa-group-manager)
 - [Meeting Attendance](msa-meeting-attendance)
 - [Special Events](msa-database-special-events)
-- [Reminders](msa-options-reminders)
+- [Reminders](msa-database-reminders)
 - [Find Entries](msa-database-find)
 
 ---

@@ -161,5 +161,5 @@ Set up videoconference details for assemblies and conventions, including connect
 ## Navigation
 
 * Back to: [Database Menu](<msa-database-menu>)
-* Previous: [Reminders](<msa-options-reminders>)
-* Next: [Options](<msa-database-options>)
+* Previous: [Reminders](<msa-database-reminders>)
+* Next: [Database Options](<msa-database-options>)

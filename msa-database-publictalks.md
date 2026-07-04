@@ -39,4 +39,4 @@ The following information is refreshed:
 
 * Back to: [Database Menu](<msa-database-menu>)
 * Previous: [Meeting Attendance](<msa-meeting-attendance>)
-* Next: [Reminders](<msa-options-reminders>)
+* Next: [Reminders](<msa-database-reminders>)

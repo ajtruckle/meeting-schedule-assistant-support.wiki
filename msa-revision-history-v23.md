@@ -8,7 +8,7 @@
   * ![Image](<lib/IMG\_New.png>) You can now press the **Del** key to [delete](<msa-database-special-events#DELETEEVENT>) the selected special event in the **Special Events** manager.
   * ![Image](<lib/IMG\_New.png>) You can now press the **Del** key to [delete](<msa-database-publishers#PUBLISHERS\_LIST>) the selected publisher in the **Publishers Database** manager.
   * ![Image](<lib/IMG\_New.png>) You can now press the **Del** key to **delete** the selected custom assignment in the [Custom Assignments](<msa-options-custom-assign>) manager.
-  * ![Image](<lib/IMG\_New.png>) You can now press the **Del** key to **delete** the selected reminder in the [Reminders](<msa-options-reminders>) window.
+  * ![Image](<lib/IMG\_New.png>) You can now press the **Del** key to **delete** the selected reminder in the [Reminders](<msa-database-reminders>) window.
   * ![Image](<lib/IMG\_New.png>) You can now press the **Del** key to [delete](<mwb-editor-customize-lists#DELETE>) the selected entry in the **Customize Lists** window.
   * Internal: Updated **Google Calendar Interface** NuGet Packages.
   * Internal: Updated **Outlook Calendar Interface** NuGet Packages.

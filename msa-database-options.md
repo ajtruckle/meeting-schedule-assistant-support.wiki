@@ -1,6 +1,6 @@
-# Options
+# Database Options
 
-![Database Options](<lib/DLG\_Database\_Options.png>)
+![The Database Options window showing database settings grouped under Text Colours and Labels. The Text Colours section includes Assigned Text (blue), Favourite Text (red), and Ministerial Servant (blue). The Labels section lists congregation fields such as Address 1, Address 2, Town, County, Postcode, and Notes. A description panel at the bottom explains the selected setting, and OK, Cancel, and Help buttons appear along the bottom.](<lib/DLG\_Database\_Options.png>)
 
 *Figure 80. Database Options window*
 

@@ -48,7 +48,7 @@ Opens the Options window for customising application preferences.
 * [Field Ministry Manager](<msa-field-ministry-manager>)
 * [Field Service Group Manager](<msa-group-manager>)
 * [Public Talks](<msa-database-publictalks>)
-* [Reminders](<msa-options-reminders>)
+* [Reminders](<msa-database-reminders>)
 * [Special Events](<msa-database-special-events>)
 * [Report Viewer](<msa-tools-report-viewer>)
 * [Options](<msa-database-options>)

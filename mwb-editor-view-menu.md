@@ -16,7 +16,7 @@ Toggles the visibility of the [Assignment History](<mwb-editor-section6>) window
 
 ## Reminders
 
-This displays the [Reminders Manager](<msa-options-reminders>) window. Click the link for more information.
+This displays the [Reminders Manager](<msa-database-reminders>) window. Click the link for more information.
 
 ## Quick Summary of Assignments
 

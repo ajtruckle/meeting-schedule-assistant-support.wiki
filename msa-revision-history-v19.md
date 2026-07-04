@@ -133,8 +133,8 @@ This has been done for the benefit of [Monthly Volunteers](<mwb-editor-data-volu
   * Update: Reminders can now be **repeated** (MantisBT: 0000821).
 - &nbsp;
 
-  - Update: [Reminders Manager](<msa-options-reminders>) window with **multi-line** support (MantisBT: 0000822).
-  - Update: Improve reminders [deletion](<msa-options-reminders#POPUP\_DELETE>) with **double confirmation** (MantisBT: 0000823).
+  - Update: [Reminders Manager](<msa-database-reminders>) window with **multi-line** support (MantisBT: 0000822).
+  - Update: Improve reminders [deletion](<msa-database-reminders#POPUP\_DELETE>) with **double confirmation** (MantisBT: 0000823).
   - Partial Translation: **Gujarati**
   - Monthly Workbook Data: **Gujarati**
 

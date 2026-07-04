@@ -79,4 +79,4 @@ If the search value is invalid (for example, no value has been entered), a beep 
 ## Navigation
 
 * Back to: [Database Menu](<msa-database-menu>)
-* Previous: [Options](<msa-database-options>)
+* Previous: [Database Options](<msa-database-options>)
