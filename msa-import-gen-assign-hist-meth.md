@@ -1,6 +1,6 @@
 # Method Abbreviations
 
-The **Method abbreviations** can be split into two categories:
+The **Method Abbreviations** can be split into two categories:
 
 * [Student Items](<msa-import-gen-assign-hist-meth#STUDENT\_ITEMS>)
 * [Talk Items](<msa-import-gen-assign-hist-meth#TALK\_ITEMS>)

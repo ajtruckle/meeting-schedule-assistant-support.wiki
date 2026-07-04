@@ -1,6 +1,6 @@
 # Assignment Schedules
 
-The Assignment Schedules panel provides quick access to creating, opening, and managing schedules in Meeting Schedule Assistant.
+The **Assignment Schedules** panel provides quick access to creating, opening, and managing schedules in Meeting Schedule Assistant.
 
 From here, you can:
 

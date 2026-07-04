@@ -6,7 +6,7 @@
 
 ***
 
-The Database Menu provides access to the main databases and managers used by Meeting Schedule Assistant.
+The **Database Menu** provides access to the main databases and managers used by Meeting Schedule Assistant.
 
 ### Congregations
 

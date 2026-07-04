@@ -6,7 +6,7 @@
 
 ***
 
-The File Menu provides commands for creating and editing schedules, installing templates, and managing program data.
+The **File Menu** provides commands for creating and editing schedules, installing templates, and managing program data.
 
 ### Create Meeting Schedule
 

@@ -1,6 +1,6 @@
 # Reminders
 
-Reminders are a handy way to keep track of things you don’t want to forget while preparing your schedules. Many congregations use them for small but important tasks that need attention at the right moment — not weeks earlier, and not after the deadline has passed. By linking each reminder to a **meeting week**, the software can gently prompt you at just the right time.
+**Reminders** are a handy way to keep track of things you don’t want to forget while preparing your schedules. Many congregations use them for small but important tasks that need attention at the right moment — not weeks earlier, and not after the deadline has passed. By linking each reminder to a **meeting week**, the software can gently prompt you at just the right time.
 
 You can access this feature from:
 

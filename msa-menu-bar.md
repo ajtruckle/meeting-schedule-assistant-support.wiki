@@ -1,6 +1,6 @@
 # Menu Bar
 
-The Menu Bar sits at the top of the application window and provides access to the main features and configuration tools in Meeting Schedule Assistant. It is divided into six menus, each grouping related commands to help you navigate the software efficiently.
+The **Menu Bar** sits at the top of the application window and provides access to the main features and configuration tools in Meeting Schedule Assistant. It is divided into six menus, each grouping related commands to help you navigate the software efficiently.
 
 ## **File**
 

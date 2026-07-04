@@ -4,7 +4,7 @@
 
 *Figure 109. The Settings window showing the General tab.*
 
-The Settings window allows you to configure how Meeting Schedule Assistant behaves across a variety of areas, including schedule formatting, email behaviour, workbook data handling, backups, and update checks.
+The **Settings** window allows you to configure how Meeting Schedule Assistant behaves across a variety of areas, including schedule formatting, email behaviour, workbook data handling, backups, and update checks.
 
 ## **How to Access**
 

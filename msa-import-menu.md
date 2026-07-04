@@ -6,7 +6,7 @@
 
 ***
 
-The Import Menu provides tools for bringing congregation, publisher, and speaker information into Meeting Schedule Assistant from supported external sources.
+The **Import Menu** provides tools for bringing congregation, publisher, and speaker information into Meeting Schedule Assistant from supported external sources.
 
 Importing provides a way to populate or update databases using existing information from other applications.
 
