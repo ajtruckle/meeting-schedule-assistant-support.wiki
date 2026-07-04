@@ -6,7 +6,7 @@
 
 ***
 
-The Options Menu provides access to configuration tools in Meeting Schedule Assistant. These options allow you to customise application behaviour, scheduling preferences, synchronisation, language, and appearance.
+The **Options Menu** provides access to configuration tools in Meeting Schedule Assistant. These options allow you to customise application behaviour, scheduling preferences, synchronisation, language, and appearance.
 
 ### Custom Assignments
 
