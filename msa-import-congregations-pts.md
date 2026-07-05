@@ -37,7 +37,7 @@ You can make a backup using the [Backup Settings](<msa-backup>) feature before r
 
 ![Image](<lib/IMG\_Import\_Congregations\_PTS.png>)
 
-*Figure 91. Selecting the PTS&nbsp; importer.*
+*Figure 92. Selecting the PTS&nbsp; importer.*
 
 ## **Import steps**
 

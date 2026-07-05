@@ -19,7 +19,7 @@ Reminders are often used for tasks such as:
 
 ![Reminders window](<lib/DLG\_Reminders.png>)
 
-*Figure 58. Reminders window — manage reminders linked to meeting weeks.*
+*Figure 59. Reminders window — manage reminders linked to meeting weeks.*
 
 ## **Reminders on the Calendar**
 
@@ -31,7 +31,7 @@ When you select a meeting date in the editor that has a reminder attached, a pop
 
 ![Popup Reminder](<lib/DLG\_Reminders\_Message.png>)
 
-**Figure 59. Popup reminder — displayed when a reminder is linked to the selected meeting week.**
+**Figure 60. Popup reminder — displayed when a reminder is linked to the selected meeting week.**
 
 You can choose to:
 

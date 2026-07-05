@@ -1,63 +1,59 @@
 # Time Changes Manager
 
-You display the **Time Changes Manager** by clicking the **clock symbol** on the [Congregations Database](<msa-database-congregations>) window.
+The **Time Changes Manager** lets you define a congregation's repeating meeting time pattern. This is useful for congregations that share a Kingdom Hall and rotate their weekend meeting time.
 
-![Clock button](<lib/DLG\_TimeManager\_Clock.png>)
-
-***
+Once configured, the application automatically keeps the congregation's meeting time up to date and ensures reports display the correct meeting time for assignments.
 
 ![Time Changes Manager](<lib/DLG\_TimeManager.png>)
 
-In some situations several congregations meet at the same Kingdom Hall. As a result their Weekend meeting time usually changes at the start of the year. The **Time Changes Manager** allows you to set up this information in a straightforward manner.
+Figure 44. The Time Changes Manager window.
 
-The example above shows you how you would set it up for a congregation that has it's current meeting time at 1 PM (which began on 1st January 2023) and then changes every year, firstly to 10 AM , back to 1 PM.
+## How to Access
 
-![Note Icon](<lib/IMG\_Note.png>)Setting this up is a **one-off process**. Thereafter the application will **automatically** keep the time change details up-to-date. Unless of-course you need to adjust the pattern with the times themselves.
+You can open the **Time Changes Manager** from the **Congregations Database** window by clicking the **clock** button next to the congregation's meeting time.
 
-## The Benefits
+## Congregation Always Meets at the Same Time
 
-Imagine that you have arranged some Away talks to a particular congregation, let us say in December and January of the next year. If that congregation **changes time** on 1st January, then when you create your Away talk assignments, they would show only the current time that you had. The application would not know that the times should have changed on 1st January. By using the **Time Changes Manager** you can make your reports more intelligent and they will thus show the **correct times**.
+Enable this option if the congregation no longer rotates its meeting time.
 
-![Note Icon](<lib/IMG\_Note.png>)To learn more about the features of this window, glance down the table below or highlight the control you are interested in by clicking on the screenshot above.
+When selected, the **Meeting Time** field on the **Congregations** window becomes available again because the **Time Changes Manager** is no longer managing the meeting time.
 
-***
+## Number of Time Changes
 
-## Congregation always meets at the same time. No time changes.
+Select how many different meeting times the congregation cycles through. You can choose between **2** and **5** meeting times.
 
-Check this option if a congregation **no longer** changes their meeting times. Then close the window by pressing **OK** and you will see the usual [Meeting Time](<msa-congdb-manage-congregations#MEETING\_TIME>) control is now enabled again. This is because the Time Changes Manager is no longer in control.
+Additional controls are enabled as required.
 
-## Number of time changes
+For example, if the congregation alternates between **10:00** and **14:00**, select **2**.
 
-Use this dropdown list to select **how often** this congregation alters the meeting time. The default value is 2, but you can choose from 2 to 5 time changes. As you change this setting, the remaining controls will get enabled accordingly.
+## Current Meeting Time
 
-For example, if this congregation meets at 10 AM this year, and then 2 PM next year, that means there are two time changes.
+Displays the congregation's current meeting time in **24-hour format**. This value matches the **Meeting Time** shown on the **Congregations** window.
 
-## Current meeting time is
+Once the time change pattern has been configured, the application updates this value automatically.
 
-This represents the **current meeting time** for this congregation. This value is the same value as will be displayed on the [Congregation](<msa-congdb-manage-congregations#MEETING\_TIME>) window. It is in **24 hour** format.
+## Current Meeting Time Valid From
 
-For example, if this congregation is currently meeting at 10 AM, then enter the time as 10:00.
+Select the date from which the current meeting time became effective.
 
-![Note Icon](<lib/IMG\_Note.png>)Once set, the program will automatically keep it up-to-date for you.
+The application uses this date to calculate future meeting time changes. Once configured, this value is updated automatically.
 
-## Current meeting time date is valid from
+## Time Change Information
 
-This represents the date when the meeting time **last changed**. It is important that you enter the correct date here because this date is used in working out when the next time change will occur.
+Define each meeting time in the cycle. The number of rows displayed depends on the number of meeting times you selected.
 
-Usually a congregation changes the time annually on 1st January. It is best to confirm with the respective Public Talk Coordinator.
+![Time Changes pattern](<lib/DLG\_TimeManager\_ChangeList.png>)
 
-![Note Icon](<lib/IMG\_Note.png>)Once set, the program will automatically keep it up-to-date for you.
+For each meeting time:
 
-## Time change information
+* Specify the number of **months** until the next meeting time.
+* Enter the meeting time in **24-hour format**.
 
-These controls allow to set up all the meeting time changes information. The number of controls that are enabled depends upon [how many](<msa-congdb-times-manager#NUMBER\_TIME\_CHANGES>) time changes you have selected, which will be between 2 and 5.
+Each change is relative to the previous one. For example, if the interval is **12 months**, the next meeting time takes effect one year later.
 
-![Time Changes pattern](<lib/DLG\_TimeManager\_ChangeList.jpg>)
+The application automatically maintains the sequence as each meeting time change occurs.
 
-Just work down the table, from top to bottom, selecting how many months it will be to the next meeting time change. You can choose from **1 to 36 months**. The default is 12.
+## Navigation
 
-Then enter what the meeting time will change to. The time is specified in **24 hour** format. Then proceed to the next time change.
-
-Understand that each time change is **relative** to the **previous** time change. So in this example, time change 2 occurs 12 months after time change 1.
-
-![Note Icon](<lib/IMG\_Note.png>)Once set, the program will automatically keep it up-to-date for you. This will mean that whenever the date for changing a congregation's meeting time arrives, the application will alter the order of the time changes accordingly.
+* Back to: [Congregation Manager](<msa-congdb-manage-congregations>)
+* Previous: [Hyperlinks](<msa-congdb-congregation-links>)
