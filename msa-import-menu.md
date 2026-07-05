@@ -1,14 +1,12 @@
 # Import Menu
 
-![Screenshot of the Import menu in Meeting Schedule Assistant. The menu lists four items with icons: Congregations, Publishers, Speakers, and About importing data…. The first three items have right‑pointing arrows indicating submenus, and the last item includes a blue question‑mark icon representing help or information.](<lib/MAP\_MNU\_Import.png>)
-
-*Figure 88. The Import menu.*
-
-***
-
 The **Import Menu** provides tools for bringing congregation, publisher, and speaker information into Meeting Schedule Assistant from supported external sources.
 
 Importing provides a way to populate or update databases using existing information from other applications.
+
+![Screenshot of the Import menu in Meeting Schedule Assistant. The menu lists four items with icons: Congregations, Publishers, Speakers, and About importing data…. The first three items have right‑pointing arrows indicating submenus, and the last item includes a blue question‑mark icon representing help or information.](<lib/MAP\_MNU\_Import.png>)
+
+*Figure 88. The Import menu.*
 
 ### Congregation Importers
 

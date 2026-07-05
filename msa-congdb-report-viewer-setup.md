@@ -1,18 +1,18 @@
 # Setup - Congregations
 
-## How to Access
-
-You can open the Congregations Setup window from:
-
-* **Report Viewer → Setup** (when the Congregations tab is selected)
+The **Setup** window lets you configure how the **Congregation Database Report** is generated. Depending on the selected report mode, you can choose which congregations or talk numbers are included, control the sort order, and configure date formatting.
 
 ![Congregation database report setup window](<lib/MAP\_DLG\_CongDB\_Setup.png>)
 
 *Figure 27. Congregation Database Report Setup window*
 
-The **Setup** window lets you configure how the **Congregation Database Report** is generated. Depending on the selected report mode, you can choose which congregations or talk numbers are included, control the sort order, and configure date formatting.
-
 ⚠️ **Important:** Click **OK** to save and apply your changes. Clicking **Cancel** discards them.
+
+## How to Access
+
+You can open the Congregations Setup window from:
+
+* **Report Viewer → Setup** (when the Congregations tab is selected)
 
 ## Report Mode
 

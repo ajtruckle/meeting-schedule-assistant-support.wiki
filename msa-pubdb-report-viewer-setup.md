@@ -1,18 +1,18 @@
 # Setup - Publishers
 
-## How to Access
-
-You can open the Publishers Setup window from:
-
-* **Report Viewer → Setup** (when the Publishers tab is selected)
+This window lets you configure how the **Publisher – Full History (Midweek Meeting)** report is generated. Your selections determine which publishers are included and how the report is presented.
 
 ![Screengrab of the publishers setup window](<lib/MAP\_DLG\_PublisherDB\_Setup.png>)
 
 *Figure 28. Publishers Database Report Setup window*
 
-This window lets you configure how the **Publisher – Full History (Midweek Meeting)** report is generated. Your selections determine which publishers are included and how the report is presented.
-
 ⚠️ **Important:** Click **OK** to save and apply your changes. Clicking **Cancel** discards them.
+
+## How to Access
+
+You can open the Publishers Setup window from:
+
+* **Report Viewer → Setup** (when the Publishers tab is selected)
 
 ## Gender Filter
 

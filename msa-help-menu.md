@@ -1,12 +1,10 @@
 # Help Menu
 
+The Help Menu provides access to information, support resources, update tools, and useful links that help you keep Meeting Schedule Assistant running smoothly.
+
 ![Help menu showing options for Help, About Meeting Schedule Assistant, Check for Latest Schedule Information, Check for Update, Subscribe to the Newsletter, Write a User Review, Start Live Chat, and the Support submenu.](<lib/MNU\_MSA\_Help.png>)
 
 *Figure 157. The Help menu.*
-
-***
-
-The Help Menu provides access to information, support resources, update tools, and useful links that help you keep Meeting Schedule Assistant running smoothly.
 
 ### About
 

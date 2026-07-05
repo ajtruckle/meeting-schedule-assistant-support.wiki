@@ -1,10 +1,10 @@
 # Report Viewer
 
+The **Report Viewer** displays your selected report in a preview area. You can choose different templates, import new styles, and print or export the report.
+
 ![Report Viewer window](<lib/MAP\_DLG\_ReportViewer.png>)
 
 *Figure 25. Report Viewer with the Congregations tab selected.*
-
-The **Report Viewer** displays your selected report in a preview area. You can choose different templates, import new styles, and print or export the report.
 
 ## How to Access
 
@@ -21,9 +21,7 @@ You can open the Report Viewer from the following locations:
   * Weekend Meeting Editor
   * Meeting Attendance
 
-## **Using the Report Viewer**
-
-### **Style**
+## **Style**
 
 Use the **Style** dropdown list to select the report template you want to use.
 
@@ -35,7 +33,7 @@ Use the **Style** dropdown list to select the report template you want to use.
 | **AttendDB** | Templates for [Meeting Attendance](<msa-meeting-attendance>) reports. |
 
 
-### **Import**
+## **Import**
 
 Click **Import** to select one or more **CSS**, **XSL**, or **ZIP** template files.
 
@@ -44,13 +42,13 @@ Click **Import** to select one or more **CSS**, **XSL**, or **ZIP** template fil
 
 ⚠️ *Importing third‑party templates is at your own risk. This topic does not cover writing custom XSL templates.*
 
-### Setup
+## Setup
 
 Use the **Setup** button to choose which information appears in the report. The options available depend on the selected report type.
 
 For detailed configuration instructions, see the Setup topics listed in the **Related Topics** section below.
 
-### **Print**
+## **Print**
 
 Displays the familiar **Microsoft Edge Print** interface, allowing you to print the report or save it as a PDF.
 

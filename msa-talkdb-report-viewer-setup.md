@@ -1,18 +1,18 @@
 # Setup - Public Talks
 
-## How to Access
-
-You can open the Public Talks Setup window from:
-
-* **Report Viewer → Setup** (when the Public Talks tab is selected)
+This window lets you configure how the **Public Talks Database Report** is generated. Your selections determine which talks are included and how the report is presented.
 
 ![Public Talks database report setup window](<lib/MAP\_DLG\_TalkDB\_Setup.png>)
 
 *Figure 30. Public Talks Database Report Setup window*
 
-This window lets you configure how the **Public Talks Database Report** is generated. Your selections determine which talks are included and how the report is presented.
-
 ⚠️ **Important:** Click **OK** to save and apply your changes. Clicking **Cancel** discards them.
+
+## How to Access
+
+You can open the Public Talks Setup window from:
+
+* **Report Viewer → Setup** (when the Public Talks tab is selected)
 
 ## Report Mode
 

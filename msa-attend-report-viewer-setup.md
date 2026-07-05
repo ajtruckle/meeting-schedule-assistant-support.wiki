@@ -1,18 +1,18 @@
 # Setup - Meeting Attendance
 
-## How to Access
-
-You can open the Meeting Attendance Setup window from:
-
-* **Report Viewer → Setup** (when the Meeting Attendance tab is selected)
+This window lets you choose how the **Meeting Attendance** report is generated. Your selections determine the reporting period, how averages are calculated, and how dates appear in the final output.
 
 ![Image](<lib/MAP\_DLG\_AttendDB\_Setup.png>)
 
 *Figure 34. Meeting Attendance Report Setup window*
 
-This window lets you choose how the **Meeting Attendance** report is generated. Your selections determine the reporting period, how averages are calculated, and how dates appear in the final output.
-
 ⚠️ **Important:** Click **OK** to save and apply your changes. Clicking **Cancel** discards them.
+
+## How to Access
+
+You can open the Meeting Attendance Setup window from:
+
+* **Report Viewer → Setup** (when the Meeting Attendance tab is selected)
 
 ## Built-in Reports
 
