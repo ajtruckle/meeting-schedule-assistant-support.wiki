@@ -1,6 +1,6 @@
 # Export
 
-The **Export Congregations** tool allows you to select and export congregation data with ease. Here's how to use it:
+The **Export Congregations** tool lets you select one or more congregations to include in an export.
 
 ![Export Congregations window showing a list of congregations with checkboxes, buttons to select the local congregation, check or uncheck all, and options to confirm, cancel, or open help.](<lib/IMG\_Export\_Congregations.png>)
 
@@ -8,7 +8,9 @@ The **Export Congregations** tool allows you to select and export congregation d
 
 ## How to Access
 
-Click [Export](<msa-database-congregations#EXPORT>) on the [Congregations Database](<msa-database-congregations>) menu.
+You can open the **Export Congregations** window from:
+
+* *Database* → *Congregations* → *Export*.
 
 ## Select Congregations
 
@@ -16,27 +18,23 @@ A list of available congregations is displayed with checkboxes.
 
 By default, all congregations are selected.
 
-To include or exclude a congregation, click the checkbox next to its name.
+Clear or select the checkbox next to a congregation to exclude or include it in the export.
 
 ## Local Congregation
 
-This button will automatically select your [local](<msa-congdb-manage-congregations#LOCAL>) congregation.
+Click Local Congregation to automatically select your [local](<msa-congdb-manage-congregations#LOCAL>) congregation.
 
 ## Check All / Uncheck All
 
-Use the "Check all" button to quickly select all congregations in the list.
+Use **Check All** to select every congregation.
 
-Use the "Uncheck all" button to deselect all congregations.
+Use **Uncheck All** to clear every selection.
 
 ## Confirm or Cancel
 
-Click "OK" to proceed with exporting the selected congregations.
+Click **OK** to proceed with exporting the selected congregations.
 
-Click "Cancel" to exit the tool without making any changes.
-
-## Help
-
-Click the "Help" button to access this help topic and get assistance with using the Export Congregations tool.
+Click **Cancel** to close the window without exporting any data.
 
 By using this tool, you can ensure that only the necessary congregations' data is exported.
 
