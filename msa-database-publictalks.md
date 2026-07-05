@@ -6,7 +6,7 @@ The **Public Talks** menu provides access to tools for managing and updating the
 
 ![Screenshot showing the Database menu open in Meeting Schedule Assistant. The Public Talks submenu is highlighted, displaying two options: Manage and Update.](<lib/MNU\_TalkDB.png>)
 
-*Figure 53. Public Talks menu*
+*Figure 54. Public Talks menu*
 
 ## Manage
 
