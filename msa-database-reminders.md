@@ -1,25 +1,25 @@
 # Reminders
 
-**Reminders** are a handy way to keep track of things you don’t want to forget while preparing your schedules. Many congregations use them for small but important tasks that need attention at the right moment — not weeks earlier, and not after the deadline has passed. By linking each reminder to a **meeting week**, the software can gently prompt you at just the right time.
+**Reminders** help you keep track of small tasks that need attention during specific meeting weeks. By linking each reminder to a week, the software can prompt you at the right time.
 
-You can access this feature from:
+The **Reminders window** shows all reminders for upcoming weeks, and you can **add**, **edit**, or **delete** them as needed.
 
-* **Database — Reminders**
+Common uses include:
 
-## Reminders Window
-
-The **Reminders Window** lists all reminders currently associated with meeting weeks. From here, you can **add**, **edit**, or **delete** reminders as needed.
-
-Reminders are often used for tasks such as:
-
-* **Monthly Congregation Accounts**
-* **Announcements** that need to be made on a specific week
-* **Assembly or Convention preparation** (e.g., review, travel, or assignment planning)
-* **Branch‑requested reminders** that must be made before a particular event
+* **Monthly Accounts**
+* **Announcements** for a particular week
+* **Assembly or Convention preparation**
+* **Branch‑requested reminders**
 
 ![Reminders window](<lib/DLG\_Reminders.png>)
 
 *Figure 61. Reminders window — manage reminders linked to meeting weeks.*
+
+## How to Access
+
+You can access this feature from:
+
+* **Database — Reminders**
 
 ## **Reminders on the Calendar**
 

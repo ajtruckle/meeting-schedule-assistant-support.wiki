@@ -1,8 +1,6 @@
 # Toolbar
 
-The toolbar offers convenient shortcuts to many of the most frequently used features in Meeting Schedule Assistant. Each button opens a specific tool or manager, helping you move quickly between different areas of the application.
-
-## Main Toolbar
+The **toolbar** offers convenient shortcuts to many of the most frequently used features in Meeting Schedule Assistant. Each button opens a specific tool or manager, helping you move quickly between different areas of the application.
 
 ![Example: The toolbar showing shortcuts to commonly used features.](<lib/DLG\_MSA\_Toolbar.png>)
 

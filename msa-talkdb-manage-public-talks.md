@@ -1,17 +1,17 @@
 # Public Talk Manager
 
+This window allows you to view, update, and maintain all public talk outlines, along with congregation‑specific history and speaker information.
+
+![Window showing the Public Talks Database Manager with a list of talk outlines, category filter, and details panel displaying talk history and speaker information.](<lib/MAP\_DLG\_TalkDB\_Manage.png>)
+
+*Figure 56. Public Talks Manager window*
+
 ## How to Access
 
 You can open the **Public Talks Manager** by either:
 
 * Selecting **Database \> Public Talks \> Manage**.
 * Clicking the **Public Talks** button on the toolbar.
-
-![Window showing the Public Talks Database Manager with a list of talk outlines, category filter, and details panel displaying talk history and speaker information.](<lib/MAP\_DLG\_TalkDB\_Manage.png>)
-
-*Figure 56. Public Talks Manager window*
-
-This window allows you to view, update, and maintain all public talk outlines, along with congregation‑specific history and speaker information.
 
 ## Public Talks List
 

@@ -1,20 +1,22 @@
 # Special Events
 
-## How to Access
+The **Special Events** window lets you manage special meetings and events throughout the year. When you create a schedule, Meeting Schedule Assistant automatically includes any events that fall within the selected date range.
 
-* **Database → Special Events**
-* **Toolbar → Special Events**
+Special events are stored in your database and are included when you back up or restore your data.
 
 ![Special Events Window Image Map](<lib/MAP\_Events.png>)
 
 *Figure 63. Special Events Manager window*
 
-The **Special Events** window lets you manage special meetings and events throughout the year. When you create a schedule, Meeting Schedule Assistant automatically includes any events that fall within the selected date range.
-
-Special events are stored in your database and are included when you back up or restore your data.
-
 💡 **Note:** Past events are automatically excluded to keep the file size small.\
 Changes are only saved permanently when you press **OK** or **Close**.
+
+## How to Access
+
+You can access this feature from:
+
+* **Database → Special Events**
+* **Toolbar → Special Events**
 
 ## Add Event
 

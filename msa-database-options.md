@@ -1,10 +1,10 @@
 # Database Options
 
+The **Database Options** window allows you to fine‑tune how Meeting Schedule Assistant handles congregation‑related data.
+
 ![The Database Options window showing database settings grouped under Text Colours and Labels. The Text Colours section includes Assigned Text (blue), Favourite Text (red), and Ministerial Servant (blue). The Labels section lists congregation fields such as Address 1, Address 2, Town, County, Postcode, and Notes. A description panel at the bottom explains the selected setting, and OK, Cancel, and Help buttons appear along the bottom.](<lib/DLG\_Database\_Options.png>)
 
 *Figure 83. Database Options window*
-
-The **Database Options** window allows you to fine‑tune how Meeting Schedule Assistant handles congregation‑related data.
 
 ## **How to Access**
 

@@ -1,10 +1,10 @@
 # Meeting Attendance
 
+The **Meeting Attendance** window makes it easy to record, review, and report attendance figures for your congregation’s meetings. It provides a clear calendar‑based layout, automatic totals, and seamless integration with reports.
+
 ![The Meeting Attendance window showing the calendar and attendance entry fields.](<lib/DLG\_Meeting\_Attendance.png>)
 
 *Figure 52. Meeting Attendance window.*
-
-The **Meeting Attendance** window makes it easy to record, review, and report attendance figures for your congregation’s meetings. It provides a clear calendar‑based layout, automatic totals, and seamless integration with reports.
 
 ## **How to Access**
 

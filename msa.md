@@ -1,14 +1,14 @@
 # Using Meeting Schedule Assistant
 
-![Meeting Schedule Assistant window](<lib/DLG\_MSA\_OVERVIEW.png>)
-
-Figure 3. The main window showing the eight numbered sections.
-
-The main application window is fully resizable and organised into eight key sections, each providing access to different features of Meeting Schedule Assistant. These sections help you navigate schedules, manage congregation data, configure settings, and stay up to date with news and reminders.
+The main application window is fully resizeable and organised into eight key sections, each providing access to different features of Meeting Schedule Assistant. These sections help you navigate schedules, manage congregation data, configure settings, and stay up to date with news and reminders.
 
 This guide walks through seven key areas of Meeting Schedule Assistant, from the Menu Bar to the Week Overview.
 
 You can explore each area in more detail using the links below:
+
+![Meeting Schedule Assistant window](<lib/DLG\_MSA\_OVERVIEW.png>)
+
+*Figure 3. The main window showing the eight numbered sections.*
 
 ## Section 1 — Menu Bar
 

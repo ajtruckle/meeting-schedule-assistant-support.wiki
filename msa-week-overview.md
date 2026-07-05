@@ -10,7 +10,7 @@ The **Week Overview** panel combines navigation controls and a summary of meetin
 
 The panel lists midweek and weekend meeting assignments for the selected week, including dates, times, and assigned brothers. This data is sourced from the **Assignment History** database and provides a convenient snapshot of the congregation’s schedule without opening the Meeting Editor.
 
-![Summary Panel](<lib/DLG\_MSA\_SummaryPanel.png>)
+![A window showing a week overview for June 29 – July 5. It lists midweek and weekend meeting assignments with names beside each role, plus attendance figures for in‑person and online meetings. The layout uses a two‑column grid labelled Property and Value, with collapsible sections for each meeting type.](<lib/DLG\_MSA\_SummaryPanel.png>)
 
 *Figure 14. The Week Overview panel.*
 
@@ -31,7 +31,7 @@ If a special event affects the congregation’s schedule — such as a Circuit A
 
 You can update the **Meeting Attendance** for each meeting directly from the Week Overview panel. This allows you to keep attendance records current without opening the [Meeting Attendance](<msa-meeting-attendance>) manager.
 
-![Updating the meeting attendance from within the week overview panel](<lib/DLG\_WeekOverview\_UpdateMeetingAttendance.png>)
+![A week overview window for June 29 – July 5 showing meeting roles and attendance totals.](<lib/DLG\_WeekOverview\_UpdateMeetingAttendance.png>)
 
 *Figure 15. Editable attendance fields in the Week Overview panel.*
 

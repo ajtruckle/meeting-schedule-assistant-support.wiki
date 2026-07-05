@@ -1,17 +1,19 @@
 # Videoconferencing
 
-## How to Access
+On occasion, congregation meetings may be replaced by special videoconference events, such as Circuit Assemblies or Regional Conventions. The Videoconferencing window lets you configure the text and image displayed for these events.
 
-* Special Events → Videoconferencing
-* Meeting Editor → Special Events → Edit Videoconferencing Info
+The window is divided into two panels. The left panel lists the **event details** such as text fields and type selection. The right panel contains the **image settings**, where you can select and preview the image displayed on the schedule.
 
 ![Videoconference dialog for configuring a recorded or live videoconference, custom text, and an optional display image with preview and size controls.](<lib/MAP\_DLG\_VideoConf\_Window.jpg>)
 
 *Figure 79. Videoconferencing window*
 
-On occasion, congregation meetings may be replaced by special videoconference events, such as Circuit Assemblies or Regional Conventions. The Videoconferencing window lets you configure the text and image displayed for these events.
+## How to Access
 
-The window is divided into two panels. The left panel lists the **event details** such as text fields and type selection. The right panel contains the **image settings**, where you can select and preview the image displayed on the schedule.
+You can access this feature from:
+
+* Special Events → Videoconferencing
+* Meeting Editor → Special Events → Edit Videoconferencing Info
 
 ## Videoconference Type
 

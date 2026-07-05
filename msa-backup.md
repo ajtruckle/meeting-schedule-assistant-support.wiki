@@ -2,6 +2,8 @@
 
 Regularly creating a backup is strongly encouraged. In the event of a computer failure or other data loss, you can restore your entire Meeting Schedule Assistant environment with a single click.
 
+## How to Access
+
 You can access this feature from:
 
 * **File — Backup**

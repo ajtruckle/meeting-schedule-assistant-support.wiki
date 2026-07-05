@@ -1,17 +1,17 @@
 # Finding Entries
 
+Use the **Find** window to search for information in the currently open database window. Search for **text**, **numbers**, or **dates** to quickly locate the information you need.
+
+![Find window](<lib/DLG\_Database\_Find.png>)
+
+*Figure 88. Find window*
+
 ## How to Access
 
 In a database manager, open the **Find** window by:
 
 * Search → Find
 * Press **Ctrl+F**
-
-![Find window](<lib/DLG\_Database\_Find.png>)
-
-*Figure 88. Find window*
-
-Use the **Find** window to search for information in the currently open database window. Search for **text**, **numbers**, or **dates** to quickly locate the information you need.
 
 ## Search Criteria
 

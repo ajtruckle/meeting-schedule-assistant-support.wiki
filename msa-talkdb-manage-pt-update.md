@@ -1,5 +1,11 @@
 # Submitting Talk Updates
 
+The **Talk Update** window is used to create or edit an update for a specific public talk outline.
+
+![Submit Update Window](<lib/DLG\_PublicTalks\_SubmitUpdate.png>)
+
+*Figure 59. Submit Update window*
+
 ## How to Access
 
 * Double‑click a talk in the list
@@ -9,13 +15,7 @@
 
 ![Image](<lib/DLG\_PublicTalks\_TalkUpdatesMenuButton.png>)
 
-*Figure 59. Talk Updates menu button*
-
-![Submit Update Window](<lib/DLG\_PublicTalks\_SubmitUpdate.png>)
-
-*Figure 60. Submit Update window*
-
-The **Talk Update** window is used to create or edit an update for a specific public talk outline.
+*Figure 60. Talk Updates menu button*
 
 > [!NOTE]
 > Updates remain pending until you send them using **Talk Updates → Send Pending Updates…**.

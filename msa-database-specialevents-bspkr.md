@@ -1,17 +1,19 @@
 # Bethel Speaker Service Talk
 
-## How to Access
+From time to time, congregations receive a **Bethel Speaker** visit. The speaker may join the congregation for ministry and weekend meetings, or occasionally by videoconference. The **Bethel Speaker Service Talk** window lets you enter speaker information, assignments, and song details for these visits.
 
-* Special Events → Bethel Speaker Service Talk
-* Meeting Editor → Special Events → Edit Bethel Speaker Service Talk Info
+The window is divided into two parts: the upper section lists the assignments, and the lower section contains the Bethel Speaker details.
 
 ![Bethel Speaker Service Talk popup window](<lib/MAP\_DLG\_BethelSpeaker\_Window.png>)
 
 *Figure 72. Bethel Speaker Service Talk window*
 
-From time to time, congregations receive a **Bethel Speaker** visit. The speaker may join the congregation for ministry and weekend meetings, or occasionally by videoconference. The **Bethel Speaker Service Talk** window lets you enter speaker information, assignments, and song details for these visits.
+## How to Access
 
-The window is divided into two parts: the upper section lists the assignments, and the lower section contains the Bethel Speaker details.
+You can access this feature from:
+
+* Special Events → Bethel Speaker Service Talk
+* Meeting Editor → Special Events → Edit Bethel Speaker Service Talk Info
 
 ## Assignments
 

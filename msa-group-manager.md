@@ -1,5 +1,11 @@
 # Field Service Group Manager
 
+The **Field Service Group Manager** allows you to organise and maintain your congregation’s field service groups. You can create new groups, assign publishers, and designate a Group Overseer and Assistant. This tool provides a clear, structured interface that makes managing group arrangements straightforward and efficient.
+
+![Field Service Group Manager](<lib/DLG\_GroupManager.png>)
+
+*Figure 48. Field Service Group Manager window*
+
 ## **How to Access**
 
 You can **access this feature** in any of the following ways:
@@ -7,12 +13,6 @@ You can **access this feature** in any of the following ways:
 * **Database → Field Service Group Manager**
 * **Publishers Database → Manage**
 * **Toolbar → Field Service Group Manager**
-
-![Field Service Group Manager](<lib/DLG\_GroupManager.png>)
-
-*Figure 48. Field Service Group Manager window*
-
-The **Field Service Group Manager** allows you to organise and maintain your congregation’s field service groups. You can create new groups, assign publishers, and designate a Group Overseer and Assistant. This tool provides a clear, structured interface that makes managing group arrangements straightforward and efficient.
 
 ## **Using the Field Service Group Manager**
 

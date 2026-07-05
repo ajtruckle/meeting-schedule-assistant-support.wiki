@@ -1,17 +1,19 @@
 # Memorial
 
-## How to Access
+Each year, congregations gather to commemorate the death of Jesus. The Memorial window lets you record the assignments, speaker details, prayers, songs, and image information for the Memorial event.
 
-* Special Events → Memorial
-* Meeting Editor → Special Events → Edit Memorial Info
+The window is divided into two panels. The left panel contains the event details, including assignments, prayers, songs, and text fields. The right panel contains the image settings, where you can select and preview the image displayed on the schedule.
 
 ![Memorial popup information window](<lib/MAP\_Memorial\_Window.png>)
 
 *Figure 75. Memorial window*
 
-Each year, congregations gather to commemorate the death of Jesus. The Memorial window lets you record the assignments, speaker details, prayers, songs, and image information for the Memorial event.
+## How to Access
 
-The window is divided into two panels. The left panel contains the event details, including assignments, prayers, songs, and text fields. The right panel contains the image settings, where you can select and preview the image displayed on the schedule.
+You can access this feature from:
+
+* Special Events → Memorial
+* Meeting Editor → Special Events → Edit Memorial Info
 
 ## Assignments
 

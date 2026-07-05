@@ -1,23 +1,19 @@
 # Restore
 
-Restoring a backup allows you to return your entire Meeting Schedule Assistant environment to a previously saved state. This is useful after a computer failure, data loss, or when transferring the assignment to another brother.
+Restoring a backup lets you return your entire Meeting Schedule Assistant environment to a previously saved state. This is helpful after a computer issue, data loss, or when passing the assignment to another brother.
+
+The **Restore** window displays your available backups in **descending date order**, so the most recent one always appears first.
+
+![Restore Settings window showing the Backup History list with multiple ZIP files sorted by date and time. The right‑hand panel includes buttons for Restore, Browse, Open File Location, Cancel, and Help.](<lib/IMG\_File\_RestoreSettings.png>)
+
+*Figure 20. The Restore window showing the list of available backups.*
+
+## How to Access
 
 You can access this feature from:
 
 * **File — Restore**
 * **Toolbar — Restore**
-
-## Restore Window
-
-When you open the Restore window, you will see a list of previously created backups.
-
-The history is sorted in **descending date order**, so the most recent backup appears first.
-
-If you have created multiple backups using the **same file name** (for example, backing up twice to D:\\Backup1.zip), only the **most recent date** is shown in the list.
-
-![Restore Settings window showing the Backup History list with multiple ZIP files sorted by date and time. The right‑hand panel includes buttons for Restore, Browse, Open File Location, Cancel, and Help.](<lib/IMG\_File\_RestoreSettings.png>)
-
-*Figure 20. The Restore window showing the list of available backups.*
 
 ## How to Restore a Backup
 
