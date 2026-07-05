@@ -10,7 +10,7 @@ This window lets you configure how the **Publisher – Full History (Midweek Mee
 
 ## How to Access
 
-You can open the Publishers Setup window from:
+You can open the **Setup - Publishers** window from:
 
 * **Report Viewer → Setup** (when the Publishers tab is selected)
 
