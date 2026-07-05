@@ -10,7 +10,7 @@ The **Setup** window lets you configure how the **Congregation Database Report**
 
 ## How to Access
 
-You can open the Congregations Setup window from:
+You can open the **Setup - Congregations** window from:
 
 * **Report Viewer → Setup** (when the Congregations tab is selected)
 
