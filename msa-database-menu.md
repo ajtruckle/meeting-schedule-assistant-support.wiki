@@ -1,32 +1,30 @@
 # Database Menu
 
+The **Database menu** provides access to the databases and management tools used throughout Meeting Schedule Assistant.
+
 ![Screenshot of the Database menu in Meeting Schedule Assistant. The menu lists nine items with icons: Congregations, Publishers, Field Service Group Manager, Field Ministry Manager, Meeting Attendance, Public Talks, Reminders, Special Events (checked), and Database Options.](<lib/MAP\_MNU\_Database.png>)
 
 *Figure 35. The Database menu.*
 
-***
-
-The **Database Menu** provides access to the main databases and managers used by Meeting Schedule Assistant.
-
 ### Congregations
 
-Opens the Congregations database for managing congregation records and related speaker information.
+Opens the Congregations sub-menu for managing congregation records and visiting speakers.
 
 ### Publishers
 
-Opens the Publishers database for managing publisher records.
-
-### Field Ministry Manager
-
-Opens the Field Ministry Manager for managing field ministry meeting arrangements.
+Opens the Publishers database for maintaining publisher records.
 
 ### Field Service Group Manager
 
 Opens the Field Service Group Manager for managing field service groups and assigning publishers to groups.
 
+### Field Ministry Manager
+
+Opens the Field Ministry Manager for managing field ministry meeting arrangements.
+
 ### Public Talks
 
-Opens the Public Talks database for managing talk outlines and speaker information.
+Opens the Public Talks sub-menu for managing talk outlines and visiting speakers.
 
 ### Reminders
 
@@ -34,11 +32,11 @@ Opens the Reminders window for configuring application reminders.
 
 ### Special Events
 
-Opens the Special Events Manager for managing congregation events.
+Opens the Special Events Manager for managing special events.
 
 ### Database Options
 
-Opens the Database Options window for customising application preferences.
+Opens the Database Options window for configuring database-related preferences.
 
 ## Related Topics
 
@@ -50,7 +48,6 @@ Opens the Database Options window for customising application preferences.
 * [Public Talks](<msa-database-publictalks>)
 * [Reminders](<msa-database-reminders>)
 * [Special Events](<msa-database-special-events>)
-* [Report Viewer](<msa-tools-report-viewer>)
 * [Database Options](<msa-database-options>)
 
 ## Navigation
