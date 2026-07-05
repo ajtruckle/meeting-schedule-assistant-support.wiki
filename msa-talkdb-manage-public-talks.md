@@ -9,7 +9,7 @@ You can open the **Public Talks Manager** by either:
 
 ![Window showing the Public Talks Database Manager with a list of talk outlines, category filter, and details panel displaying talk history and speaker information.](<lib/MAP\_DLG\_TalkDB\_Manage.png>)
 
-*Figure 55. Public Talks Manager window*
+*Figure 56. Public Talks Manager window*
 
 This window allows you to view, update, and maintain all public talk outlines, along with congregation‑specific history and speaker information.
 
@@ -38,7 +38,7 @@ The **Talk Updates** button provides access to all update‑related actions for 
 
 ![Image](<lib/DLG\_PublicTalks\_TalkUpdatesMenuButton.png>)
 
-*Figure 56. Talk Updates menu button*
+*Figure 57. Talk Updates menu button*
 
 Menu options include:
 

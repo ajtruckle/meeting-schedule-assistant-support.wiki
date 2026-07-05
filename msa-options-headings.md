@@ -2,7 +2,7 @@
 
 ![Headings](<lib/DLG\_Headings.png>)
 
-*Figure 130. The Headings window.*
+*Figure 131. The Headings window.*
 
 Use this window to control the default report title and column headings that appear on new schedules. These headings are used throughout the Assignments Editor, where they form the column titles on the generated schedule.
 
@@ -26,7 +26,7 @@ Press **Insert Date** to open the pop‑up window. Although you can type the var
 
 ![Insert Date Window](<lib/DLG\_InsertDate.jpg>)
 
-*Figure 131. The Insert Date window.*
+*Figure 132. The Insert Date window.*
 
 **Note:** The **Meeting Date** option is only active when using the *Customise Lists* feature in the Meeting Editor.
 
@@ -57,7 +57,7 @@ To change the alignment of a heading, select (or edit) the heading concerned and
 
 ![Text alignment](<lib/DLG\_Headings\_AlignTooltip.png>)
 
-*Figure 132. Alignment buttons for the heading.*
+*Figure 133. Alignment buttons for the heading.*
 
 ## Video Tutorial
 

@@ -7,7 +7,7 @@
 
 ![Videoconference dialog for configuring a recorded or live videoconference, custom text, and an optional display image with preview and size controls.](<lib/MAP\_DLG\_VideoConf\_Window.jpg>)
 
-*Figure 78. Videoconferencing window*
+*Figure 79. Videoconferencing window*
 
 On occasion, congregation meetings may be replaced by special videoconference events, such as Circuit Assemblies or Regional Conventions. The Videoconferencing window lets you configure the text and image displayed for these events.
 
@@ -44,7 +44,7 @@ The right panel lets you select and preview the image that appears on the schedu
 
 ![Image settings section showing the file path field and width slider set to 80 %.](<lib/DLG\_VideoConf\_ImageInfo.png>)
 
-*Figure 79. Adjusting image width and selecting the image file*
+*Figure 80. Adjusting image width and selecting the image file*
 
 * **Image Preview** – Displays the selected image as it will appear on the schedule.
 
@@ -55,7 +55,7 @@ Click the **Calendar** button and choose **Edit Videoconferencing Info** from th
 
 ![Meeting Editor showing the Special Events context menu with the option Edit Videoconferencing Info highlighted.](<lib/DLG\_VideoConf\_ContextMenu.png>)
 
-*Figure 80. Calendar menu showing the Videoconferencing option.*
+*Figure 81. Calendar menu showing the Videoconferencing option.*
 
 This makes fine-tuning easier because you can see the results immediately on the schedule.
 
@@ -65,7 +65,7 @@ Here is an example of a videoconference event using the supplied **Workbook-S-14
 
 ![Videoconference Sample Schedule](<lib/DLG\_VideoConf\_Sample.png>)
 
-*Figure 81. Sample Videoconference layout.*
+*Figure 82. Sample Videoconference layout.*
 
 ## Related Topics
 

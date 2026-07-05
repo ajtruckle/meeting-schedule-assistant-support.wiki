@@ -1,14 +1,14 @@
 # Export
 
-Click [Export](<msa-database-congregations#EXPORT>) on the [Congregations Database](<msa-database-congregations>) menu.
-
-![Export menu button](<lib/DLG\_Export\_MenuItem.png>)
-
-***
+The **Export Congregations** tool allows you to select and export congregation data with ease. Here's how to use it:
 
 ![Image](<lib/IMG\_Export\_Congregations.png>)
 
-The **Export Congregations** tool allows you to select and export congregation data with ease. Here's how to use it:
+*Figure 46*
+
+## *How to Access*
+
+Click [Export](<msa-database-congregations#EXPORT>) on the [Congregations Database](<msa-database-congregations>) menu.
 
 ### Select Congregations
 
@@ -35,3 +35,8 @@ The **Export Congregations** tool allows you to select and export congregation d
 * Click the "Help" button to access this help topic and get assistance with using the Export Congregations tool.
 
 By using this tool, you can ensure that only the necessary congregations' data is exported.
+
+## Navigation
+
+* Back to: [Congregations](<msa-database-congregations>)
+* Previous: [Congregation Manager](<msa-congdb-manage-congregations>)
