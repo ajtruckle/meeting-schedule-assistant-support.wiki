@@ -1,23 +1,23 @@
 # Speaker
 
+The **Speaker** window lets you manage a public talk speaker's contact details, availability, and assigned talks.
+
+The window is divided into three main sections:
+
+* **Details** — Speaker information and notes.
+* **Availability** — Dates when the speaker is available or unavailable.
+* **Assigned Talks** — The speaker's assigned and favourite public talks.
+
+![Screenshot of the Speaker window in Meeting Schedule Assistant, showing sections for speaker details, availability, and assigned public talks.](<lib/MAP\_DLG\_Speaker.png>)
+
+*Figure 40. Speaker window*
+
 ## How to Access
 
 You can open the **Speaker** window by either:
 
 * Selecting **Database → Congregations → Manage**, then selecting a congregation and choosing a speaker to **Add** or **Edit**.
 * In the **Weekend Meeting Editor**, clicking the **menu (☰) button next to the Speaker dropdown**, then selecting **Manage**, followed by **Add** or **Edit**.
-
-![Screenshot of the Speaker window in Meeting Schedule Assistant, showing sections for speaker details, availability, and assigned public talks.](<lib/MAP\_DLG\_Speaker.png>)
-
-*Figure 40. Speaker window*
-
-The **Speaker** window in the **Congregation Manager** lets you manage a public talk speaker's contact details, availability, and assigned talks.
-
-The window contains three main sections:
-
-* **Details** — Speaker information and notes.
-* **Availability** — Dates when the speaker is available or unavailable.
-* **Assigned Talks** — The speaker's assigned and favourite public talks.
 
 ## Details
 
