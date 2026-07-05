@@ -10,7 +10,7 @@ This window lets you choose how the **Meeting Attendance** report is generated. 
 
 ## How to Access
 
-You can open the Meeting Attendance Setup window from:
+You can open the **Setup - Meeting Attendance** window from:
 
 * **Report Viewer → Setup** (when the Meeting Attendance tab is selected)
 
