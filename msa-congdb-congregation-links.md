@@ -1,8 +1,14 @@
 # Hyperlinks
 
+The **Hyperlink Settings** window allows you to add or edit the hyperlink associated with the selected **congregation** or **speaker**. Hyperlinks can point to files, websites, or email addresses. Use **OK** to save changes or **Cancel** to close without saving.
+
+![Hyperlink Settings window showing fields to define a hyperlink for a congregation or speaker.](<lib/DLG\_Hyperlink\_Setting.png>)
+
+*Figure 42. Hyperlink settings window.*
+
 ## How to Access
 
-You can open the **Hyperlinks** window by clicking one of the hyperlink buttons:
+You can open the **Hyperlink Settings** window by clicking one of the hyperlink buttons:
 
 * **Congregation Link** — available on the Congregation Manager window.
 * **Location Map** — available on the Congregation Manager window.
@@ -12,17 +18,9 @@ Clicking any of these buttons opens the Hyperlinks window for the selected congr
 
 ![Screenshot of the Congregation Link button showing a small menu with hyperlink options.](<lib/DLG\_Hyperlink\_Menu\_Edit.png>)
 
-*Figure 42. Example of a hyperlink menu button.*
+*Figure 43. Example of a hyperlink menu button.*
 
-## Overview
-
-The **Hyperlinks** window allows you to add or edit the hyperlink associated with the selected **congregation** or **speaker**. Hyperlinks can point to files, websites, or email addresses. Use **OK** to save changes or **Cancel** to close without saving.
-
-![Screenshot of the Hyperlink Setting window showing fields for Type and URL. The type is set to https://, and the URL field contains https://www.publictalksoftware.co.uk/. The Browse button is disabled, and OK and Cancel buttons appear at the bottom.](<lib/DLG\_Hyperlink\_Setting.png>)
-
-*Figure 43. Hyperlink settings window.*
-
-### Type
+## Type
 
 The following hyperlink types are supported:
 
@@ -36,15 +34,17 @@ The following hyperlink types are supported:
 
 Choose the appropriate type depending on the destination you want to link to.
 
-### URL
+## URL
 
 Enter the full URL or file path for the hyperlink.
 
-### Browse
+## Browse
 
 Use the **Browse** button to navigate to a file on your computer and automatically insert its full path into the URL field.
 
-**💡 Note:** Available only when file:// is selected.
+> [!TIP]
+> Available only when `file://` is selected.
+
 
 ## How Hyperlinks Can Be Useful
 
