@@ -14,7 +14,7 @@ Importing provides a way to populate or update databases using existing informat
 
 Imports congregation information such as congregation details, meeting information, and other supported fields.
 
-#### Available importers:
+**Available importers:**
 
 * [From MSA](<msa-import-congregations-msa>)
 * [From NWS Desktop](<msa-import-congregations-nws>)
