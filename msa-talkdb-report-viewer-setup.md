@@ -10,7 +10,7 @@ This window lets you configure how the **Public Talks Database Report** is gener
 
 ## How to Access
 
-You can open the Public Talks Setup window from:
+You can open the **Setup - Public Talks** window from:
 
 * **Report Viewer → Setup** (when the Public Talks tab is selected)
 
