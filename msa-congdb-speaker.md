@@ -94,7 +94,7 @@ Click **Update List** to synchronise the talk list after editing the text.
 
 The program checks all numbers for validity. Invalid entries (for example, 1,,5 or 1, xyz) trigger an error message.
 
-### Window Actions
+## Window Actions
 
 Use the buttons at the bottom of the window to manage your changes:
 
