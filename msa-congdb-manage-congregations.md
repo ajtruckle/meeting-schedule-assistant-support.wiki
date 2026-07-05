@@ -1,20 +1,25 @@
 # Congregation Manager
 
+The **Congregation Manager** provides a central place to maintain all congregation details used throughout Meeting Schedule Assistant.
+
+The window is divided into two main areas:
+
+* **Congregation List** — Displays all congregations in the database and lets you select, add, or remove congregations.
+* **Details** — Displays and lets you edit information for the selected congregation, including meeting times, talk coordinator, hyperlinks, notes, and speakers.
+
+![Screenshot of the Congregation Manager window showing the congregation list on the left and the details panel on the right. The selected congregation is Arrakis, marked as local, with meeting days and times, coordinator, and speaker information displayed.](<lib/MAP\_DLG\_Congregation.png>)
+
+*Figure 37. Congregation Manager window*
+
+> [!NOTE]
+> You must supply at least the **congregation name** for it to be added to the database.
+
 ## How to Access
 
 You can open the **Congregation Manager** by either:
 
 * Selecting **Database \> Congregations \> Manage**.
 * Clicking the **Congregation Manager** button on the toolbar.
-
-![Screenshot of the Congregation Manager window showing the congregation list on the left and the details panel on the right. The selected congregation is Arrakis, marked as local, with meeting days and times, coordinator, and speaker information displayed.](<lib/MAP\_DLG\_Congregation.png>)
-
-*Figure 37. Congregation Manager window*
-
-The **Congregation Manager** provides a central place to maintain all congregation details used throughout Meeting Schedule Assistant. From basic information and meeting times to coordinator notes and speaker assignments, everything is kept together so you can update records quickly and confidently.
-
-> [!NOTE]
-> You must supply at least the **congregation name** for it to be added to the database.
 
 ## Congregation List
 
@@ -73,7 +78,7 @@ You can use the notes and memo fields to record any additional information about
 
 The descriptive labels used for these fields may vary depending on your configuration. You can customise them in the database&nbsp; [Options](<msa-database-options>).
 
-### Window Actions
+## Window Actions
 
 Use the buttons at the bottom of the window to manage your changes:
 
