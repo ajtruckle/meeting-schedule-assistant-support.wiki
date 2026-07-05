@@ -1,10 +1,12 @@
 # Monthly Workbook Data
 
+The **Monthly Workbook Data** settings are used by congregations that submit workbook schedule information each month. These options are primarily intended for **Monthly Data Volunteers**.
+
+The tab contains options for managing how workbook schedule information is exported and submitted each month. It also includes settings for automatic email submission and the location where ZIP files are stored.
+
 ![Settings window showing the Monthly Workbook Data tab with a checked box labeled Automatically send monthly workbook data by email, a folder path field labeled Location for created ZIP files, and a browse button. The left panel displays other tabs: General, Email, Monthly Workbook Data, Automatic Backup, and Check For Update.](<lib/DLG\_MonthlyWorkbookData1.png>)
 
 *Figure 126. The Monthly Workbook Data settings page.*
-
-The **Monthly Workbook Data** settings are used by congregations that submit workbook schedule information each month. These options are primarily intended for **Monthly Data Volunteers**.
 
 ## **How to Access**
 
@@ -14,10 +16,6 @@ You can access this feature in two ways:
 * **Toolbar → Settings**
 
 After opening the Settings window, select the **Monthly Workbook Data** tab.
-
-## Using the Monthly Workbook Data Settings
-
-This tab contains options for managing how workbook schedule information is exported and submitted each month. It also includes settings for automatic email submission and the location where ZIP files are stored.
 
 ## **Automatically Send Monthly Workbook Data by Email**
 

@@ -1,10 +1,12 @@
 # Email
 
+Email features have been part of Meeting Schedule Assistant since version 17.2.4. They are mainly used by Monthly Workbook Data volunteers to automatically send their updated data files each month.
+
+The **Email** tab lets you configure how Meeting Schedule Assistant connects to your email provider so it can send automated messages on your behalf. Its layout mirrors the Microsoft Outlook Email Account page, making it familiar for many users.
+
 ![Settings window showing the Email tab. The User Information section displays the dummy name Lorem Ipsum and email address lorem.ipsum@gmail.com. The Connect to Google checkbox is unchecked, and a Revoke button with a yellow key icon appears beside it. Below are sections for Server Information and Logon Information, both with empty fields. The Server Timeouts slider is set to 30 seconds. At the bottom are buttons OK, Cancel, and Help, with a Test Account Settings button to the right.](<lib/MAP\_DLG\_Email.png>)
 
 *Figure 116. The Email settings window*
-
-Email features have been part of Meeting Schedule Assistant since version 17.2.4. They are primarily used by Monthly Workbook Data volunteers to automatically send their updated data files each month by email.
 
 💡 **Tip:** Gmail users must follow the Google‑specific setup instructions before configuring the settings on this page.
 
@@ -17,11 +19,7 @@ You can access this feature in two ways:
 
 After opening the Settings window, select the **Email** tab.
 
-## Using the Email Settings
-
-The Email tab allows you to configure how Meeting Schedule Assistant connects to your email provider so it can send automated messages on your behalf. The layout mirrors the Microsoft Outlook Email Account page, so many users will find it familiar.
-
-### About Email Configuration
+## About Email Configuration
 
 Before proceeding, please note that email connection settings vary between providers.\
 Your email service provider should supply the correct server names, ports, and security requirements.

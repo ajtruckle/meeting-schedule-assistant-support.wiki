@@ -1,22 +1,6 @@
 # Common
 
-![Calendar Options window showing tabs for Common, Outlook, and Google.
-The Common tab displays fields for default location, reminder settings, and event descriptions for midweek and weekend meetings, plus duty assignment options.](<lib/DLG\_Calendar\_Common\_Settings.png>)
-
-*Figure 135. The Calendars window showing the Common tab.*
-
-## **How to Access**
-
-You can access this feature in two ways:
-
-* **Options — Calendars**
-* **Toolbar — Calendars**
-
-The Calendars window opens with the **Common** tab selected by default.
-
-## **Using the Common Settings**
-
-Use this page to control the shared calendar behaviour used by all three calendar workflows in Meeting Schedule Assistant:
+Use the **Common** tab to control the shared calendar behaviour used by all three calendar workflows in Meeting Schedule Assistant:
 
 * **Google Calendar**
 * **Outlook Calendar**
@@ -24,8 +8,20 @@ Use this page to control the shared calendar behaviour used by all three calenda
 
 These settings determine the default location, reminder behaviour, and event descriptions that are applied whenever Meeting Schedule Assistant creates calendar entries.
 
+![Calendar Options window showing tabs for Common, Outlook, and Google.
+The Common tab displays fields for default location, reminder settings, and event descriptions for midweek and weekend meetings, plus duty assignment options.](<lib/DLG\_Calendar\_Common\_Settings.png>)
+
+*Figure 135. The Calendars window showing the Common tab.*
+
 💡 **Remember to press OK to save your changes.**\
 They remain in effect until you modify your application settings again.
+
+## **How to Access**
+
+You can access this feature in two ways:
+
+* **Options — Calendars**
+* **Toolbar — Calendars**
 
 ## **Default Location**
 

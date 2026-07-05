@@ -1,10 +1,12 @@
 # Outlook Calendar
 
+The **Outlook** tab lets you connect Meeting Schedule Assistant to your Microsoft account so that your meeting and duty assignments can be synchronised directly to an Outlook calendar. This integration ensures your schedule stays up to date across devices.
+
+Once connected, you can choose which calendar to use, decide how synchronisation behaves, and control the visibility of events created in your Outlook calendar. The following options explain how Meeting Schedule Assistant interacts with your Microsoft account.
+
 ![Calendars window showing the Outlook tab. The user is signed in and has selected “Calendar” from a list of available Outlook calendars, including Bible Reading, KW Accounts, UK Holidays, and Your family. Options for synchronization mode and privacy sensitivity are visible.](<lib/IMG\_Options\_Calendars\_Outlook.png>)
 
 *Figure 139. The Outlook Calendar settings window*
-
-The Outlook tab lets you connect Meeting Schedule Assistant to your Microsoft account so that your meeting and duty assignments can be synchronised directly to an Outlook calendar. This integration ensures your schedule stays up to date across devices.
 
 ## **How to Access**
 
@@ -15,11 +17,7 @@ You can access this feature in two ways:
 
 After opening the Calendars window, select the **Outlook** tab.
 
-## **Using the Outlook Calendar Settings**
-
-Once connected, you can choose which calendar to use, decide how synchronisation behaves, and control the visibility of events created in your Outlook calendar. The following options explain how Meeting Schedule Assistant interacts with your Microsoft account.
-
-### **Connect to Outlook**
+## **Connect to Outlook**
 
 Before you can synchronise your schedule, you must grant permission for Meeting Schedule Assistant to access your Microsoft account.
 
@@ -32,7 +30,7 @@ Before you can synchronise your schedule, you must grant permission for Meeting 
 
 **⚠️ Important:** Signing out does not remove the application from your online Microsoft profile. To fully revoke access, you must sign in to your Microsoft account online&nbsp; and remove the permission manually.
 
-### **Synchronization Mode**
+## **Synchronization Mode**
 
 Choose how Meeting Schedule Assistant updates your Outlook calendar:
 
@@ -40,13 +38,13 @@ Choose how Meeting Schedule Assistant updates your Outlook calendar:
 * **Automatic** — Updates your calendar automatically whenever you save a Sound Rota Report (SRR) or Meeting Workbook (MWB) schedule.
 * **Prompt** — Asks each time you save a report whether to send updates to your calendar.
 
-### **Calendar to Use**
+## **Calendar to Use**
 
 After signing in, you will see a list of calendars associated with your Microsoft account.
 
 Select the calendar you want Meeting Schedule Assistant to use. All meeting and duty events will be added to this calendar.
 
-### **Set Sensitivity to Private**
+## **Set Sensitivity to Private**
 
 This option controls how your events appear to others when viewed in Outlook.
 

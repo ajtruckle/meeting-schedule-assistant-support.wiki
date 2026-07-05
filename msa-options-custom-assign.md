@@ -1,10 +1,10 @@
 # Custom Assignments
 
+**Custom Assignments** allow you to add new assignment types that are not included by default in Meeting Schedule Assistant. This is useful when your congregation has additional duties that need to appear on schedules.
+
 ![Custom Assignments Manager Window](<lib/DLG\_CustomAssignManager.png>)
 
 *Figure 109. The Custom Assignments Manager window.*
-
-**Custom Assignments** allow you to add new assignment types that are not included by default in Meeting Schedule Assistant. This is useful when your congregation has additional duties that need to appear on schedules.
 
 ## How to Access
 

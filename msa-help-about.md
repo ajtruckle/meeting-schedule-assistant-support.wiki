@@ -1,11 +1,11 @@
 # About
 
+The **About** window displays essential details about the software, including version information and a collection of helpful hyperlinks.
+
 ![  
 “About window showing the Meeting Schedule Assistant version number, copyright notice, developer attribution, and hyperlinks for email support, the website, the GitHub issue tracker, and video tutorials. Tabs for Acknowledgements and buttons for System Info and View Log are visible.](<lib/IMG\_About.png>)
 
 *Figure 159. About window for Meeting Schedule Assistant.*
-
-The **About** window displays essential details about the software, including version information and a collection of helpful hyperlinks.
 
 ## Details
 

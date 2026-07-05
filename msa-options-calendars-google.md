@@ -1,10 +1,12 @@
 # Google Calendar
 
+The **Google** tab lets you connect Meeting Schedule Assistant to your Google account so that your meeting and duty assignments can be synchronised directly to a Google Calendar. This integration ensures your schedule stays up to date across all your devices.
+
+Once connected, you can choose which calendar to use, decide how synchronisation behaves, and control the visibility of events created in your Google Calendar. The following options explain how Meeting Schedule Assistant interacts with your Google account.
+
 ![Calendars window showing the Google tab. The user is signed in and has selected a calendar from the list. Synchronisation mode and privacy options are visible.](<lib/IMG\_Options\_Calendars\_Google.png>)
 
 *Figure 150. The Google Calendar settings window*
-
-The **Google** tab lets you connect Meeting Schedule Assistant to your Google account so that your meeting and duty assignments can be synchronised directly to a Google Calendar. This integration ensures your schedule stays up to date across all your devices.
 
 ## **How to Access**
 
@@ -14,10 +16,6 @@ You can access this feature in two ways:
 * **Toolbar — Calendars**
 
 After opening the Calendars window, select the **Google** tab.
-
-## **Using the Google Calendar Settings**
-
-Once connected, you can choose which calendar to use, decide how synchronisation behaves, and control the visibility of events created in your Google Calendar. The following options explain how Meeting Schedule Assistant interacts with your Google account.
 
 ## **Connect to Google**
 

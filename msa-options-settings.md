@@ -1,8 +1,12 @@
 # General
 
+Use the **General** tab to control how Meeting Schedule Assistant displays information, calculates schedule dates, and handles assignment columns in the Assignments Editor. All settings on this page are saved with each schedule.
+
 ![Settings window showing the General tab with options for report mode, excluded custom assignments, user counts, date format, and schedule types. The left panel displays tabs for General, Email, Monthly Workbook Data, Automatic Backup, and Check for Update.](<lib/IMG\_Settings\_Window.png>)
 
 *Figure 113. The Settings window showing the General tab.*
+
+💡 *Remember to press* **OK** *to save your changes. They’ll remain in effect until you modify your application settings again.*
 
 ## **How to Access**
 
@@ -12,12 +16,6 @@ You can access this feature in two ways:
 * **Toolbar → Settings**
 
 The Settings window will open with the **General** tab selected by default.
-
-## Using the General Settings
-
-Use this page to control how Meeting Schedule Assistant displays information, calculates schedule dates, and handles assignment columns in the Assignments Editor. All settings on this page are saved with each schedule.
-
-💡 *Remember to press* **OK** *to save your changes. They’ll remain in effect until you modify your application settings again.*
 
 ## Report Mode
 
