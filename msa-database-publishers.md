@@ -110,11 +110,11 @@ Use the name filter to locate publishers quickly. Searches are case-insensitive 
 
 ## Publisher Details
 
-Use this section to enter and maintain a publisher's information.
-
 ![Publisher Details panel](<lib/DLG\_PublisherDB\_Details.png>)
 
 *Figure 50. The Publisher Details panel.*
+
+Use this section to enter and maintain a publisher's information.
 
 ### Personal Information
 
