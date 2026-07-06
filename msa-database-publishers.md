@@ -120,12 +120,23 @@ Use this section to enter and maintain a publisher's information.
 
 Enter the publisher's **name**, then choose the appropriate values from the available lists.
 
-| **Setting** | **Available Values** |
-| --- | --- |
-| **Gender** | Brother Sister |
-| **Serving As** | Unbaptised Publisher Publisher Regular Pioneer Other |
-| **Appointed As** | Not Appointed Ministerial Servant Elder |
+**Gender**
 
+* Brother
+* Sister
+
+**Serving As**
+
+* Unbaptised Publisher
+* Publisher
+* Regular Pioneer
+* Other
+
+**Appointed As**
+
+* Not Appointed
+* Ministerial Servant
+* Elder
 
 ### Congregation Assignment
 
