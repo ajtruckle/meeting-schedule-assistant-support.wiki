@@ -19,7 +19,7 @@ Use the buttons in this section to open the relevant windows and manage the assi
 
 ![Apply Yourself To The Field Ministry](<lib/MAP\_DLG\_MWBEditor\_Section3.jpg>)
 
-*Figure 172. The Apply Yourself to the Field Ministry section provides access to all assignment windows.*
+*Figure 176. The Apply Yourself to the Field Ministry section provides access to all assignment windows.*
 
 # Related Topics
 

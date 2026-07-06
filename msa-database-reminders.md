@@ -13,7 +13,7 @@ Common uses include:
 
 ![Reminders window](<lib/DLG\_Reminders.png>)
 
-*Figure 61. Reminders window — manage reminders linked to meeting weeks.*
+*Figure 65. Reminders window — manage reminders linked to meeting weeks.*
 
 ## How to Access
 
@@ -31,7 +31,7 @@ When you select a meeting date in the editor that has a reminder attached, a pop
 
 ![Popup Reminder](<lib/DLG\_Reminders\_Message.png>)
 
-**Figure 62. Popup reminder — displayed when a reminder is linked to the selected meeting week.**
+**Figure 66. Popup reminder — displayed when a reminder is linked to the selected meeting week.**
 
 You can choose to:
 

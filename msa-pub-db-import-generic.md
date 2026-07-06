@@ -1,7 +1,7 @@
 # Generic Importing
 
-* Have you been using another software application to prepare your meeting schedules?
-* Does it offer any tools for exporting the **Publishers** and **Assignment History**?
+- Have you been using another software application to prepare your meeting schedules?
+- Does it offer any tools for exporting the **Publishers** and **Assignment History**?
 
 If the answer is **yes** to both of those questions then you might be able to make use of the **Generic Importer** feature in *Meeting Schedule Assistant*.
 

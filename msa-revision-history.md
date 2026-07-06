@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.2 - 2026 Edition (xx.xx.2026)
+
+* ![Image](<lib/IMG\_Bug.png>) **Fixed:** Public talk selection now correctly includes talks whose exclusion date begins *after* the relevant week. Previously, excluded talks were omitted even when the exclusion only applied from a later date.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.1 - 2026 Edition (02.07.2026)
 
 * ![Image](<lib/IMG\_New.png>) The Meeting Editor has been updated to correctly display multiple S-89 assignment slips per page. The S-89 templates must be re-downloaded or requested again to take advantage of this improvement.

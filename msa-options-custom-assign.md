@@ -4,7 +4,7 @@
 
 ![Custom Assignments Manager Window](<lib/DLG\_CustomAssignManager.png>)
 
-*Figure 109. The Custom Assignments Manager window.*
+*Figure 113. The Custom Assignments Manager window.*
 
 ## How to Access
 
@@ -33,7 +33,7 @@ Briefly describe the duty in the **Description** box, and specify how the **colu
 
 ![Assignment Details Window](<lib/DLG\_CustomAssign.png>)
 
-*Figure 110. The Custom Assignment dialog.*
+*Figure 114. The Custom Assignment dialog.*
 
 ## **Changing Report Heading Alignment**
 
@@ -41,7 +41,7 @@ You can change the alignment of the assignment’s **column heading** by pressin
 
 ![Screenshot showing three alignment buttons for left, centre, and right alignment under the Report Heading field.](<lib/CTRL\_Alignment.png>)
 
-**Figure 111. Alignment buttons for the assignment’s report heading.**
+**Figure 115. Alignment buttons for the assignment’s report heading.**
 
 After adjusting alignment, press **Apply Changes** as previously described.
 
