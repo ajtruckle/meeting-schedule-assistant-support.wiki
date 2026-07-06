@@ -159,6 +159,8 @@ You can also indicate whether the publisher serves as:
 
 Only appointed brothers can be assigned as **Group Overseer**.
 
+See also: [Field Service Group Manager](<msa-group-manager>)
+
 ## Publisher Assignments
 
 ![Publisher Assignments section](<lib/DLG\_PublisherDB\_Assign.png>)
