@@ -1,7 +1,5 @@
 # Publishers
 
-# Publishers
-
 The **Publishers Database** is the central place for managing publisher information in *Meeting Schedule Assistant*. From here you can add and edit publishers, manage assignment availability, configure field service groups, record notes, and import or export publisher information.
 
 ![Publishers Database window](<lib/MAP\_DLG\_PublisherDB.png>)
