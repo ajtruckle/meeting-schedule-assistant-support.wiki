@@ -1,39 +1,51 @@
 # Assignment History
 
-Select **Assignment History** from the **Import** fly-out menu on the **Database** menu in the **Publishers Database** window.
+# Assignment History
+
+Select **Assignment History** from the **Import** fly‑out menu on the **Database** menu in the **Publishers Database** window.
 
 ![Menu - Import Generic Assignment History](<lib/DLG\_Import\_Generic\_Menu\_History.png>)
 
-![Notes Icon](<lib/IMG\_Note.png>)Read the [Getting Started](<msa-import-gen-get-started>) help topic before you proceed.
+*Figure 54*
 
-***
+> [!NOTE]
+> Read the **Getting Started** topic before you proceed.
 
 ## Data Integrity
 
-We **do not** perform any extensive validating of your input data. For example:
+The Assignment History importer performs **minimal validation** on your CSV data. For example:
 
-* We do not validate the public talk number or theme.
-* We do not validate if the publishers have those particular assignments in the database.
+* Public talk numbers and themes are **not** validated.
+* Publisher names are **not** checked against whether they have those assignments recorded in the database.
+
+This keeps the importer flexible, but it also means the accuracy of your CSV data is essential.
 
 ## Overview of Rules
 
-* The Week date must be in the correct format (dd/MM/yyyy). For example: 31/03/2022.
-* The Week date must be a Monday.
-* Weeks over 2 years in the past are ignored.
-* Weeks already existing in the history database are ignored.
-* The study numbers must be within the range 0 – 20.
-* Names (if specified) must **already exist** in the Publishers Database (excluding *Public Talk Speaker* / *Concluding Prayer*).
-* The Method must be valid.
+The importer applies several rules to ensure that only meaningful and usable history entries are added:
 
-Any warnings are added to a log file (in English) and you will be prompted to view the log. The importer may encounter more fundamental errors with your data (called exceptions) which will also be logged.
+* **Week** must be in the format dd/MM/yyyy (e.g., 31/03/2022).
+* **Week** must be a **Monday**.
+* Weeks more than **2 years in the past** are ignored.
+* Weeks already present in the history database are ignored.
+* **Study numbers** must be between **0–20**.
+* **Names** (when specified) must already exist in the Publishers Database\
+*(excluding Public Talk Speaker / Concluding Prayer)*.
+* **Method** must be valid.
 
-![Notes Icon](<lib/IMG\_Note.png>)If you are unsure about what the log is telling you then please get in touch or ask in the Support Forum.
+Any warnings are written to a log file (in English), and you will be prompted to view it. More serious issues (exceptions) are also logged.
 
-***
+> [!NOTE]
+> If you are unsure what the log is telling you, please get in touch or ask in the Support Forum.
 
-## Further Information
+## Related Topics
 
 * [Column Headings](<msa-import-gen-assign-hist-cols>)\
-This help topic details all supported column headings for the Assignment History CSV text file.
+Reference guide to all column headings and valid values used by the Generic Importer.
 * [Method Abbreviations](<msa-import-gen-assign-hist-meth>)\
-Generic Importing — This help topic details all supported Methods for the Assignment History CSV text file.
+A reference guide to all student and talk method abbreviations used during generic importing.
+
+## Navigation
+
+* Back to: [Generic Importing](<msa-pub-db-import-generic>)
+* Previous: [Getting Started](<msa-import-gen-get-started>)

@@ -6,7 +6,7 @@ The tab contains options for managing how workbook schedule information is expor
 
 ![Settings window showing the Monthly Workbook Data tab with a checked box labeled Automatically send monthly workbook data by email, a folder path field labeled Location for created ZIP files, and a browse button. The left panel displays other tabs: General, Email, Monthly Workbook Data, Automatic Backup, and Check For Update.](<lib/DLG\_MonthlyWorkbookData1.png>)
 
-*Figure 133. The Monthly Workbook Data settings page.*
+*Figure 134. The Monthly Workbook Data settings page.*
 
 ## **How to Access**
 

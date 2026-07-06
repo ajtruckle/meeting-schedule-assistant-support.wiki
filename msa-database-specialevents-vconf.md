@@ -6,7 +6,7 @@ The window is divided into two panels. The left panel lists the **event details*
 
 ![Videoconference dialog for configuring a recorded or live videoconference, custom text, and an optional display image with preview and size controls.](<lib/MAP\_DLG\_VideoConf\_Window.jpg>)
 
-*Figure 86. Videoconferencing window*
+*Figure 87. Videoconferencing window*
 
 ## How to Access
 
@@ -46,7 +46,7 @@ The right panel lets you select and preview the image that appears on the schedu
 
 ![Image settings section showing the file path field and width slider set to 80 %.](<lib/DLG\_VideoConf\_ImageInfo.png>)
 
-*Figure 87. Adjusting image width and selecting the image file*
+*Figure 88. Adjusting image width and selecting the image file*
 
 * **Image Preview** – Displays the selected image as it will appear on the schedule.
 
@@ -57,7 +57,7 @@ Click the **Calendar** button and choose **Edit Videoconferencing Info** from th
 
 ![Meeting Editor showing the Special Events context menu with the option Edit Videoconferencing Info highlighted.](<lib/DLG\_VideoConf\_ContextMenu.png>)
 
-*Figure 88. Calendar menu showing the Videoconferencing option.*
+*Figure 89. Calendar menu showing the Videoconferencing option.*
 
 This makes fine-tuning easier because you can see the results immediately on the schedule.
 
@@ -67,7 +67,7 @@ Here is an example of a videoconference event using the supplied **Workbook-S-14
 
 ![Videoconference Sample Schedule](<lib/DLG\_VideoConf\_Sample.png>)
 
-*Figure 89. Sample Videoconference layout.*
+*Figure 90. Sample Videoconference layout.*
 
 ## Related Topics
 

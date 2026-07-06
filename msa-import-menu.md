@@ -6,7 +6,7 @@ Importing provides a way to populate or update databases using existing informat
 
 ![Screenshot of the Import menu in Meeting Schedule Assistant. The menu lists four items with icons: Congregations, Publishers, Speakers, and About importing data…. The first three items have right‑pointing arrows indicating submenus, and the last item includes a blue question‑mark icon representing help or information.](<lib/MAP\_MNU\_Import.png>)
 
-*Figure 96. The Import menu.*
+*Figure 97. The Import menu.*
 
 ### Congregation Importers
 
@@ -56,7 +56,7 @@ Some publisher importers will ask how you want to handle your existing publisher
 
 ![Confirmation dialog titled ‘Import Publishers from NWS Desktop’ showing options to reset or merge the Publishers Database, with a reminder that Assignment History databases will also be reset.](<lib/IMG\_Reset\_Publisher\_Database\_Confirmation.png>)
 
-*Figure 97. Reset or merge the Publishers Database before importing.*
+*Figure 98. Reset or merge the Publishers Database before importing.*
 
 | **Option** | **What It Does** | **When to Use It** |
 | --- | --- | --- |
