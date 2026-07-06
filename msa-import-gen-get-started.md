@@ -9,7 +9,7 @@ Open the **Publishers Database**, then press **Ctrl + E** to open the file dialo
 When created:
 
 * The file is saved in **UTF-8 encoding** for full language compatibility in *Meeting Schedule Assistant*.
-* A header row containing all supported **column headings** is automatically inserted (comma-separated).
+* A header row containing all supported column headings is automatically inserted in CSV format.
 
 Use this generated file as your starting point and populate it with your assignment history information.
 
