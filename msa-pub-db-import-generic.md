@@ -6,9 +6,6 @@ Does it allow you to export **Publishers** and **Assignment History** data?
 
 If the answer is **yes** to both questions, you may be able to use the **Generic Importer** feature in *Meeting Schedule Assistant*.
 
-> [!Tip]
-> You can import **Students** and **Calendar** information directly from [CLM Explorer](<hnd-topic://2f1f9b0c710f4c90b6bc2b6f4abe3721>), without using the Generic Importer.
-
 ## Overview
 
 At present, generic importing supports only **Assignment History**. Future versions are expected to add support for:
@@ -24,6 +21,13 @@ Generic importing uses CSV text files. The following topics explain how to creat
 A brief introduction to creating the initial Assignment History CSV file, including how to generate the empty template with column headings and prepare it for importing.
 * [Assignment History](<msa-import-gen-assign-hist>)\
 Overview of the Assignment History import process, data requirements, validation rules, and reference guides for column headings and method codes.
+
+### See also
+
+For other import options available in *Meeting Schedule Assistant*, see:
+
+* [Import Menu](<msa-import-menu>)\
+Guide to the Import menu in *Meeting Schedule Assistant*, including import categories, Reset vs Merge behaviour, and access to related help topics.
 
 ## Navigation
 
