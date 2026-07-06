@@ -87,6 +87,6 @@ You can open the **Report Viewer** from the **View** menu on this window. The Re
 
 ## Navigation
 
-* Back to: [Database Menu](<msa-database-menu>)
-* Previous: [Field Ministry Manager](<msa-field-ministry-manager>)
-* Next: [Meeting Attendance](<msa-meeting-attendance>)
+* Parent topic: [Database Menu](<msa-database-menu>)
+* Previous topic: [Field Ministry Manager](<msa-field-ministry-manager>)
+* Next topic: [Meeting Attendance](<msa-meeting-attendance>)

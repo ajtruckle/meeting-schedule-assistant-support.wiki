@@ -63,5 +63,5 @@
 
 ## Navigation
 
-* Back to: [Assignment History](<msa-import-gen-assign-hist>)
-* Previous: [Column Headings](<msa-import-gen-assign-hist-cols>)
+* Parent topic: [Assignment History](<msa-import-gen-assign-hist>)
+* Previous topic: [Column Headings](<msa-import-gen-assign-hist-cols>)

@@ -52,6 +52,6 @@ Opens the Database Options window for configuring database-related preferences.
 
 ## Navigation
 
-* Back to: [Menu Bar](<msa-menu-bar>)
-* Previous: [Tools Menu](<msa-tools-menu>)
-* Next: [Import Menu](<msa-import-menu>)
+* Parent topic: [Menu Bar](<msa-menu-bar>)
+* Previous topic: [Tools Menu](<msa-tools-menu>)
+* Next topic: [Import Menu](<msa-import-menu>)

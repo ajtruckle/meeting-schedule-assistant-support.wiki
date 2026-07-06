@@ -43,6 +43,6 @@ Your chosen zoom level is remembered automatically, so the feed will open at you
 
 ## Navigation
 
-* Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous: [Assignment Schedules](<msa-assignment-schedules>)
-* Next: [Week Overview](<msa-week-overview>)
+* Parent topic: [Using Meeting Schedule Assistant](<msa>)
+* Previous topic: [Assignment Schedules](<msa-assignment-schedules>)
+* Next topic: [Week Overview](<msa-week-overview>)

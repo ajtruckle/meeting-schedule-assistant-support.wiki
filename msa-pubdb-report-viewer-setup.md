@@ -79,6 +79,6 @@ These options control how dates are displayed on your reports.
 
 ## Navigation
 
-* Back to: [Report Viewer](<msa-tools-report-viewer>)
-* Previous: [Setup - Congregations](<msa-congdb-report-viewer-setup>)
-* Next: [Setup - Public Talks](<msa-talkdb-report-viewer-setup>)
+* Parent topic: [Report Viewer](<msa-tools-report-viewer>)
+* Previous topic: [Setup - Congregations](<msa-congdb-report-viewer-setup>)
+* Next topic: [Setup - Public Talks](<msa-talkdb-report-viewer-setup>)

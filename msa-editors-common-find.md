@@ -34,5 +34,5 @@ The Find tool is especially useful when reviewing long schedules or locating nam
 
 ## Navigation
 
-* Back to: [Common Features](<msa-editors-common-features>)
-* Previous: [Zoom Controls](<msa-editors-common-zoom>)
+* Parent topic: [Common Features](<msa-editors-common-features>)
+* Previous topic: [Zoom Controls](<msa-editors-common-zoom>)

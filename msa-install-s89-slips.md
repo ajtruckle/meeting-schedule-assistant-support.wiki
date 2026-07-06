@@ -27,5 +27,5 @@ View video tutorial on [YouTube](<https://youtube.com/embed/pl24GLoExNo> "target
 
 ## Navigation
 
-* Back to: [File Menu](<msa-file-menu>)
-* Previous: [Restore](<msa-restore>)
+* Parent topic: [File Menu](<msa-file-menu>)
+* Previous topic: [Restore](<msa-restore>)

@@ -55,5 +55,5 @@ The help documentation includes a wealth of information. Use the **Table of Cont
 
 ## Navigation
 
-* Back to: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
-* Next: [Menu Bar](<msa-menu-bar>)
+* Parent topic: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
+* Next topic: [Menu Bar](<msa-menu-bar>)

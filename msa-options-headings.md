@@ -65,6 +65,6 @@ Watch the video tutorial on [YouTube](<https://www.youtube.com/embed/Cr1ENXZQjYQ
 
 ## Navigation
 
-* Back to: [Options Menu](<msa-options-menu>)
-* Previous: [Settings](<msa-options-overview>)
-* Next: [Calendars](<msa-options-calendars>)
+* Parent topic: [Options Menu](<msa-options-menu>)
+* Previous topic: [Settings](<msa-options-overview>)
+* Next topic: [Calendars](<msa-options-calendars>)

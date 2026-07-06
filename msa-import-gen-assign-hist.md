@@ -47,5 +47,5 @@ Reference guide to all student and talk method abbreviations used during generic
 
 ## Navigation
 
-* Back to: [Generic Importing](<msa-pub-db-import-generic>)
-* Previous: [Getting Started](<msa-import-gen-get-started>)
+* Parent topic: [Generic Importing](<msa-pub-db-import-generic>)
+* Previous topic: [Getting Started](<msa-import-gen-get-started>)

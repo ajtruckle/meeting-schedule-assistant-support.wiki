@@ -90,5 +90,5 @@ Study values represent a study number (0–20).
 
 ## Navigation
 
-* Back to: [Assignment History](<msa-import-gen-assign-hist>)
-* Next: [Method Abbreviations](<msa-import-gen-assign-hist-meth>)
+* Parent topic: [Assignment History](<msa-import-gen-assign-hist>)
+* Next topic: [Method Abbreviations](<msa-import-gen-assign-hist-meth>)

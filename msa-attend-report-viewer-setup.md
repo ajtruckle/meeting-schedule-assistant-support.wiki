@@ -60,5 +60,5 @@ These options control how dates are displayed on your reports.
 
 ## Navigation
 
-* Back to: [Report Viewer](<msa-tools-report-viewer>)
-* Previous: [Setup - Public Talks](<msa-talkdb-report-viewer-setup>)
+* Parent topic: [Report Viewer](<msa-tools-report-viewer>)
+* Previous topic: [Setup - Public Talks](<msa-talkdb-report-viewer-setup>)

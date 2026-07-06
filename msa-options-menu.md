@@ -45,6 +45,6 @@ Controls the application appearance mode, including light, dark, or automatic th
 
 ## Navigation
 
-* Back to: [Menu Bar](<msa-menu-bar>)
-* Previous: [Import Menu](<msa-import-menu>)
-* Next: [Help Menu](<msa-help-menu>)
+* Parent topic: [Menu Bar](<msa-menu-bar>)
+* Previous topic: [Import Menu](<msa-import-menu>)
+* Next topic: [Help Menu](<msa-help-menu>)

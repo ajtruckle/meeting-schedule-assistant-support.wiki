@@ -85,4 +85,4 @@ Click **Sign out** to revoke authorisation at any time. You will need to repeat 
 
 ## Navigation
 
-* Back to: [Outlook Calendar](<msa-options-calendars-outlook>)
+* Parent topic: [Outlook Calendar](<msa-options-calendars-outlook>)

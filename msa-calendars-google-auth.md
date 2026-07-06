@@ -93,4 +93,4 @@ For additional guidance, you can visit Google’s support page:
 
 ## Navigation
 
-* Back to: [Google Calendar](<msa-options-calendars-google>)
+* Parent topic: [Google Calendar](<msa-options-calendars-google>)

@@ -75,5 +75,5 @@ Here is an example of a videoconference event using the supplied **Workbook-S-14
 
 ## Navigation
 
-* Back to: [Special Events](<msa-database-special-events>)
-* Previous: [Memorial](<msa-database-specialevents-mem>)
+* Parent topic: [Special Events](<msa-database-special-events>)
+* Previous topic: [Memorial](<msa-database-specialevents-mem>)

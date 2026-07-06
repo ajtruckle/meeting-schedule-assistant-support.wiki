@@ -91,6 +91,6 @@ Here is an example of a Memorial event using the supplied **Workbook-S-140** tem
 
 ## Navigation
 
-* Back to: [Special Events](<msa-database-special-events>)
-* Previous: [Bethel Speaker Service Talk](<msa-database-specialevents-bspkr>)
-* Next: [Videoconferencing](<msa-database-specialevents-vconf>)
+* Parent topic: [Special Events](<msa-database-special-events>)
+* Previous topic: [Bethel Speaker Service Talk](<msa-database-specialevents-bspkr>)
+* Next topic: [Videoconferencing](<msa-database-specialevents-vconf>)

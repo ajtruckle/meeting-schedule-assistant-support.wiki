@@ -45,6 +45,6 @@ Controls how often the application checks for new versions and whether it should
 
 ## Navigation
 
-* Back to: [Options Menu](<msa-options-menu>)
-* Previous: [Custom Assignments](<msa-options-custom-assign>)
-* Next: [Headings](<msa-options-headings>)
+* Parent topic: [Options Menu](<msa-options-menu>)
+* Previous topic: [Custom Assignments](<msa-options-custom-assign>)
+* Next topic: [Headings](<msa-options-headings>)

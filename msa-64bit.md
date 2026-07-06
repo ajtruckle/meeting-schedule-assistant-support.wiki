@@ -61,5 +61,5 @@ If you are unsure which edition to use, the **64‑bit edition is generally the 
 
 ## Navigation
 
-* Back to: [Overview](<msa-overview>)
-* Previous: [Using Meeting Schedule Assistant](<msa>)
+* Parent topic: [Overview](<msa-overview>)
+* Previous topic: [Using Meeting Schedule Assistant](<msa>)

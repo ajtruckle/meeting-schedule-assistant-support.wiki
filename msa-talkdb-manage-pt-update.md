@@ -80,5 +80,5 @@ Once you save an update:
 
 ## Navigation
 
-* Back to: [Public Talk Manager](<msa-talkdb-manage-public-talks>)
-* Previous: [Filtering Options](<msa-talkdb-manage-pt-filters>)
+* Parent topic: [Public Talk Manager](<msa-talkdb-manage-public-talks>)
+* Previous topic: [Filtering Options](<msa-talkdb-manage-pt-filters>)

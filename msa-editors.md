@@ -46,6 +46,6 @@ See [Common Features](<msa-editors-common-features>) for information that applie
 
 ## Navigation
 
-* Back to: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
-* Previous: [Menu Bar](<msa-menu-bar>)
-* Next: [Revision History](<msa-revision-history>)
+* Parent topic: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
+* Previous topic: [Menu Bar](<msa-menu-bar>)
+* Next topic: [Revision History](<msa-revision-history>)

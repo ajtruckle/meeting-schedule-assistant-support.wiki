@@ -51,6 +51,6 @@ For more details, see the [Foreign-Language Group mode ](<mwb-editor-foreign-lg>
 
 ## Navigation
 
-* Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous: [Calendar](<msa-calendar>)
-* Next: [Assignment Schedules](<msa-assignment-schedules>)
+* Parent topic: [Using Meeting Schedule Assistant](<msa>)
+* Previous topic: [Calendar](<msa-calendar>)
+* Next topic: [Assignment Schedules](<msa-assignment-schedules>)

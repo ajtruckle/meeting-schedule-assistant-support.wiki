@@ -22,6 +22,6 @@ Clicking **Export** creates the PDF using the current settings, just as selectin
 
 ## Navigation
 
-* Back to: [Common Features](<msa-editors-common-features>)
-* Previous: [Exporting Schedules](<msa-editors-common-export>)
-* Next: [Preview in Browser](<msa-editors-common-preview-brows>)
+* Parent topic: [Common Features](<msa-editors-common-features>)
+* Previous topic: [Exporting Schedules](<msa-editors-common-export>)
+* Next topic: [Preview in Browser](<msa-editors-common-preview-brows>)

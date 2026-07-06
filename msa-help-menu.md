@@ -58,5 +58,5 @@ Opens the Support fly‑out menu, which provides access to additional help resou
 
 ## Navigation
 
-* Back to: [Menu Bar](<msa-menu-bar>)
-* Previous: [Options Menu](<msa-options-menu>)
+* Parent topic: [Menu Bar](<msa-menu-bar>)
+* Previous topic: [Options Menu](<msa-options-menu>)

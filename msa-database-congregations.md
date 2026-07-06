@@ -36,5 +36,5 @@ See also: [Export](<msa-congdb-congregation-export>)
 
 ## Navigation
 
-* Back to: [Database Menu](<msa-database-menu>)
-* Next: [Publishers](<msa-database-publishers>)
+* Parent topic: [Database Menu](<msa-database-menu>)
+* Next topic: [Publishers](<msa-database-publishers>)

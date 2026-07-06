@@ -86,6 +86,6 @@ Opens the **GitHub Discussions** page where you can browse sample report scripts
 
 ## Navigation
 
-* Back to: [Report Viewer](<msa-tools-report-viewer>)
-* Previous: [Exporting Reports](<msa-tools-report-viewer-export>)
-* Next: [Setup - Congregations](<msa-congdb-report-viewer-setup>)
+* Parent topic: [Report Viewer](<msa-tools-report-viewer>)
+* Previous topic: [Exporting Reports](<msa-tools-report-viewer-export>)
+* Next topic: [Setup - Congregations](<msa-congdb-report-viewer-setup>)

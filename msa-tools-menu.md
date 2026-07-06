@@ -57,6 +57,6 @@ Learn more about [Center Cursor on Screen](<https://www.publictalksoftware.co.uk
 
 ## Navigation
 
-* Back to: [Menu Bar](<msa-menu-bar>)
-* Previous: [File Menu](<msa-file-menu>)
-* Next: [Database Menu](<msa-database-menu>)
+* Parent topic: [Menu Bar](<msa-menu-bar>)
+* Previous topic: [File Menu](<msa-file-menu>)
+* Next topic: [Database Menu](<msa-database-menu>)

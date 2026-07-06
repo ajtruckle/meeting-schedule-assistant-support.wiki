@@ -131,5 +131,5 @@ To remove the current advanced filter and return to the full talk list, click **
 
 ## Navigation
 
-* Back to: [Public Talk Manager](<msa-talkdb-manage-public-talks>)
-* Next: [Submitting Talk Updates](<msa-talkdb-manage-pt-update>)
+* Parent topic: [Public Talk Manager](<msa-talkdb-manage-public-talks>)
+* Next topic: [Submitting Talk Updates](<msa-talkdb-manage-pt-update>)

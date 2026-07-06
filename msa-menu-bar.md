@@ -74,6 +74,6 @@ It also includes the **Check for Latest Schedule Information** feature, which le
 
 ## Navigation
 
-* Back to: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
-* Previous: [Overview](<msa-overview>)
-* Next: [Editors](<msa-editors>)
+* Parent topic: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
+* Previous topic: [Overview](<msa-overview>)
+* Next topic: [Editors](<msa-editors>)

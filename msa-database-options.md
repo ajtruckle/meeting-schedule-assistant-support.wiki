@@ -114,6 +114,6 @@ Sample pop‑up message:
 
 ## Navigation
 
-* Back to: [Database Menu](<msa-database-menu>)
-* Previous: [Special Events](<msa-database-special-events>)
-* Next: [Finding Entries](<msa-database-find>)
+* Parent topic: [Database Menu](<msa-database-menu>)
+* Previous topic: [Special Events](<msa-database-special-events>)
+* Next topic: [Finding Entries](<msa-database-find>)

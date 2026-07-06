@@ -73,4 +73,4 @@ To include literal characters (such as labels or symbols) in your date format:
 
 ## Navigation
 
-* Back to: [General](<msa-options-settings>)
+* Parent topic: [General](<msa-options-settings>)

@@ -21,6 +21,6 @@ Use Find and Search Tools to quickly locate names, assignments, dates, notes, an
 
 ## Navigation
 
-* Back to: [Editors](<msa-editors>)
-* Previous: [Meeting Editor](<mwb-editor>)
-* Next: [Advanced Customization](<msa-advanced>)
+* Parent topic: [Editors](<msa-editors>)
+* Previous topic: [Meeting Editor](<mwb-editor>)
+* Next topic: [Advanced Customization](<msa-advanced>)

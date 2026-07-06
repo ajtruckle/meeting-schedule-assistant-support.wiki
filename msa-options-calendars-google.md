@@ -62,5 +62,5 @@ There are times when the privacy setting will be shown as **Calendar default**. 
 
 ## Navigation
 
-* Back to: [Calendars](<msa-options-calendars>)
-* Previous: [Outlook Calendar](<msa-options-calendars-outlook>)
+* Parent topic: [Calendars](<msa-options-calendars>)
+* Previous topic: [Outlook Calendar](<msa-options-calendars-outlook>)

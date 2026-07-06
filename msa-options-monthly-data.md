@@ -54,6 +54,6 @@ This naming format makes it easy to identify the language and date range covered
 
 ## Navigation
 
-* Back to: [Settings](<msa-options-overview>)
-* Previous: [Email](<msa-options-email>)
-* Next: [Automatic Backup](<msa-options-automatic-backup>)
+* Parent topic: [Settings](<msa-options-overview>)
+* Previous topic: [Email](<msa-options-email>)
+* Next topic: [Automatic Backup](<msa-options-automatic-backup>)

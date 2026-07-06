@@ -87,6 +87,6 @@ These options control how dates are displayed on your reports.
 
 ## Navigation
 
-* Back to: [Report Viewer](<msa-tools-report-viewer>)
-* Previous: [Setup - Publishers](<msa-pubdb-report-viewer-setup>)
-* Next: [Setup - Meeting Attendance](<msa-attend-report-viewer-setup>)
+* Parent topic: [Report Viewer](<msa-tools-report-viewer>)
+* Previous topic: [Setup - Publishers](<msa-pubdb-report-viewer-setup>)
+* Next topic: [Setup - Meeting Attendance](<msa-attend-report-viewer-setup>)

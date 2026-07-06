@@ -51,5 +51,5 @@ After adjusting alignment, press **Apply Changes** as previously described.
 
 ## Navigation
 
-* Back to: [Options Menu](<msa-options-menu>)
-* Next: [Settings](<msa-options-overview>)
+* Parent topic: [Options Menu](<msa-options-menu>)
+* Next topic: [Settings](<msa-options-overview>)

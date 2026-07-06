@@ -33,6 +33,6 @@ A valid date range must be selected when creating a new schedule.
 
 ## Navigation
 
-* Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous: [Toolbar](<msa-toolbar>)
-* Next: [Meeting Schedules](<msa-meeting-schedules>)
+* Parent topic: [Using Meeting Schedule Assistant](<msa>)
+* Previous topic: [Toolbar](<msa-toolbar>)
+* Next topic: [Meeting Schedules](<msa-meeting-schedules>)

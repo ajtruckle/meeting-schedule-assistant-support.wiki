@@ -74,6 +74,6 @@ Available actions:
 
 ## Navigation
 
-* Back to: [Report Viewer](<msa-tools-report-viewer>)
-* Previous: [Menu Bar](<msa-tools-report-viewer-menu-bar>)
-* Next: [Setup - Publishers](<msa-pubdb-report-viewer-setup>)
+* Parent topic: [Report Viewer](<msa-tools-report-viewer>)
+* Previous topic: [Menu Bar](<msa-tools-report-viewer-menu-bar>)
+* Next topic: [Setup - Publishers](<msa-pubdb-report-viewer-setup>)

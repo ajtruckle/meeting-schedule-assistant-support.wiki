@@ -83,6 +83,6 @@ Click **Test Account Settings** to verify your configuration, and if everything 
 
 ## Navigation
 
-* Back to: [Settings](<msa-options-overview>)
-* Previous: [General](<msa-options-settings>)
-* Next: [Monthly Workbook Data](<msa-options-monthly-data>)
+* Parent topic: [Settings](<msa-options-overview>)
+* Previous topic: [General](<msa-options-settings>)
+* Next topic: [Monthly Workbook Data](<msa-options-monthly-data>)

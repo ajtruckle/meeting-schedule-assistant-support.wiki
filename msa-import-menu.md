@@ -89,6 +89,6 @@ After the import finishes, a summary is displayed showing how many items were ad
 
 ## Navigation
 
-* Back to: [Menu Bar](<msa-menu-bar>)
-* Previous: [Database Menu](<msa-database-menu>)
-* Next: [Options Menu](<msa-options-menu>)
+* Parent topic: [Menu Bar](<msa-menu-bar>)
+* Previous topic: [Database Menu](<msa-database-menu>)
+* Next topic: [Options Menu](<msa-options-menu>)

@@ -88,5 +88,5 @@ table td {
 
 ## Navigation
 
-* Back to: [Assignments Editor](<msa-advanced-srr>)
-* Next: [Transformation Style Sheets](<msa-advanced-srr-xsl>)
+* Parent topic: [Assignments Editor](<msa-advanced-srr>)
+* Next topic: [Transformation Style Sheets](<msa-advanced-srr-xsl>)

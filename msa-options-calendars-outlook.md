@@ -62,6 +62,6 @@ Setting events to **Private** hides details from others who have access to your 
 
 ## Navigation
 
-* Back to: [Calendars](<msa-options-calendars>)
-* Previous: [Common](<msa-options-calendars-common>)
-* Next: [Google Calendar](<msa-options-calendars-google>)
+* Parent topic: [Calendars](<msa-options-calendars>)
+* Previous topic: [Common](<msa-options-calendars-common>)
+* Next topic: [Google Calendar](<msa-options-calendars-google>)

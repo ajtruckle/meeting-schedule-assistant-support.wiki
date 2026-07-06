@@ -118,5 +118,5 @@ For full search instructions, see [Finding Entries](<msa-database-find>).
 
 ## Navigation
 
-* Back to: [Congregations](<msa-database-congregations>)
-* Next: [Export](<msa-congdb-congregation-export>)
+* Parent topic: [Congregations](<msa-database-congregations>)
+* Next topic: [Export](<msa-congdb-congregation-export>)

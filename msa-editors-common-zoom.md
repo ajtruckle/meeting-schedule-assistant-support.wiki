@@ -28,6 +28,6 @@ This feature is especially useful when working on high-resolution displays or wh
 
 ## Navigation
 
-* Back to: [Common Features](<msa-editors-common-features>)
-* Previous: [Preview in Browser](<msa-editors-common-preview-brows>)
-* Next: [Find and Search Tools](<msa-editors-common-find>)
+* Parent topic: [Common Features](<msa-editors-common-features>)
+* Previous topic: [Preview in Browser](<msa-editors-common-preview-brows>)
+* Next topic: [Find and Search Tools](<msa-editors-common-find>)

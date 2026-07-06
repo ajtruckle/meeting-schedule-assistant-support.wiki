@@ -232,6 +232,6 @@ You can open the **Report Viewer** from the **View** menu on this window. The Re
 
 ## Navigation
 
-* Back to: [Database Menu](<msa-database-menu>)
-* Previous: [Congregations](<msa-database-congregations>)
-* Next: [Field Ministry Manager](<msa-field-ministry-manager>)
+* Parent topic: [Database Menu](<msa-database-menu>)
+* Previous topic: [Congregations](<msa-database-congregations>)
+* Next topic: [Field Ministry Manager](<msa-field-ministry-manager>)

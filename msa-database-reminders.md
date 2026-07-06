@@ -43,6 +43,6 @@ This simple reminder system helps you stay organised and ensures nothing importa
 
 ## Navigation
 
-* Back to: [Database Menu](<msa-database-menu>)
-* Previous: [Public Talks](<msa-database-publictalks>)
-* Next: [Special Events](<msa-database-special-events>)
+* Parent topic: [Database Menu](<msa-database-menu>)
+* Previous topic: [Public Talks](<msa-database-publictalks>)
+* Next topic: [Special Events](<msa-database-special-events>)

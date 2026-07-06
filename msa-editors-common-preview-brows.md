@@ -19,6 +19,6 @@ The **Preview in Browser** submenu lists any of the following browsers that are 
 
 ## Navigation
 
-* Back to: [Common Features](<msa-editors-common-features>)
-* Previous: [PDF Settings](<msa-editors-common-pdf-settings>)
-* Next: [Zoom Controls](<msa-editors-common-zoom>)
+* Parent topic: [Common Features](<msa-editors-common-features>)
+* Previous topic: [PDF Settings](<msa-editors-common-pdf-settings>)
+* Next topic: [Zoom Controls](<msa-editors-common-zoom>)

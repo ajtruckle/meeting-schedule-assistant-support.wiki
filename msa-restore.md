@@ -53,6 +53,6 @@ Watch the video tutorial on [YouTube](<https://www.youtube.com/embed/ZV4b5Ps3C\_
 
 ## Navigation
 
-* Back to: [File Menu](<msa-file-menu>)
-* Previous: [Backup](<msa-backup>)
-* Next: [Install S-89 Assignment Slip Templates](<msa-install-s89-slips>)
+* Parent topic: [File Menu](<msa-file-menu>)
+* Previous topic: [Backup](<msa-backup>)
+* Next topic: [Install S-89 Assignment Slip Templates](<msa-install-s89-slips>)

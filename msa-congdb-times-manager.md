@@ -57,5 +57,5 @@ The application automatically maintains the sequence as each meeting time change
 
 ## Navigation
 
-* Back to: [Congregation Manager](<msa-congdb-manage-congregations>)
-* Previous: [Hyperlinks](<msa-congdb-congregation-links>)
+* Parent topic: [Congregation Manager](<msa-congdb-manage-congregations>)
+* Previous topic: [Hyperlinks](<msa-congdb-congregation-links>)

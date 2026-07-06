@@ -43,5 +43,5 @@ Connect to your Outlook account and choose which calendar to synchronise events 
 
 ## Navigation
 
-* Back to: [Options Menu](<msa-options-menu>)
-* Previous: [Headings](<msa-options-headings>)
+* Parent topic: [Options Menu](<msa-options-menu>)
+* Previous topic: [Headings](<msa-options-headings>)

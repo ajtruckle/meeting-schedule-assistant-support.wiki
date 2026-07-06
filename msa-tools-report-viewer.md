@@ -82,4 +82,4 @@ Configure Meeting Attendance reports, including date ranges, attendance fields, 
 
 ## Navigation
 
-* Back to: [Tools Menu](<msa-tools-menu>)
+* Parent topic: [Tools Menu](<msa-tools-menu>)

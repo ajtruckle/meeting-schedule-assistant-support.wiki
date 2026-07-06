@@ -50,5 +50,5 @@ Watch the video tutorial on [YouTube](<https://www.youtube.com/embed/ZV4b5Ps3C\_
 
 ## Navigation
 
-* Back to: [File Menu](<msa-file-menu>)
-* Next: [Restore](<msa-restore>)
+* Parent topic: [File Menu](<msa-file-menu>)
+* Next topic: [Restore](<msa-restore>)

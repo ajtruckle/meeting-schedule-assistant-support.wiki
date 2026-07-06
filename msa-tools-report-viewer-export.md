@@ -28,5 +28,5 @@ Exports the schedule as a **PDF** file. PDF output is controlled using the [PDF 
 
 ## Navigation
 
-* Back to: [Report Viewer](<msa-tools-report-viewer>)
-* Next: [Menu Bar](<msa-tools-report-viewer-menu-bar>)
+* Parent topic: [Report Viewer](<msa-tools-report-viewer>)
+* Next topic: [Menu Bar](<msa-tools-report-viewer-menu-bar>)

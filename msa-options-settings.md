@@ -124,5 +124,5 @@ If you switch to a different edition of the program, click **Set File Associ
 
 ## Navigation
 
-* Back to: [Settings](<msa-options-overview>)
-* Next: [Email](<msa-options-email>)
+* Parent topic: [Settings](<msa-options-overview>)
+* Next topic: [Email](<msa-options-email>)

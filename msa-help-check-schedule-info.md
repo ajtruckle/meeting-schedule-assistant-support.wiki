@@ -20,6 +20,6 @@ If a software update is required before new data can be used, the window will di
 
 ## Navigation
 
-* Back to: [Help Menu](<msa-help-menu>)
-* Previous: [About](<msa-help-about>)
-* Next: [Check for Update](<msa-help-check-for-update>)
+* Parent topic: [Help Menu](<msa-help-menu>)
+* Previous topic: [About](<msa-help-about>)
+* Next topic: [Check for Update](<msa-help-check-for-update>)

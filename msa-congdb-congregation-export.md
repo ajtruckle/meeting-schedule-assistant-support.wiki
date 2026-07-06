@@ -40,5 +40,5 @@ By using this tool, you can ensure that only the necessary congregations' data i
 
 ## Navigation
 
-* Back to: [Congregations](<msa-database-congregations>)
-* Previous: [Congregation Manager](<msa-congdb-manage-congregations>)
+* Parent topic: [Congregations](<msa-database-congregations>)
+* Previous topic: [Congregation Manager](<msa-congdb-manage-congregations>)

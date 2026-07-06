@@ -14,6 +14,6 @@ The available formats depend on the editor you are using.
 
 ## Navigation
 
-* Back to: [Common Features](<msa-editors-common-features>)
-* Previous: [Context Menu](<msa-editors-common-context-menu>)
-* Next: [PDF Settings](<msa-editors-common-pdf-settings>)
+* Parent topic: [Common Features](<msa-editors-common-features>)
+* Previous topic: [Context Menu](<msa-editors-common-context-menu>)
+* Next topic: [PDF Settings](<msa-editors-common-pdf-settings>)

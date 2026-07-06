@@ -8,5 +8,5 @@ For a full breakdown of each menu and its commands, see the dedicated [Menu Bar]
 
 ## Navigation
 
-* Back to: [Using Meeting Schedule Assistant](<msa>)
-* Next: [Toolbar](<msa-toolbar>)
+* Parent topic: [Using Meeting Schedule Assistant](<msa>)
+* Next topic: [Toolbar](<msa-toolbar>)

@@ -50,5 +50,5 @@ Closes Meeting Schedule Assistant.
 
 ## Navigation
 
-* Back to: [Menu Bar](<msa-menu-bar>)
-* Next: [Tools Menu](<msa-tools-menu>)
+* Parent topic: [Menu Bar](<msa-menu-bar>)
+* Next topic: [Tools Menu](<msa-tools-menu>)

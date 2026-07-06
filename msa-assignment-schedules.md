@@ -48,6 +48,6 @@ Schedule Types can be created, renamed, or removed from the **Settings** window.
 
 ## Navigation
 
-* Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous: [Meeting Schedules](<msa-meeting-schedules>)
-* Next: [Social Icons and News Feed](<msa-social-news>)
+* Parent topic: [Using Meeting Schedule Assistant](<msa>)
+* Previous topic: [Meeting Schedules](<msa-meeting-schedules>)
+* Next topic: [Social Icons and News Feed](<msa-social-news>)

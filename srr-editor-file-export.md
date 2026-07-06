@@ -50,5 +50,5 @@ Exports the schedule as a **PDF** file. PDF output is controlled using the [PDF 
 
 ## Navigation
 
-* Back to: [Assignments Editor](<srr-editor>)
-* Previous: [Preview Tab](<srr-editor-preview-tab>)
+* Parent topic: [Assignments Editor](<srr-editor>)
+* Previous topic: [Preview Tab](<srr-editor-preview-tab>)

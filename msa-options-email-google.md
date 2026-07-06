@@ -85,4 +85,4 @@ Once the authorization process is complete, you can begin using the email featur
 
 ## Navigation
 
-* Back to: [Email](<msa-options-email>)
+* Parent topic: [Email](<msa-options-email>)

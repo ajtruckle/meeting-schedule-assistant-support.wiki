@@ -45,6 +45,6 @@ You can optionally enable **Save as default arrangements**, which stores the cur
 
 ## Navigation
 
-* Back to: [Database Menu](<msa-database-menu>)
-* Previous: [Publishers](<msa-database-publishers>)
-* Next: [Field Service Group Manager](<msa-group-manager>)
+* Parent topic: [Database Menu](<msa-database-menu>)
+* Previous topic: [Publishers](<msa-database-publishers>)
+* Next topic: [Field Service Group Manager](<msa-group-manager>)

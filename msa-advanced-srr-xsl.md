@@ -156,6 +156,6 @@ The default style sheet template installed with the application is called **SRRS
 
 ## Navigation
 
-* Back to: [Assignments Editor](<msa-advanced-srr>)
-* Previous: [Cascade Style Sheets](<msa-advanced-srr-css>)
-* Next: [Duty Assignment History](<msa-advanced-srr-duty-hist>)
+* Parent topic: [Assignments Editor](<msa-advanced-srr>)
+* Previous topic: [Cascade Style Sheets](<msa-advanced-srr-css>)
+* Next topic: [Duty Assignment History](<msa-advanced-srr-duty-hist>)

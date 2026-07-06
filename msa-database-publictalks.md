@@ -39,6 +39,6 @@ The following information is refreshed:
 
 ## Navigation
 
-* Back to: [Database Menu](<msa-database-menu>)
-* Previous: [Meeting Attendance](<msa-meeting-attendance>)
-* Next: [Reminders](<msa-database-reminders>)
+* Parent topic: [Database Menu](<msa-database-menu>)
+* Previous topic: [Meeting Attendance](<msa-meeting-attendance>)
+* Next topic: [Reminders](<msa-database-reminders>)

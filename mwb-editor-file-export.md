@@ -51,6 +51,6 @@ The official S-89 Assignment Slip PDF template files available in the JW.ORG log
 
 ## Navigation
 
-* Back to: [Meeting Editor](<mwb-editor>)
-* Previous: [Sections](<mwb-editor-sections>)
-* Next: [Printing Schedules](<mwb-editor-file-print>)
+* Parent topic: [Meeting Editor](<mwb-editor>)
+* Previous topic: [Sections](<mwb-editor-sections>)
+* Next topic: [Printing Schedules](<mwb-editor-file-print>)

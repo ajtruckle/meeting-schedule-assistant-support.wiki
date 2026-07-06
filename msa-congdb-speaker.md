@@ -117,5 +117,5 @@ You can open the **Report Viewer** from the **View** menu on this window. The Re
 
 ## Navigation
 
-* Back to: [Congregation Manager](<msa-congdb-manage-congregations>)
-* Next: [Hyperlinks](<msa-congdb-congregation-links>)
+* Parent topic: [Congregation Manager](<msa-congdb-manage-congregations>)
+* Next topic: [Hyperlinks](<msa-congdb-congregation-links>)

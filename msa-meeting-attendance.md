@@ -86,6 +86,6 @@ You can open the **Report Viewer** from the **View** menu on this window. The Re
 
 ## Navigation
 
-* Back to: [Database Menu](<msa-database-menu>)
-* Previous: [Field Service Group Manager](<msa-group-manager>)
-* Next: [Public Talks](<msa-database-publictalks>)
+* Parent topic: [Database Menu](<msa-database-menu>)
+* Previous topic: [Field Service Group Manager](<msa-group-manager>)
+* Next topic: [Public Talks](<msa-database-publictalks>)

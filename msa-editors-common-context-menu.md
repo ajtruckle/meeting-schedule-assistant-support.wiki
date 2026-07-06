@@ -22,5 +22,5 @@ Most commands are shared with the **Common Features** section, including Copy, F
 
 ## Navigation
 
-* Back to: [Common Features](<msa-editors-common-features>)
-* Next: [Exporting Schedules](<msa-editors-common-export>)
+* Parent topic: [Common Features](<msa-editors-common-features>)
+* Next topic: [Exporting Schedules](<msa-editors-common-export>)

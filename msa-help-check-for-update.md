@@ -49,6 +49,6 @@ See **Check for Update Settings** for more information.
 
 ## Navigation
 
-* Back to: [Help Menu](<msa-help-menu>)
-* Previous: [Check for Latest Schedule Information](<msa-help-check-schedule-info>)
-* Next: [Subscribe to the Newsletter](<msa-help-subscribe-newsletter>)
+* Parent topic: [Help Menu](<msa-help-menu>)
+* Previous topic: [Check for Latest Schedule Information](<msa-help-check-schedule-info>)
+* Next topic: [Subscribe to the Newsletter](<msa-help-subscribe-newsletter>)

@@ -84,5 +84,5 @@ See the video: [Setting up filters in Google Calendar](<https://www.dropbox.com/
 
 ## Navigation
 
-* Back to: [Calendars](<msa-options-calendars>)
-* Next: [Outlook Calendar](<msa-options-calendars-outlook>)
+* Parent topic: [Calendars](<msa-options-calendars>)
+* Next topic: [Outlook Calendar](<msa-options-calendars-outlook>)

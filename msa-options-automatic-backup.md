@@ -70,6 +70,6 @@ For safety and convenience, consider using a **cloud‑based folder** such as On
 
 ## Navigation
 
-* Back to: [Settings](<msa-options-overview>)
-* Previous: [Monthly Workbook Data](<msa-options-monthly-data>)
-* Next: [Check For Update](<msa-options-check-for-update>)
+* Parent topic: [Settings](<msa-options-overview>)
+* Previous topic: [Monthly Workbook Data](<msa-options-monthly-data>)
+* Next topic: [Check For Update](<msa-options-check-for-update>)

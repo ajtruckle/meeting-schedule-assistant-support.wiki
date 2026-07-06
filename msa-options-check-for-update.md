@@ -100,5 +100,5 @@ No personal or identifiable information is ever included.
 
 ## Navigation
 
-* Back to: [Settings](<msa-options-overview>)
-* Previous: [Automatic Backup](<msa-options-automatic-backup>)
+* Parent topic: [Settings](<msa-options-overview>)
+* Previous topic: [Automatic Backup](<msa-options-automatic-backup>)

@@ -38,5 +38,5 @@ For each **DutyAssignmentEntry** there will be one or more **Assignment** object
 
 ## Navigation
 
-* Back to: [Assignments Editor](<msa-advanced-srr>)
-* Previous: [Transformation Style Sheets](<msa-advanced-srr-xsl>)
+* Parent topic: [Assignments Editor](<msa-advanced-srr>)
+* Previous topic: [Transformation Style Sheets](<msa-advanced-srr-xsl>)

@@ -51,6 +51,6 @@ Each of these features is documented in its own help topic.
 
 ## Navigation
 
-* Back to: [Using Meeting Schedule Assistant](<msa>)
-* Previous: [Menu Bar](<msa-menubar>)
-* Next: [Calendar](<msa-calendar>)
+* Parent topic: [Using Meeting Schedule Assistant](<msa>)
+* Previous topic: [Menu Bar](<msa-menubar>)
+* Next topic: [Calendar](<msa-calendar>)

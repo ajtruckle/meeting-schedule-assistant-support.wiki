@@ -61,6 +61,6 @@ Depending on which hyperlink button you are using (Congregation Link, Location M
 
 ## Navigation
 
-* Back to: [Congregation Manager](<msa-congdb-manage-congregations>)
-* Previous: [Speaker](<msa-congdb-speaker>)
-* Next: [Time Changes Manager](<msa-congdb-times-manager>)
+* Parent topic: [Congregation Manager](<msa-congdb-manage-congregations>)
+* Previous topic: [Speaker](<msa-congdb-speaker>)
+* Next topic: [Time Changes Manager](<msa-congdb-times-manager>)

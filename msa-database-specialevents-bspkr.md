@@ -68,5 +68,5 @@ You may copy and customise the template to suit your preferred layout. See the *
 
 ## Navigation
 
-* Back to: [Special Events](<msa-database-special-events>)
-* Next: [Memorial](<msa-database-specialevents-mem>)
+* Parent topic: [Special Events](<msa-database-special-events>)
+* Next topic: [Memorial](<msa-database-specialevents-mem>)
