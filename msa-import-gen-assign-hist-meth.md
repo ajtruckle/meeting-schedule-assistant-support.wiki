@@ -16,8 +16,6 @@
 
 ## Talk Items
 
-Recent Meeting Workbooks use a simplified set of methods, but the Meeting Editor still supports the full range listed below.
-
 ### Video
 
 | **Code** | **Meaning** |
