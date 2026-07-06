@@ -18,14 +18,14 @@
 
 Recent Meeting Workbooks use a simplified set of methods, but the Meeting Editor still supports the full range listed below.
 
-### Video (V...)
+### Video
 
 | **Code** | **Meaning** |
 | --- | --- |
 | V | Video |
 
 
-### Talk (T...)
+### Talk
 
 | **Code** | **Meaning** |
 | --- | --- |
@@ -37,7 +37,7 @@ Recent Meeting Workbooks use a simplified set of methods, but the Meeting Editor
 | TDI | Talk with Demonstration(s) and Interview(s) |
 
 
-### Question \& Answers (QA...)
+### Question \& Answers
 
 | **Code** | **Meaning** |
 | --- | --- |
@@ -47,7 +47,7 @@ Recent Meeting Workbooks use a simplified set of methods, but the Meeting Editor
 | QADI | Question and Answers with Demonstration(s) and Interview(s) |
 
 
-### Discussion (D...)
+### Discussion
 
 | **Code** | **Meaning** |
 | --- | --- |
