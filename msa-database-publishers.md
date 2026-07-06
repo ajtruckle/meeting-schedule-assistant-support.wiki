@@ -31,7 +31,7 @@ Meeting Schedule Assistant can import publisher information from several support
 
 The **Import from CLM Explorer** command opens the **Importing Students from CLM Explorer** window, allowing you to populate the publisher database automatically from **CLM Explorer**.
 
-See also: **Importing Students from CLM Explorer**.
+See also: [Importing Data from CLM Explorer](<msa-publishers-db-import-clm>).
 
 ![Import from CLM Explorer](<lib/DLG\_Import\_From\_CLM\_Explorer\_Menu.png>)
 
