@@ -1,7 +1,5 @@
 # Assignment History
 
-# Assignment History
-
 Select **Assignment History** from the **Import** fly‑out menu on the **Database** menu in the **Publishers Database** window.
 
 ![Menu - Import Generic Assignment History](<lib/DLG\_Import\_Generic\_Menu\_History.png>)
