@@ -4,7 +4,7 @@ This window allows you to view, update, and maintain all public talk outlines, a
 
 ![Window showing the Public Talks Database Manager with a list of talk outlines, category filter, and details panel displaying talk history and speaker information.](<lib/MAP\_DLG\_TalkDB\_Manage.png>)
 
-*Figure 60. Public Talks Manager window*
+*Figure 64. Public Talks Manager window*
 
 ## How to Access
 
@@ -38,7 +38,7 @@ The **Talk Updates** button provides access to all update‑related actions for 
 
 ![Image](<lib/DLG\_PublicTalks\_TalkUpdatesMenuButton.png>)
 
-*Figure 61. Talk Updates menu button*
+*Figure 65. Talk Updates menu button*
 
 Menu options include:
 

@@ -2,7 +2,7 @@
 
 ![Week of Meeting](<lib/MAP\_DLG\_MWBEditor\_Section1.png>)
 
-*Figure 172. Week of Meeting section*
+*Figure 176. Week of Meeting section*
 
 ## Week of Meeting
 
@@ -10,7 +10,7 @@ The meeting dates are automatically calculated based on the start and end weeks 
 
 ![Selecting week of meeting](<lib/DLG\_MWBEditor\_WeekOfMeeting.png>)
 
-*Figure 173. Selecting a week from the dropdown*
+*Figure 177. Selecting a week from the dropdown*
 
 ## Padlock Icon
 
@@ -26,7 +26,7 @@ Click the 📅 calendar icon to open the special events menu:
 
 ![Special events context menu](<lib/DLG\_MWBEditor\_MNU\_SpecialEvents.png>)
 
-*Figure 174. Special Event context menu*
+*Figure 178. Special Event context menu*
 
 ### Menu Options:
 
@@ -56,6 +56,6 @@ You can click the ✏️ pencil icon next to the Notes dropdown to display a con
 
 ![Image](<lib/DLG\_MWBEditor\_Notes.png>)
 
-*Figure 175. Notes dropdown with Customize List menu*
+*Figure 179. Notes dropdown with Customize List menu*
 
 📌 Note: The note field is also filled in automatically if the meeting date is associated with a special event.

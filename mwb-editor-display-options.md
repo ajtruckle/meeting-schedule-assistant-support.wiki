@@ -4,7 +4,7 @@ This topic explains how to control which weeks and worksheet types appear in the
 
 ![Display Options menu expanded, showing Current Week, Weeks to Include…, and a list of worksheet types with checkmarks for selected items.](<lib/IMG\_Display\_Options.png>)
 
-*Figure 200. Expanded Display Options menu, showing controls for selecting weeks and worksheet types.*
+*Figure 204. Expanded Display Options menu, showing controls for selecting weeks and worksheet types.*
 
 ## **&#49;. Current Week**
 
@@ -24,7 +24,7 @@ Selecting **Weeks to Include…** opens a window listing all meeting weeks curre
 
 ![Weeks to Include window](<lib/DLG\_MWBEditor\_Weeks\_To\_Include.png>)
 
-*Figure 201. Weeks to Include window, used for selecting which meeting weeks appear in the preview.*
+*Figure 205. Weeks to Include window, used for selecting which meeting weeks appear in the preview.*
 
 You can:
 

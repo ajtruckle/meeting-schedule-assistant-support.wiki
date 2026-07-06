@@ -2,7 +2,7 @@
 
 Select **CLM Explorer** from the **Import** fly-out menu on the **Database** menu in the **Publishers Database** window.
 
-![Import menu open showing options to import assignment history from CLM Explorer, Deckhand, Hourglass, KHS, NWS Desktop, and PTS.](<lib/DLG\_Import\_From\_CLM\_Explorer\_Menu.png>)
+![Import from CLM Explorer](<lib/DLG\_Import\_From\_CLM\_Explorer\_Menu.png>)
 
 ***
 
@@ -42,7 +42,7 @@ Once the correct date is set, repeat **Steps 1 to 3** again. Make sure that **Ca
 
 Start **Meeting Schedule Assistant** and display the **Publishers Database**. Then select **CLM Explorer** from the **Import** flyout menu in the **Database** menu:
 
-![Import menu open showing options to import assignment history from CLM Explorer, Deckhand, Hourglass, KHS, NWS Desktop, and PTS.](<lib/DLG\_Import\_From\_CLM\_Explorer\_Menu.png>)
+![Import from CLM Explorer](<lib/DLG\_Import\_From\_CLM\_Explorer\_Menu.png>)
 
 ## Step 6
 

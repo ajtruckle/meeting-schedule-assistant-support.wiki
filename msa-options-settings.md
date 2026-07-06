@@ -4,7 +4,7 @@ Use the **General** tab to control how Meeting Schedule Assistant displays infor
 
 ![Settings window showing the General tab with options for report mode, excluded custom assignments, user counts, date format, and schedule types. The left panel displays tabs for General, Email, Monthly Workbook Data, Automatic Backup, and Check for Update.](<lib/IMG\_Settings\_Window.png>)
 
-*Figure 117. The Settings window showing the General tab.*
+*Figure 121. The Settings window showing the General tab.*
 
 💡 *Remember to press* **OK** *to save your changes. They’ll remain in effect until you modify your application settings again.*
 
@@ -97,7 +97,7 @@ Schedule Types store their own copy of the program’s settings. They let you 
 
 ![Schedule Types](<lib/DLG\_Options\_ScheduleTypes.png>)
 
-*Figure 118. Example of the Schedule Types panel in Meeting Schedule Assistant.*
+*Figure 122. Example of the Schedule Types panel in Meeting Schedule Assistant.*
 
 | **Control** | **Description** |
 | --- | --- |
