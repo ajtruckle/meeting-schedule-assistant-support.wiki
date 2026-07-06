@@ -173,13 +173,15 @@ Use **Exclusion Defaults** to specify assignments that the publisher would not n
 
 Student assignments include both **Student** and **Assistant** roles for **Bible Reading**, **Discussion**, and **Talk**. Default assignment exclusions are applied only when creating new schedules and only for the currently active **Schedule Type**.
 
+See also: [Schedule Types](<msa-options-settings#SCHEDULE\_TYPES>)
+
 ## Custom Assignments
 
-Custom assignments allow you to create congregation-specific assignments that are not included in the standard assignment list.
+Custom assignments allow you to create congregation-specific assignments that are not included in the standard assignment list. Once created, they become available alongside the built-in assignments when configuring publisher availability.
 
-Once created, they become available alongside the built-in assignments when configuring publisher availability.
+Use **General Settings** to specify which custom assignments are included in each schedule.
 
-Use **Options** to specify which custom assignments are included in each schedule.
+See also: [General](<msa-options-settings>)
 
 ## Publisher Availability
 
