@@ -146,11 +146,11 @@ Use the **Notes** field to record any additional information about the publisher
 
 ### Field Service Groups
 
-Click **Manage** to open the **Field Service Group Manager**, where you can create groups, edit existing groups, and assign publishers.
-
 ![Field Service Group section](<lib/DLG\_PublisherDB\_Groups.png>)
 
 *Figure 51. The Field Service Group section.*
+
+Click **Manage** to open the **Field Service Group Manager**, where you can create groups, edit existing groups, and assign publishers.
 
 You can also indicate whether the publisher serves as:
 
