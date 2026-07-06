@@ -4,7 +4,7 @@ The **Field Service Group Manager** allows you to organise and maintain your con
 
 ![Field Service Group Manager](<lib/DLG\_GroupManager.png>)
 
-*Figure 56. Field Service Group Manager window*
+*Figure 55. Field Service Group Manager window*
 
 ## **How to Access**
 
@@ -37,7 +37,7 @@ You can filter the list of available publishers using the group filter dropdown.
 
 ![Image](<lib/DLG\_GroupManager\_GroupFilter.png>)
 
-*Figure 57. Filtering publishers by group*
+*Figure 56. Filtering publishers by group*
 
 ### Adding and Removing Publishers
 
@@ -62,7 +62,7 @@ If either role is left unassigned, the field is highlighted in red as a visual w
 
 ![Visual warning - Missing overseer](<lib/DLG\_GroupManager\_VisualWarning.png>)
 
-*Figure 58. Visual warning when Overseer and Assistant fields are missing.*
+*Figure 57. Visual warning when Overseer and Assistant fields are missing.*
 
 ### Creating, Editing, and Deleting Groups
 
@@ -77,7 +77,7 @@ Use the buttons located between the left and right panels to manage your groups.
 
 ![Add / Edit / Delete Group buttons](<lib/DLG\_GroupManager\_AddEditDelete.png>)
 
-*Figure 59. Add, Edit, and Delete group buttons*
+*Figure 58. Add, Edit, and Delete group buttons*
 
 ## View Menu —Report Viewer
 

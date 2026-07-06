@@ -6,7 +6,7 @@ The window is divided into two panels. The left panel contains the event details
 
 ![Memorial popup information window](<lib/MAP\_Memorial\_Window.png>)
 
-*Figure 83. Memorial window*
+*Figure 82. Memorial window*
 
 ## How to Access
 
@@ -62,7 +62,7 @@ The right panel lets you select and preview the image that appears on the schedu
 
 ![Image settings section showing the file path field and width slider set to 80 %.](<lib/DLG\_Memorial\_ImageInfo.png>)
 
-*Figure 84. Adjusting image width and selecting the image file*
+*Figure 83. Adjusting image width and selecting the image file*
 
 * **Image Preview** – Displays the selected image as it will appear on the schedule.
 
@@ -73,7 +73,7 @@ Click the **Calendar** button and choose **Edit Memorial Info** from the context
 
 ![Meeting Editor showing the Special Events context menu with the option Edit Memorial Info highlighted.](<lib/DLG\_Memorial\_ContextMenu.png>)
 
-*Figure 85. Calendar menu showing the Memorial option.*
+*Figure 84. Calendar menu showing the Memorial option.*
 
 This makes fine-tuning easier because you can see the results immediately on the schedule.
 
@@ -83,7 +83,7 @@ Here is an example of a Memorial event using the supplied **Workbook-S-140** tem
 
 ![Memorial sample preview](<lib/DLG\_Memorial\_SamplePreview.png>)
 
-*Figure 86. Sample Memorial layout.*
+*Figure 85. Sample Memorial layout.*
 
 ## Related Topics
 

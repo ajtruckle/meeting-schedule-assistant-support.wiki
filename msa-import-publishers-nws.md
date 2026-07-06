@@ -56,7 +56,7 @@ These must match exactly as written in the CSV header.
 
 ![Image](<lib/IMG\_Import\_Publishers\_NWS\_Desktop.png>)
 
-*Figure 107. Selecting the NWS Desktop importer.*
+*Figure 106. Selecting the NWS Desktop importer.*
 
 ## Import Steps
 
