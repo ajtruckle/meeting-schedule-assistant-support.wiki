@@ -1,13 +1,6 @@
 # Method Abbreviations
 
-The **Method Abbreviations** can be split into two categories:
-
-* [Student Items](<msa-import-gen-assign-hist-meth#STUDENT\_ITEMS>)
-* [Talk Items](<msa-import-gen-assign-hist-meth#TALK\_ITEMS>)
-
-Here is an explanation of all the student abbreviations.
-
-***
+**Method Abbreviations** identify the type of item assigned in the Meeting Editor and throughout the Assigning History process. They provide a quick way to recognise whether an item is a student assignment or a talk, and what format it follows. The tables below list all abbreviations supported by Meeting Schedule Assistant.
 
 ## Student Items
 
@@ -18,29 +11,55 @@ Here is an explanation of all the student abbreviations.
 | IC | Initial Call |
 | RV | Return Visit |
 | BS | Bible Study |
-| "Anything else" | Any other setting, eg: “Memorial Invitation”. |
+| Other | Any other setting, (e.g., Memorial Invitation) |
 
 
 ## Talk Items
 
-![Notes Icon](<lib/IMG\_Note.png>)In recent years our Meeting Workbooks use a reduced set of methods. But we document all that the Meeting Editor supports.
+Recent Meeting Workbooks use a simplified set of methods, but the Meeting Editor still supports the full range listed below.
+
+### Video (V...)
 
 | **Code** | **Meaning** |
 | --- | --- |
 | V | Video |
+
+
+### Talk (T...)
+
+| **Code** | **Meaning** |
+| --- | --- |
 | T | Talk (including Student Talk) |
 | TVS | Talk with Videos |
 | TV | Talk with Video |
 | TD | Talk with Demonstration(s) |
 | TI | Talk with Interview(s) |
 | TDI | Talk with Demonstration(s) and Interview(s) |
+
+
+### Question \& Answers (QA...)
+
+| **Code** | **Meaning** |
+| --- | --- |
 | QA | Question and Answers |
 | QAD | Question and Answers with Demonstration(s) |
 | QAI | Question and Answers with Interview(s) |
 | QADI | Question and Answers with Demonstration(s) and Interview(s) |
+
+
+### Discussion (D...)
+
+| **Code** | **Meaning** |
+| --- | --- |
 | D | Discussion |
 | DD | Discussion with Demonstration(s) |
 | DI | Discussion with Interview(s) |
 | DDI | Discussion with Demonstration(s) and Interview(s) |
 | DV | Discussion with Video |
 | DVS | Discussion with Videos |
+
+
+## Navigation
+
+* Back to: [Assignment History](<msa-import-gen-assign-hist>)
+* Previous: [Column Headings](<msa-import-gen-assign-hist-cols>)
