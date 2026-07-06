@@ -1,6 +1,6 @@
 # Generic Importing
 
-Have you been using another software application to prepare your meeting schedules?
+Have you been using another application to prepare meeting schedules?
 
 Does it allow you to export **Publishers** and **Assignment History** data?
 
@@ -8,7 +8,7 @@ If the answer is **yes** to both questions, you may be able to use the **Generic
 
 ## Overview
 
-At present, generic importing supports only **Assignment History**. Future versions are expected to add support for:
+At present, Generic Importing supports only **Assignment History**. Future versions are expected to add support for:
 
 * Publishers
 * Publishers Availability
@@ -27,7 +27,7 @@ Overview of the Assignment History import process, data requirements, validation
 For other import options available in *Meeting Schedule Assistant*, see:
 
 * [Import Menu](<msa-import-menu>)\
-Guide to the Import menu in *Meeting Schedule Assistant*, including import categories, Reset vs Merge behaviour, and access to related help topics.
+Guide to the Import menu in *Meeting Schedule Assistant*, covering import categories, Reset vs Merge behaviour, and related help topics.
 
 ## Navigation
 
