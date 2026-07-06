@@ -1,19 +1,18 @@
-# Meeting Schedule Assistant Documentation
+# Meeting Schedule Assistant
 
 ## Getting Started
-- [Overview](msa)
+- [Overview](msa-overview)
 - [Quick Start](msa-quick-start)
-- [User Interface Guide](msa-overview)
-- [64-bit Version](msa-64bit)
+- [Using Meeting Schedule Assistant](msa)
+- [64‑bit Edition](msa-64bit)
 
 ---
 
 ## Working with Meetings
-- [Meeting Editor Overview](mwb-editor-overview)
-- [Meeting Editor (Full Guide)](mwb-editor)
-- [Meeting Sections Guide](mwb-editor-sections)
+- [Meeting Editor](mwb-editor)
+- [Meeting Sections](mwb-editor-sections)
 - [Weekend Meetings](mwb-editor-weekend-meeting)
-- [Foreign Language Mode](mwb-editor-foreign-lg)
+- [Foreign‑Language Mode](mwb-editor-foreign-lg)
 
 ### Schedules
 - [Export Meeting Schedule](mwb-editor-file-export)
@@ -21,25 +20,22 @@
 
 ### Tools & Utilities
 - [Student Selector](mwb-editor-selecting-students)
-- [Notes and Images](mwb-editor-notes-images)
-- [Email S-89 Slips](mwb-editor-send-s89-email)
-- [Workbook Data (Volunteering)](mwb-editor-data-volunteering)
-
-### Menus (Reference Only)
-- [Meeting Editor Menus](mwb-editor-menus)
+- [Notes & Images](mwb-editor-notes-images)
+- [Email S‑89 Slips](mwb-editor-send-s89-email)
+- [Workbook Data – Volunteering](mwb-editor-data-volunteering)
 
 ---
 
 ## Assignments
-- [Assignments Editor Overview](srr-editor)
-- [Assignment Availability Report](srr-editor-availability-report)
-- [Assignments Editor Menus](srr-editor-menus)
+- [Assignments Editor](srr-editor)
+- [Availability Report](srr-editor-availability-report)
 
 ---
 
 ## Congregation & Data Management
 - [Congregations](msa-database-congregations)
 - [Publishers](msa-database-publishers)
+- **[Generic Importing (Publishers)](msa-pub-db-import-generic)**
 - [Public Talks](msa-database-publictalks)
 - [Field Ministry Manager](msa-field-ministry-manager)
 - [Field Service Group Manager](msa-group-manager)
@@ -52,9 +48,9 @@
 
 ## Importing Data
 - [Import Overview](msa-import-menu)
-- [Congregations](msa-import-congregations)
-- [Publishers](msa-import-publishers)
-- [Speakers](msa-import-speakers)
+- [Import Congregations](msa-import-congregations)
+- [Import Publishers](msa-import-publishers)
+- [Import Speakers](msa-import-speakers)
 
 ---
 
@@ -79,14 +75,9 @@
 
 ## Advanced
 - [Script Editor](msa-advanced-editor)
-- [How-To Tutorials](msa-advanced-howto)
-
-### Templates & Customisation
 - [Assignments Editor (Advanced)](msa-advanced-srr)
 - [Meeting Editor (Advanced)](msa-advanced-mwb)
 - [Report Viewer (Advanced)](msa-advanced-report-viewer)
-- [Special Events (Advanced)](msa-advanced-events)
-- [Labels Database](msa-advanced-labelsinfo)
 
 ---
 
