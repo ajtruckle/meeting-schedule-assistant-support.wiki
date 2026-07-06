@@ -35,7 +35,6 @@
 ## Congregation & Data Management
 - [Congregations](msa-database-congregations)
 - [Publishers](msa-database-publishers)
-- **[Generic Importing (Publishers)](msa-pub-db-import-generic)**
 - [Public Talks](msa-database-publictalks)
 - [Field Ministry Manager](msa-field-ministry-manager)
 - [Field Service Group Manager](msa-group-manager)
@@ -51,6 +50,8 @@
 - [Import Congregations](msa-import-congregations)
 - [Import Publishers](msa-import-publishers)
 - [Import Speakers](msa-import-speakers)
+- [Generic Importing](msa-pub-db-import-generic)
+
 
 ---
 
