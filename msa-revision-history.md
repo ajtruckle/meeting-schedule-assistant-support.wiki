@@ -1,8 +1,9 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.2 - 2026 Edition (xx.xx.2026)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.2 - 2026 Edition (06.07.2026)
 
 * ![Image](<lib/IMG\_Bug.png>) **Fixed:** Public talk selection now correctly includes talks whose exclusion date begins *after* the relevant week. Previously, excluded talks were omitted even when the exclusion only applied from a later date.
+* ![Image](<lib/IMG\_Bug.png>) **Fixed:** Corrected a regression that caused some GUI translations to display incorrectly.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.1 - 2026 Edition (02.07.2026)
 
