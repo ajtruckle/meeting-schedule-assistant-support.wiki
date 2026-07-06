@@ -6,7 +6,7 @@ Use this tab to configure how often the application checks for program updates, 
 
 ![Check For Update Settings](<lib/DLG\_SettingsUpdate1.png>)
 
-*Figure 137. The Check for Update settings page.*
+*Figure 138. The Check for Update settings page.*
 
 💡 **Tip:** You can also run **Check for Update** manually at any time from the **Help** menu.
 
@@ -79,7 +79,7 @@ If this option remains unchecked, a confirmation popup appears each time you req
 
 ![Popup titled Meeting Schedule Assistant showing a message about submitting workbook request statistics. It explains that anonymous data is logged when requesting workbook data and offers Yes, No, and Stop displaying this message options, along with a Find out more link and a support email address.](<lib/DLG\_MWB\_SubmitData.png>)
 
-*Figure 138. Confirmation popup asking whether to submit anonymous workbook request statistics.*
+*Figure 139. Confirmation popup asking whether to submit anonymous workbook request statistics.*
 
 The popup includes:
 

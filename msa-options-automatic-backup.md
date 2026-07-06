@@ -6,7 +6,7 @@ Use this tab to configure what information is backed up, how backups are trigger
 
 ![Settings window showing the Automatic Backup tab with sections for What to backup, How to backup, and Where to backup. The selected options are Only make an essential backup when the program shuts down and Prompt the user when the program shuts down. A dropdown menu shows Never prompt to backup, and the backup folder path is F:\\My Backups\\MSA. The left panel displays other tabs: General, Email, Monthly Workbook Data, Automatic Backup, and Check For Update.](<lib/DLG\_AutomaticBackup.png>)
 
-*Figure 135. The Automatic Backup settings page.*
+*Figure 136. The Automatic Backup settings page.*
 
 💡 **Important:** Click **Apply Changes** to activate any modifications you make to the automatic backup settings.
 
@@ -53,7 +53,7 @@ When a reminder appears, clicking it starts the backup using your current settin
 
 ![Image](<lib/DLG\_AutomaticBackup\_Notify.png>)
 
-**Figure 136. Backup reminder notification**
+**Figure 137. Backup reminder notification**
 
 ## **Where to Back Up**
 

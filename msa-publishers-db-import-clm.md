@@ -1,18 +1,13 @@
 # Importing Data from CLM Explorer
 
-Select **CLM Explorer** from the **Import** fly-out menu on the **Database** menu in the **Publishers Database** window.
+This importer transfers publisher information exported from CLM Explorer into the Publishers Database. It can also import assignment history from the CLM Explorer Calendar database.
 
-![Import from CLM Explorer](<lib/DLG\_Import\_From\_CLM\_Explorer\_Menu.png>)
-
-***
+The import consists of two stages: exporting one or two CSV files from CLM Explorer, then importing those files into Meeting Schedule Assistant.
 
 Please follow this process to import your data from [CLM Explorer](<https://www.tmsware.com/> "target=\"\_blank\"").
 
 > [!IMPORTANT]
 > Please perform a complete backup before undertaking the steps below, as this operation cannot be undone.
->
-> For more details, see the [Using the Right Date Format](msa-pub-db-import-date-format) help topic.
-
 
 ## Step 1
 
@@ -22,17 +17,17 @@ Start **CLM Explorer** and use the **Export to Excel** tool in the **File** menu
 
 ## Step 2
 
-Make sure that **Students** is selected in the dropdown list and that all fields are ticked as per the screenshot below:
+Select **Students**, then ensure every available field is selected as shown below.
 
 ![CLM Explorer - Export window](<lib/DLG\_Import\_From\_CLM\_Explorer\_02.png>)
 
 ## Step 3
 
-Now press **Export** and select the location to save the CSV file on your computer.
+Click **Export**, then choose where to save the CSV file.
 
-## Step 4 (Optional)
+## Step 4 (Optional – Assignment History)
 
-If you want to **transfer the assignment history**, please read this [help topic](<msa-pub-db-import-date-format>) first.
+ℹ️ **Note:** If you also intend to import assignment history, first read [Using the Right Date Format](<msa-pub-db-import-date-format>).
 
 Once the correct date is set, repeat **Steps 1 to 3** again. Make sure that **Calendar** is selected in the dropdown list and that all fields are ticked as per the screenshot below:
 
@@ -50,25 +45,24 @@ The window below will appear:
 
 ![Import from CLM Explorer window](<lib/DLG\_Import\_From\_CLM\_Explorer\_Dialog.png>)
 
-Do the following:
+*Figure 55. The Import From CLM Explorer window*
+
+Complete the import options:
 
 1. Browse to the location used in **Step 3** and select the **Students Database** CSV file.
 1. **Optional - if importing assignment history**, tick **Import Calendar Database** and browse to the location used in **Step 4** and select the **Calendar Database** CSV file.
-1. Decide if you want to reset the **Publishers Database**. Choose from:
-- &nbsp;
+1. Decide if you want to reset the **Publishers Database**. Choose from:\
+\
+\- **Yes**: This will remove all existing publishers from the database and reset the **Assignment History** database files.\
+\- **No**: This will attempt to merge the imported students. Only publishers that do not exist in the database will be imported.
+1. Select the **language** of the CSV database. This is the language selected when using **CLM Explorer**.
+1. Select which **field** you want to map to the **Publisher’s Notes**.
+1. Click **OK**.
 
-  - **Yes**: This will remove all existing publishers from the database and reset the **Assignment History** database files.
-  - **No**: This will attempt to merge the imported students. Only publishers that do not exist in the database will be imported.
-
-4. Select the **language** of the CSV database. This is the language selected when using **CLM Explorer**.
-4. Select which **field** you want to map to the **Publisher’s Notes**.
-4. Click **OK**.
-
-![Notes Icon](<lib/IMG\_Note.png>)Be aware that you have to use the option **Yes** to reset the **Publisher Database** if you decide to import the **Calendar Database**.
+> [!IMPORTANT]
+> To import the Calendar database, you must choose **Yes** to reset the Publishers Database.
 
 You will be informed if the import was successful. Otherwise, you will be prompted to view the error log which will detail any problems the importer encountered.
-
-***
 
 ## How the Importing Works
 
@@ -83,20 +77,39 @@ This is how the data is imported from the student’s database:
 | Gender | Gender |
 | Active | Not used |
 | Role | Appointed As |
-| Use For | Assignments The following are supported: Chairman Treasures – Talk Treasures – Gems Student – Bible Reading Student – Demonstration Student – Talk Assistant Living CBS Conductor CBS Reader Prayer |
+| Use For | Assignments |
 | Use Where | Not used |
 | Email Address | Notes (if option selected) |
 | Phone # | Notes (if option selected) |
 | Remarks | Notes (if option selected) |
 
 
+The following assignment types are supported for the *Use For* field:
+
+* Chairman
+* Treasures – Talk
+* Treasures – Gems
+* Student – Bible Reading
+* Student – Demonstration
+* Student – Talk
+* Assistant
+* Living
+* CBS Conductor
+* CBS Reader
+* Prayer
+
 ### Other Notes
 
-The following are set to defaults:
+Newly imported publishers are created with these default settings:
 
-* **Serving as:**&nbsp; Publisher
-* **Assigned To:**&nbsp; Congregation
-* **Available Midweek:**&nbsp; Yes
-* **Available Weekend:**&nbsp; Yes
+* **Serving as:** Publisher
+* **Assigned To:** Congregation
+* **Available Midweek:** Yes
+* **Available Weekend:** Yes
 
-![Notes Icon](<lib/IMG\_Note.png>)You will need to review the imported students and adjust their settings as required.
+ℹ️ **Note:** Review the imported publishers and adjust their settings where necessary.
+
+## Navigation
+
+* Parent topic: [Publishers](<msa-database-publishers>)
+* Previous topic: [Generic Importing](<msa-pub-db-import-generic>)
