@@ -104,7 +104,9 @@ Click **Clear Filter** to remove all active filters.
 
 Use the name filter to locate publishers quickly. Searches are case-insensitive and match text anywhere within a publisher's name.
 
-The publisher list is temporarily disabled while you are editing a publisher.
+> [!NOTE]
+> The publisher list is temporarily disabled while you are editing a publisher.
+
 
 ## Publisher Details
 
