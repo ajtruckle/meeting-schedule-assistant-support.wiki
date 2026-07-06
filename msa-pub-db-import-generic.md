@@ -15,7 +15,7 @@ At present, Generic Importing supports only **Assignment History**. Future versi
 
 ## Related Topics
 
-Generic importing uses CSV text files. The following topics explain how to create the required file structure and populate it with valid data before importing it into *Meeting Schedule Assistant*.
+Generic importing uses CSV text files. The following topics explain how to create the required file structure and populate it before importing into *Meeting Schedule Assistant*.
 
 * [Getting Started](<msa-import-gen-get-started>)\
 A brief introduction to creating the initial Assignment History CSV file, including how to generate the empty template with column headings and prepare it for importing.
@@ -27,7 +27,7 @@ Overview of the Assignment History import process, data requirements, validation
 For other import options available in *Meeting Schedule Assistant*, see:
 
 * [Import Menu](<msa-import-menu>)\
-Guide to the Import menu in *Meeting Schedule Assistant*, covering import categories, Reset vs Merge behaviour, and related help topics.
+Guide to the Import menu in *Meeting Schedule Assistant*, covering import categories and Reset vs Merge behaviour.
 
 ## Navigation
 
