@@ -4,7 +4,7 @@ The **Assignments Editor** is the main workspace for creating and managing assig
 
 When you open an existing schedule, all previously saved assignments are displayed automatically. The active schedule name appears in the upper-left corner of the window, and any changes you make remain in the editor until you save or discard them.
 
-💡 **Tip:** As you move around the schedule, the **Not Available** list updates automatically to show brothers who cannot be assigned to the currently selected meeting. This helps you avoid conflicts while assigning duties.
+💡 **Tip:** As you navigate through the schedule, the **Not Available** list updates automatically, to show brothers who cannot be assigned to the currently selected meeting. This helps you avoid conflicts while assigning duties.
 
 ![Assignments Editor](<lib/MAP\_SRREditor.png>)
 
@@ -29,13 +29,13 @@ The **Assignments Editor** is divided into several areas, each designed for a sp
 
 ## Menus
 
-Most commands are available from the editor's menus. These include options for creating and saving schedules, assigning duties automatically, editing schedules, changing the editor display, accessing supporting databases, and configuring editor behaviour.
+The Assignments Editor provides several menus that include options for creating and saving schedules, automatically assigning duties, editing schedules, changing the display, accessing supporting databases, and configuring editor behaviour.
 
-ℹ️ **See also:** [Menus](<srr-editor-menus>) for an overview of each menu and links to detailed topics.
+ℹ️ **See also:** [Menus](<srr-editor-menus>) for an complete overview of each menu and links to detailed topics.
 
 ## Editor Tabs
 
-The Assignments Editor has two tabs, each serving a different purpose:
+The Assignments Editor features two tabs, each serving a distinct purpose:
 
 | **Tab** | **Purpose** |
 | --- | --- |
@@ -43,25 +43,25 @@ The Assignments Editor has two tabs, each serving a different purpose:
 | **Preview** | Review the finished schedule using your current report settings before printing or exporting. |
 
 
-💡 **Tip:** Switch to the **Preview** tab before printing or exporting to make sure the schedule appears as expected.
+💡 **Tip:** Switch to the **Preview** tab before printing or exporting to ensure the schedule appears as expected.
 
 ## Working with the Schedule
 
 ### Dates
 
-The editor automatically fills in meeting dates based on your chosen date range and program [options](<msa-options-settings#DATE\_FORMAT>).
+The Assignments Editor automatically fills in meeting dates based on your chosen date range and program [options](<msa-options-settings#DATE\_FORMAT>).
 
 You can change a date by **double‑clicking** it and adjusting the values using the arrows or by typing manually.
 
-![Image](<lib/DLG\_SRREditor\_Dates.png>)
+![Date cell in edit mode with up and down arrows for adjusting day, month, and year components](<lib/DLG\_SRREditor\_Dates.png>)
 
 Dates follow your PC’s regional settings or your customised format.
 
 ### Filling Assignments
 
-To fill an assignment manually, click the dropdown list to display available names and select one.
+To fill an assignment manually, click the drop-down list to display available names and select one.
 
-![Drop list of names](<lib/DLG\_SRREditor\_Select.png>)
+![Drop-down list displaying available publishers for assignment selection](<lib/DLG\_SRREditor\_Select.png>)
 
 The list depends on:
 
@@ -69,8 +69,7 @@ The list depends on:
 1. The meeting day (only those available for that meeting appear).
 1. Any exclusions applied to that meeting.
 
-You can also **double‑click** a cell to type directly, useful for adding a temporary name or clearing contents.
-
+You can also **double-click** a cell to type directly, which is useful for adding a temporary name or clearing contents.\
 Press **Enter** to confirm or **Escape** to cancel.
 
 ### Schedule Notes
@@ -79,7 +78,7 @@ You can include notes at the bottom of your schedule.
 
 Manage them via the [context menu](<srr-editor-context-menu#NOTES>).
 
-Tip: double‑click the notes cell to edit existing text.
+💡 **Tip:** Double-click the notes cell to edit existing text.
 
 ## Managing Availability
 
@@ -90,7 +89,7 @@ It updates automatically as you select rows in the schedule.
 
 Order of precedence:
 
-1. Names not found in any cell dropdown list.
+1. Names that do not appear in any assignment cell drop-down list.
 1. Names excluded by default.
 1. Names with Midweek Meeting assignments.
 
@@ -104,7 +103,7 @@ Toggle checkboxes as needed — settings are [schedule‑type](<msa-options-sett
 
 The list is disabled when the row is not classified as a Midweek or Weekly meeting.
 
-Assignment data comes from the [Assignment History](<mwb-editor-section6>) database.
+Assignment data is retrieved from the [Assignment History](<mwb-editor-section6>) database.
 
 ### Weekend Meeting Assignments
 
@@ -114,11 +113,11 @@ Similar to midweek assignments, toggle checkboxes to mark brothers unavailable f
 
 The list is disabled when the row is not a Weekend or Weekly meeting.
 
-Assignment data also comes from the [Assignment History](<mwb-editor-section6>) database.
+Assignment data is also retrieved from the [Assignment History](<mwb-editor-section6>) database.
 
 ## Producing Reports
 
-![Highlight Brother](<lib/DLG\_SRREditor\_Highlight.png>)
+![Highlight Brother panel with options for printing individual assignment reports](<lib/DLG\_SRREditor\_Highlight.png>)
 
 The Highlight Brother panel lets you highlight assignments for one or more brothers when previewing, printing, or exporting schedules.
 
@@ -141,7 +140,7 @@ This allows you to create individual reports without generating pages for every 
 
 If a schedule contains manually entered names or names not found in the Publishers Database, click the **Refresh** button to update the list of available brothers.
 
-This scans the active schedule and adds assigned names that can then be selected.
+The Refresh button scans the active schedule and adds any assigned names to the selection list.
 
 💡 **Tip:** Use **Refresh** after adding a new name manually so it becomes available for selection.
 
@@ -171,17 +170,19 @@ Available only in [Preview mode](<srr-editor-preview-tab>).
 
 Hover over this pane to see which calendars you are [synchronising](<msa-options-calendars>) with.
 
-![Image](<lib/DLG\_SRREditor\_StatusBar\_CalendarsToUse.png>)
+![Status bar tooltip showing list of calendars being synchronised](<lib/DLG\_SRREditor\_StatusBar\_CalendarsToUse.png>)
 
 ### Reminder
 
 Shows which meeting the selected date belongs to.
 
-![Reminder](<lib/DLG\_SRREditor\_Reminder.png>)
+![Status bar showing the meeting type for the selected date](<lib/DLG\_SRREditor\_Reminder.png>)
 
 ## Other Features
 
 ### Hotkeys
+
+The Assignments Editor supports the following keyboard shortcut:
 
 | **Hotkey** | **Action** |
 | --- | --- |
@@ -192,7 +193,7 @@ Shows which meeting the selected date belongs to.
 
 Click **Exit** to close the Assignments Editor and return to the main window.
 
-If unsaved changes exist, you’ll be prompted to save before closing.
+If there are unsaved changes, you’ll be prompted to save before closing.
 
 ## Related Topics
 
