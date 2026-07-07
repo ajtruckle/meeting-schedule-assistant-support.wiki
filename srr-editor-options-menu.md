@@ -14,7 +14,7 @@ Let’s explore its essential features:
 
 Displays the [Calendar Options](<msa-options-calendars>) window. This window can also be accessed from within the [Meeting Editor](<mwb-editor-options-menu#CALENDAR\_OPTIONS>) and the applications main [Options](<msa-options-menu>) menu.
 
-| ![Calendars to Use Status Bar Pane](<lib/DLG\_SRREditor\_StatusBar\_CalendarsToUse.png>)Did you know that you can display the current setting as a tooltip when you hover the mouse over the foreign-language group **status bar** pane? |
+| ![Status bar tooltip showing list of calendars being synchronised](<lib/DLG\_SRREditor\_StatusBar\_CalendarsToUse.png>)Did you know that you can display the current setting as a tooltip when you hover the mouse over the foreign-language group **status bar** pane? |
 | --- |
 
 
