@@ -4,7 +4,7 @@ The **Assignment History** feature provides a comprehensive way to track who has
 
 ![Assignment History](<lib/DLG\_AssignHistory.png>)
 
-*Figure 206. Assignment History window*
+*Figure 207. Assignment History window*
 
 ## Purpose and Benefits
 
@@ -17,7 +17,7 @@ See historical data to diversify assignments and responsibilities for each perso
 
 ![Assignment history - showing extra details](<lib/DLG\_AssignHistory\_Detailed.png>)
 
-*Figure 207. Assignment history window: showing extra details*
+*Figure 208. Assignment history window: showing extra details*
 
 ## Accessing the Assignment History
 
@@ -29,7 +29,7 @@ To open the [Assignment History](<mwb-editor-view-menu#ASSIGNMENT\_HISTORY>) win
 
 ![View menu - Assignment History](<lib/MNU\_MWBEditor\_View2.png>)
 
-*Figure 208. View menu: Assignments History*
+*Figure 209. View menu: Assignments History*
 
 ⚠️Note: This tool is not used to automatically assign roles. It assists with manual scheduling for balanced rotation.
 
@@ -48,7 +48,7 @@ This broader view is helpful for maintaining balanced responsibilities and revie
 
 ![Full History](<lib/DLG\_AssignHistory\_Full.png>)
 
-*Figure 209. Displaying the full history (future items in bold)*
+*Figure 210. Displaying the full history (future items in bold)*
 
 ## Filtering Options
 
@@ -62,7 +62,7 @@ You can filter the assignment list to show specific types of assignments (e.g., 
 
 ![Screen grab showing the Customize List popup menu](<lib/DLG\_AssignHistory\_Customize\_Filter\_List.png>)
 
-*Figure 210. Screen grab showing the Customize List popup menu*
+*Figure 211. Screen grab showing the Customize List popup menu*
 
 ## Additional Notes
 

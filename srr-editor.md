@@ -1,16 +1,31 @@
 # Assignments Editor
 
+The **Assignments Editor** is where you create, edit, and manage your meeting schedules. It opens automatically when you choose **Create Report** or **Open Report** from the main application **File** menu.\
+If you open a saved report, the grid displays all previously made assignments, and the file name appears in the top‑left corner of the window. You can maximise the window for a larger viewing area — this preference is saved automatically.
+
+As you select rows in the schedule, the **Not Available** list updates to show which brothers cannot be assigned.\
+There are several ways to populate the schedule, and this topic explains each method in detail.
+
 ![Assignments Editor](<lib/MAP\_SRREditor.png>)
 
-The **Assignments Editor** is displayed when you select the Create Report or Open Report on the main application **File** menu. If you open a saved report, then the grid will automatically display all the assignments you previously made, and the file name will get displayed in the top left-hand corner of the dialogue. You can maximise the dialogue if you prefer to have a larger viewing area. This setting gets saved.
+*Figure 182. The Assignments Editor window.*
 
-![Note Icon](<lib/IMG\_Note.png>)As you select or click a row in the schedule, the **Not Available** list will update to remind you which brothers can't be assigned.
+## How to Access
 
-There are several ways that you can **populate** the schedule. You are encouraged to read this whole topic to clearly understand what features you have available to you.&nbsp;
+You can open the **Assignments Editor** by either:
 
-![Note Icon](<lib/IMG\_Note.png>)Learn more about the **Assignments Editor** by looking through the rest of this help topic. Or, as an alternative, click on the item you are interested in on the screenshot above.You can directly jump down to any part of the help topic by clicking on the control that interests you on the screenshot above.
+* Selecting **File → Create Assignments Schedule** to start a new assignment schedule.
+* Selecting **File → Edit Assignments Schedule** to load an existing schedule.
+* Using the **Assignment Schedules** panel on the main window:
 
-The editor has several menus. Click on the links below to learn more about each menu and their available features:
+  * Click **Create** to launch the editor with a new schedule for your chosen date range.
+  * Click **Edit** to open an existing schedule or choose one from the recent schedules list.
+
+# Using the Assignments Editor
+
+## Menus
+
+The editor includes several menus, each with its own set of tools:
 
 * [File Menu ](<srr-editor-file-menu>)\
 This help topic provides details about the Assignments Editor File menu.
@@ -36,146 +51,152 @@ This help topic provides details about the Assignments Editor Help menu.
 - [Context Menu ](<srr-editor-context-menu>)\
 This help topic provides details about the Assignments Editor Context menu.
 
-## Editor Tabs
+## Editor Tabs
 
-There two tabs that you can choose from in the editor:
+Two tabs are available:
 
-* **Editor**\
-This is the actual editor where you can add / remove meetings and populate your schedule.
-* [Preview](<srr-editor-preview-tab>)\
-This displays a preview of the schedule using your current report settings. Click the link to learn more.
+* **Editor** — add or remove meetings and fill in assignments.
+* **Preview** — view the schedule using your current report settings.
 
 ## Date
 
-![Date](<lib/DLG\_SRREditor\_Dates.png>)Firstly, you will see a pre-filled in set of dates for your chosen date range. These dates are determined from the program [options](<msa-options-settings#DATE\_FORMAT>). So under normal circumstances you won't need to alter these dates. However there are some valid occasions when you might want to change a date (maybe you have the **Circuit Overseer** and thus the meeting has swapped to another day). So if you need to alter a date, just double click it.
+The editor automatically fills in meeting dates based on your chosen date range and program [options](<msa-options-settings#DATE\_FORMAT>).
 
-When you **double click** the date, it looks like the snapshot shown here. You can then click on each part of the date and use the small up/down arrows to alter the value (or you can manually type the new value).
+You can change a date by **double‑clicking** it and adjusting the values using the arrows or by typing manually.
 
-![Notes Icon](<lib/IMG\_Note.png>)The date is displayed using your PC regional settings or can be [customized](<msa-options-settings#dateformat>).
+![Image](<lib/DLG\_SRREditor\_Dates.png>)
 
-## Schedule Notes
+Dates follow your PC’s regional settings or your customised format.
 
-You can include a **notes** at the bottom of your schedule. The notes can be [managed](<srr-editor-context-menu#NOTES>) via the context menu.
+## Schedule Notes
 
-![Notes Icon](<lib/IMG\_Note.png>)**Tip\!** Did you know that you edit the existing schedules notes by **double-clicking** the cell?
+You can include notes at the bottom of your schedule.
 
-## Fill Manually
+Manage them via the [context menu](<srr-editor-context-menu#NOTES>).
 
-| ![Drop list of names](<lib/DLG\_SRREditor\_Select.png>)To fill in an assignment manually, click the small dropdown list allow to display a **list of names** and simply select one. Likewise you can change a name by doing the same thing. The names that are listed depend on three factors. Firstly, they are based on the names you added using the [Publishers Database](<msa-database-publishers>). Secondly, it depends what **meeting day** it is, as only those available for the chosen meeting will be displayed. Lastly, a brother might have been specifically **excluded** from the meeting. ![Edit Name](<lib/DLG\_SRREditor\_Edit.png>)You can also **double-click** the cell to go into **edit** mode and you can type in whatever text you like. This might be useful if you want to add a random brothers name (not on the dropdown list) or if you want to clear the cell contents. Click another cell, or press the Enter key to leave the edit mode. Press the **Escape** key to abort any changes made to the cell. |
-| --- |
+Tip: double‑click the notes cell to edit existing text.
 
+## Fill Manually
 
-### Select a brother
+To fill an assignment manually, click the dropdown list to display available names and select one.
 
-Use this dropdown list to **select a brother** to highlight all his assignments. This is very useful if you want to print or export the report for a brother in particular, since he will clearly see his assignments.
+![Drop list of names](<lib/DLG\_SRREditor\_Select.png>)
 
-## Highlight Brother
+The list depends on:
 
-| ![Highlight Brother](<lib/DLG\_SRREditor\_Highlight.png>)Someone might supply you with their own SRR file and the names they used may not match those that you have held in *Meeting Schedule Assistant*. Or, you may have assigned one or two individuals manually on the schedule (for whatever reason). In these situations you can click the **Refresh** symbol to update the dropdown list. It will examine the active schedule and update the list to include all of the assigned names |
-| --- |
+1. Names stored in the [Publishers Database](<msa-database-publishers>).
+1. The meeting day (only those available for that meeting appear).
+1. Any exclusions applied to that meeting.
 
+You can also **double‑click** a cell to type directly, useful for adding a temporary name or clearing contents.
 
-![Notes Icon](<lib/IMG\_Note.png>)Use this feature with caution since the operation can't be undone\! You can repeat the process at any time, but you can't undo it. Having said that, the list will revert back to the default set of names the next time the editor is started.
+Press **Enter** to confirm or **Escape** to cancel.
 
-| ![Highlight mode](<lib/DLG\_SRREditor\_HighlightOptions.png>)There are several options in the dropdown list for highlighting: |
-| --- |
+## Select a Brother
 
+Use this dropdown to highlight all assignments for a specific brother.
 
-| **None** | Select **\<NONE\>** to remove any highlighting from the schedule. Highlighted assignments are shown in **cyan**. Existing highlighted cells get removed (for example, conflicts of assignment). |
+This helps when printing or exporting reports that focus on one individual.
+
+## Highlight Brother
+
+![Highlight Brother](<lib/DLG\_SRREditor\_Highlight.png>)
+
+If a schedule contains names not found in your database or manually entered names, click the **Refresh** symbol to update the dropdown list.
+
+This scans the active schedule and adds all assigned names.
+
+Use with caution — the operation cannot be undone, but the list resets when the editor restarts.
+
+Highlighting options:
+
+| **Option** | **Description** |
 | --- | --- |
-| **All (Separate Pages)** | This affects how reports are printed and exported. You end up getting a report for each brother with his assignments highlighted. Note that for HTML, it will seem that the tables are one under the other, but when you print, you will actually get a page break in between each one. |
-| **Selected (Separate Pages)** | Choosing this setting works in exactly the same way, except that you can select which brothers you would like to include when printing or exporting. When this option is selected, the Select Brothers button becomes enabled. Press this button to alter the selected brothers. This selection is saved along with the rest of the programs settings. |
+| **None** | Removes all highlighting. Highlighted cells appear in cyan. |
+| **All (Separate Pages)** | Prints or exports a report for each brother with assignments highlighted. |
+| **Selected (Separate Pages)** | Same as above, but only for selected brothers. Use the **Select Brothers** button to choose who to include. |
 
 
-![Notes Icon](<lib/IMG\_Note.png>)When you use either of these advanced modes for printing and exporting schedules that only the brothers who actually have assignments will be included. There is no point printing or exporting a schedule for a brother who has no assignments.
+When printing or exporting, only brothers with assignments are included.
 
-## Notice Board
+## Notice Board
 
-This option is only enabled when using one of the advanced modes. Set this option if you want to include a schedule with no highlighting for the notice board.
+Enabled only in advanced modes.
+
+Select this option to include a version of the schedule without highlighting for display on the notice board.
 
 ## Exit
 
-| ![Close Editor](<lib/DLG\_SRREditor\_Exit.png>)Press this button to **close down** the Assignments Editor and return to the main dialogue. If you made changes to the schedule and did not save it, then you will be prompted to save your changes before closing the editor. |
-| --- |
+Click **Exit** to close the Assignments Editor and return to the main window.
 
+If unsaved changes exist, you’ll be prompted to save before closing.
 
-## Not Available
+## Not Available
 
-Everyone in&nbsp; this list will be ignored when you use either of the following tools:
+This list shows publishers who will be ignored when using **Auto Assign** or **Single Column** tools.\
+It updates automatically as you select rows in the schedule.
 
-* [Auto Assign](<srr-editor-auto-assign-menu#AUTO>)
-* [Single Column](<srr-editor-assign-single-column>)
+Order of precedence:
 
-This list of publishers changes as you click on each row in the schedule.
+1. Names not found in any cell dropdown list.
+1. Names excluded by default.
+1. Names with Midweek Meeting assignments.
 
-The editor uses this order of precedence to decide who should be included in this list:
+## Midweek Meeting Assignments
 
-1. Any name in the [Select a brother](<srr-editor#SELECT>) dropdown list that is not found in any cell dropdown list of names.
-1. Any name in the cell dropdown lists that is set to be excluded by default.
-1. Any name in the cell dropdown lists that has a Midweek Meeting assignment (see [below](<srr-editor#MIDWEEK\_MEETING\_ASSIGNMENTS>)).
+![Midweek Meeting Assignments checklist](<lib/DLG\_SRREditor\_OCLM\_Assignments.png>)
 
-### Midweek Meeting Assignments
+Publishers with these assignments can be added to the **Not Available** list.
 
-Anyone that has one of these **Midweek Meeting** assignments can be added to the **Not Available** list. Simply toggle the checkboxes as desired. These settings are [Schedule Type](<msa-options-settings#SCHEDULE\_TYPES>) aware.
+Toggle checkboxes as needed — settings are [schedule‑type](<msa-options-settings#SCHEDULE\_TYPES>) aware.
 
-| ![Midweek Meeting Assignments checklist](<lib/DLG\_SRREditor\_OCLM\_Assignments.png>)The list will be disabled when the schedule row is not classified as a **Midweek Meeting** or **Weekly**. Note: **Midweek Chairman** includes the **Auxiliary Classroom Counsellor** assignments. **Midweek Meeting — Treasures** includes the **Teaching** (Discussion Video) items. |
-| --- |
+The list is disabled when the row is not classified as a Midweek or Weekly meeting.
 
+Assignment data comes from the [Assignment History](<mwb-editor-section6>) database.
 
-You can easily see who has what assignment by clicking on the assignment name. This will select all assigned publishers in the **Not Available** list. Clear the highlighting by:
+## Weekend Meeting Assignments
 
-* Clicking a blank area on the assignments list.
-* Selecting another meeting row on the schedule.
+![Weekend Meeting Assignments checklist](<lib/DLG\_SRREditor\_Weekend\_Assignments.png>)
 
-![Notes Icon](<lib/IMG\_Note.png>)The assignment information is obtained from the [Assignment History](<mwb-editor-section6>) database.
+Similar to midweek assignments, toggle checkboxes to mark brothers unavailable for weekend meetings.
 
-### Weekend Meeting Assignments
+The list is disabled when the row is not a Weekend or Weekly meeting.
 
-Anyone that has one of these **Weekend Meeting** assignments can be added to the **Not Available** list. Simply toggle the checkboxes as desired. These settings are [Schedule Type](<msa-options-settings#SCHEDULE\_TYPES>) aware.
+Assignment data also comes from the [Assignment History](<mwb-editor-section6>) database.
 
-| ![Weekend Meeting Assignments checklist](<lib/DLG\_SRREditor\_Weekend\_Assignments.png>)The list will be disabled when the schedule row is not classified as a **Weekend Meeting** or **Weekly**. |
-| --- |
+## Status Bar
 
+The status bar shows information about the selected row and provides shortcuts to common features.
 
-You can easily see who has what assignment by clicking on the assignment name. This will select all assigned publishers in the **Not Available** list. Clear the highlighting by:
+## Date
 
-* Clicking a blank area on the assignments list.
-* Selecting another meeting row on the schedule.
+Displays the date for the selected row, using your PC’s regional settings or custom format.
 
-![Notes Icon](<lib/IMG\_Note.png>)The assignment information is obtained from the [Assignment History](<mwb-editor-section6>) database.
+## Zoom
 
-## Status Bar
+Lets you enlarge or reduce the view of the schedule.\
+Available only in [Preview mode](<srr-editor-preview-tab>).
 
-The **status bar** provides you with information about the selected row in the editor. Some shortcuts to frequently used features are also available on the status bar.
+## Calendar to Use
 
-### Date
-
-The status bar displays the **date** for the selected row on the left.
-
-![Notes Icon](<lib/IMG\_Note.png>)The date is displayed using your PC regional settings or can be [customized](<msa-options-settings#dateformat>).
-
-### Zoom
-
-You can **enlarge** or **reduce** the view of the schedule. Look [here](<srr-editor-preview-tab#ZOOM>) for more details.
-
-![Note Icon](<lib/IMG\_Note.png>)This features is only enabled when you are using the **Assignments Editor** in [Preview](<srr-editor-preview-tab>) mode.
-
-### Calendar to use
-
-Hover the mouse over the **Calendar to use** status bar pane to see which calendars you are [synchronizing](<msa-options-calendars>) with:
+Hover over this pane to see which calendars you are [synchronising](<msa-options-calendars>) with.
 
 ![Image](<lib/DLG\_SRREditor\_StatusBar\_CalendarsToUse.png>)
 
-### Reminder
+## Reminder
 
-You will notice that as you click on each row, you will see a **reminder** telling you which meeting this date is for on the **status bar**. E.g:
+Shows which meeting the selected date belongs to.
 
 ![Reminder](<lib/DLG\_SRREditor\_Reminder.png>)
 
-***
-
 ## Hotkeys
 
-| **Hotkey** | **What it does** |
+| **Hotkey** | **Action** |
 | --- | --- |
-| ALT + SHIFT + W | Displays the working data folder in **File Explorer** and automatically selects the active schedule template file. |
+| **ALT + SHIFT + W** | Opens the working data folder in File Explorer and selects the active schedule template file. |
+
+
+## Navigation
+
+* Parent topic: [Editors](<msa-editors>)
+* Next topic: [Meeting Editor](<mwb-editor>)
