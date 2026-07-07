@@ -19,7 +19,7 @@ Here are some brief instructions showing how to perform this important step usin
 
 ### Step 2
 
-The **Time \& language** section should already be selected. Scroll down and click Language and region.
+The **Time \& language** section should already be selected. Scroll down and click **Language and region**.
 
 ![The Time \& language settings page showing the Language \& region option.](<lib/DATE\_Format\_02.png>)
 
