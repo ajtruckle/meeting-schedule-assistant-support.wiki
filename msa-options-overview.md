@@ -6,7 +6,7 @@ It uses a tabbed layout to group related options together, with each tab coverin
 
 ![Settings window showing the General tab with options for report mode, excluded custom assignments, user counts, date format, and schedule types. The left panel displays tabs for General, Email, Monthly Workbook Data, Automatic Backup, and Check for Update.](<lib/IMG\_Settings\_Window.png>)
 
-*Figure 121. The Settings window showing the General tab.*
+*Figure 127. The Settings window showing the General tab.*
 
 ## **How to Access**
 

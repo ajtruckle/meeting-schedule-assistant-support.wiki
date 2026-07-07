@@ -4,7 +4,7 @@ Filtering in the **Public Talks** list is handled through three complementary to
 
 ![Screenshot of the Additional Filters menu with Advanced mode enabled, showing the filter controls above the talk list.](<lib/DLG\_TalkDB\_Manage\_Talk\_Filter.png>)
 
-*Figure 67. Additional Filters menu with the Advanced filter controls enabled.*
+*Figure 73. Additional Filters menu with the Advanced filter controls enabled.*
 
 ## How to Access
 

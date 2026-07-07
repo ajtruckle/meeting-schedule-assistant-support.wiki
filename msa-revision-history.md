@@ -3,8 +3,7 @@
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.3 - 2026 Edition (07.07.2026)
 
 * ![Image](<lib/IMG\_Bug.png>) **Fixed:** Corrected a second regression that prevented some GUI translations from updating properly.
-
-- ![Image](<lib/IMG\_Language.png>) **Updated:** Spanish translations revised to match the updated phrasing in the November–December 2026 Meeting Workbook.
+* ![Image](<lib/IMG\_Language.png>) **Updated:** Spanish translations revised to match the updated phrasing in the November–December 2026 Meeting Workbook.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.2 - 2026 Edition (06.07.2026)
 

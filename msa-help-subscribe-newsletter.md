@@ -9,7 +9,7 @@ When signing up:
 
 ![Newsletter subscription form showing checkboxes for software interest selection and the Email permission option highlighted.](<lib/IMG\_MailChimp\_Newsletter\_SignUp.jpg>)
 
-*Figure 173. Newsletter subscription form — select your software interests and enable Email under Privacy Permissions.*
+*Figure 179. Newsletter subscription form — select your software interests and enable Email under Privacy Permissions.*
 
 You can unsubscribe at any time using the link provided in each email or by contacting support directly.
 
