@@ -19,7 +19,7 @@ Here are some brief instructions showing how to perform this important step usin
 
 ### Step 2
 
-**Time \& language** section should be selected already. Scroll down and click **Language and region**.
+The **Time \& language** section should already be selected. Scroll down and click Language and region.
 
 ![The Time \& language settings page showing the Language \& region option.](<lib/DATE\_Format\_02.png>)
 
@@ -41,7 +41,7 @@ In the **Region** dialog, click the **Formats** tab. Then select one of the supp
 
 *Figure 59. Select a supported short date format*
 
-![Notes Icon](<lib/IMG\_Note.png>)Is the required date format still not listed? Don't worry\! Please read on.
+**&nbsp;ℹ️ Note:** Can't see the required short date format? Continue to the next step to create it manually.
 
 ### Step 5
 
@@ -57,7 +57,7 @@ This will display a pop-up window where you need to click on the **Date** tab. T
 
 *Figure 61. Enter a custom short date format*
 
-Don't forget to press the **Apply** button to save your changes.
+💡 **Tip:** After exporting the **Calendar** database from **CLM Explorer**, you can restore your original Windows short date format if you changed it for the export.
 
 After exporting the **Calendar** database from **CLM Explorer**, you can restore your original Windows short date format if you changed it for the export.
 
