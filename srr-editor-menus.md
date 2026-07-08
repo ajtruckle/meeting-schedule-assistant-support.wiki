@@ -9,7 +9,7 @@ Overview of the Assignments Editor File menu, including saving, importing, expor
 This help topic provides details about the Assignments Editor Auto Assign menu.
 
 * [Database Menu ](<srr-editor-database-menu>)\
-This help topic provides details about the Assignments Editor Database menu.
+Provides an overview of the Assignments Editor Database Menu and its publisher management features.
 
 - [Edit Menu ](<srr-editor-edit-menu>)\
 This help topic provides details about the Assignments Editor Edit menu.
