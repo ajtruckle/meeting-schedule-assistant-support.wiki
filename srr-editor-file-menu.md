@@ -1,6 +1,6 @@
 # File Menu
 
-The **File Menu** in the Assignments Editor provides tools for saving, importing, exporting, previewing, and printing your assignment schedules. These options help you manage schedule files, update assignment history, and produce printed or browser‑based previews.
+The **File Menu** in the Assignments Editor provides tools for saving, importing, exporting, previewing, and printing assignment schedules. These options help you manage schedule files, maintain assignment history, and create printed or browser-based versions of your schedules.
 
 ![File menu in the Assignments Editor showing options for Save, Save As File, Import, Export, Preview in Browser, and Print.](<lib/MAP\_SRREditor\_MNU\_File.png>)
 
@@ -10,12 +10,11 @@ The **File Menu** in the Assignments Editor provides tools for saving, importing
 
 Saves the current schedule.
 
-If this is a brand‑new schedule, you will be prompted to choose a file name and location. Saved schedules use the **.SRR** file format and store all settings active at the time of creation.
+If this is a brand‑new schedule, you will be prompted to choose a file name and location. Saved schedules use the **.SRR** file format and store all settings active at the time of saving.
 
-During the save process, you may be prompted to:
+During the save process, you may be prompted to perform the following actions:
 
-1. **Update Duty Assignment History**\
-This keeps the history database current, which improves automatic assignment accuracy and allows history information to appear in Meeting Editor schedules.
+1. **Update Duty Assignment History**
 1. **Update Google Calendar** (if enabled)
 1. **Update Outlook Calendar** (if enabled)
 
