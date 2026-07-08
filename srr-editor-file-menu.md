@@ -1,58 +1,74 @@
 # File Menu
 
-Overview of the Assignments Editor **File Menu**:
+The **File Menu** in the Assignments Editor provides tools for saving, importing, exporting, previewing, and printing your assignment schedules. These options help you manage schedule files, update assignment history, and produce printed or browser‑based previews.
 
-![Image](<lib/MAP\_SRREditor\_MNU\_File.png>)
+![File menu in the Assignments Editor showing options for Save, Save As File, Import, Export, Preview in Browser, and Print.](<lib/MAP\_SRREditor\_MNU\_File.png>)
 
-![Note Icon](<lib/IMG\_Note.png>)Learn more about the **File Menu** by looking through the rest of this help topic. Or, as an alternative, click on the menu item you are interested in on the screenshot above.
-
-***
-
-Let’s explore its essential features:
+*Figure 183. The File menu.*
 
 ## Save
-## Save As File...
 
-Once you have populated your schedule with assignments you can save it. Select this menu item to do this. It will display a dialogue for you to choose a name and location for the saved report. Saved reports use the .SRR file type. These files store all of the settings that are in place when the schedule was created. They can also be opened up again later on and modified etc..
+Saves the current schedule.
 
-During the save process you will prompted with up to three questions. This is the first:
+If this is a brand‑new schedule, you will be prompted to choose a file name and location. Saved schedules use the **.SRR** file format and store all settings active at the time of creation.
 
-![Update Assignment History](<lib/DLG\_SRREditor\_Prompt.png>)
+During the save process, you may be prompted to:
 
-If appropriate you should select Yes to update the **Duty Assignment History** file. This information is useful when beginning the automatic assignment process. In addition, this history information can be included on the schedules created with the [Meeting Editor](<mwb-editor>).
+1. **Update Duty Assignment History**\
+This keeps the history database current, which improves automatic assignment accuracy and allows history information to appear in Meeting Editor schedules.
+1. **Update Google Calendar** (if enabled)
+1. **Update Outlook Calendar** (if enabled)
 
-The second and third prompts relate to updating your [Google](<msa-options-calendars>) and [Outlook](<msa-options-calendars>) calendars.
+After saving, the schedule’s file name appears in the top‑left corner of the editor.
 
-Once you have saved a schedule, it's file-name is displayed in the top left-hand corner of the dialogue.
+*Note:*\
+**Save** only shows a file dialog when saving a schedule for the first time.\
+**Save As File…** always shows a file dialog.
 
-![Note Icon](<lib/IMG\_Note.png>)**Save As File** will always show a file dialogue whereas **Save** will only show one when saving a brand new schedule for the very first time.
+## Save As File…
+
+Allows you to save the schedule under a new name or location.
+
+This is useful when creating variations or backups of an existing schedule.
 
 ## Import
 
-This allows you to **automatically** fill-in selected assignments on your schedule from the Assignment Editor/ Meeting Editor **history database**, or external CSV data file. Displays the [Import](<srr-editor-import-history>) window to let you customise the import process.
+Opens the **Import** window, allowing you to automatically fill selected assignments using:
+
+* The Assignment History database
+* External CSV data files
+
+You can customise the import process in the dedicated **Import** window.
+
+See also: [Import](<srr-editor-import-history>)
 
 ## Export
 
-You can export the schedule in several different formats. Find out more in the [Exporting Assignment Schedules](<srr-editor-file-export>) help topic.
+Opens the **Export** submenu, where you can export the current assignment schedule in a variety of formats such as CSV, ICS, HTML, and PDF.
+
+See also: [Exporting Assignment Schedules](<srr-editor-file-export>)
 
 ## Preview in Browser
 
-This will display a list of installed Internet Browsers. At the moment the following are supported:
+Opens the current schedule in an external web browser.
 
-* **Firefox**
-* **Google Chrome**
-* **Internet Explorer**
-* **Microsoft Edge**
-* **Opera**
+This is useful if you prefer your browser’s rendering or want to compare how the layout appears outside the editor’s built‑in preview pane.
 
-This feature has been primary provided for those of you who use **Ultra HD** (also known as **4K**) monitors. The **internal print preview** mechanism does not work properly for these systems. But printing works correctly with the latest browsers.
+Printing is only available when the **Preview** tab is active.
 
-![Note Icon](<lib/IMG\_Note.png>)The editor will convert the schedule to a **temporary HTML** file before it is displayed in the browser. This is because some browsers can't use the underlying XML/XSL system. This temporary file will be automatically deleted for you.\
-\
-Please also be aware that each browser might handle the **page break** syntax differently. So you might have to make a customized XSL to work with your specific browser. Please [contact](<contact-form>) me if you need help.
+See also: [Preview in Browser](<msa-editors-common-preview-brows>)
 
 ## Print
 
-Displays the **Print** window with a preview. Find out more about printing in the [Printing Schedules](<mwb-editor-file-print>) (Meeting Editor) help topic.
+Displays the familiar Microsoft Edge Print interface, allowing you to print the schedule or save it as a PDF.
 
-![Note Icon](<lib/IMG\_Note.png>)Printing can only be done when the [Preview Tab](<srr-editor-preview-tab>) is active.
+Printing is only available when the **Preview** tab is active.
+
+## Related Topics
+
+* [Preview Tab](<srr-editor-preview-tab>)
+
+## Navigation
+
+* Parent topic: [Menus](<srr-editor-menus>)
+* Next topic: [Auto Assign Menu](<srr-editor-auto-assign-menu>)
