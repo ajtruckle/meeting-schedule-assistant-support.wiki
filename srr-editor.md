@@ -55,7 +55,8 @@ You can change a date by **double‑clicking** it and adjusting the values using
 
 ![Date cell in edit mode with up and down arrows for adjusting day, month, and year components](<lib/DLG\_SRREditor\_Dates.png>)
 
-Dates are displayed using either your PC's regional settings or your customised date format.
+> [!NOTE]
+> Dates are displayed using your PC's regional settings unless you have configured a custom date format.
 
 ### Filling Assignments
 
@@ -145,13 +146,14 @@ The Refresh button scans the active schedule and adds any assigned names to the 
 
 💡 **Tip:** Use **Refresh** after adding a new name manually so it becomes available for selection.
 
-ℹ️ **Note:** The refreshed list is temporary and is rebuilt when the Assignments Editor is opened again.
+> [!NOTE]
+> The refreshed list is temporary and is rebuilt each time the Assignments Editor is opened.
 
 ### Notice Board
 
-ℹ️ **Available only in advanced modes.**
-
 Enable this option to create an additional version of the schedule without highlighting, suitable for displaying on a notice board.
+
+&nbsp;
 
 ## Status Bar
 
