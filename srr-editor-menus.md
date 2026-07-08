@@ -3,7 +3,7 @@
 The editor includes a comprehensive set of menus. Click on the links below to learn more about each menu and their available features:
 
 * [File Menu ](<srr-editor-file-menu>)\
-Overview of the Assignments Editor File menu, including save options, import tools, export formats, browser preview, and printing controls.
+Overview of the Assignments Editor File menu, including saving, importing, exporting, browser preview, and printing assignment schedules.
 
 - [Auto Assign Menu ](<srr-editor-auto-assign-menu>)\
 This help topic provides details about the Assignments Editor Auto Assign menu.
