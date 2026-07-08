@@ -29,7 +29,7 @@ Opens the current report in your default web browser for on-screen preview.
 
 ### Print
 
-Opens the print dialog for printing the current report.
+Opens the standard browser print window, allowing you to print the report or save it as a PDF.
 
 ### Related Topics
 
