@@ -14,15 +14,14 @@ If this is a brand‑new schedule, you will be prompted to choose a file name an
 
 During the save process, you may be prompted to perform the following actions:
 
-1. **Update Duty Assignment History**
+1. **Update Duty Assignment History**\
+**Updates the history database used when assigning future duties.**
 1. **Update Google Calendar** (if enabled)
 1. **Update Outlook Calendar** (if enabled)
 
 After saving, the schedule’s file name appears in the top‑left corner of the editor.
 
-*Note:*\
-**Save** only shows a file dialog when saving a schedule for the first time.\
-**Save As File…** always shows a file dialog.
+*ℹ️ Note: Save only displays a file dialog when saving a schedule for the first time. Save As File… always displays a file dialog.*
 
 ## Save As File…
 
@@ -59,7 +58,7 @@ See also: [Preview in Browser](<msa-editors-common-preview-brows>)
 
 ## Print
 
-Displays the familiar Microsoft Edge Print interface, allowing you to print the schedule or save it as a PDF.
+Opens the standard browser print window, allowing you to print the schedule or save it as a PDF.
 
 Printing is only available when the **Preview** tab is active.
 
