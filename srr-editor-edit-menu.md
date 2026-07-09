@@ -1,19 +1,25 @@
 # Edit Menu
 
-Overview of the Assignments Editor **Edit Menu**:
+The **Edit** menu contains tools for configuring report output and appearance.
 
 ![Image](<lib/MAP\_SRREditor\_MNU\_Edit.png>)
 
-![Note Icon](<lib/IMG\_Note.png>)Learn more about the **Edit Menu** by looking through the rest of this help topic. Or, as an alternative, click on the menu item you are interested in on the screenshot above.
-
-***
-
-Let’s explore its essential features:
+*Figure 185. The Edit menu.*
 
 ## Report Settings
 
-This setting was previously called **Export Settings**. It has been renamed **Report Settings** and moved to a new **Edit** menu from version **19.0.3** onward.
+The **Report Settings** window provides quick access to the settings used when generating reports.
 
-Accesses the report [settings](<srr-editor-settings-overview>) dialogue directly. This is also a quick way of previewing schedules and copying to Microsoft Word.
+You can keep this modeless window open while working in the **Assignments Editor**, allowing you to adjust report appearance and layout settings without interrupting your workflow. When the **Preview** tab is active, changes are reflected automatically as you modify the settings.
 
-![Note Icon](<lib/IMG\_Note.png>)Note that a different [settings](<srr-editor-settings-duty-slips>) dialogue is displayed when you are in [Duty Slip](<srr-editor#DUTY\_SLIP>) mode.
+ℹ️ **Note:** When working in **Duty Slip** mode, a different **Duty Slip Settings** window is displayed instead.
+
+## Related Topics
+
+* [Report Settings](<srr-editor-settings>)
+
+## Navigation
+
+* Parent topic: [Menus](<srr-editor-menus>)
+* Previous topic: [Database Menu](<srr-editor-database-menu>)
+* Next topic: [View Menu](<srr-editor-view-menu>)

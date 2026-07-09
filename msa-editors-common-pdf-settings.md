@@ -6,7 +6,7 @@ Your selected settings are saved automatically and will be used as the default f
 
 ![PDF Settings window](<lib/MNU\_Item\_Export\_Pdf\_Settings.png>)
 
-*Figure 224. PDF Settings window*
+*Figure 226. PDF Settings window*
 
 ## Available Options
 

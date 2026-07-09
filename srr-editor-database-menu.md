@@ -4,6 +4,8 @@ The **Database Menu** in the Assignments Editor provides quick access to the **P
 
 ![Database Menu](<lib/MAP\_SRREditor\_MNU\_Database.png>)
 
+*Figure 184. The Database menu.*
+
 ## Publishers
 
 Opens the **Publishers Database**, allowing you to add, edit, or remove publishers without leaving the Assignments Editor.

@@ -8,7 +8,7 @@ Press **Ctrl+F** or choose **Edit → Find** to open the **Find** bar in the upp
 
 ![Screengrab showing rows of names and dates. The search bar at the top displays the term ‘Atreides,’ with one of two results highlighted in orange within the table. The highlighted cell is in the row for ‘Leto I Atreides,’ surrounded by other names and date entries.](<lib/EditMenu\_Find.png>)
 
-*Figure 228. Find bar showing highlighted search results.*
+*Figure 230. Find bar showing highlighted search results.*
 
 * Enter the text you want to find.
 * Matching text is highlighted as you type.

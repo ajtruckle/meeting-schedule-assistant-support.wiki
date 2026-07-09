@@ -12,7 +12,7 @@ This help topic provides details about the Assignments Editor Auto Assign menu.
 Provides an overview of the Assignments Editor Database Menu and its publisher management features.
 
 - [Edit Menu ](<srr-editor-edit-menu>)\
-This help topic provides details about the Assignments Editor Edit menu.
+Overview of the Assignments Editor Edit Menu, including report configuration and layout options.
 
 * [View Menu ](<srr-editor-view-menu>)\
 This help topic provides details about the Assignments Editor View menu.
