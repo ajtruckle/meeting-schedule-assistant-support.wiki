@@ -6,6 +6,8 @@ Overview of the Assignments Editor **Options Menu**:
 
 ![Image](<lib/MAP\_SRREditor\_MNU\_Options.png>)
 
+*Figure 186. The Options menu.*
+
 ## Calendar Options
 
 Opens the **Calendar Options** window.
