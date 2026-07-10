@@ -2,8 +2,6 @@
 
 The **Options** menu provides access to configuration settings that control how the Assignments Editor behaves and how schedules are displayed or produced. These settings affect the current editor and, in some cases, are shared with other parts of Meeting Schedule Assistant.
 
-Overview of the Assignments Editor **Options Menu**:
-
 ![Image](<lib/MAP\_SRREditor\_MNU\_Options.png>)
 
 *Figure 186. The Options menu.*
