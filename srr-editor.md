@@ -173,7 +173,7 @@ Available only in [Preview mode](<srr-editor-preview-tab>).
 
 Hover over this statusbar pane to see which calendars you are [synchronising](<msa-options-calendars>) with.
 
-![Status bar tooltip showing list of calendars being synchronised](<lib/DLG\_SRREditor\_StatusBar\_CalendarsToUse.png>)
+![Status bar showing the Calendars to Use pane with a tooltip listing the selected calendars.](<lib/DLG\_SRREditor\_StatusBar\_CalendarsToUse.png>)
 
 ### Reminder
 

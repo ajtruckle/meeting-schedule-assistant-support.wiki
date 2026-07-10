@@ -2,7 +2,7 @@
 
 The **Options** menu provides access to configuration settings that control how the Assignments Editor behaves and how schedules are displayed or produced. These settings affect the current editor and, in some cases, are shared with other parts of Meeting Schedule Assistant.
 
-![Image](<lib/MAP\_SRREditor\_MNU\_Options.png>)
+![Options menu showing the Calendar Options and Columns commands](<lib/MAP\_SRREditor\_MNU\_Options.png>)
 
 *Figure 186. The Options menu.*
 
@@ -10,9 +10,11 @@ The **Options** menu provides access to configuration settings that control how 
 
 Opens the **Calendar Options** window.
 
-This window lets you choose which calendars are synchronized with the Assignments Editor. The same settings are also available from the **Meeting Editor** and the application's main **Options** menu, ensuring a consistent calendar configuration throughout the program.
+This window lets you choose which calendars are synchronized with the Assignments Editor. The same calendar settings are also available from the **Meeting Editor** and the application's main **Options** menu.
 
-![Status bar tooltip showing list of calendars being synchronised](<lib/DLG\_SRREditor\_StatusBar\_CalendarsToUse.png>)
+![Status bar showing the Calendars to Use pane with a tooltip listing the selected calendars.](<lib/DLG\_SRREditor\_StatusBar\_CalendarsToUse.png>)
+
+*Figure 187. Selected calendars tooltip.*
 
 💡 **Tip:** Hover over the **Calendar to Use** status bar pane to see which calendars are currently selected.
 

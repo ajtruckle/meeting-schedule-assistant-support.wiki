@@ -18,7 +18,7 @@ Overview of the Assignments Editor Edit Menu, including report configuration and
 This help topic provides details about the Assignments Editor View menu.
 
 - [Options Menu ](<srr-editor-options-menu>)\
-Provides an overview of the Assignments Editor Options Menu and its display and calendar configuration features.
+Provides an overview of the Assignments Editor Options Menu and its calendar and column configuration features.
 
 * [Help Menu ](<srr-editor-help-menu>)\
 This help topic provides details about the Assignments Editor Help menu.
