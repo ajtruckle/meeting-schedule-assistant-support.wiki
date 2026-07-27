@@ -1,5 +1,14 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.0 - 2026 Edition (27.07.2026)
+
+* ![Image](<lib/IMG\_Bug.png>) **Fixed:** *What Would You Say?* items now synchronise correctly with Google Calendar.
+* ![Image](<lib/IMG\_New.png>) **User Interface:** The [Meeting Editor](<mwb-editor>) has been redesigned and now uses less screen space. A new tabbed interface separates Parts 1–2 and Part 3.
+* ![Image](<lib/IMG\_New.png>) **User Interface:** The [Weekend Meeting Editor](<mwb-editor-weekend-meeting>) has received a similar redesign. It now features a tabbed interface with separate tabs for Public Talk, Watchtower Study, and Away Talks.
+* ![Image](<lib/IMG\_New.png>) **User Interface:** As a result of these improvements, scrollbars are no longer required in either editor.
+* ![Image](<lib/IMG\_New.png>) **High-DPI:** We have started improving support for high-DPI displays (text scaling). This requires providing graphics at multiple resolutions. This work is ongoing.
+* **Maintenance:** Updated all supported NuGet packages to their latest compatible versions.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.6.3 - 2026 Edition (07.07.2026)
 
 * ![Image](<lib/IMG\_Bug.png>) **Fixed:** Corrected a second regression that prevented some GUI translations from updating properly.
