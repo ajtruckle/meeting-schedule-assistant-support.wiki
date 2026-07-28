@@ -17,7 +17,7 @@ From here, you can:
 
 Click **Create** to open the [Meeting Editor](<mwb-editor>) with everything prepared for your selected date range.
 
-You can also create a new schedule from the File menu.
+You can also create a new schedule from the [File](<msa-file-menu>) menu.
 
 ## Editing an Existing Schedule
 
@@ -29,7 +29,7 @@ You can also:
 
 * click the drop‑down arrow to view up to **10 recently opened schedules**
 * select one to open it immediately in the Meeting Editor
-* open an existing schedule from the File menu
+* open an existing schedule from the [File](<msa-file-menu>) menu
 
 ![MWB — Recent File List](<lib/DLG\_MSA\_MWB\_MRU.png>)
 

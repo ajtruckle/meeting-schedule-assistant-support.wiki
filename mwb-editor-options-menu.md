@@ -117,7 +117,3 @@ You can:
 * &nbsp;
   * Change the editor to use the **Meeting Date** on your schedule and fine-tune how the date will be displayed.
   * Change the **time** to either *Start time* / *End time* and whether in *12 hour* / *24 hour* format.
-
-## Scrollbars
-
-By default, scrollbars are enabled to assist users with smaller screens. You can disable them permanently by toggling the **Scrollbars** option. Please note that you will need to close and reopen the **Meeting Editor** for the changes to take effect.

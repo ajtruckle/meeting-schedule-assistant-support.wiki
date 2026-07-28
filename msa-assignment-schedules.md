@@ -17,7 +17,7 @@ From here, you can:
 
 Click **Create** to open the [Assignments Editor](<srr-editor>) with everything prepared for your selected date range.
 
-You can also create a new schedule from the File menu.
+You can also create a new schedule from the [File](<msa-file-menu>) menu.
 
 ## Editing an Existing Schedule
 

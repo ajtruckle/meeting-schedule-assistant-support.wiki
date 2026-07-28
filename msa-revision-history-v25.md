@@ -31,7 +31,7 @@
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.3 - 2025 Edition (22.07.2025)
 
-* ![Image](<lib/IMG\_New.png>) Added **Public Talk** report samples shortcut to Report Viewer Help menu&nbsp;
+* ![Image](<lib/IMG\_New.png>) Added **Public Talk** report samples shortcut to Report Viewer [Help](<msa-tools-report-viewer>) menu&nbsp;
 * ![Image](<lib/IMG\_New.png>) Added [Go to Line](<msa-advanced-editor-menu-search>) feature to the Script Editor.
 * Internal: Updated **Google Calendar Interface** NuGet Packages.
 * Internal: Updated **MSA Tools** NuGet Packages.
@@ -49,10 +49,10 @@
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 25.6.0 - 2025 Edition (01.07.2025)
 
 * ![Image](<lib/IMG\_Language.png>) Implemented partial **Cinyanja** translation, a language used by many congregations in Zambia. Grateful thanks to our brother who reached out to provide and maintain this new translation.
-* ![Image](<lib/IMG\_New.png>) Added File menu to the Report Viewer with options to export to HTML/PDF, preview in a browser, or print the report.
-* ![Image](<lib/IMG\_New.png>) Added Edit menu with clipboard actions and a Find feature for easier content navigation.
-* ![Image](<lib/IMG\_New.png>) Added View menu to control zoom level and refresh the displayed report.
-* ![Image](<lib/IMG\_New.png>) Added Help menu with a convenient shortcut to online sample templates.
+* ![Image](<lib/IMG\_New.png>) Added [File](<msa-tools-report-viewer-menu-bar>) menu to the Report Viewer with options to export to HTML/PDF, preview in a browser, or print the report.
+* ![Image](<lib/IMG\_New.png>) Added [Edit](<msa-tools-report-viewer-menu-bar>) menu with clipboard actions and a Find feature for easier content navigation.
+* ![Image](<lib/IMG\_New.png>) Added [View](<msa-tools-report-viewer-menu-bar>) menu to control zoom level and refresh the displayed report.
+* ![Image](<lib/IMG\_New.png>) Added [Help](<msa-tools-report-viewer-menu-bar>) menu with a convenient shortcut to online sample templates.
 * ![Image](<lib/IMG\_New.png>) Added built-in **Publisher History (Midweek Meeting)** template to the Report Viewer, including a new [setup](<msa-pubdb-report-viewer-setup>) window to customize the report’s look and feel.
 * ![Image](<lib/IMG\_Bug.png>) Fixed an issue in the **Publisher Assignment History** template where column headings did not display correctly in right-to-left languages.
 * ![Image](<lib/IMG\_Bug.png>) **Fixed:** Resolved an issue where the [Apply and Add](<msa-congdb-speaker#APPLY>) function in the *Speaker* dialog did not reset the **Jump to Talk** and **Talk numbers** fields after adding a speaker.

@@ -253,10 +253,6 @@ This displays the same popup window to let you customize some of the assignment 
 
 ![Notes Icon](<lib/IMG\_Note.png>)Both the **Meeting Editor** and **Weekend Meeting Editor** use the same set of custom label text.
 
-## Options Menu — Scrollbars
-
-By default, scrollbars are enabled to assist users with smaller screens. You can disable them permanently by toggling the **Scrollbars** option. Please note that you will need to close and reopen the **Weekend Meeting Editor** for the changes to take effect.
-
 ## Import
 
 This window contains a special and unique feature. If you handle public talk coordination and you have the **Public Talks** program installed (see [*www.publictalksoftware.co.uk*](<https://www.publictalksoftware.co.uk/public-talks/>)) you can populate the window directly with information extracted from that software using the **Import** button. These two programs are designed to work together. Using the database is a time saver because you don't have to manually type in the information and you are less likely to make errors (unless they were already wrong in the database\!). Once the button is clicked, you will see this window:

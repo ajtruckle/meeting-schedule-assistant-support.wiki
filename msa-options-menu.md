@@ -28,10 +28,6 @@ Opens the Language settings for selecting the application language. Some languag
 
 If you would like to help with translation, the author would be happy to hear from you. The application can also be started in a specific language using the command-line switch /lang=XXX, where XXX is the three-letter language code.
 
-### Scrollbars
-
-Controls scrollbar settings for the Meeting Editor and Weekend Meeting Editor, useful for smaller screens.
-
 ### Appearance
 
 Controls the application appearance mode, including light, dark, or automatic theme settings.

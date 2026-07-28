@@ -30,7 +30,7 @@ The default mode is **Meeting**.
 
 Choose which day your week begins on. The default is **Monday**.
 
-The list of days comes from the application’s interface language you’ve selected. This ensures dates are calculated and displayed correctly on the schedules you create.
+The list of days comes from the application’s interface [language](<msa-options-menu>) you’ve selected. This ensures dates are calculated and displayed correctly on the schedules you create.
 
 ## Date Format
 
