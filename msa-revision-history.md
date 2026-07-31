@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.1 - 2026 Edition (31.07.2026)
+
+* ![Image](<lib/IMG\_Bug.png>) **Fixed:** Correct issue with using the Weekend Meeting Editor..
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.0 - 2026 Edition (27.07.2026)
 
 * ![Image](<lib/IMG\_Bug.png>) **Fixed:** *What Would You Say?* items now synchronise correctly with Google Calendar.
