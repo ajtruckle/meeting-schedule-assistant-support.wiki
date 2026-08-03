@@ -1,8 +1,17 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.2 - 2026 Edition (xx.08.2026)
+
+* ![Image](<lib/IMG\_New.png>) **Improved:** Enlarged and repositioned the Padlock button on the Meeting Editor.
+* ![Image](<lib/IMG\_New.png>) **Improved:** Enlarged and repositioned the Edit Special Event button on the Meeting Editor.
+* ![Image](<lib/IMG\_New.png>) **Improved:** The Meeting Date drop-down on the Meeting Editor is now a List Control and supports dark mode.
+* ![Image](<lib/IMG\_New.png>) **Improved:** The Date Picker and Time Picker now support dark mode.
+* ![Image](<lib/IMG\_Bug.png>) **Fixed:** Pressing ENTER in an edit control or editable combo box no longer closes the editors.
+* ![Image](<lib/IMG\_Bug.png>) **Fixed:** Selecting a Speaker on the Weekend Meeting Editor now correctly updates the drop-down list with their assigned outlines at the top.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.1 - 2026 Edition (31.07.2026)
 
-* ![Image](<lib/IMG\_Bug.png>) **Fixed:** Correct issue with using the Weekend Meeting Editor..
+* ![Image](<lib/IMG\_Bug.png>) **Fixed:** Correct issue with using the Weekend Meeting Editor.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.0 - 2026 Edition (27.07.2026)
 
