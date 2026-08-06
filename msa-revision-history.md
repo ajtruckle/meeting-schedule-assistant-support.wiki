@@ -6,8 +6,16 @@
 * ![Image](<lib/IMG\_New.png>) **Improved:** Enlarged and repositioned the Edit Special Event button on the Meeting Editor.
 * ![Image](<lib/IMG\_New.png>) **Improved:** The Meeting Date drop-down on the Meeting Editor is now a List Control and supports dark mode.
 * ![Image](<lib/IMG\_New.png>) **Improved:** The Date Picker and Time Picker now support dark mode.
+* ![Image](<lib/IMG\_New.png>) **Improved:** The *Number of Classes* field is now a List Control instead of a drop‑down list.
+* ![Image](<lib/IMG\_New.png>) **Improved:** Added handy shortcut buttons to the Weekend Meeting Editor for **Reset Meeting Assignments** and **Auto‑Assign Settings**.
+* ![Image](<lib/IMG\_New.png>) **Improved:** The **Chairman Notes** button has been moved to the new upper button panel.
+* ![Image](<lib/IMG\_New.png>) **Improved:** The **Edit Special Events** button is now a Menu Button for clearer intent, and has been moved to the new button panel.
+* ![Image](<lib/IMG\_New.png>) **Improved:** The **Padlock** button has also been moved to the new button panel.
+* ![Image](<lib/IMG\_New.png>) **Improved:** All new buttons now display tooltips that support dark mode.
+* ![Image](<lib/IMG\_Language.png>) **Translations:** Updated **song 152** in Punjabi.
 * ![Image](<lib/IMG\_Bug.png>) **Fixed:** Pressing ENTER in an edit control or editable combo box no longer closes the editors.
 * ![Image](<lib/IMG\_Bug.png>) **Fixed:** Selecting a Speaker on the Weekend Meeting Editor now correctly updates the drop-down list with their assigned outlines at the top.
+* ![Image](<lib/IMG\_Bug.png>) **Fixed:** Middle and closing song titles on the schedule now display correctly in the Meeting Editor..
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.1 - 2026 Edition (31.07.2026)
 
