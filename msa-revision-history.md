@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.2 - 2026 Edition (xx.08.2026)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.2 - 2026 Edition (10.08.2026)
 
 * ![Image](<lib/IMG\_New.png>) **Improved:** The Padlock button has been enlarged, repositioned, and moved to the new button panel.
 * ![Image](<lib/IMG\_New.png>) **Improved:**&nbsp; The Edit Special Events button has been enlarged, repositioned, converted into a Menu Button for clearer intent, and moved to the new button panel.
