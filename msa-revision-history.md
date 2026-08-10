@@ -14,6 +14,7 @@
 * ![Image](<lib/IMG\_Bug.png>) **Fixed:** Pressing ENTER in an edit control or editable combo box no longer closes the editors.
 * ![Image](<lib/IMG\_Bug.png>) **Fixed:** Selecting a Speaker on the Weekend Meeting Editor now correctly updates the drop-down list with their assigned outlines at the top.
 * ![Image](<lib/IMG\_Bug.png>) **Fixed:** Middle and closing song titles on the schedule now display correctly in the Meeting Editor.
+* ![Image](<lib/IMG\_Bug.png>) **Fixed:** Selecting a Bible Reading study number now updates the schedule correctly.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.1 - 2026 Edition (31.07.2026)
 
