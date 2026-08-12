@@ -1,5 +1,13 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.3 - 2026 Edition (12.08.2026)
+
+* ![Image](<lib/IMG\_New.png>) **Improved:** Added a **Show Material** submenu to the **Options** menu in the **Meeting Editor**. When this setting is enabled, the *What Would You Say?* material can now be included on workbook schedules. Several built‑in workbook templates have been updated to support this new option. Custom templates will need to be updated accordingly.
+* ![Image](<lib/IMG\_New.png>) **Improved:** The name fields on the *What Would You Say?* window are now simple drop‑down lists rather than editable ones. This makes it easier to select who is giving the item and prevents accidental changes to the names.
+* ![Image](<lib/IMG\_New.png>) **Improved:** We’ve made several behind‑the‑scenes enhancements to the **Meeting Editor** to make it smoother and easier to maintain. These improvements help ensure a more reliable experience when preparing your schedules.
+* ![Image](<lib/IMG\_Bug.png>) **Fixed:** Addressed multiple issues affecting navigation within the **Meeting Dates** list in the **Meeting Editor**.
+* ![Image](<lib/IMG\_Bug.png>) **Fixed:** Minor bug fixes.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.2 - 2026 Edition (10.08.2026)
 
 * ![Image](<lib/IMG\_New.png>) **Improved:** The Padlock button has been enlarged, repositioned, and moved to the new button panel.
