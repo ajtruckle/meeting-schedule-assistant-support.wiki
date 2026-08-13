@@ -18,7 +18,7 @@ This help topic provides details about the Meeting Editor's Edit menu.
 This help topic provides details about the Meeting Editor's View menu.
 
 - [Options Menu ](<mwb-editor-options-menu>)\
-This help topic provides details about the Meeting Editor's Options menu.
+Learn how to use the Meeting Editor Options menu to customise your schedule, including calendar settings, labels, page breaks, defaults, Foreign-Language Group settings, and meeting material.
 
 * [Tools Menu ](<mwb-editor-tools-menu>)\
 This help topic provides details about the Meeting Editor's Tools menu.

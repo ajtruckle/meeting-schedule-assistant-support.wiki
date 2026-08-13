@@ -1,119 +1,158 @@
 # Options Menu
 
-Overview of the Meeting Editor **Options** menu:
+# Options Menu
+
+The **Options** menu in the Meeting Editor provides access to settings that control various aspects of your schedule.
 
 ![Options Menu](<lib/MAP\_MNU\_MWBEditor\_Options.gif>)
 
-![Note Icon](<lib/IMG\_Note.png>)Learn more about the **Options** menu by looking through the rest of this help topic. Or, as an alternative, click on the menu item you are interested in on the screenshot above.
+*Figure 189. The Meeting Editor Options menu.*
 
-***
-
-Let’s explore its essential features:
+Select an option below to learn more.
 
 ## Calendar Options
 
-Displays the [Calendar Options](<msa-options-calendars>) window. This window can also be accessed from with the [Assignments Editor](<srr-editor-menus#OPTIONS\_MENU>) and the applications main [Options](<msa-options-menu>) menu.
+Opens the [Calendar Options](<msa-options-calendars>) window.
 
-![Note Icon](<lib/IMG\_Note.png>)Are you using the Calendar Sync feature? Do you sponsor a Foreign-Language Group in your congregation? If you answered yes to both of these questions then you will need to use a **different calendar** for each. This is why you have access to the options from within the editor.
+This is particularly useful if you use **Calendar Sync** and also sponsor a **Foreign-Language Group**, as you may need to use a different calendar for each.
 
-Hover the mouse over the **Calendar to use** status bar pane to see which calendars you are [synchronizing](<msa-options-calendars>) with:
+You can also hover over the **Calendar to use** status bar pane to see which calendars are currently being synchronised.
 
 ![Calendar to use status bar pane](<lib/DLG\_MWB\_Editor\_CalendarsToUse.png>)
 
+*Figure 190. Hover over the Calendar to use status bar pane to see the calendars currently being synchronised.*
+
 ## Customize Lists
 
-There are a variety of **dropdown lists** used within the editor and they all have a default set of options to choose from. But you are not restricted to the predefined set of choices. By using the **Customize Lists** feature you can add / edit / remove your own text values. For example, you might find that the student assignment has a different setting than normal, in which case it might be best to add it as a new predefined choice.
+Allows you to add, edit, or remove entries from the drop-down lists used throughout the Meeting Editor.
+
+For example, you can add a commonly used student assignment setting as a predefined choice rather than entering it manually each time.
 
 ## Labels
 
-You can customize the descriptions used for several of the assignments. For example, you might prefer to use descriptions like:
+Allows you to customise the descriptions used for certain assignments.
 
-* Video Operator (instead of Host)
-* Audio Operator (instead of Co-host)
+For example, you might prefer:
+
+* **Video Operator** instead of **Host**
+* **Audio Operator** instead of **Co-host**
 
 ![Customize Labels](<lib/DLG\_CustomizeLabels.jpg>)
 
-![Notes Icon](<lib/IMG\_Note.png>)This window is **Foreign-Language Group** aware, so you can set the default text differently for each language.
+*Figure 191. The Customize Labels window.*
 
-| ![Reset Button / Menu](<lib/DLG\_CustomizeLabels\_Reset.jpg>)Click the **Reset** button to revert all text back to the defaults. Or, click the dropdown arrow and select which group of labels you would like to reset. |
-| --- |
+The labels are **Foreign-Language Group** aware, so different default descriptions can be used for each language.
 
+Use **Reset** to restore the default labels. The drop-down arrow next to the button allows you to reset a particular group of labels.
+
+![Reset Button / Menu](<lib/DLG\_CustomizeLabels\_Reset.jpg>)
+
+*Figure 192. The Reset button and its menu provide options for restoring default labels.*
 
 ## Page Breaks
 
-There a several **page break** settings to choose from (default is **2 weeks**):
+Controls how many weeks are included before a page break is inserted into the printed schedule. The default setting is **2 weeks**.
 
 ![Page Breaks Menu](<lib/DLG\_MWBEditor\_PageBreaks.png>)
 
-This setting affects the **schedule printout** and determines when to insert **page breaks**. Given the amount of information on the schedule you would probably not be able to include 3 or 4 weeks of information on the same page.
+*Figure 193. The Page Breaks menu.*
 
-| ![Page Breaks Status Bar Pane](<lib/DLG\_MWBEditor\_StatusBar\_PageBreaks.png>)Did you know that you can also adjust the page breaks from the **status bar**? All you need to do is select a predefined setting from the dropdown list. |
-| --- |
+You can also change this setting from the **status bar**.
 
+![Page Breaks Status Bar Pane](<lib/DLG\_MWBEditor\_StatusBar\_PageBreaks.png>)
 
-![Notes Icons](<lib/IMG\_Note.png>)There are some [compact](<https://www.publictalksoftware.co.uk/custom-workbook-scripts/> "target=\"\_blank\"") versions of the schedule which 4 or 5 weeks of information on a single page available on the website. Click the link to find out more.
+*Figure 194. The Page Breaks setting can also be changed from the status bar.*
 
-&nbsp;
-
-| If you find that your schedule is bleeding into a subsequent page then consider adjusting the settings on the **Print** window. Have a look at the [Printing Schedules](<mwb-editor-file-print>) help topic to find out more. ![Setting the scale factor when printing / saving to PDF](<lib/IMG\_PrintScale.png>) |
-| --- |
-
+If your schedule is spilling onto an additional page, see [Printing Schedules](<mwb-editor-file-print>) for information about adjusting the print settings.
 
 ## Foreign-Language Group
 
-Displays a fly-out of the existing languages *Meeting Schedule Assistant* is available in for you to adjust the mode:
+Displays a fly-out menu containing the languages supported by Meeting Schedule Assistant.
 
 ![Foreign-Language Group mode](<lib/DLG\_MWB\_Editor\_ForeignGroup.png>)
 
-### Rules
+*Figure 195. The Foreign-Language Group menu.*
 
-Please note the following rules:
+### Important rules
 
-* It is recommended that you set the[ Foreign-Language mode](<msa#CHRISTIAN\_LIFE\_AND\_MINISTRY\_SCHEDULES>) **before** you create your new schedule.
-* This menu item is **disabled** if you **open** an existing schedule.
-* This menu item is **disabled** if you save the **active** schedule.
+* Set the Foreign-Language Group mode **before creating a new schedule**.
+* The option is disabled when an existing schedule is opened.
+* The option is disabled after the active schedule has been saved.
 
-The editor will automatically close down and restart for the change to take effect. The following changes are instantly made within the editor:
+Meeting Schedule Assistant automatically closes and restarts when you change the mode.
 
-1. Various parts of the editor show the information in the chosen language.
-1. The **Download Schedule Information** works with the chosen language (if there is a volunteer providing monthly data).
-1. The **S-89 Slips** are displayed in the chosen language (if the templates are installed).
-1. The dropdown lists of **Names** are adjusted to display only those who have been *assigned* to the [Foreign-Language Group](<msa-database-publishers#PUBLISHER\_DETAILS>).
-1. The **Assignment History** is adjusted to use the correct database.
-1. Any **Special Events** that are added to the schedule are limited to those for the Foreign-Language Group.
+The selected language affects several areas of the Meeting Editor, including:
 
-| ![Foreign-Language Group tooltip on the statusbar](<lib/DLG\_MWBEditor\_StatusBar\_ForeignLanguageGroup.png>)Did you know that you can display the current setting as a tooltip when you hover the mouse over the foreign-language group **status bar** pane? |
-| --- |
+1. Information displayed within the editor.
+1. Download Schedule Information.
+1. S-89 Assignment Slips, when the appropriate templates are installed.
+1. Names available for assignments.
+1. Assignment History.
+1. Special Events available for the schedule.
 
+The setting is saved in the **MWB data file** and becomes the default for future schedules.
 
-The setting is saved in the MWB data file and becomes the default setting for schedules.
+![Foreign-Language Group tooltip on the statusbar](<lib/DLG\_MWBEditor\_StatusBar\_ForeignLanguageGroup.png>)
 
-![Notes Icons](<lib/IMG\_Note.png>)Please note that changes will need to be made to your schedule script file in order to work with the foreign-language group mode. Since each congregation with have it's own preferences for what and how they want to show things we thought it impractical to include a template. There are one or two live examples available on the website and a short tutorial is being written on some of the changes you might need to make to your script. Remember also, we are here to help (as our circumstances permit).
+*Figure 196. Hover over the Foreign-Language Group status bar pane to display the current setting.*
+
+💡 **Tip:** Your schedule script may need to be modified to support Foreign-Language Group mode. See the [Foreign-Language Group](<mwb-editor-foreign-lg>) information for further details.&nbsp;
 
 ## Set Defaults
 
-Specify the **default behaviour** for several **Meeting Editor** features:
+Controls the default behaviour of several Meeting Editor features.
 
 ![Set Defaults sub-menu](<lib/DLG\_MWB\_Editor\_SetDefaults.png>)
 
-Here is a brief summary:
+*Figure 197. The Set Defaults menu.*
 
-* **Add remaining time to Concluding Comments**\
-This setting activates only if any of the first two **Treasures** items are reduced. The extra time saved will get added to the **Concluding Comments**.
+The available settings include:
 
-![Notes Icon](<lib/IMG\_Note.png>)This is a **global** setting and affects all meetings on your schedules.
+* **Add remaining time to Concluding Comments** — adds time saved from reduced Treasures items to Concluding Comments.
+* **Include Field Ministry information** — determines whether the week's field ministry arrangements appear on schedules.
+* **Include next week's students** — controls the default behaviour of the [Chairman's Worksheet Notes](<mwb-editor-chairman-notes#INCLUDE\_NEXT\_WEEKS\_STUDENTS>).
+* **Date and Time Settings** — controls how meeting dates and times are displayed.
 
-* **Include Field Ministry information**\
-This setting determines whether the field ministry arrangements for the week are visible on the schedules. Note that this information cannot be displayed in the Worksheet view.
-* **Include next weeks students**\
-This setting affects the default behaviour of the [Chairman's Worksheet Notes](<mwb-editor-chairman-notes#INCLUDE\_NEXT\_WEEKS\_STUDENTS>) and will automatically update the active schedule (including referenced).
-* **Date and Time Settings**\
-Displays the **Date and Time Settings** window:
+The **Add remaining time to Concluding Comments** setting is global and affects all meetings on your schedules.
+
+### Date and Time Settings
 
 ![Set Defaults - Date and Time settings window](<lib/DLG\_MWB\_Editor\_SetDefaults\_DateTimeSettings.png>)
 
-You can:
+*Figure 198. Date and Time Settings within Set Defaults.*
 
-* &nbsp;
-  * Change the editor to use the **Meeting Date** on your schedule and fine-tune how the date will be displayed.
-  * Change the **time** to either *Start time* / *End time* and whether in *12 hour* / *24 hour* format.
+These settings allow you to choose how the **Meeting Date** and meeting times are displayed, including:
+
+* Whether the schedule uses the Meeting Date.
+* How the date is formatted.
+* Whether the **Start time** or **End time** is used.
+* Whether times use **12-hour** or **24-hour** format.
+
+## Show Material
+
+Allows you to choose whether material is included for certain meeting items in your workbook schedule.
+
+Your selection is remembered between sessions.
+
+Available options include:
+
+* **What Would You Say?**
+
+## Learn more
+
+* [Calendars](<msa-options-calendars>)
+* [Printing Schedules](<mwb-editor-file-print>)
+* [Chairman's Worksheet Notes](<mwb-editor-chairman-notes>)
+* [Foreign-Language Group mode](<mwb-editor-foreign-lg>)
+
+## Related topics
+
+* [Meeting Editor](<mwb-editor>)
+* [Assignments Editor](<srr-editor>)
+* [Application Options Menu](<msa-options-menu>)
+
+## Navigation
+
+* Parent topic: [Menus](<mwb-editor-menus>)
+* Previous topic: [View Menu](<mwb-editor-view-menu>)
+* Next topic: [Tools Menu](<mwb-editor-tools-menu>)
