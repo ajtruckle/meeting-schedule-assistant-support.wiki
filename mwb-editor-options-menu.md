@@ -1,7 +1,5 @@
 # Options Menu
 
-# Options Menu
-
 The **Options** menu in the Meeting Editor provides access to settings that control various aspects of your schedule.
 
 ![Options Menu](<lib/MAP\_MNU\_MWBEditor\_Options.gif>)
