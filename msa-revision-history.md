@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.4 - 2026 Edition (17.08.2026)
+
+* ![Image](<lib/IMG\_Bug.png>) **Fixed:** Minor bug fixes.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.3 - 2026 Edition (12.08.2026)
 
 * ![Image](<lib/IMG\_New.png>) **Improved:** Added a **Show Material** submenu to the **Options** menu in the **Meeting Editor**. When this setting is enabled, the *What Would You Say?* material can now be included on workbook schedules. Several built‑in workbook templates have been updated to support this new option. Custom templates will need to be updated accordingly.
