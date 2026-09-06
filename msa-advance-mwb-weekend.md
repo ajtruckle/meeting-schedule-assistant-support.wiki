@@ -13,22 +13,22 @@ Here is an example:
 ```html
 <div class="thumbnailsContainer">
 	<div class="thumbContainer">
-&nbsp;	<span>CIG_IMG074.jpg</span>
-&nbsp;	<div class="thumb">
-	&nbsp;	<img src="D:\My Photos\2018-07-19 The Wild Place Project\CIG_IMG074.jpg"/>
-&nbsp;	</div>
+		<span>CIG_IMG074.jpg</span>
+		<div class="thumb">
+			<img src="D:\My Photos\2018-07-19 The Wild Place Project\CIG_IMG074.jpg"/>
+		</div>
 	</div>
 	<div class="thumbContainer">
-&nbsp;	<span>CIG_IMG088.jpg</span>
-&nbsp;	<div class="thumb">
-	&nbsp;	<img src="D:\My Photos\2018-07-19 The Wild Place Project\CIG_IMG088.jpg"/>
-&nbsp;	</div>
+		<span>CIG_IMG088.jpg</span>
+		<div class="thumb">
+			<img src="D:\My Photos\2018-07-19 The Wild Place Project\CIG_IMG088.jpg"/>
+		</div>
 	</div>
 	<div class="thumbContainer">
-&nbsp;	<span>CIG_IMG113.jpg</span>
-&nbsp;	<div class="thumb">
-	&nbsp;	<img src="D:\My Photos\2018-07-19 The Wild Place Project\CIG_IMG113.jpg"/>
-&nbsp;	</div>
+		<span>CIG_IMG113.jpg</span>
+		<div class="thumb">
+			<img src="D:\My Photos\2018-07-19 The Wild Place Project\CIG_IMG113.jpg"/>
+		</div>
 	</div>
 </div> 
 ```

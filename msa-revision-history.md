@@ -1,5 +1,14 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.5 - 2026 Edition (06.09.2026)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 18, 38, 57, 64, 81, 108 and 125 are now available in Gujarati.
+
+- **Internal:** Updated **Google Calendar Interface** NuGet Packages.
+- **Internal**: Updated **MSA Tools** NuGet Packages.
+- **Internal:** Updated **MSA Tools Library** NuGet Packages.
+- **Internal**: Updated **WebView2** NuGet packages.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.4 - 2026 Edition (17.08.2026)
 
 * ![Image](<lib/IMG\_Bug.png>) **Fixed:** Minor bug fixes.
