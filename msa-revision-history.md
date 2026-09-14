@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.6 - 2026 Edition (14.09.2026)
+
+* ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Improved:** Small adjustment to the layout of the Meeting Editor.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.5 - 2026 Edition (06.09.2026)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Sing Out Joyfully**: Songs 18, 38, 57, 64, 81, 108 and 125 are now available in Gujarati.
