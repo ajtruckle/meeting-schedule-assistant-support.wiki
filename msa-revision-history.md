@@ -1,5 +1,10 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.7 - 2026 Edition (01.10.2026)
+
+* The News and Change Log pages are now standard web pages, so they will keep displaying correctly in all web browsers.
+* Web browsers are dropping support for a feature that let schedule XML files open directly as web pages. If you share a schedule by linking straight to its XML file, that link may stop displaying properly. Meeting Schedule Assistant already turns most schedules into web pages itself, so most users won't notice any difference. If you find a schedule that no longer displays correctly, please let us know.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.6 - 2026 Edition (14.09.2026)
 
 * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) **Improved:** Small adjustment to the layout of the Meeting Editor.
