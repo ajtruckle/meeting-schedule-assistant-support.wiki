@@ -1,5 +1,11 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.9 - 2026 Edition (16.10.2026)
+
+* Meeting Editor: Added a “Position in schedule” option to the “What Would You Say?” item, letting you place it before or after the student items. The default is after the student items, and all built-in templates have been updated to respect this setting.
+* The Time (in mins.) drop-downs for both “Discussion with Video” items on the Brochure window now offer durations from 1 to 15 minutes.
+* Added Song 164 (Sing Out Joyfully to Jehovah) in all languages except Dutch
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.7 - 2026 Edition (01.10.2026)
 
 * The News and Change Log pages are now standard web pages, so they will keep displaying correctly in all web browsers.
