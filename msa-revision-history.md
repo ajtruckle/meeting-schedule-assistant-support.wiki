@@ -1,5 +1,9 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.8.0 - 2026 Edition (xx.xx.2026)
+
+* **New:** Added a [Stopwatch](<mwb-editor-stopwatch>)&nbsp; to the **Tools** menu of the main window and the meeting editor. It counts up or down, can stay on top of other programs, and turns amber then red as time runs out, showing any overrun. In the meeting editor, choose a part of the selected week to load its allotted time.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.9 - 2026 Edition (16.10.2026)
 
 * Meeting Editor: Added a “Position in schedule” option to the “What Would You Say?” item, letting you place it before or after the student items. The default is after the student items, and all built-in templates have been updated to respect this setting.
