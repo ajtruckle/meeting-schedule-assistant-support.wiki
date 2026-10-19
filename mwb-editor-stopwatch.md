@@ -7,7 +7,7 @@ It has two modes:
 * **Stopwatch** counts up from 00:00, for timing anything open-ended.
 * **Countdown** counts down from a set time, changes colour as time runs out and keeps counting if a part runs over. When it is opened from the meeting editor, you can pick a part of the meeting and its allotted time is loaded for you.
 
-![Image](<lib/Stopwatch-Window.png>)
+![The Stopwatch window in Countdown mode, opened from the meeting editor](<lib/Stopwatch-Window.png>)
 
 *Figure 199. The Stopwatch window*
 
