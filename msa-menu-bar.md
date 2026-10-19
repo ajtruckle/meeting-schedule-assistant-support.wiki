@@ -16,15 +16,17 @@ From here you can:
 
 ## **Tools**
 
-The [Tools](<msa-tools-menu>) menu provides quick access to built‑in utilities and companion applications that can be used alongside Meeting Schedule Assistant. Items at the top of the menu are part of MSA itself, while the remaining entries launch optional external tools.
+The [Tools](<msa-tools-menu>) menu provides quick access to built‑in utilities and companion applications that can be used alongside Meeting Schedule Assistant.
 
-Common tools include:
+The menu includes:
 
 * **Report Viewer** — Opens the built‑in [Report Viewer](<msa-tools-report-viewer>), which provides tabbed views of congregation, publisher, public talk, and meeting attendance data.
 * **Public Talks** — now discontinued but still available for download\
 (*link:* [https://www.publictalksoftware.co.uk/public-talks/](<https://www.publictalksoftware.co.uk/public-talks/>))
 * **Visits Rota** — a simple application for managing visits to the elderly, infirm, and those needing shepherding\
 (*link:* [https://www.publictalksoftware.co.uk/visits-rota/](<https://www.publictalksoftware.co.uk/visits-rota/>))
+* **Stopwatch** — Opens the built‑in Stopwatch, a stopwatch and countdown timer for timing meeting parts.
+* **More Tools** — Additional utilities, such as Center Cursor on Screen, which helps audio‑visual teams find the mouse pointer across multiple monitors.
 
 These tools work alongside Meeting Schedule Assistant to support a wider range of congregation scheduling needs.
 
