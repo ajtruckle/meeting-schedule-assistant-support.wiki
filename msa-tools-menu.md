@@ -1,8 +1,8 @@
 # Tools Menu
 
-The **Tools menu** provides quick access to built‑in features and companion applications that can be used alongside Meeting Schedule Assistant. Items at the top of the menu are part of MSA itself, while the remaining entries launch optional external tools.
+The **Tools menu** gives quick access to the Report Viewer, your companion applications (Public Talks and Visits Rota), the built-in Stopwatch, and further utilities under More Tools.
 
-![Tools menu expanded, showing Public Talks, Visits Rota, and More Tools options. The More Tools item opens a submenu for additional utilities such as Center Cursor on Screen.](<lib/MNU\_MSA\_Tools\_Menu.png>)
+![Tools menu expanded, showing Report Viewer, Public Talks, Visits Rota, Stopwatch and More Tools.](<lib/MNU\_MSA\_Tools\_Menu.png>)
 
 *Figure 24. The Tools menu.*
 
