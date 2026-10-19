@@ -7,8 +7,6 @@ It has two modes:
 * **Stopwatch** counts up from 00:00, for timing anything open-ended.
 * **Countdown** counts down from a set time, changes colour as time runs out and keeps counting if a part runs over. When it is opened from the meeting editor, you can pick a part of the meeting and its allotted time is loaded for you.
 
-**\[IMAGE: The Stopwatch window in Countdown mode, opened from the meeting editor\]**
-
 ![Image](<lib/Stopwatch-Window.png>)
 
 *Figure 199. The Stopwatch window*
@@ -22,8 +20,6 @@ You can open the stopwatch from two places. There is only ever one stopwatch, so
 | Main window | **Tools → Stopwatch** | Stopwatch and countdown. No meeting parts, because no schedule is open. |
 | Meeting editor | **Tools → Stopwatch** | Everything, plus the **Part** list for the week you have selected. |
 
-
-**\[IMAGE: The Tools menu in the meeting editor with Stopwatch highlighted\]**
 
 ![The Tools menu in the meeting editor with Stopwatch highlighted](<lib/Stopwatch-ToolsMenu.png>)
 
@@ -58,8 +54,6 @@ Stopwatch mode counts up, and shows hours once it passes 59:59 (for example 1:02
 1. Click **Pause** to stop the clock. Click **Resume** to carry on from the same time.
 1. Click **Reset** to go back to 00:00.
 
-**\[IMAGE: The Stopwatch window in Stopwatch mode, running\]**
-
 ![The Stopwatch window in Stopwatch mode, running](<lib/Stopwatch-StopwatchMode.png>)
 
 *Figure 201. Stopwatch mode*
@@ -88,8 +82,6 @@ When you open the stopwatch from the meeting editor, the **Part** list shows eac
 1. Choose the part from the **Part** list. Its time is loaded into **Duration** and the countdown resets.
 1. Click **Start** when the part begins.
 1. When it ends, click **Pause** (or **Reset**), then choose the next part.
-
-**\[IMAGE: The Part list dropped down, showing the parts of a week\]**
 
 ![The Part list dropped down, showing the parts of a week](<lib/Stopwatch-PartList.png>)
 
@@ -144,7 +136,7 @@ The stopwatch also remembers your mode, last duration, **Always on top** and **B
 
 Close the stopwatch with the **X** button or **Esc**. If the timer is idle, it closes straight away. If the timer is running, or paused with time on it, you are asked **Close the stopwatch?** first, because closing stops and resets the timer. Choose **Yes** to close or **No** to keep timing.
 
-![The \"Close the stopwatch?\" confirmation message](<lib/Stopwatch-CloseConfirm.png>)
+![The Close the stopwatch? confirmation message.](<lib/Stopwatch-CloseConfirm.png>)
 
 *Figure 206. Closing while the timer is in use*
 
@@ -174,3 +166,8 @@ Once it is back with the main window, the **Part** list is hidden, because there
 **The stopwatch went behind another program.** Tick **Always on top**.
 
 **Space doesn't start the timer.** Space presses whichever button or tick box has the focus, and does nothing while you are typing in the Duration box. Click the **Start** button first.
+
+## Navigation
+
+* Parent topic: [Tools Menu](<mwb-editor-tools-menu>)
+* Previous topic: [Script Builder](<mwb-editor-script-builder>)
