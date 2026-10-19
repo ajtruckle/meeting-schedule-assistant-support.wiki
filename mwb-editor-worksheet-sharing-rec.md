@@ -39,7 +39,7 @@ If you received the interactive version, you will have **three files**, or a **Z
 
 ![Image](<lib/IMG\_Worksheet\_Edit\_Button.png>)
 
-*Figure 235. The Edit button appears in each notes section. Click it to open the rich text editor.*
+*Figure 243. The Edit button appears in each notes section. Click it to open the rich text editor.*
 
 * Each section has an **Edit** button.
 * Click it to open the rich text editor.
@@ -50,7 +50,7 @@ If you received the interactive version, you will have **three files**, or a **Z
 
 ![Image](<lib/IMG\_Worksheet\_Storage\_Manager\_Panel.png>)
 
-*Figure 236. The Storage Manager organizes your notes by meeting date.*
+*Figure 244. The Storage Manager organizes your notes by meeting date.*
 
 * Click the **Storage Manager** button to view or manage your notes.
 * Notes are grouped by meeting date.

@@ -36,6 +36,10 @@ Visits Rota version 19.0.0 or higher is required for this feature.
 
 Learn more about [Visits Rota](<https://www.publictalksoftware.co.uk/visits-rota/> "target=\"\_blank\"").
 
+### Stopwatch
+
+Stopwatch: opens the [Stopwatch](<mwb-editor-stopwatch>) and countdown timer.
+
 ### More Tools
 
 Provides access to additional utilities that may be useful in congregation settings.
