@@ -3,6 +3,10 @@
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.8.0 - 2026 Edition (xx.xx.2026)
 
 * **New:** Added a [Stopwatch](<mwb-editor-stopwatch>)&nbsp; to the **Tools** menu of the main window and the meeting editor. It counts up or down, can stay on top of other programs, and turns amber then red as time runs out, showing any overrun. In the meeting editor, choose a part of the selected week to load its allotted time.
+* **Fixed:** typing or pasting into the **Bible Reading material** box on the first-half page of the meeting editor copies the text into the other classes' Bible reading material boxes again, as it did before.
+* **Fixed:** keyboard shortcuts such as **Shift+F6** (import English schedule information) and **F6** (import schedule information) now work when you are on the first-half or second-half pages of the meeting editor. Before, they only worked on the main part of the editor.
+* **Dark mode:** Disabled tree lists, such as those in the Assignment History window, now keep their dark background with dimmed text, instead of turning light grey.
+* **Dark mode:** The grid cells in the Assignment Editor now show dark drop-down lists, text boxes and drop-down arrows instead of white ones.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.9 - 2026 Edition (16.10.2026)
 
