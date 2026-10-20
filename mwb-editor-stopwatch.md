@@ -148,8 +148,16 @@ Closing the meeting editor never loses a timer that is in use.
 | --- | --- | --- |
 | The main window | Either | The stopwatch stays open and returns to the main window. |
 | The meeting editor | Yes (running or paused) | The stopwatch stays open and moves to the main window. The time carries on. |
-| The meeting editor | No | The stopwatch closes with the editor. |
+| The meeting editor | No | The stopwatch closes with the editor, and opens again next time you open the editor (see below). |
 
+
+### Reopening with the meeting editor
+
+If the stopwatch was showing when you closed the meeting editor, it opens again automatically the next time you open the editor. It appears on top of the editor with the Part list ready, and the editor keeps the keyboard focus so you can carry on typing.
+
+If you don’t want it to reopen, close the stopwatch (X or Esc) before you close the editor. The editor then remembers that it was closed and leaves it alone next time.
+
+Only the window is restored. The timer starts from the beginning, with your remembered mode, duration, Always on top and Beep at zero settings.
 
 Once it is back with the main window, the **Part** list is hidden, because there is no schedule open.
 
@@ -166,6 +174,8 @@ Once it is back with the main window, the **Part** list is hidden, because there
 **The stopwatch went behind another program.** Tick **Always on top**.
 
 **Space doesn't start the timer.** Space presses whichever button or tick box has the focus, and does nothing while you are typing in the Duration box. Click the **Start** button first.
+
+**The stopwatch appeared on its own.** It was showing when you last closed the meeting editor. Close it before closing the editor and it will stay closed next time.
 
 ## Navigation
 
