@@ -7,6 +7,10 @@
 * **Fixed:** keyboard shortcuts such as **Shift+F6** (import English schedule information) and **F6** (import schedule information) now work when you are on the first-half or second-half pages of the meeting editor. Before, they only worked on the main part of the editor.
 * **Dark mode:** Disabled tree lists, such as those in the Assignment History window, now keep their dark background with dimmed text, instead of turning light grey.
 * **Dark mode:** The grid cells in the Assignment Editor now show dark drop-down lists, text boxes and drop-down arrows instead of white ones.
+* **Improved:** The **Position in schedule** option for the "What Would You Say?" item can now place it after any student item, not just before or after all of them. The list shows each student assignment by number and type, based on the **Students** tab. The part numbers and times on the schedule follow the chosen position.
+* **Templates:** The built-in workbook and worksheet templates have been updated to show the "What Would You Say?" item in the chosen position.
+* **Templates:** The **New Look** worksheet now shows the "What Would You Say?" and "Discussion with Video" items.
+* **Custom templates:** Templates that used the Position attribute of the "What Would You Say?" item will need updating. It has been replaced by the AfterStudentItem attribute (0 = before the student items, 1 to 3 = after that student item, 4 = after the student items).
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.9 - 2026 Edition (16.10.2026)
 
