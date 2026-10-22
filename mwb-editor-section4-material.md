@@ -86,7 +86,7 @@ This allows you to maintain consistent terminology across schedules.
 
 ![Image](<lib/WWYS-IMAGE.png>)
 
-*Figure 214. What Would You Say? tab — define the theme, material, and up to three prompts*
+*Figure 214. What Would You Say? tab — define the theme, position, material, and up to three prompts*
 
 ### Description
 
@@ -96,11 +96,29 @@ This tab defines the What Would You Say? item using the theme, material, and pro
 
 * **Include** checkbox to enable the item
 * **Theme** (default: *What Would You Say?*)
-* **Material** field for the source or scenario
 * **Duration** in minutes
+* **Position in schedule** — where the item appears among the student assignments
+* **Material** field for the source or scenario
 * **Prompts 1–3**, each with:
 
   * Enable checkbox
   * Text field for the discussion question
+
+### Position in schedule
+
+Use this drop-down to choose where the **What Would You Say?** item appears in the **Apply Yourself to the Field Ministry** section. This is set separately for each week.
+
+The list is based on the student assignments entered on the **Students** tab, for example:
+
+* Before student items
+* After student item 1: Starting a Conversation
+* After student item 2: Following Up
+* After student item 3: Making Disciples
+
+Choose the option that matches the order shown in the Meeting Workbook. The default is after the last student item.
+
+**Tip:** Complete the **Students** tab first. The list updates automatically whenever you return to this tab, so if you add or remove a student assignment, check that the position is still correct.
+
+The schedule, worksheets, and part numbers and times are all adjusted to match the position you choose.
 
 You may include one, two, or all three prompts depending on the workbook instructions.
