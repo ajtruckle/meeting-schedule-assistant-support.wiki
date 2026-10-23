@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.8.0 - 2026 Edition (xx.xx.2026)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.8.0 - 2026 Edition (23.10.2026)
 
 * **New:** Added a [Stopwatch](<mwb-editor-stopwatch>)&nbsp; to the **Tools** menu of the main window and the meeting editor. It counts up or down, can stay on top of other programs, and turns amber then red as time runs out, showing any overrun. In the meeting editor, choose a part of the selected week to load its allotted time.
 * **Fixed:** typing or pasting into the **Bible Reading material** box on the first-half page of the meeting editor copies the text into the other classes' Bible reading material boxes again, as it did before.
@@ -11,6 +11,8 @@
 * **Templates:** The built-in workbook and worksheet templates have been updated to show the "What Would You Say?" item in the chosen position.
 * **Templates:** The **New Look** worksheet now shows the "What Would You Say?" and "Discussion with Video" items.
 * **Custom templates:** Templates that used the Position attribute of the "What Would You Say?" item will need updating. It has been replaced by the AfterStudentItem attribute (0 = before the student items, 1 to 3 = after that student item, 4 = after the student items).
+* **Google Calendar:** The "What Would You Say?" item now appears in the position chosen for the week, instead of always after the student assignments.
+* **Outlook Calendar:** Midweek meeting events now include the "What Would You Say?" item, in the position chosen for the week. Before, it was left out.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.7.9 - 2026 Edition (16.10.2026)
 
