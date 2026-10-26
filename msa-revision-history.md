@@ -1,5 +1,25 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.0.0 - 2027 Edition (xx.11.2026)
+
+* The Script Editor is now a separate window with tabs, so you can open several files at once and keep using the rest of the program while it is open.
+* You can open the Script Editor from the right-click menu of any schedule preview (**View** \> **Script Editor**). It opens the main script together with the files it uses.
+* The Script Editor follows the view you are working in (for example, the Midweek Meeting editor or the Database Report Viewer) and only shows the files for that view. Tabs with unsaved changes are kept open.
+* Built-in script files are always read-only in the Script Editor and show a padlock. To customise one, save it under a new name.
+* Read-only tabs reload automatically if the file changes on disk.
+* The XML data used to build a preview can now be viewed (read-only) in the Script Editor, along with any other XML files the script loads.
+* Script Editor tabs show clear file-type icons that look sharp at every display scale and suit both light and dark mode.
+* Script Editor tabs can no longer be dragged out of order by accident.
+* The Script Editor now suggests CSS properties and values as you type and shows help tips for them.
+* The Script Editor now indents new lines automatically to match the markup or code you are typing.
+* The Script Editor now follows your dark mode setting, and its margin is shaded so the edge of the editing area is easy to see.
+* The Notes and Images window now shows a list of thumbnails that you can reorder, and warns you before you lose unsaved changes.
+* Added F6 and F7 keyboard shortcuts to the meeting editor.
+* The Students window in the Midweek Meeting editor now opens much faster and appears all at once.
+* The window for choosing a student or assistant now opens faster and responds faster as you type in the filter boxes or change the filter options.
+* Dark mode improvements: tabs, tab scroll arrows and list box borders now display correctly in dark mode.
+* Fixed padlock images that showed incorrectly at 200% display scaling.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 26.8.0 - 2026 Edition (23.10.2026)
 
 * **New:** Added a [Stopwatch](<mwb-editor-stopwatch>)&nbsp; to the **Tools** menu of the main window and the meeting editor. It counts up or down, can stay on top of other programs, and turns amber then red as time runs out, showing any overrun. In the meeting editor, choose a part of the selected week to load its allotted time.
