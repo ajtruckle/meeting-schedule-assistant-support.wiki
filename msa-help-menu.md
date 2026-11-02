@@ -4,7 +4,7 @@ The Help Menu provides access to information, support resources, update tools, a
 
 ![Help menu showing options for Help, About Meeting Schedule Assistant, Check for Latest Schedule Information, Check for Update, Subscribe to the Newsletter, Write a User Review, Start Live Chat, and the Support submenu.](<lib/MNU\_MSA\_Help.png>)
 
-*Figure 173. The Help menu.*
+*Figure 175. The Help menu.*
 
 ### About
 

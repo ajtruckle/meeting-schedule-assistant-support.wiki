@@ -15,3 +15,4 @@ Import congregations and memo labels directly from the Public Talks database int
 
 * [Publishers](<msa-import-publishers>)
 * [Speakers](<msa-import-speakers>)
+* [Bulk Import of Workbooks](<msa-import-workbooks>)

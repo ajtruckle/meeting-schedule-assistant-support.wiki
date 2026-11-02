@@ -15,3 +15,4 @@ Import speaker information from NWS Desktop into Meeting Schedule Assistant with
 
 * [Congregations](<msa-import-congregations>)
 * [Publishers](<msa-import-publishers>)
+* [Bulk Import of Workbooks](<msa-import-workbooks>)

@@ -19,3 +19,4 @@ Transfer publisher details from Public Talks into Meeting Schedule Assistant, se
 
 * [Congregations](<msa-import-congregations>)
 * [Speakers](<msa-import-speakers>)
+* [Bulk Import of Workbooks](<msa-import-workbooks>)

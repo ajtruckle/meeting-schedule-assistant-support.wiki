@@ -6,7 +6,7 @@ The **Email** tab lets you configure how Meeting Schedule Assistant connects to 
 
 ![Settings window showing the Email tab. The User Information section displays the dummy name Lorem Ipsum and email address lorem.ipsum@gmail.com. The Connect to Google checkbox is unchecked, and a Revoke button with a yellow key icon appears beside it. Below are sections for Server Information and Logon Information, both with empty fields. The Server Timeouts slider is set to 30 seconds. At the bottom are buttons OK, Cancel, and Help, with a Test Account Settings button to the right.](<lib/MAP\_DLG\_Email.png>)
 
-*Figure 131. The Email settings window*
+*Figure 133. The Email settings window*
 
 💡 **Tip:** Gmail users must follow the Google‑specific setup instructions before configuring the settings on this page.
 
@@ -59,7 +59,7 @@ The table below shows the common SMTP settings for popular providers, along with
 
 ![Server Information panel showing example Gmail configuration with smtp.gmail.com, port 587, SSL/TLS encryption, and a 1‑minute timeout.](<lib/DLG\_Email\_ServerInfo.png>)
 
-*Figure 132. Server Information panel*
+*Figure 134. Server Information panel*
 
 ## Step 4 — Logon Information
 
