@@ -4,7 +4,7 @@ The **Edit** menu contains tools for configuring report output and appearance.
 
 ![Image](<lib/MAP\_SRREditor\_MNU\_Edit.png>)
 
-*Figure 187. The Edit menu.*
+*Figure 191. The Edit menu.*
 
 ## Report Settings
 

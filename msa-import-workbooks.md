@@ -4,7 +4,8 @@ Use **Bulk Import of Workbooks** to catch up your schedule database with many Me
 
 You can open it from the main window without opening the editor first.
 
-> **Tip:** The weeks are written to the schedule database that is in use. If you use a foreign language group, switch to that mode first, so that the weeks go to the right database.
+> [!TIP]
+> The weeks are written to the schedule database that is in use. If you use a foreign language group, switch to that mode first, so that the weeks go to the right database.
 
 ## Opening the window
 
@@ -37,11 +38,9 @@ Importing can replace weeks that are already in the database, and a replaced wee
 1. Click **Save**. The status bar shows the progress.
 1. A message tells you where the backup was saved.
 
-![Backup progress](<lib/NewItem 136.png>)
+![The bottom of the Bulk Import window with a progress bar on the left of the status bar and the last backup date on the right.](<lib/IMG\_BULK\_IMPORT\_BACKUP\_PROGRESS.png>)
 
-* **File name:** bulk-import-backup-progress.png
-* **Caption:** The progress bar in the status bar while the backup is created.
-* **Alt text:** The bottom of the Bulk Import window with a progress bar on the left of the status bar and the last backup date on the right.
+*Figure 125. The progress bar in the status bar while the backup is created.*
 
 This is the same backup as **File \> Backup** on the main window, and it is added to your backup log.
 
@@ -59,11 +58,9 @@ To change the list:
 
 > **Note:** If the same week is in more than one file, the file that is lower in the list wins. If it matters which version of a week is kept, arrange the files so that the one you want is last.
 
-![Workbooks added to the list](<lib/NewItem 135.png>)
+![The list of workbooks in the Bulk Import window with several files showing the status Waiting in the Result column.](<lib/IMG\_BULK\_IMPORT\_FILE\_LIST.png>)
 
-* **File name:** bulk-import-file-list.png
-* **Caption:** Workbooks added to the list, waiting to be imported.
-* **Alt text:** The list of workbooks in the Bulk Import window with several files showing the status Waiting in the Result column.
+*Figure 126. Workbooks added to the list, waiting to be imported.*
 
 ## Step 3: Import
 
@@ -75,11 +72,9 @@ To change the list:
 
 1. The status bar shows the progress, one file at a time. To stop early, click **Close** or press **Esc**. The import stops after the current file.
 
-![Replace or keep question](<lib/NewItem 134.png>)
+![A message saying that some weeks in these files are already in the database, with two choices: replace the weeks in the database, or keep them and import only the new weeks.](<lib/IMG\_BULK\_IMPORT\_REPLACE\_OR\_KEEP.png>)
 
-* **File name:** bulk-import-replace-or-keep.png
-* **Caption:** The question shown when some weeks are already in the database.
-* **Alt text:** A message saying that some weeks in these files are already in the database, with two choices: replace the weeks in the database, or keep them and import only the new weeks.
+*Figure 127. The question shown when some weeks are already in the database.*
 
 Each file is imported on its own. If a file cannot be imported, the other files are not affected.
 
@@ -96,19 +91,13 @@ When the import finishes, the **Result** column shows what happened to each file
 
 A summary then tells you how many weeks were added, replaced and skipped, and how many files were not imported.
 
-![Import summary](<lib/NewItem 133.png>)
+![•  A message headed Import finished listing the number of new weeks, replaced weeks, skipped weeks and files not imported.](<lib/IMG\_BULK\_IMPORT\_SUMMARY.png>)
 
-* **File name:** bulk-import-summary.png
-* **Caption:** The summary shown when the import has finished.
-* **Alt text:** A message headed Import finished listing the number of new weeks, replaced weeks, skipped weeks and files not imported.
+*Figure 128. The summary shown when the import has finished.*
 
 ## After the import
 
 The **Schedule Database** information is updated, so you can check the number of weeks and the first and last week. When you close the window, the main window and the editor show the imported weeks straight away.
-
-## Other Images
-
-![Image](<lib/NewItem 139.png>)
 
 ## Navigation
 

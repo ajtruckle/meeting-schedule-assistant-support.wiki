@@ -11,7 +11,7 @@ These settings determine the default location, reminder behaviour, and event des
 ![Calendar Options window showing tabs for Common, Outlook, and Google.
 The Common tab displays fields for default location, reminder settings, and event descriptions for midweek and weekend meetings, plus duty assignment options.](<lib/DLG\_Calendar\_Common\_Settings.png>)
 
-*Figure 152. The Calendars window showing the Common tab.*
+*Figure 156. The Calendars window showing the Common tab.*
 
 💡 **Remember to press OK to save your changes.**\
 They remain in effect until you modify your application settings again.
@@ -33,7 +33,7 @@ Each environment — **Congregation** or **Foreign‑Language Group** — keeps 
 
 ![Screenshot: Reminder settings](<lib/DLG\_CalendarOptions\_Remiinders.png>)
 
-*Figure 153. Reminders section with “Set Reminder” enabled.*
+*Figure 157. Reminders section with “Set Reminder” enabled.*
 
 You can set reminder alerts for the events added to your calendar.
 
@@ -47,7 +47,7 @@ The **OK** button is disabled if the value is too large
 
 ![Screenshot: Event descriptions window](<lib/DLG\_CalendarOptions\_EventDescriptions1.png>)
 
-*Figure 154. Event Descriptions section in the Common tab.*
+*Figure 158. Event Descriptions section in the Common tab.*
 
 You can customise how events are described when added to your calendar.\
 Duty assignment descriptions are unique to each schedule type, so adjusting them in one schedule type will not affect others.
@@ -80,7 +80,7 @@ See the video: [Setting up filters in Google Calendar](<https://www.dropbox.com/
 
 ![Screenshot of calendar view in Thunderbird](<lib/DLG\_CalendarOptions\_Thunderbird\_Sample.png>)
 
-*Figure 155. Sample calendar view in Thunderbird showing exported meeting and duty assignment events.*
+*Figure 159. Sample calendar view in Thunderbird showing exported meeting and duty assignment events.*
 
 ## Navigation
 
