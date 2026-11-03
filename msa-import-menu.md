@@ -1,10 +1,10 @@
 # Import Menu
 
-The **Import Menu** provides tools for bringing congregation, publisher, and speaker information into Meeting Schedule Assistant from supported external sources.
+The **Import Menu** provides tools for bringing congregation, publisher, speaker and schedule information into Meeting Schedule Assistant from supported external sources.
 
-Importing provides a way to populate or update databases using existing information from other applications.
+Importing provides a way to populate or update databases using existing information from other applications, or to bring many of your own Meeting Workbooks into the schedule database at once.
 
-![Screenshot of the Import menu in Meeting Schedule Assistant. The menu lists four items with icons: Congregations, Publishers, Speakers, and About importing data…. The first three items have right‑pointing arrows indicating submenus, and the last item includes a blue question‑mark icon representing help or information.](<lib/MAP\_MNU\_Import.png>)
+![Screenshot of the Import menu in Meeting Schedule Assistant. The menu lists five items: Congregations, Publishers and Speakers, which have right-pointing arrows indicating submenus, then Bulk Import of Workbooks, and About importing data with a blue question-mark icon representing help.](<lib/MAP\_MNU\_Import.png>)
 
 *Figure 104. The Import menu.*
 
@@ -46,6 +46,12 @@ Imports public speakers and related information from supported applications.
 
 See the full overview: [Speaker Importers](<msa-import-speakers>)&nbsp;
 
+### Bulk Import of Workbooks
+
+Imports many Meeting Workbook (.mwb) files into the schedule database in one go, so you can catch up your database without opening and saving each workbook in the editor. You can make a backup first from the same window, and you are asked whether to replace or keep any weeks that are already stored.
+
+See the full topic: [Bulk Import of Workbooks](<msa-import-workbooks>)&nbsp;
+
 ## Import Notes
 
 Each importer is designed for a specific application or file format. Required fields vary depending on the source, and each importer has its own dedicated help topic.
@@ -79,8 +85,11 @@ Although each importer has its own details, the general workflow is the same:
 
 After the import finishes, a summary is displayed showing how many items were added, updated, or skipped.
 
+The Bulk Import of Workbooks window works differently: you add the workbooks to a list, optionally make a backup, and then click Import. See Bulk Import of Workbooks.
+
 ## Related Topics
 
+* [Bulk Import of Workbooks](<msa-import-workbooks>)
 * [Congregation Importers](<msa-import-congregations>)
 * [Publisher Importers](<msa-import-publishers>)
 * [Speaker Importers](<msa-import-speakers>)
