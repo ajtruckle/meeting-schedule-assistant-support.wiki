@@ -116,4 +116,4 @@ Sample pop‑up message:
 
 * Parent topic: [Database Menu](<msa-database-menu>)
 * Previous topic: [Special Events](<msa-database-special-events>)
-* Next topic: [Finding Entries](<msa-database-find>)
+* Next topic: [Database Tools](<msa-database-tools>)
