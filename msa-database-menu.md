@@ -38,6 +38,10 @@ Opens the Special Events Manager for managing special events.
 
 Opens the Database Options window for configuring database-related preferences.
 
+### Database Tools
+
+Use Database Tools to look after the database file that holds your meeting history. It shows how big the file is and how much unused space it holds, and it can compact the file to give that space back. It can also remove history older than the number of years you choose, either after a preview or automatically when the app starts, and it keeps a log of everything it has done. The command is only available when your history is stored in the database.
+
 ## Related Topics
 
 * [Finding Entries](<msa-database-find>)
@@ -49,6 +53,7 @@ Opens the Database Options window for configuring database-related preferences.
 * [Reminders](<msa-database-reminders>)
 * [Special Events](<msa-database-special-events>)
 * [Database Options](<msa-database-options>)
+* [Database Tools](<msa-database-tools>)
 
 ## Navigation
 
