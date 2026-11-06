@@ -6,7 +6,7 @@ Once connected, you can choose which calendar to use, decide how synchronisation
 
 ![Calendars window showing the Google tab. The user is signed in and has selected a calendar from the list. Synchronisation mode and privacy options are visible.](<lib/IMG\_Options\_Calendars\_Google.png>)
 
-*Figure 180. The Google Calendar settings window*
+*Figure 181. The Google Calendar settings window*
 
 ## **How to Access**
 

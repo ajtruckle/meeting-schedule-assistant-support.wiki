@@ -8,7 +8,7 @@ When you open an existing schedule, all previously saved assignments are display
 
 ![Assignments Editor](<lib/MAP\_SRREditor.png>)
 
-*Figure 197. The Assignments Editor window.*
+*Figure 198. The Assignments Editor window.*
 
 ## How to Access
 

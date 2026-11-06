@@ -13,7 +13,7 @@ On the main window, choose **Import \> Bulk Import of Workbooks...**
 
 ![• The Import menu on the main window with the Bulk Import of Workbooks command highlighted between the Speakers and About importing data items.](<lib/IMG\_BULK\_IMPORT\_MENU.png>)
 
-*Figure 132. The Bulk Import of Workbooks command on the Import menu.*
+*Figure 133. The Bulk Import of Workbooks command on the Import menu.*
 
 The same command is on the **File** menu of the editor.
 
@@ -21,7 +21,7 @@ The same command is on the **File** menu of the editor.
 
 ![• The Bulk Import of Meeting Workbooks window. At the top is a Schedule Database information grid, below it a list of workbook files with File, Folder and Result columns, then the Add, Remove, Clear, Backup, Import and Close buttons, and a status bar showing the date of the last backup.](<lib/IMG\_BULK\_IMPORT\_WINDOW.png>)
 
-*Figure 133. The Bulk Import window showing the schedule database information, the list of workbooks and the buttons.*
+*Figure 134. The Bulk Import window showing the schedule database information, the list of workbooks and the buttons.*
 
 The window has these parts:
 
@@ -40,7 +40,7 @@ Importing can replace weeks that are already in the database, and a replaced wee
 
 ![The bottom of the Bulk Import window with a progress bar on the left of the status bar and the last backup date on the right.](<lib/IMG\_BULK\_IMPORT\_BACKUP\_PROGRESS.png>)
 
-*Figure 134. The progress bar in the status bar while the backup is created.*
+*Figure 135. The progress bar in the status bar while the backup is created.*
 
 This is the same backup as **File \> Backup** on the main window, and it is added to your backup log.
 
@@ -60,7 +60,7 @@ To change the list:
 
 ![The list of workbooks in the Bulk Import window with several files showing the status Waiting in the Result column.](<lib/IMG\_BULK\_IMPORT\_FILE\_LIST.png>)
 
-*Figure 135. Workbooks added to the list, waiting to be imported.*
+*Figure 136. Workbooks added to the list, waiting to be imported.*
 
 ## Step 3: Import
 
@@ -74,7 +74,7 @@ To change the list:
 
 ![A message saying that some weeks in these files are already in the database, with two choices: replace the weeks in the database, or keep them and import only the new weeks.](<lib/IMG\_BULK\_IMPORT\_REPLACE\_OR\_KEEP.png>)
 
-*Figure 136. The question shown when some weeks are already in the database.*
+*Figure 137. The question shown when some weeks are already in the database.*
 
 Each file is imported on its own. If a file cannot be imported, the other files are not affected.
 
@@ -93,7 +93,7 @@ A summary then tells you how many weeks were added, replaced and skipped, and ho
 
 ![•  A message headed Import finished listing the number of new weeks, replaced weeks, skipped weeks and files not imported.](<lib/IMG\_BULK\_IMPORT\_SUMMARY.png>)
 
-*Figure 137. The summary shown when the import has finished.*
+*Figure 138. The summary shown when the import has finished.*
 
 ## After the import
 

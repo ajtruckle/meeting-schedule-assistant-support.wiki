@@ -11,17 +11,15 @@ On the main window, choose **Database \> Database Tools...**
 
 The menu item is only available when your history is stored in the database.
 
-![The Database menu on the main window with the Database Tools command highlighted.](<lib/NewItem 148.png>)
+![Image](<lib/IMG\_DATABASE\_MENU\_TOOLS.png>)
 
-*Figure 129. The Database Tools command on the Database menu.*
+Figure 103. The Database Tools command on the Database menu.
 
 ## The Database Tools window
 
-![The Database Tools window. At the top is the Database group with the file location, a table of file size and unused space, and the Compact now button. Below it is the Retention group with the Keep history for setting, a table of what would be removed, and the automatic clean-up settings. A status line at the bottom shows the last automatic clean-up. The buttons Help, View log, OK and Cancel are along the bottom.](<lib/NewItem 147.png>)
-
 ![Image](<lib/IMG\_DATABASE\_TOOLS\_WINDOW.png>)
 
-*Figure 103. The Database Tools window.*
+*Figure 104. The Database Tools window.*
 
 The window has these parts:
 
@@ -36,7 +34,7 @@ The table shows the size of the database file and the unused space inside it, **
 
 ![Image](<lib/IMG\_DATABASE\_GROUP.png>)
 
-*Figure 104. The Database group.*
+*Figure 105. The Database group.*
 
 ### Compact now
 
@@ -73,7 +71,7 @@ Tick **Keep history for** and choose the number of years.
 
 ![Image](<lib/IMG\_DATABASE\_KEEP\_HISTORY.png>)
 
-*Figure 105. Choosing how long to keep history.*
+*Figure 106. Choosing how long to keep history.*
 
 ### Step 2: Preview the clean-up
 
@@ -81,7 +79,7 @@ Click **Preview clean-up**. The table shows what would be removed. Nothing is re
 
 ![Image](<lib/IMG\_PREVIEW\_CLEANUP.png>)
 
-*Figure 106. The preview shows what would be removed.*
+*Figure 107. The preview shows what would be removed.*
 
 The table has these rows:
 
@@ -99,7 +97,7 @@ If the clean-up cannot be completed, nothing is removed.
 
 ![Image](<lib/IMG\_CLEANUP\_CONFIRMATION.png>)
 
-*Figure 107. The question shown before the items are removed.*
+*Figure 108. The question shown before the items are removed.*
 
 ### What is kept
 
@@ -117,7 +115,7 @@ Click an eye to open a panel on the right with a list of exactly what the previe
 
 ![Image](<lib/IMG\_CLEANUP\_DETAILS\_PANEL.png>)
 
-*Figure 108. The details panel listing the weeks that would be removed.*
+*Figure 109. The details panel listing the weeks that would be removed.*
 
 * **Weeks** lists the weeks that would be removed, grouped by month. With a small number of weeks the months are opened for you. Otherwise click a month to open it.
 * **Publishers** lists the names of the publishers that would be removed.
@@ -126,7 +124,7 @@ The row that is open shows a crossed-out eye. Click it to close the panel, or cl
 
 ![Image](<lib/IMG\_CLEANUP\_DETAILS\_PANEL\_TOGGLE.png>)
 
-*Figure 109. The eye icon opens the list and the crossed-out eye closes it.*
+*Figure 110. The eye icon opens the list and the crossed-out eye closes it.*
 
 *> [!NOTE]
 > The list is only for looking. You cannot change what will be removed.*
@@ -137,7 +135,7 @@ Tick this to have the clean-up done for you when the program starts, with the sa
 
 ![Image](<lib/IMG\_AUTOMATIC\_CLEANUP\_SETTINGS.png>)
 
-*Figure 110. The automatic clean-up settings.*
+*Figure 111. The automatic clean-up settings.*
 
 *> [!WARNING]
 > The automatic clean-up removes items without asking and without a preview. The same rules apply as for Remove these items: locked weeks are never removed, and no name disappears from a week that is kept. The database is compacted afterwards.*
@@ -154,7 +152,7 @@ Use **Preview clean-up** first if you want to see what a given number of years w
 
 ![Image](<lib/IMG\_DATABASE\_TOOLS\_VIEW\_LOG.png>)
 
-*Figure 111. The Database Tools log.*
+*Figure 112. The Database Tools log.*
 
 * Each clean-up and each compact, manual or automatic, adds an entry with the date and time.
 * A clean-up entry shows the date the weeks were before, how many weeks and publishers were removed, the oldest and newest week removed, and the names of the publishers that were removed.
