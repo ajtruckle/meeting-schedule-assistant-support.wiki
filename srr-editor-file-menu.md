@@ -4,7 +4,7 @@ The **File Menu** in the Assignments Editor provides tools for saving, importing
 
 ![File menu in the Assignments Editor showing options for Save, Save As File, Import, Export, Preview in Browser, and Print.](<lib/MAP\_SRREditor\_MNU\_File.png>)
 
-*Figure 189. The File menu.*
+*Figure 198. The File menu.*
 
 ## Save
 

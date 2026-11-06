@@ -4,7 +4,7 @@ The **Options** menu provides access to configuration settings that control how 
 
 ![Options menu showing the Calendar Options and Columns commands](<lib/MAP\_SRREditor\_MNU\_Options.png>)
 
-*Figure 192. The Options menu.*
+*Figure 201. The Options menu.*
 
 ## Calendar Options
 
@@ -14,7 +14,7 @@ This window lets you choose which calendars are synchronized with the Assignment
 
 ![Status bar showing the Calendars to Use pane with a tooltip listing the selected calendars.](<lib/DLG\_SRREditor\_StatusBar\_CalendarsToUse.png>)
 
-*Figure 193. Selected calendars tooltip.*
+*Figure 202. Selected calendars tooltip.*
 
 💡 **Tip:** Hover over the **Calendar to Use** status bar pane to see which calendars are currently selected.
 

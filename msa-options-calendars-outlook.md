@@ -6,7 +6,7 @@ Once connected, you can choose which calendar to use, decide how synchronisation
 
 ![Calendars window showing the Outlook tab. The user is signed in and has selected “Calendar” from a list of available Outlook calendars, including Bible Reading, KW Accounts, UK Holidays, and Your family. Options for synchronization mode and privacy sensitivity are visible.](<lib/IMG\_Options\_Calendars\_Outlook.png>)
 
-*Figure 160. The Outlook Calendar settings window*
+*Figure 169. The Outlook Calendar settings window*
 
 ## **How to Access**
 
@@ -52,7 +52,7 @@ If you are using Outlook.com, the privacy setting appears similar to this:
 
 ![Image](<lib/DLG\_CalendarOptions\_Visibility\_Outlook.gif>)
 
-*Figure 161. Outlook.com event editor showing the Private checkbox used to hide event details.*
+*Figure 170. Outlook.com event editor showing the Private checkbox used to hide event details.*
 
 Setting events to **Private** hides details from others who have access to your calendar.
 
