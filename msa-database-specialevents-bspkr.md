@@ -6,7 +6,7 @@ The window is divided into two parts: the upper section lists the assignments, a
 
 ![Bethel Speaker Service Talk popup window](<lib/MAP\_DLG\_BethelSpeaker\_Window.png>)
 
-*Figure 87. Bethel Speaker Service Talk window*
+*Figure 88. Bethel Speaker Service Talk window*
 
 ## How to Access
 
@@ -46,7 +46,7 @@ Click the **Calendar** button and choose **Edit Bethel Speaker Service Talk Info
 
 ![Meeting Editor showing the calendar menu with the option Edit Bethel Speaker Service Talk Info selected.](<lib/DLG\_BethelSpeaker\_ContextMenu.png>)
 
-*Figure 88. Calendar menu showing the Bethel Speaker option.*
+*Figure 89. Calendar menu showing the Bethel Speaker option.*
 
 This makes fine-tuning easier because you can see the results immediately on the schedule.
 
@@ -56,7 +56,7 @@ Here is an example of how Bethel Speaker events appear when using the supplied *
 
 ![Bethel Speaker Service Talk sample](<lib/DLG\_BethelSpeaker\_Sample.png>)
 
-*Figure 89. Sample Bethel Speaker Service Talk layout.*
+*Figure 90. Sample Bethel Speaker Service Talk layout.*
 
 You may copy and customise the template to suit your preferred layout. See the **Customization** section for more details.
 

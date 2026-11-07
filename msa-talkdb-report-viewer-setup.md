@@ -4,7 +4,7 @@ This window lets you configure how the **Public Talks Database Report** is gener
 
 ![Public Talks database report setup window](<lib/MAP\_DLG\_TalkDB\_Setup.png>)
 
-*Figure 30. Public Talks Database Report Setup window*
+*Figure 31. Public Talks Database Report Setup window*
 
 ⚠️ **Important:** Click **OK** to save and apply your changes. Clicking **Cancel** discards them.
 
@@ -24,7 +24,7 @@ The **List** report produces a complete list of all public talks. Options allow 
 
 ![List report settings](<lib/MAP\_DLG\_TalkDB\_Setup\_List.png>)
 
-*Figure 31. List options tab.*
+*Figure 32. List options tab.*
 
 Each entry includes:
 
@@ -45,7 +45,7 @@ The **Annual Review** report lists public talks delivered in selected years. Opt
 
 ![Annual Review report settings](<lib/MAP\_DLG\_TalkDB\_Setup\_AnnualReview.jpg>)
 
-*Figure 32. Annual Review options tab.*
+*Figure 33. Annual Review options tab.*
 
 Each talk includes:
 
@@ -66,7 +66,7 @@ The **Summary** report produces a combined list of home and away talks for the s
 
 ![Summary report settings](<lib/MAP\_DLG\_TalkDB\_Setup\_Summary.jpg>)
 
-*Figure 33. Summary options tab.*
+*Figure 34. Summary options tab.*
 
 This report is useful for:
 

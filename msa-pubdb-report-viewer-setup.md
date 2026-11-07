@@ -4,7 +4,7 @@ This window lets you configure how the **Publisher – Full History (Midweek Mee
 
 ![Screengrab of the publishers setup window](<lib/MAP\_DLG\_PublisherDB\_Setup.png>)
 
-*Figure 28. Publishers Database Report Setup window*
+*Figure 29. Publishers Database Report Setup window*
 
 ⚠️ **Important:** Click **OK** to save and apply your changes. Clicking **Cancel** discards them.
 
@@ -55,7 +55,7 @@ Limit the report to publishers assigned to a particular field service group.
 
 ![Image](<lib/MAP\_DLG\_PublisherDB\_Setup\_SelectGroup.png>)
 
-*Figure 29. Filter by group (if required)*
+*Figure 30. Filter by group (if required)*
 
 ### Highlight Future Dates
 

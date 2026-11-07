@@ -9,7 +9,7 @@ It has two modes:
 
 ![The Stopwatch window in Countdown mode, opened from the meeting editor](<lib/Stopwatch-Window.png>)
 
-*Figure 215. The Stopwatch window*
+*Figure 216. The Stopwatch window*
 
 ## Opening the stopwatch
 
@@ -23,7 +23,7 @@ You can open the stopwatch from two places. There is only ever one stopwatch, so
 
 ![The Tools menu in the meeting editor with Stopwatch highlighted](<lib/Stopwatch-ToolsMenu.png>)
 
-*Figure 216. Tools → Stopwatch*
+*Figure 217. Tools → Stopwatch*
 
 If the stopwatch is already open from the main window when you open the meeting editor, the editor takes it over automatically. It stays above the editor, the Part list fills in, and your time is not affected.
 
@@ -56,7 +56,7 @@ Stopwatch mode counts up, and shows hours once it passes 59:59 (for example 1:02
 
 ![The Stopwatch window in Stopwatch mode, running](<lib/Stopwatch-StopwatchMode.png>)
 
-*Figure 217. Stopwatch mode*
+*Figure 218. Stopwatch mode*
 
 ## Using countdown mode
 
@@ -85,7 +85,7 @@ When you open the stopwatch from the meeting editor, the **Part** list shows eac
 
 ![The Part list dropped down, showing the parts of a week](<lib/Stopwatch-PartList.png>)
 
-*Figure 218. Choosing a meeting part*
+*Figure 219. Choosing a meeting part*
 
 The list follows the editor: select a different week and the parts update. Songs and the weekend meeting are not included.
 
@@ -100,11 +100,11 @@ The list follows the editor: select a different week and the parts update. Songs
 
 ![The countdown in amber, with less than 30 seconds left](<lib/Stopwatch-Warning.png>)
 
-*Figure 219. Under 30 seconds left*
+*Figure 220. Under 30 seconds left*
 
 ![The countdown in red, showing an overrun such as +00:12](<lib/Stopwatch-Overrun.png>)
 
-*Figure 220. 12 seconds over time*
+*Figure 221. 12 seconds over time*
 
 The countdown does not stop at zero, so whoever is timing can see exactly how far over a part went. Tick **Beep at zero** if you also want a single beep when time runs out.
 
@@ -116,7 +116,7 @@ The countdown does not stop at zero, so whoever is timing can see exactly how fa
 
 ![The Stopwatch window enlarged, with large digits](<lib/Stopwatch-Resized.png>)
 
-*Figure 221. Resized for easy reading*
+*Figure 222. Resized for easy reading*
 
 **Keyboard shortcuts** (when the stopwatch window is active):
 
@@ -138,7 +138,7 @@ Close the stopwatch with the **X** button or **Esc**. If the timer is idle, it c
 
 ![The Close the stopwatch? confirmation message.](<lib/Stopwatch-CloseConfirm.png>)
 
-*Figure 222. Closing while the timer is in use*
+*Figure 223. Closing while the timer is in use*
 
 ### When the meeting editor closes
 

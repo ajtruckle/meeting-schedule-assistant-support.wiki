@@ -4,7 +4,7 @@ The **Talk Update** window is used to create or edit an update for a specific pu
 
 ![Submit Update Window](<lib/DLG\_PublicTalks\_SubmitUpdate.png>)
 
-*Figure 74. Submit Update window*
+*Figure 75. Submit Update window*
 
 ## How to Access
 
@@ -15,7 +15,7 @@ The **Talk Update** window is used to create or edit an update for a specific pu
 
 ![Image](<lib/DLG\_PublicTalks\_TalkUpdatesMenuButton.png>)
 
-*Figure 75. Talk Updates menu button*
+*Figure 76. Talk Updates menu button*
 
 > [!NOTE]
 > Updates remain pending until you send them using **Talk Updates → Send Pending Updates…**.

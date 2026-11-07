@@ -4,7 +4,7 @@ The **Report Viewer** displays your selected report in a preview area. You can c
 
 ![Report Viewer window](<lib/MAP\_DLG\_ReportViewer.png>)
 
-*Figure 25. Report Viewer with the Congregations tab selected.*
+*Figure 26. Report Viewer with the Congregations tab selected.*
 
 ## How to Access
 

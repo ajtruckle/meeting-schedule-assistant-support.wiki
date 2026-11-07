@@ -4,7 +4,7 @@ The **Database Options** window allows you to fine‑tune how Meeting Schedule A
 
 ![The Database Options window showing database settings grouped under Text Colours and Labels. The Text Colours section includes Assigned Text (blue), Favourite Text (red), and Ministerial Servant (blue). The Labels section lists congregation fields such as Address 1, Address 2, Town, County, Postcode, and Notes. A description panel at the bottom explains the selected setting, and OK, Cancel, and Help buttons appear along the bottom.](<lib/DLG\_Database\_Options.png>)
 
-*Figure 98. Database Options window*
+*Figure 99. Database Options window*
 
 ## **How to Access**
 
@@ -46,13 +46,13 @@ Use the drop‑down arrow to choose a colour.
 
 ![Colour selection palette showing a grid of preset colours used to customise text display. A pointer hovers over a medium grey square with the tooltip “Hex = {80, 80, 80}.” The currently selected colour above the palette is bright blue (hex 0000ff), and an “Other” button below opens the custom colour window.](<lib/DLG\_Database\_Options\_Colour.png>)
 
-*Figure 99. Choosing a preset or custom colour from the palette.*
+*Figure 100. Choosing a preset or custom colour from the palette.*
 
 You may also select **Other** to define a **custom colour** using the colour picker.
 
 ![Colours Window](<lib/DLG\_Database\_Options\_Custom\_Colour.png>)
 
-*Figure 100. Custom colour selection window used to define precise colour values.*
+*Figure 101. Custom colour selection window used to define precise colour values.*
 
 ## **Labels**
 
@@ -60,7 +60,7 @@ This section allows you to personalise the various label descriptions used throu
 
 ![Labels](<lib/DLG\_Database\_Options\_Labels.png>)
 
-*Figure 101. Example of how customised labels appear in related data‑entry fields.*
+*Figure 102. Example of how customised labels appear in related data‑entry fields.*
 
 Labels are grouped into three categories:
 
@@ -102,7 +102,7 @@ Sample pop‑up message:
 
 ![Example of Confirm Status pop-up window](<lib/DLG\_Database\_Options\_StartUp\_ConfirmStatus.png>)
 
-*Figure 102. Example of a Confirm Status pop‑up listing unconfirmed public talks.*
+*Figure 103. Example of a Confirm Status pop‑up listing unconfirmed public talks.*
 
 ## **Related Topics**
 

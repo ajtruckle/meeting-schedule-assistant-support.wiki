@@ -49,6 +49,9 @@ Explore the eight main sections of Meeting Schedule Assistant and learn how each
 * [Using the 64 bit edition ](<msa-64bit>)\
 Learn when to use the 32-bit or 64-bit edition of Meeting Schedule Assistant and how database drivers affect Public Talks synchronisation.
 
+- [Moving your schedules to the database ](<msa-migrate-to-database>)\
+Move your schedules from .mwb workbook files into the MSA database the first time you run the new version: import your files or start fresh.
+
 ## More Information
 
 The help documentation includes a wealth of information. Use the **Table of Contents** to explore all available topics.

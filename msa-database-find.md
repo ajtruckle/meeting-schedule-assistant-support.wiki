@@ -4,7 +4,7 @@ Use the **Find** window to search for information in the currently open database
 
 ![Find window](<lib/DLG\_Database\_Find.png>)
 
-*Figure 113. Find window*
+*Figure 114. Find window*
 
 ## How to Access
 

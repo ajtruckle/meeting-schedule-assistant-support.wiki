@@ -4,7 +4,7 @@ The **Congregations** menu provides access to tools for managing congregation re
 
 ![Screenshot of the Database menu in Meeting Schedule Assistant. The Congregations submenu is open, showing three options: Manage, Export, and Overview.](<lib/MNU\_CongDB.png>)
 
-*Figure 36. Congregations menu*
+*Figure 37. Congregations menu*
 
 ## How to Access
 

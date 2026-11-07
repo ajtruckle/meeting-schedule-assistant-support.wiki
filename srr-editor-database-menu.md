@@ -4,7 +4,7 @@ The **Database Menu** in the Assignments Editor provides quick access to the **P
 
 ![Database Menu](<lib/MAP\_SRREditor\_MNU\_Database.png>)
 
-*Figure 200. The Database menu.*
+*Figure 201. The Database menu.*
 
 ## Publishers
 

@@ -4,7 +4,7 @@ This section explains how to configure the “Living as Christians” portion of
 
 ![Living as Christians section](<lib/MAP\_DLG\_MWBEditor\_LAC.png>)
 
-*Figure 235. Living as Christians section of the Meeting Editor*
+*Figure 236. Living as Christians section of the Meeting Editor*
 
 ## Middle Song
 
@@ -24,14 +24,14 @@ If you need to use a song not in the songbook:
 
 ![Middle Song — Custom Text](<lib/DLG\_MWBEditor\_SongMiddleCustom.png>)
 
-*Figure 236. Editing the custom title for the middle song using the text editor dialog*
+*Figure 237. Editing the custom title for the middle song using the text editor dialog*
 
 * Hover over the pencil icon to preview the current custom text.
 * Custom text is saved to the MWB data file and appears on the schedule.
 
 ![Custom song title - tooltip](<lib/DLG\_MWBEditor\_SongMiddleCustom\_Tooltip.png>)
 
-*Figure 237. Hovering over the pencil icon reveals the custom song title in a tooltip*
+*Figure 238. Hovering over the pencil icon reveals the custom song title in a tooltip*
 
 📝 **Note**: Default templates support custom song text starting from **version 24.2.9**. Update older custom templates accordingly.
 
@@ -46,7 +46,7 @@ You can assign up to **three parts** for this section — typically **15 minutes
 
 ![Living as Christians items](<lib/DLG\_MWB\_Editor\_LACItems.png>)
 
-*Figure 238. Three assignment slots with options to set the brother, theme, method, and duration for each part.*
+*Figure 239. Three assignment slots with options to set the brother, theme, method, and duration for each part.*
 
 ### Themes and Methods
 
@@ -60,7 +60,7 @@ Usually, these are filled in by data volunteers. If not:
 
 ![Image](<lib/DLG\_MWB\_Editor\_LACItems\_CustomizeLists.png>)
 
-*Figure 239. Access the Customize List menu to modify Theme and Method options via the pencil icon.*
+*Figure 240. Access the Customize List menu to modify Theme and Method options via the pencil icon.*
 
 ### Overriding Assignment Times
 
@@ -84,7 +84,7 @@ Usually, these are filled in by data volunteers. If not:
 
 ![Override Times](<lib/DLG\_MWBEditor\_OverrideTimes.png>)
 
-*Figure 240. Customize the time allocation for a meeting part by manually setting the duration.*
+*Figure 241. Customize the time allocation for a meeting part by manually setting the duration.*
 
 ### Extending Closing Comments
 
@@ -93,7 +93,7 @@ Example: Reduce Bible Study to **20 min** → 💬 Closing Comments can be **8 m
 
 ![Image](<lib/DLG\_MWBEditor\_ClosingComments.png>)
 
-*Figure 241. Increase the duration of the concluding comments*
+*Figure 242. Increase the duration of the concluding comments*
 
 💡 Tip: Ideal for special cases such as talks, student presentations, or scheduling needs.
 
@@ -105,7 +105,7 @@ There are three options for the final item of the meeting:
 
 ![Congregation Bible Study](<lib/DLG\_MWBEditor\_CBS1.png>)
 
-*Figure 242. "Congregation Bible Study" is the default mode*
+*Figure 243. "Congregation Bible Study" is the default mode*
 
 * Assign a [CBS Conductor](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>) / [CBS Reader](<msa-database-publishers#PUBLISHER\_ASSIGNMENTS>)&nbsp; from the Publishers Database.
 * ⏲️ Default: **30 minutes** — can reduce to free time for comments.
@@ -115,7 +115,7 @@ There are three options for the final item of the meeting:
 
 ![Circuit Overseer Service Talk mode](<lib/DLG\_MWBEditor\_COVisit.png>)
 
-*Figure 243. Use this mode during the visit of the Circuit Overseer*
+*Figure 244. Use this mode during the visit of the Circuit Overseer*
 
 Use this for **Circuit Overseer visits**:
 
@@ -136,7 +136,7 @@ Use this format when a Circuit Overseer visits a **foreign-language group**:
 
 ![Image](<lib/DLG\_MWBEditor\_COVisit\_Group.png>)
 
-*Figure 244. Only use this mode if you are sponsoring a language group*
+*Figure 245. Only use this mode if you are sponsoring a language group*
 
 ## Closing Song
 
@@ -153,7 +153,7 @@ Use the dropdown to choose the closing song.
 
 ![Closing Song — Custom Text](<lib/DLG\_MWBEditor\_SongCloseCustom.png>)
 
-*Figure 245. Editing the custom title for the closing song using the text editor dialog*
+*Figure 246. Editing the custom title for the closing song using the text editor dialog*
 
 🪄 The custom title appears as a tooltip and is saved to the data file.
 

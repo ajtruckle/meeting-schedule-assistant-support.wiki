@@ -63,3 +63,4 @@ If you are unsure which edition to use, the **64‑bit edition is generally the 
 
 * Parent topic: [Overview](<msa-overview>)
 * Previous topic: [Using Meeting Schedule Assistant](<msa>)
+* Next topic: [Moving your schedules to the database](<msa-migrate-to-database>)

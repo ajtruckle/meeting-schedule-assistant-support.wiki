@@ -4,7 +4,7 @@ The **Hyperlink Settings** window allows you to add or edit the hyperlink associ
 
 ![Hyperlink Settings window showing fields to define a hyperlink for a congregation or speaker.](<lib/DLG\_Hyperlink\_Setting.png>)
 
-*Figure 42. Hyperlink settings window.*
+*Figure 43. Hyperlink settings window.*
 
 ## How to Access
 
@@ -18,7 +18,7 @@ Clicking any of these buttons opens the Hyperlinks window for the selected congr
 
 ![Screenshot of the Congregation Link button showing a small menu with hyperlink options.](<lib/DLG\_Hyperlink\_Menu\_Edit.png>)
 
-*Figure 43. Example of a hyperlink menu button.*
+*Figure 44. Example of a hyperlink menu button.*
 
 ## Type
 

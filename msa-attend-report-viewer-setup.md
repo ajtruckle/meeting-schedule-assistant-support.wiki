@@ -4,7 +4,7 @@ This window lets you choose how the **Meeting Attendance** report is generated. 
 
 ![Image](<lib/MAP\_DLG\_AttendDB\_Setup.png>)
 
-*Figure 34. Meeting Attendance Report Setup window*
+*Figure 35. Meeting Attendance Report Setup window*
 
 ⚠️ **Important:** Click **OK** to save and apply your changes. Clicking **Cancel** discards them.
 

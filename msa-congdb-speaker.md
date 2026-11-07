@@ -10,7 +10,7 @@ The window is divided into three main sections:
 
 ![Screenshot of the Speaker window in Meeting Schedule Assistant, showing sections for speaker details, availability, and assigned public talks.](<lib/MAP\_DLG\_Speaker.png>)
 
-*Figure 40. Speaker window*
+*Figure 41. Speaker window*
 
 ## How to Access
 
@@ -77,7 +77,7 @@ You can type talk numbers directly into the text box or paste a comma‑separate
 
 ![Screenshot of the Update List section showing talk numbers entered in the text box and the Update List button.](<lib/DLG\_Speaker\_UpdateList.png>)
 
-*Figure 41. Updating the speaker’s assigned and favourite talk numbers.*
+*Figure 42. Updating the speaker’s assigned and favourite talk numbers.*
 
 #### Syntax Rules
 

@@ -23,7 +23,7 @@ The window is divided into three tabs:
 
 ![Brochure tab of the Assignments Material window](<lib/BROCHURE-IMAGE.png>)
 
-*Figure 228. Brochure tab — define the two Discussion with Video items*
+*Figure 229. Brochure tab — define the two Discussion with Video items*
 
 ### Description
 
@@ -46,7 +46,7 @@ These details will appear in the Meeting Editor and on the generated schedule.
 
 ![Students tab of the Assignments Material window](<lib/STUDENTS-IMAGE.png>)
 
-*Figure 229. Students tab — define up to four student assignments*
+*Figure 230. Students tab — define up to four student assignments*
 
 ### Description
 
@@ -86,7 +86,7 @@ This allows you to maintain consistent terminology across schedules.
 
 ![Image](<lib/WWYS-IMAGE.png>)
 
-*Figure 230. What Would You Say? tab — define the theme, position, material, and up to three prompts*
+*Figure 231. What Would You Say? tab — define the theme, position, material, and up to three prompts*
 
 ### Description
 

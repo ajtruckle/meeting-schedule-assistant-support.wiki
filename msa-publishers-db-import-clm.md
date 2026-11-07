@@ -45,7 +45,7 @@ The window below will appear:
 
 ![Import from CLM Explorer window](<lib/DLG\_Import\_From\_CLM\_Explorer\_Dialog.png>)
 
-*Figure 55. The Import From CLM Explorer window*
+*Figure 56. The Import From CLM Explorer window*
 
 Complete the import options:
 
