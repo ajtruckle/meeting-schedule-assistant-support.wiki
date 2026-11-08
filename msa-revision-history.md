@@ -1,7 +1,10 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.0.0 - 2027 Edition (xx.11.2026)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.0.0 - 2027 Edition (08.11.2026)
 
+* Meeting Schedule Assistant now uses a database instead of separate MWB data files. See the [Moving your schedules to the database](<msa-migrate-to-database>) topic which provides an overview of the migration process.
+* A new [Bulk Import of Workbooks](<msa-import-workbooks>) tool has been added. This is part of the migration process but can also be used on demand to import one or more meeting workbooks into the database.
+* The new [Database Tools](<msa-database-tools>) window lets you take control of your Meeting Schedule Assistant database. Preview and remove outdated data, recover unused space, and automate routine database maintenance with the new Database Tools window.&nbsp;
 * The Script Editor is now a separate window with tabs, so you can open several files at once and keep using the rest of the program while it is open.
 * You can open the Script Editor from the right-click menu of any schedule preview (**View** \> **Script Editor**). It opens the main script together with the files it uses.
 * The Script Editor follows the view you are working in (for example, the Midweek Meeting editor or the Database Report Viewer) and only shows the files for that view. Tabs with unsaved changes are kept open.
@@ -316,4 +319,8 @@
 * Internal: Updated **MSA Tools Library** NuGet Packages.
 * Internal: Updated **WebView2** NuGet package.
 
-[Meeting Schedule Assistant 25.0](<msa-revision-history-v25>)
+## Navigation
+
+* Parent topic: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
+* Previous topic: [Editors](<msa-editors>)
+* Next topic: [Contacting Me](<contact-form>)

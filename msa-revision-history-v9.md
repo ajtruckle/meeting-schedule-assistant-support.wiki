@@ -353,3 +353,8 @@ Version 9.0.1 - 2009 Edition (released 1st October 2008)
 
 * An option has been added to the options dialogue to set the heading for the report printout.
 * A new column has been added to the report for Platform Mike.
+
+## Navigation
+
+* Parent topic: [Revision History](<msa-revision-history>)
+* Previous topic: [Archived Revision History 15.0 - 10.0](<msa-revision-history-v15>)

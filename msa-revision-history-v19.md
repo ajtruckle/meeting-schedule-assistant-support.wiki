@@ -384,4 +384,8 @@ Example:In Polish **nominative** for January is "styczeń" but to express a date
 
 ![Note Icon](<lib/IMG\_Note.png>)Please note that all of the affected help topics have not been revised yet\! And you can find more detailed information about the changes made in version on the [website](<https://www.publictalksoftware.co.uk/2018/10/14/msa-changes-for-2019/> "target=\"\_blank\""). Please provide any feedback on the link by adding a comment.
 
-[Meeting Schedule Assistant 18.0](<msa-revision-history-v18>)
+## Navigation
+
+* Parent topic: [Revision History](<msa-revision-history>)
+* Previous topic: [Archived Revision History 20.0](<msa-revision-history-v20>)
+* Next topic: [Archived Revision History 18.0](<msa-revision-history-v18>)

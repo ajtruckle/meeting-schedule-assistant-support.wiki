@@ -344,4 +344,8 @@
   * Internal: Updated **Outlook Calendar Interface** NuGet Packages.
   * Internal: Updated **MSA Tools Library** NuGet Packages.
 
-[Meeting Schedule Assistant 22.0](<msa-revision-history-v22>)
+## Navigation
+
+* Parent topic: [Revision History](<msa-revision-history>)
+* Previous topic: [Archived Revision History 24.0](<msa-revision-history-v24>)
+* Next topic: [Archived Revision History 22.0](<msa-revision-history-v22>)

@@ -366,4 +366,8 @@
 \- Finnish\
 \- Portuguese
 
-[Meeting Schedule Assistant 15.0 - 10.0](<msa-revision-history-v15>)
+## Navigation
+
+* Parent topic: [Revision History](<msa-revision-history>)
+* Previous topic: [Archived Revision History 17.0](<msa-revision-history-v17>)
+* Next topic: [Archived Revision History 15.0 - 10.0](<msa-revision-history-v15>)

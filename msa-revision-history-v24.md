@@ -373,4 +373,8 @@
 * Internal: Updated **Boost** to version 1.82.0
 * Internal: Updated **WebView2** NuGet Package.
 
-[Meeting Schedule Assistant 23.0](<msa-revision-history-v23>)
+## Navigation
+
+* Parent topic: [Revision History](<msa-revision-history>)
+* Previous topic: [Archived Revision History 25.0](<msa-revision-history-v25>)
+* Next topic: [Archived Revision History 23.0](<msa-revision-history-v23>)

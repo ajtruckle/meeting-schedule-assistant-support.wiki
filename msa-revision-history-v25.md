@@ -203,4 +203,8 @@
 * Internal: Updated **MSA Tools Library** NuGet Packages.
 * Internal: Updated **WebView2** NuGet Package.
 
-[Meeting Schedule Assistant 24.0](<msa-revision-history-v24>)
+## Navigation
+
+* Parent topic: [Revision History](<msa-revision-history>)
+* Previous topic: [Archived Revision History 26.0](<msa-revision-history-v26>)
+* Next topic: [Archived Revision History 24.0](<msa-revision-history-v24>)

@@ -328,4 +328,8 @@ Note: Final phase 4 during *March 2018*.
   * *Update: Lookup* now shows in **bold** if the student has any *future* student assignments.
   * Minor bug fixes.
 
-[Meeting Schedule Assistant 17.0](<msa-revision-history-v17>)
+## Navigation
+
+* Parent topic: [Revision History](<msa-revision-history>)
+* Previous topic: [Archived Revision History 19.0](<msa-revision-history-v19>)
+* Next topic: [Archived Revision History 17.0](<msa-revision-history-v17>)

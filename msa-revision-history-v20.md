@@ -524,4 +524,8 @@ No auxiliary classes in the language of the congregation should be held during t
   * Internal: Updated *NuGet Packages* for **Google Interfaces.**
   * Internal: Updated *NuGet Packages* for **Outlook Interface**.
 
-[Meeting Schedule Assistant 19.0](<msa-revision-history-v19>)
+## Navigation
+
+* Parent topic: [Revision History](<msa-revision-history>)
+* Previous topic: [Archived Revision History 21.0](<msa-revision-history-v21>)
+* Next topic: [Archived Revision History 19.0](<msa-revision-history-v19>)

@@ -279,4 +279,8 @@ NLog.Schema.4.7.12 -\> NLog.Schema.4.7.13
   * ![Image](<lib/IMG\_New.png>) ![Image](<lib/IMG\_MWB.png>) A [Speaker Notes](<mwb-editor-weekend-meeting#SPEAKER\_NOTES>) control has been added to the [Weekend Meeting](<mwb-editor-weekend-meeting>) window. This could be used to note down any media requirements that the speaker has. You will have to customize your schedule template if you want to display these notes.
   * ![Image](<lib/IMG\_Bug.png>) ![Image](<lib/IMG\_SRR.png>) Resolved some minor bugs that were lurking in the background\!
 
-[Meeting Schedule Assistant 21.0](<msa-revision-history-v21>)
+## Navigation
+
+* Parent topic: [Revision History](<msa-revision-history>)
+* Previous topic: [Archived Revision History 23.0](<msa-revision-history-v23>)
+* Next topic: [Archived Revision History 21.0](<msa-revision-history-v21>)
