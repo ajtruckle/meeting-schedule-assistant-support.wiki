@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.0.1 - 2027 Edition (xx.11.2026)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.x.x - 2027 Edition (xx.11.2026)
 
 * Cancelling the notice about newly created weeks now takes you back instead of opening the editor.
 * Fixed the Public Talk tab’s talk history list so the lookup eye works again when schedule history is held in the database.
@@ -10,6 +10,11 @@
 * Renaming a congregation now updates all schedule data held in the database.
 * The talk setup and review screens now show the correct latest history year when using database history.
 * Replaced the history eye icons with a new, cleaner set: an eye for a lookup, and an eye with a “+” where future items exist. They are used in the talk history list, the docked history panel, the Student Picker, the auto-assign name picker, the brochure dialog and the “What do you say” dialog. They stay sharp at all screen scalings and in dark mode.
+* The Assignments Editor’s import from the schedule database now has separate Midweek and Weekend tabs when your schedule has a row for each meeting, so the same column can be filled from both meetings. Saved import mappings load onto the tabs, including ones saved before.
+* Assignment history now comes only from the schedule database, and the old assignment history files are no longer read or updated (they are left on disk untouched). The “import from MWB history” option is removed from the Meeting Editor.
+* Clicking the link button between the Chairman and Opening Prayer now marks the week as changed, on both the Midweek and Weekend tabs.
+* Fixed the date box in the Away Talk window not drawing correctly in dark mode.
+* Refreshed several icons in the Meeting Editor with a cleaner set that stays sharp at all screen scalings and in dark mode.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.0.0 - 2027 Edition (08.11.2026)
 
