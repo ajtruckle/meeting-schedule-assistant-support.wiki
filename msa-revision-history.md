@@ -1,5 +1,16 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.0.1 - 2027 Edition (xx.11.2026)
+
+* Cancelling the notice about newly created weeks now takes you back instead of opening the editor.
+* Fixed the Public Talk tab’s talk history list so the lookup eye works again when schedule history is held in the database.
+* Fixed adding a speaker through Manage: the speaker’s talk history now refreshes straight away instead of only after re-selecting them.
+* Fixed the talk history list in the Public Talks database window so it shows the correct history when using the database.
+* Talk history, the “next booked” date and the yearly talk review on the Public Talk tab now read from the database history.
+* Renaming a congregation now updates all schedule data held in the database.
+* The talk setup and review screens now show the correct latest history year when using database history.
+* Replaced the history eye icons with a new, cleaner set: an eye for a lookup, and an eye with a “+” where future items exist. They are used in the talk history list, the docked history panel, the Student Picker, the auto-assign name picker, the brochure dialog and the “What do you say” dialog. They stay sharp at all screen scalings and in dark mode.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.0.0 - 2027 Edition (08.11.2026)
 
 * Meeting Schedule Assistant now uses a database instead of separate MWB data files. See the [Moving your schedules to the database](<msa-migrate-to-database>) topic which provides an overview of the migration process.
