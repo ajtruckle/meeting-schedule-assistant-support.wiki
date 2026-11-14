@@ -28,6 +28,12 @@
 * Fixed: renaming a speaker or a congregation did not update the schedules stored in the database.
 * Fixed: the link button between Chairman and Opening Prayer did not mark the week as changed.
 * Fixed: the date box in the Away Talk window did not display correctly in dark mode.
+* Meeting Workbook Transfer has moved from the Meeting Editor to the main window: use the arrow on the Meeting Editor button (Ctrl+Shift+X to send, Ctrl+Shift+I to receive).
+* Received weeks are now saved straight into your schedule, without opening the Meeting Editor.
+* Locked weeks are never changed by a transfer and are listed at the end.
+* After a transfer is received you now see how many weeks were added and updated.
+* Clearer messages when a transfer file can't be used (wrong language or data set, newer version, or not a transfer file).
+* Transfer files use a new format that older versions can't open; transfer files from older versions can still be received.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.0.0 - 2027 Edition (08.11.2026)
 
