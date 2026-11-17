@@ -1,6 +1,6 @@
 # Filtering Options
 
-Filtering in the **Public Talks** list is handled through three complementary tools: the **Category Filter**, the **Additional Filters** menu, and the **Advanced Filters** panel. Each filter type targets a different aspect of the talk data, and all three can be used together to narrow the list to exactly what you need. The sections below explain how each filtering method works and how they interact.
+Filtering in the **Public Talks** list is handled through three complementary tools: the **Category Filter**, the **Additional Filters** menu, and the **Advanced Filters** panel. Each targets a different aspect of the talk data, and all three can be used together to narrow the list to exactly what you need.
 
 ![Screenshot of the Additional Filters menu with Advanced mode enabled, showing the filter controls above the talk list.](<lib/DLG\_TalkDB\_Manage\_Talk\_Filter.png>)
 
@@ -19,11 +19,11 @@ The **Category Filter** lets you quickly narrow the list by outline category.
 * When you select a category, **only talks assigned to that category** are shown.
 * The filter is applied immediately and does **not** affect any congregation‑specific data (such as **Count**, **Notes**, and **Last Given**).
 
-Use the filter to quickly locate talks within a particular category, such as *Family/Youth*, *Christian Living*, *Prophecy*, or any other category defined in the database.
+Use it to locate talks within a particular category, such as *Family/Youth* or *Religion/Worship*.
 
 ## Additional Filters
 
-The **Additional Filters** menu (opened from the **Filter** button above the talk list) provides several toggle‑based filters for refining the talk list. These filters can be combined with one another and with the **Category Filter**.
+The **Additional Filters** menu (opened from the **Filter** button above the talk list) provides several toggle‑based filters for refining the talk list. A tick beside an item shows that it is on. These filters can be combined with one another and with the **Category Filter**.
 
 | **Filter** | **Options** | **Description** |
 | --- | --- | --- |
@@ -32,25 +32,45 @@ The **Additional Filters** menu (opened from the **Filter** button above the tal
 | **Booked** | Booked / Not Booked | Filters talks based on whether they have a future booking or scheduled assignment. These options are mutually exclusive. |
 | **Never Given** | — | Shows only talks that have never been given in your congregation (no last-heard date and never invited). |
 | **Unassigned** | — | Shows talks that have no speakers assigned. This may indicate your speaker list needs updating or highlight talks that could be assigned locally. |
+| **Updated** | — | Shows only talks that have a **pending talk update**, that is, the talks marked with the pencil icon because you have added an update that has not yet been sent. See [Submitting Talk Updates](<msa-talkdb-manage-pt-update>). |
 
+
+### About the Updated Filter
+
+The **Updated** filter only covers updates that are still waiting to be sent. When you **Remove** an update, **Clear** all updates, or **Send** them successfully, the affected talks are no longer pending, so they disappear from the list straight away while the filter is on.
+
+Use it to review what you are about to send, or to find a talk you queued an update for earlier.
+
+### Icons in the Talk List
+
+Each talk can show a small icon beside its theme:
+
+| **Icon** | **Meaning** |
+| --- | --- |
+| Picture | The talk has multimedia (slides, images, etc.). |
+| Circle with a red slash | The talk is excluded in your congregation. |
+| Pencil with an amber dot | The talk has a pending talk update. |
+
+
+If a talk matches more than one, the pending update icon takes priority, then excluded, then multimedia.
 
 ### How These Filters Combine
 
 All enabled Additional Filters are applied simultaneously.\
 For example, you can combine:
 
-* Category: *Christian Living*
+* Category: *Family/Youth*
 * Has Media
 * Not Booked
 * Unassigned
 
-The talk list updates automatically as filters are enabled or disabled.
+The talk list updates automatically as filters are switched on or off.
 
 ## Advanced Filters
 
-The Advanced option in the filter menu enables a more precise, data‑driven way to filter the talk list. When enabled, an additional filter panel appears above the list, allowing you to build a structured filter based on a **field**, an **operator**, and a **value**.
+The Advanced option in the filter menu enables a more precise, data‑driven way to filter the talk list. When it is on, the filter controls above the list become available, allowing you to build a structured filter based on a **field**, an **operator**, and a **value**.
 
-Advanced filtering works in five simple steps:&nbsp;
+Advanced filtering works in five simple steps:
 
 ### &#49;. Enable Advanced Mode
 
@@ -60,7 +80,7 @@ The advanced filter controls become enabled above the talk list.
 ### &#50;. Choose the Field
 
 Use the **Field** combo to select which part of the talk record you want to filter on.\
-Examples include:
+The available fields are:
 
 * Theme
 * Notes
@@ -69,14 +89,14 @@ Examples include:
 * Outline date
 * Last given
 * Next invited
-* Excluded from
+* Exclude from
 
 Each field has a specific data type (Text, Number, or Date).\
-The system automatically selects the correct operator set and input control based on the field you choose.
+The correct operators and input control are selected automatically based on the field you choose.
 
 ### &#51;. Choose the Operator
 
-The operator defines how the selected field should be compared to the value you enter.\
+The operator defines how the selected field is compared to the value you enter.\
 The available operators depend on the **data type** of the selected field.
 
 | **Field Type** | **Operator** | **Description** |
@@ -105,9 +125,7 @@ The value control changes automatically based on the field type:
 
 ### &#53;. Apply the Filter
 
-After entering your value, click **Apply (✓)** to apply the filter.
-
-The talk list updates when you click **Apply**.
+After entering your value, click **Apply (✓)**. The talk list updates when you click **Apply**.
 
 ### How Advanced Filters Interact with Other Filters
 
@@ -119,15 +137,16 @@ Advanced Filters work alongside the other filtering options. You can combine:
 
 The talk list displays only talks that match all active filters.
 
-For example, you could display only **Christian Living** talks that are **Not Booked**, then apply an Advanced Filter to show only those whose title contains **"family"**.
+For example, you could display only **Family/Youth** talks that are **Not Booked**, then apply an Advanced Filter to show only those whose theme contains **"family"**.
 
 ## Clearing the Filter
 
-To remove the current advanced filter and return to the full talk list, click **Clear Filter**.
+Click **Clear Filter** to switch off **all** of the Additional Filters (including **Updated**) and the Advanced filter, and return to the full talk list. The **Category Filter** is not changed by this button; to remove it, choose the blank entry at the top of the category list.
 
 ## Related Topics
 
 * [Finding Entries](<msa-database-find>)
+* [Submitting Talk Updates](<msa-talkdb-manage-pt-update>)
 
 ## Navigation
 

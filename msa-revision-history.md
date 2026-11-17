@@ -38,6 +38,7 @@
 * Meeting Editor: new compact layout for small screens and laptops. The Program and Audio/Video team fields move to a new first tab ("Program \& A/V") so the whole editor fits on screens such as 1366 x 768. It switches on automatically when the screen is too short, and you can also turn it on or off from the editor's Options menu.
 * The calendar now updates its marked days straight after you edit a reminder.
 * New: You can now double-click a day on the main calendar to add or edit a Special Event or reminder. A day with just one of them opens its window; any other day shows a small menu with Add, Edit and a link to each window, and Add or Edit is greyed out when the week already has (or does not have) one. The calendar now updates its marked days straight after you edit a reminder. ([#214](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/214>))
+* Added an **Updated** filter to the Public Talks filter menu, which shows only talks with a pending talk update. ([#176](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/176>))
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.0.0 - 2027 Edition (08.11.2026)
 
