@@ -37,6 +37,7 @@
 * Calendar: double-click a day with a special event or a reminder to edit it. The Special Events Manager or the Reminders window opens on that item. If the day has both, a small menu lets you choose. Your selected date range is kept. The calendar now also updates its marked days straight after you edit a reminder.
 * Meeting Editor: new compact layout for small screens and laptops. The Program and Audio/Video team fields move to a new first tab ("Program \& A/V") so the whole editor fits on screens such as 1366 x 768. It switches on automatically when the screen is too short, and you can also turn it on or off from the editor's Options menu.
 * The calendar now updates its marked days straight after you edit a reminder.
+* New: You can now double-click a day on the main calendar to add or edit a Special Event or reminder. A day with just one of them opens its window; any other day shows a small menu with Add, Edit and a link to each window, and Add or Edit is greyed out when the week already has (or does not have) one. The calendar now updates its marked days straight after you edit a reminder. ([#214](<https://github.com/ajtruckle/meeting-schedule-assistant-support/issues/214>))
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.0.0 - 2027 Edition (08.11.2026)
 
