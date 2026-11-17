@@ -4,7 +4,7 @@ The **Database menu** provides access to the databases and management tools used
 
 ![Screenshot of the Database menu in Meeting Schedule Assistant. The menu lists nine items with icons: Congregations, Publishers, Field Service Group Manager, Field Ministry Manager, Meeting Attendance, Public Talks, Reminders, Special Events (checked), and Database Options.](<lib/MAP\_MNU\_Database.png>)
 
-*Figure 36. The Database menu.*
+*Figure 37. The Database menu.*
 
 ### Congregations
 

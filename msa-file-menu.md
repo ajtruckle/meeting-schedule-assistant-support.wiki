@@ -4,7 +4,7 @@ The **File Menu** provides commands for creating and editing schedules, installi
 
 ![File menu in Meeting Schedule Assistant showing commands for creating and editing schedules, backing up or restoring data, installing S‑89 templates, and exiting the program.](<lib/MNU\_MSA\_File\_Menu.png>)
 
-*Figure 19. The File menu.*
+*Figure 20. The File menu.*
 
 ### Create Meeting Schedule
 

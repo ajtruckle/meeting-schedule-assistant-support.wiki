@@ -6,7 +6,7 @@ Once configured, the application automatically keeps the congregation's meeting 
 
 ![Time Changes Manager window used to define a congregation’s repeating meeting time pattern. It shows fields for the current meeting time and start date, plus a list where each time change specifies how many months later the meeting time shifts. In this example, the congregation’s meeting time is 16:00 from 1 January 2026, with two scheduled changes—after 12 months it becomes 10:00, and after another 12 months it becomes 13:00.](<lib/DLG\_TimeManager.png>)
 
-*Figure 45. The Time Changes Manager window.*
+*Figure 46. The Time Changes Manager window.*
 
 ## How to Access
 
@@ -44,7 +44,7 @@ Define each meeting time in the cycle. The number of rows displayed depends on t
 
 ![Table showing the Time Change Information section of the Time Changes Manager. Each row defines when the next meeting time takes effect and what the new time will be. The example lists five possible changes, with the first two set to occur after 12 months—changing the meeting time to 10:00 and 13:00 respectively.](<lib/DLG\_TimeManager\_ChangeList.png>)
 
-*Figure 46. Example of defined meeting time changes.*
+*Figure 47. Example of defined meeting time changes.*
 
 For each meeting time:
 

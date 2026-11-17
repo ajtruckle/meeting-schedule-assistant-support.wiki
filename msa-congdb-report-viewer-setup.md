@@ -4,7 +4,7 @@ The **Setup** window lets you configure how the **Congregation Database Report**
 
 ![Congregation database report setup window](<lib/MAP\_DLG\_CongDB\_Setup.png>)
 
-*Figure 28. Congregation Database Report Setup window*
+*Figure 29. Congregation Database Report Setup window*
 
 ⚠️ **Important:** Click **OK** to save and apply your changes. Clicking **Cancel** discards them.
 

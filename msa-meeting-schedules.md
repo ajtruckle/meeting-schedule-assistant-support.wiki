@@ -11,7 +11,7 @@ From here, you can:
 
 ![Meeting Schedules](<lib/DLG\_MSA\_MWB.png>)
 
-*Figure 7. The Meeting Schedules panel.*
+*Figure 8. The Meeting Schedules panel.*
 
 ## Creating a New Schedule
 
@@ -33,7 +33,7 @@ You can also:
 
 ![MWB — Recent File List](<lib/DLG\_MSA\_MWB\_MRU.png>)
 
-*Figure 8. The recent schedules list.*
+*Figure 9. The recent schedules list.*
 
 ## Foreign‑Language Group
 
@@ -43,7 +43,7 @@ When enabled, selecting a group prompts you to confirm your choice:
 
 ![Foreign-Language Group Popup Window](<lib/DLG\_MSA\_FLG\_Popup.jpg>)
 
-*Figure 9. The Foreign‑Language Group confirmation dialog.*
+*Figure 10. The Foreign‑Language Group confirmation dialog.*
 
 If a Foreign‑Language Group is selected, the confirmation window explains the purpose of the setting and provides a reference link for further guidance.
 

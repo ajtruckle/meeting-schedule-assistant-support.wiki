@@ -12,7 +12,7 @@ The panel lists midweek and weekend meeting assignments for the selected week, i
 
 ![A window showing a week overview for June 29 – July 5. It lists midweek and weekend meeting assignments with names beside each role, plus attendance figures for in‑person and online meetings. The layout uses a two‑column grid labelled Property and Value, with collapsible sections for each meeting type.](<lib/DLG\_MSA\_SummaryPanel.png>)
 
-*Figure 14. The Week Overview panel.*
+*Figure 15. The Week Overview panel.*
 
 ## Midweek and Weekend Meeting Details
 
@@ -33,7 +33,7 @@ You can update the **Meeting Attendance** for each meeting directly from the Wee
 
 ![A week overview window for June 29 – July 5 showing meeting roles and attendance totals.](<lib/DLG\_WeekOverview\_UpdateMeetingAttendance.png>)
 
-*Figure 15. Editable attendance fields in the Week Overview panel.*
+*Figure 16. Editable attendance fields in the Week Overview panel.*
 
 When you change any attendance values, the updates are **not saved immediately**. Instead, a confirmation message appears asking whether you want to save the updated information to the database. This prompt only appears if you have made changes, and it is shown when you:
 
@@ -43,7 +43,7 @@ When you change any attendance values, the updates are **not saved immediately**
 
 ![Dialog box titled “Meeting Schedule Assistant” displaying a message: “You have unsaved changes to meeting attendance. Save before switching weeks?” with Yes and No buttons.](<lib/DLG\_Popup\_PromptToSaveMeetingAttendance.png>)
 
-*Figure 16. The confirmation prompt for unsaved attendance changes.*
+*Figure 17. The confirmation prompt for unsaved attendance changes.*
 
 Only after you confirm are the updated attendance values saved to the database.
 
@@ -53,7 +53,7 @@ If you navigate to a week where the **Assignment History** database has not yet 
 
 ![Example: Notification shown when the Assignment History database requires an upgrade.](<lib/DLG\_Popup\_PromptToUpgradeAssignmentHistory.png>)
 
-*Figure 17. The Assignment History upgrade notification.*
+*Figure 18. The Assignment History upgrade notification.*
 
 ### Expanded Information
 

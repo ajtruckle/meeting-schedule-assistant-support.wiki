@@ -6,7 +6,7 @@ Select **Assignment History** from the **Import** fly-out menu on the **Database
 
 ![Image](<lib/DLG\_Import\_Generic\_Menu\_History.png>)
 
-*Figure 55. Selecting Assignment History from the Import menu*
+*Figure 56. Selecting Assignment History from the Import menu*
 
 > [!NOTE]
 > Read the **Getting Started** topic before you proceed.

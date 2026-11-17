@@ -4,7 +4,7 @@ The **Tools menu** gives quick access to the Report Viewer, your companion appli
 
 ![Tools menu expanded, showing Report Viewer, Public Talks, Visits Rota, Stopwatch and More Tools.](<lib/MNU\_MSA\_Tools\_Menu.png>)
 
-*Figure 25. The Tools menu.*
+*Figure 26. The Tools menu.*
 
 ### **Report Viewer**
 

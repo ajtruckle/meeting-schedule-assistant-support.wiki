@@ -57,6 +57,10 @@ A small menu appears:
 
 **Add** is unavailable if the week already has one, and **Edit** is unavailable if it does not. Add and Edit open just the one window, and your change is saved when you click OK.
 
+![Image](<lib/DLG\_MSA\_Calendars\_Special\_Events\_Double\_Click.png>)
+
+*Figure 7. The menu shown when you double-click a day.*
+
 > [!TIP]
 > The date of a Special Event cannot be changed when you edit it from the calendar. To move an event to another date, use the Special Events window.
 

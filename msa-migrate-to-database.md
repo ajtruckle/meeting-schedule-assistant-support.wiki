@@ -4,7 +4,7 @@ Meeting Schedule Assistant now keeps your schedules in a database instead of in 
 
 ![Migration window with two options, Import Schedule Data and Start Fresh, in dark mode.](<lib/IMG\_MIGRATION\_WINDOW.png>)
 
-*Figure 18. Choose to import your schedules or start fresh.*
+*Figure 19. Choose to import your schedules or start fresh.*
 
 ## Choose how to continue
 

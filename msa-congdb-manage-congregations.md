@@ -9,7 +9,7 @@ The window is divided into two main areas:
 
 ![Screenshot of the Congregation Manager window showing the congregation list on the left and the details panel on the right. The selected congregation is Arrakis, marked as local, with meeting days and times, coordinator, and speaker information displayed.](<lib/MAP\_DLG\_Congregation.png>)
 
-*Figure 38. Congregation Manager window*
+*Figure 39. Congregation Manager window*
 
 > [!NOTE]
 > You must supply at least the **congregation name** for it to be added to the database.
@@ -58,7 +58,7 @@ Use this menu button to manage the hyperlink associated with the congregation’
 
 ![Location Map menu button showing options to add, edit, or delete a hyperlink.](<lib/DLG\_Congregation\_LocationMap.png>)
 
-*Figure 39. Location Map menu button*
+*Figure 40. Location Map menu button*
 
 Once a hyperlink has been added, clicking the button opens the linked location.
 
@@ -95,7 +95,7 @@ Use the **Speakers** panel to add, edit, or remove public talk [Speaker](<msa-co
 
 ![Speakers panel showing the list of speakers for the selected congregation, with options to add, edit, delete, or change congregation.](<lib/DLG\_Congregation\_Speakers.png>)
 
-*Figure 40. Speakers panel*
+*Figure 41. Speakers panel*
 
 You can move a speaker from one congregation to another within the database. When you do this, the **Choose Congregation** window is displayed, allowing you to select the target congregation. All of the speaker's assigned talk numbers are transferred automatically.
 

@@ -4,7 +4,7 @@ The **Publishers Database** is the central place for managing publisher informat
 
 ![Publishers Database window](<lib/MAP\_DLG\_PublisherDB.png>)
 
-*Figure 48. The Publishers Database window*
+*Figure 49. The Publishers Database window*
 
 ## How to Access
 
@@ -39,7 +39,7 @@ The **Export Publishers** command lets you export a list of publisher names to a
 
 ![Export Publishers command](<lib/MNU\_Item\_ExportPublishers.png>)
 
-*Figure 49. Selecting Export Publishers from the Database menu.*
+*Figure 50. Selecting Export Publishers from the Database menu.*
 
 For example:
 
@@ -63,7 +63,7 @@ The **Publisher List** displays every publisher currently stored in the database
 
 ![Publishers panel](<lib/DLG\_PublisherDB\_List.png>)
 
-*Figure 50. The Publishers panel*
+*Figure 51. The Publishers panel*
 
 From this panel you can:
 
@@ -112,7 +112,7 @@ Use the name filter to locate publishers quickly. Searches are case-insensitive 
 
 ![Publisher Details panel](<lib/DLG\_PublisherDB\_Details.png>)
 
-*Figure 51. The Publisher Details panel.*
+*Figure 52. The Publisher Details panel.*
 
 Use this section to enter and maintain a publisher's information.
 
@@ -148,7 +148,7 @@ Use the **Notes** field to record any additional information about the publisher
 
 ![Field Service Group section](<lib/DLG\_PublisherDB\_Groups.png>)
 
-*Figure 52. The Field Service Group section.*
+*Figure 53. The Field Service Group section.*
 
 Click **Manage** to open the **Field Service Group Manager**, where you can create groups, edit existing groups, and assign publishers.
 
@@ -165,7 +165,7 @@ See also: [Field Service Group Manager](<msa-group-manager>)
 
 ![Publisher Assignments section](<lib/DLG\_PublisherDB\_Assign.png>)
 
-*Figure 53. The Publisher Assignments section.*
+*Figure 54. The Publisher Assignments section.*
 
 The **Assignments** list displays all standard and custom assignments available in *Meeting Schedule Assistant*.
 
@@ -198,7 +198,7 @@ The list displays the next **twelve months** of meeting dates.
 
 ![Availability section](<lib/DLG\_PublisherDB\_Dates.png>)
 
-*Figure 54. The Availability section.*
+*Figure 55. The Availability section.*
 
 Clear the check box beside any date when the publisher will be unavailable. Those dates are excluded from both manual and automatic scheduling.
 

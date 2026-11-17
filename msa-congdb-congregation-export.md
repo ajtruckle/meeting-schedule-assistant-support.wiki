@@ -4,7 +4,7 @@ The **Export Congregations** tool lets you select one or more congregations to i
 
 ![Export Congregations window showing a list of congregations with checkboxes, buttons to select the local congregation, check or uncheck all, and options to confirm, cancel, or open help.](<lib/IMG\_Export\_Congregations.png>)
 
-*Figure 47. The Export Congregations window.*
+*Figure 48. The Export Congregations window.*
 
 ## How to Access
 

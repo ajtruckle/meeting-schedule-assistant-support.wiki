@@ -4,7 +4,7 @@ The **Options Menu** provides access to configuration tools in Meeting Schedule 
 
 ![Options menu showing commands for Custom Assignments, Settings, Headings, Reminders, Calendar Options, Language, Scrollbars, and Appearance.](<lib/MAP\_MNU\_Options.png>)
 
-*Figure 140. The Options menu.*
+*Figure 141. The Options menu.*
 
 ### Custom Assignments
 

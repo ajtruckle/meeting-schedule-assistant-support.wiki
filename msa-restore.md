@@ -6,7 +6,7 @@ The **Restore** window displays your available backups in **descending date orde
 
 ![Restore Settings window showing the Backup History list with multiple ZIP files sorted by date and time. The right‑hand panel includes buttons for Restore, Browse, Open File Location, Cancel, and Help.](<lib/IMG\_File\_RestoreSettings.png>)
 
-*Figure 21. The Restore window showing the list of available backups.*
+*Figure 22. The Restore window showing the list of available backups.*
 
 ## How to Access
 
@@ -29,7 +29,7 @@ During the restore process, a progress bar is displayed:
 
 ![Progress bar showing the restore process in Meeting Schedule Assistant. The bar is at 68% and displays the current file being processed (“AssignmentSlips\\2020\\s‑89‑ptg.css”). The local congregation name is shown on the right side of the window.](<lib/DLG\_MSA\_ProgressMonitoring.png>)
 
-*Figure 22. The progress bar shows the current status of the restore.*
+*Figure 23. The progress bar shows the current status of the restore.*
 
 ## Browse
 
@@ -43,7 +43,7 @@ Select any backup in the list and click **Open File Location** to open File Expl
 
 ![Example of using the Open Folder Location tool](<lib/MNU\_File\_RestoreSettings2.png>)
 
-*Figure 23. Example of using the Open File Location tool.*
+*Figure 24. Example of using the Open File Location tool.*
 
 ## Video Tutorial
 
