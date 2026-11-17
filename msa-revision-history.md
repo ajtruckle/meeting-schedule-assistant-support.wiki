@@ -34,6 +34,9 @@
 * After a transfer is received you now see how many weeks were added and updated.
 * Clearer messages when a transfer file can't be used (wrong language or data set, newer version, or not a transfer file).
 * Transfer files use a new format that older versions can't open; transfer files from older versions can still be received.
+* Calendar: double-click a day with a special event or a reminder to edit it. The Special Events Manager or the Reminders window opens on that item. If the day has both, a small menu lets you choose. Your selected date range is kept. The calendar now also updates its marked days straight after you edit a reminder.
+* Meeting Editor: new compact layout for small screens and laptops. The Program and Audio/Video team fields move to a new first tab ("Program \& A/V") so the whole editor fits on screens such as 1366 x 768. It switches on automatically when the screen is too short, and you can also turn it on or off from the editor's Options menu.
+* The calendar now updates its marked days straight after you edit a reminder.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.0.0 - 2027 Edition (08.11.2026)
 
