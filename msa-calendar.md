@@ -2,10 +2,6 @@
 
 The calendar on the main window is used to choose a **date range**. What the date range is used for depends on what you are opening.
 
-![Example: Selecting a date range using drag or Shift‑click.](<lib/DLG\_MSA\_Calendars.png>)
-
-*Figure 5. Selecting a date range on the calendar.*
-
 ## What needs a date range
 
 * **Assignments Editor** – needs a valid date range. If none is selected, **Create** will not go ahead.
@@ -14,6 +10,10 @@ The calendar on the main window is used to choose a **date range**. What the dat
 ## Choosing a date range
 
 You can browse from the first of the current month up to about 18 months ahead. How many months you see at once depends on the size of the window: make the window larger and the calendar shows more months. You can select up to 26 weeks (182 days).
+
+![Example: Selecting a date range using drag or Shift‑click.](<lib/DLG\_MSA\_Calendars.png>)
+
+*Figure 5. Selecting a date range on the calendar.*
 
 * Drag from the start date to the end date.
 * Click the start date, then Shift-click the end date.
@@ -60,8 +60,13 @@ A small menu appears:
 > [!TIP]
 > The date of a Special Event cannot be changed when you edit it from the calendar. To move an event to another date, use the Special Events window.
 
-> [!NOTE]
-> If no range is selected, the **Create** action will not proceed.
+## Related Topics
+
+* [Special Events](<msa-database-special-events>)&nbsp;
+* [Reminders](<msa-database-reminders>)&nbsp;
+* [Meeting Schedules](<msa-meeting-schedules>)&nbsp;
+
+&nbsp;
 
 ## Navigation
 
