@@ -17,6 +17,7 @@ You can access this feature from:
 
 * **Database → Special Events**
 * **Toolbar → Special Events**
+* You can also add or edit a Special Event by double-clicking a day on the main window's calendar. See [Calendar](<msa-calendar>).
 
 ## Add Event
 
