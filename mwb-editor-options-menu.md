@@ -136,6 +136,34 @@ Available options include:
 
 * **What Would You Say?**
 
+## Compact Layout
+
+Switches the Meeting Editor to a shorter layout, which is useful on small or low-resolution screens.
+
+In the compact layout, the **Program** and **Audio/Visual Team** sections move from the top of the editor onto their own first tab, **Program \& A/V**. This applies to both the **Midweek** and **Weekend** meetings, and leaves more room for the rest of the editor.
+
+The menu item is ticked when the compact layout is in use.
+
+* Meeting Schedule Assistant switches to the compact layout **automatically** when the full layout is taller than the work area of your monitor. In that case the menu item is ticked and greyed out.
+* Otherwise, you can turn the compact layout on or off yourself. Your choice is remembered.
+* The layout is checked again if you move the editor to another monitor or change the display scaling.
+
+> [!TIP]
+> If the bottom of the Meeting Editor is cut off on your screen, the compact layout is the quickest way to fix it.
+
+## Dock Panes
+
+Controls where the **Assignment History** and **Stopwatch** panes are docked in the Meeting Editor.
+
+Choose one of:
+
+* **Right of the Preview** — the panes sit in a column beside the preview.
+* **Below the Preview** — the panes sit in a strip underneath the preview.
+
+The side currently in use is ticked. Drag the splitter bars between the panes to change their sizes.
+
+A docked pane can be moved into its own window with its **Float** button. Use the pin button on the floating window to dock it again.
+
 ## Learn more
 
 * [Calendars](<msa-options-calendars>)
