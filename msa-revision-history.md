@@ -1,6 +1,6 @@
 # Revision History
 
-## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.2.0 - 2027 Edition (xx.11.2026)
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.2.0 - 2027 Edition (18.11.2026)
 
 * New: the public talk list now has a filter box. Type a talk number or some text to narrow the list. This also works in the Away Talk window.
 * New: the same filter box is on the song lists in the Meeting Editor and the Bethel speaker / Memorial special events.
