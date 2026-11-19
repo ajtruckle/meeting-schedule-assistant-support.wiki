@@ -4,9 +4,9 @@ The **Speaker** window lets you manage a public talk speaker's contact details, 
 
 The window is divided into three main sections:
 
-* **Details** — Speaker information and notes.
-* **Availability** — Dates when the speaker is available or unavailable.
-* **Assigned Talks** — The speaker's assigned and favourite public talks.
+* **Details** — Speaker information, with **Notes** and **Dates** tabs below.
+* **Availability** — Dates when the speaker is available or unavailable (the **Dates** tab).
+* **Talk Numbers** — The speaker's assigned and favourite public talks.
 
 ![Screenshot of the Speaker window in Meeting Schedule Assistant, showing sections for speaker details, availability, and assigned public talks.](<lib/MAP\_DLG\_Speaker.png>)
 
@@ -17,25 +17,33 @@ The window is divided into three main sections:
 You can open the **Speaker** window by either:
 
 * Selecting **Database → Congregations → Manage**, then selecting a congregation and choosing a speaker to **Add** or **Edit**.
-* In the **Weekend Meeting Editor**, clicking the **menu (☰) button next to the Speaker dropdown**, then selecting **Manage**, followed by **Add** or **Edit**.
+* In the **Meeting Editor**, on the **Weekend** tab, clicking the **menu (☰) button next to the Speaker dropdown**, then selecting **Manage**, followed by **Add** or **Edit**.
 
 ## Details
 
-This section contains speaker information, including:
-
-* Name
-* Notes
-* Memo 1–5
-
-**💡 Tip:** Memo labels can be customised using **Options → Labels**.
+The **Details** section at the top left contains the speaker's name and the **Ministerial Servant** setting.
 
 ### Ministerial Servant
 
-Enable **Ministerial Servant** if the brother serves in this appointed capacity. In the **Weekend Meeting Editor**, the speaker’s name appears in dropdown lists using the chosen text colour.
+Enable **Ministerial Servant** if the brother serves in this appointed capacity. In the **Meeting Editor** (**Weekend** tab), the speaker’s name appears in dropdown lists using the chosen text colour.
 
 **See also:** [Options](<msa-database-options>)
 
-## Availability
+## Notes and Dates Tabs
+
+Below the details, a small tab bar lets you switch between two pages:
+
+* **Notes** — Notes and Memo 1–5.
+* **Dates** — The speaker's availability.
+
+### Notes
+
+Use this tab to record notes about the speaker, plus Memo 1–5.
+
+> [!TIP]
+> Memo labels can be customised using **Options → Labels**.
+
+### Dates (Availability)
 
 You can record a speaker’s **availability** throughout the year. This is especially useful for managing your own congregation’s speakers when they are temporarily unavailable due to:
 
@@ -43,29 +51,49 @@ You can record a speaker’s **availability** throughout the year. This is espec
 * Sickness
 * Temporary inactivity
 
-In the **Weekend Meeting Editor**, unavailable speakers are shown in the speaker dropdown lists using the chosen text colour.
+In the **Meeting Editor** (**Weekend** tab), unavailable speakers are shown in the speaker dropdown lists using the chosen text colour.
 
-**💡 Tip:** The **Not Available** colour overrides the **Ministerial Servant** colour.
+> [!TIP]
+> The **Not Available** colour overrides the **Ministerial Servant** colour.
 
-### Not Available at All
+#### Not Available at All
 
 Select **Not available at all** to mark the speaker unavailable until you manually clear the setting.
 
-### Date Range
+#### Date Range
 
 Use **Date Range** to set availability over a range of dates. Choose a start and end date and specify whether the speaker is available or unavailable.
 
-### Reset
+#### Reset
 
 Click **Reset** to mark all dates as available.
 
-## Assigned Talks
+## Talk Numbers
 
-Check each public talk assigned to the speaker.
+The list on the right shows every public talk, with three columns:
+
+* **Check box** — The talk's assignment state.
+* **Theme** — The talk number and theme.
+* **Status** — Shows an icon if the talk is excluded.
+
+Check each public talk assigned to the speaker. Click the check box, or press **Space** on the selected row, to change the state. Each click cycles through the states below.
 
 * **Checked** — assigned public talk
 * **Intermediate** — favourite public talk
 * **Unchecked** — not assigned
+
+> [!TIP]
+> Press **Tab** to move out of the list to the next control.
+
+### Excluded Talks
+
+A talk that has been excluded in the **Public Talk Manager** shows an **excluded** icon in the **Status** column. Hover over the icon to see the date from which the talk is excluded.
+
+![Image](<lib/MAP\_DLG\_Speaker\_Excluded\_Talks.png>)
+
+The talk stays in the list, so you can still check it or mark it as a favourite. The **Meeting Editor** (**Weekend** tab) stops offering the talk from its exclusion date onwards.
+
+**See also: [**Public Talk Manager](<msa-talkdb-manage-public-talks>)
 
 ### Jump To
 
@@ -110,10 +138,6 @@ Use the buttons at the bottom of the window to manage your changes:
 You can open the **Report Viewer** from the **View** menu on this window. The Report Viewer lets you generate, preview, print, and export reports.
 
 **See also:** [Report Viewer](<msa-tools-report-viewer>)
-
-## Related Topics
-
-* [Weekend Meeting Editor](<mwb-editor-weekend-meeting>)
 
 ## Navigation
 
