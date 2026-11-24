@@ -40,6 +40,7 @@ Each row shows the block's icon, its type, and a grey summary (for example the h
 | Duplicate | Makes a copy of the block, with everything inside it |
 | Remove | Removes the block, with everything inside it |
 | Up / Down | Moves the block up or down among its neighbours |
+| Parameters | Opens the report's parameters (the same as View \> Parameters...) |
 
 
 Choices that are not allowed at that place are greyed out. For example a **Field** or **Table** can only go inside a **Records** block. The same commands are on the right-click menu and on the **...** button that appears on the selected row. The right-click menu also has **Add before**, **Group selected blocks** and **Ungroup**.
@@ -70,6 +71,7 @@ Click a block, then **Shift+click** another block with the same parent (or use *
 ## The View menu
 
 * **Swap Sides** moves the lists to the other side of the window.
+* **Parameters...** opens the list of the report's parameters, where you add, change or remove them. See [Parameters and placeholders](<report-builder-parameters>).
 * **Parameter Values...** asks the questions of a report that has parameters (greyed out when the report has none). See [Parameters and placeholders](<report-builder-parameters>).
 * The remaining items (Word Wrap, Whitespace, End of Line, Indentation Guides, Line Numbers, Fold Margin) change how the XSL and CSS tabs are displayed.
 
