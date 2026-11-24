@@ -46,13 +46,13 @@ The placeholder names are always English ({today}, not a translation), in every 
 
 ## Parameters
 
-A parameter is a question the report asks. You declare them on the **Report** row: open it and click **Parameters...**. You can have up to **8** parameters.
+A parameter is a question the report asks. You declare them with the **Parameters** button on the blocks toolbar, or **View \> Parameters...**. You can also open the Report row and click Parameters.... You can have up to **8** parameters.
 
 For each parameter you set:
 
 | **Setting** | **Meaning** |
 | --- | --- |
-| **Name** | The word used in {name}. Letters, digits and \_, starting with a letter, and unique. today, start, end, row and rows are reserved. |
+| **Name** | The word used in {name}. Letters, digits and \_ only, starting with a letter, and unique. Other characters are not accepted as you type. today, start, end, row and rows are reserved. |
 | **Label** | The question shown to the person running the report |
 | **Type** | Text, Number (whole numbers), Date, Yes / No, or Choice (a list you type, one item per line) |
 | **Default** | The starting answer. A Date can default to **Today**. |
@@ -68,14 +68,20 @@ In the Report Builder, **View \> Parameter Values...** opens a small window that
 
 The preview refreshes by itself as you edit; it does not stop to ask. It uses the last answers (or the defaults).
 
-### Not built yet
+### Using a parameter as a filter value or a date range
 
-The first version lets you use a parameter in text. Two more uses come next:
+A parameter can also control *which records* a Records block shows.
 
-* as a **filter value** (for example "Chairman contains {brother}"), and
-* as the **start and end** of a Records date range.
+**As a filter value.** On the Records block's **Filter** tab, click the **{ }** button next to the value and choose a parameter. The value then shows as {name}. Only parameters that suit the field are listed: a Text or Choice parameter for a text field, and a parameter of the same type for a number, date or Yes / No field. Choose the ticked parameter again to go back to typing a value yourself.
 
-An *empty* parameter will then mean "no limit": a filter that refers to an empty parameter is skipped, and an empty date end is left open. So a Choice left blank means "everyone".
+**As a date range.** On the Records block's **Records** tab, choose **Parameters** and pick a Date parameter for **From** and for **To**. Leave one blank to leave that end open.
+
+An *empty* parameter means "no limit":
+
+* a filter that refers to an empty parameter is skipped, so a Choice left blank means "everyone",
+* an empty From or To leaves that end of the date range open, and with both empty every date is used.
+
+If the From date is after the To date, no records match.
 
 Running a builder report from the meeting editors, with the questions shown beside the report, is planned for later.
 
