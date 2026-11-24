@@ -28,9 +28,12 @@ Which weeks to include. Choose one:
 | **From ... to ...** | Two fixed dates you pick |
 | **Period** | This / last / next **service year** (1 September to 31 August) or this / last / next calendar **year** |
 | **From year ... for N years** | N calendar years starting with the year you enter |
+| **Parameters** | A From and a To date taken from the report's Date parameters; a blank one leaves that end open |
 
 
 "Last", "next" and "Period" are worked out from today's date every time the report runs, so a saved report never goes out of date. A start date is moved back to the Monday of its week.
+
+With **Parameters**, the person running the report chooses the dates (see [Parameters and placeholders](<report-builder-parameters>)). If both are blank, every week is used. Weeks before the From date or after the To date are left out. A Records block inside another one that is linked to it follows the outer block's range.
 
 ## Sort
 
@@ -80,7 +83,7 @@ To find records where a field is empty, use **equals** (or =) and leave the valu
 
 ### Using a parameter as the value
 
-A filter's value can be a **parameter**, so the person running the report chooses the name. That feature arrives with the parameters update (see [Parameters and placeholders](<report-builder-parameters>)).
+A filter's value can be a **parameter**, so the person running the report chooses the name. A filter's value can be a **parameter**, so the person running the report chooses the name. Click the **{ }** button next to the value and pick one: it shows as {name}. Choose it again to go back to typing a value. If the parameter is empty (for example a Choice left blank), the filter is skipped, so every record passes. See [Parameters and placeholders](<report-builder-parameters>).
 
 ## Records inside Records (nested)
 
