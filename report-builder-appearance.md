@@ -31,7 +31,7 @@ MSA's reports follow its light or dark appearance. A report always has light col
 A look is passed **down** the report, like a style cascade. From top to bottom:
 
 1. The **Report** row (the font, size, colours and so on of the whole report).
-1. A **container** (Group, Records, Columns, Column, Paragraph).
+1. A **container** (Group, Records, Columns, Column, Paragraph, If and Else).
 1. The **block** itself.
 
 A block uses its own setting when it has one. Otherwise it uses the nearest container's setting, and otherwise the report's. In the editors, the text next to a setting, for example (default: Segoe UI) or (default: 11pt), tells you what you get if you leave it alone, and the preview shows the effective result.

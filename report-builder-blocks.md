@@ -16,6 +16,8 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 | [Paragraph](<report-builder-blocks#paragraph>) | Several pieces (text and fields) on one line | Yes (Text and Field only) |
 | [Columns / Column](<report-builder-blocks#columns-and-column>) | Side-by-side columns | Yes |
 | [Group](<report-builder-blocks#group>) | Gathers blocks so they share one look | Yes |
+| [If](<report-builder-blocks#\_If\_and\_else>) | Shows its blocks only when a test passes (first or last record, odd or even, or a condition) | Yes |
+| [Else](<report-builder-blocks#\_If\_and\_else>) | Shows its blocks when the If before it did not pass | Yes (only inside an If) |
 
 
 ## Where each block can go
@@ -25,6 +27,9 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 * **Columns** holds only **Column** blocks. A Column cannot hold a Table.
 * A **Group** can hold anything except a Table or a Column.
 * Blocks can be nested only a limited number of levels deep. If you try to go deeper you get a message.
+
+- An **If** can go anywhere a Group can. A **Table** or **Column** cannot go inside an If or an Else.
+- An **Else** can only go inside an If, and an If can have only one. The Else is always the last block in its If.
 
 When a choice is not allowed at the selected place it is greyed out in the Add menu.
 
@@ -119,6 +124,21 @@ Example: a line of away talks in aligned columns for date, time, speaker, congre
 A Group simply holds other blocks so they can share one look (font, colours and so on, see [Appearance](<report-builder-appearance>)). It adds no extra space of its own.
 
 The quickest way to make one: select a run of blocks, right-click and choose **Group selected blocks**. **Ungroup** undoes it.
+
+## If and Else
+
+An **If** shows the blocks inside it only when its test passes. Use it for things like "a line between records, but not after the last one", "bold only on odd rows", or "show this note only when the report was asked to".
+
+The If editor has a **Row** list and a **Condition** tab. Both must pass.
+
+* **Row** (only when the If is inside a Records block): **Any**, **First**, **Last**, **Not first**, **Not last**, **Odd** or **Even**. The count is of the records after sorting and filtering, and inside a nested Records block it starts again for each outer record. Outside a Records block only **Any** is offered.
+* **Condition**: works like a Records filter, with a **Field**, a **Test** and a **Value**, joined by **and** / **or** (**and** is stronger). The Field list holds the fields of the surrounding Records block's source (not offered outside a Records block), the report's parameters shown as {name}, and {today}. A parameter is tested as its own type. As in Records filters, a condition that refers to an empty parameter is skipped and passes. A condition on a field the record does not have passes.
+
+To show something else when the test fails, select the If, click **Add inside** and choose **Else**. The Else holds its own blocks. It cannot be moved out of its If, cannot be duplicated, and always stays last. Duplicating an If copies its Else too.
+
+In the blocks list an If shows its row test and the number of conditions (for example Not last · 2), and the Else sits at the same indent as its If.
+
+Example: Records, then a Field for the chairman, then an If with Row = **Not last** containing a Separator. This gives a line between records but none after the last.
 
 ## The Appearance tabs
 

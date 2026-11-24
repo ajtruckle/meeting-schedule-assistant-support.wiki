@@ -85,6 +85,10 @@ If the From date is after the To date, no records match.
 
 Running a builder report from the meeting editors, with the questions shown beside the report, is planned for later.
 
+### Using a parameter in an If
+
+An **If** block can test a parameter. In its **Condition** tab, choose the parameter ({name}) in the **Field** list. For example, a Yes / No parameter showNotes with the test "equals Yes" shows a block only when the person running the report answered Yes. Add an **Else** to show something when the answer is No. As with filters, a condition on an empty parameter passes.
+
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)

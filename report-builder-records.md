@@ -104,7 +104,7 @@ Good to know:
 
 ## What goes inside a Records block
 
-Anything that shows data: **Table**, **Field**, **Paragraph**, **Columns**, **Group**, and also **Heading**, **Text** and **Separator** (repeated for every record, which is handy for a line between records). Placeholders such as {row} can be used inside a Records block (see [Parameters and placeholders](<report-builder-parameters>)).
+Anything that shows data: **Table**, **Field**, **Paragraph**, **Columns**, **Group**, and also **Heading**, **Text**, **Separator** and **If / Else** (repeated for every record, which is handy for a line between records). Placeholders such as {row} can be used inside a Records block (see [Parameters and placeholders](<report-builder-parameters>)).
 
 If there are no records, the block shows a "No rows" message instead.
 

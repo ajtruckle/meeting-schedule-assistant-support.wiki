@@ -30,6 +30,8 @@ Below the reports is the **blocks list**: the report as an outline. The first ro
 
 Each row shows the block's icon, its type, and a grey summary (for example the heading text, or the source and number of blocks inside a Records block).
 
+Hover over a row and a thin outline appears round the block that holds it (a Group, Records, Paragraph, Columns, If and so on). An If and its Else are outlined together. It is only a visual aid and is hidden while you drag a block. The Add menus now list **If** and **Else**; **Else** is greyed unless the selected block is an If without an Else.
+
 ### The blocks toolbar
 
 | **Button** | **What it does** |

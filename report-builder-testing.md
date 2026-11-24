@@ -47,11 +47,18 @@ Thank you for testing. This page lists things worth trying and what to tell the 
 * Add parameters of each type on the Report row; use {name} in text; use **View \> Parameter Values...**.
 * Dark mode: the **{ }** menu and the parameter windows.
 
+**If and Else**
+
+* Records with an If inside: Row = Not last, holding a Separator. Check there is no line after the last record.
+* Row = First, Odd and Even; add an Else and check each record shows one or the other.
+* A Condition on a field and on a parameter; and / or groups.
+* An If outside Records: Row offers only Any; Field offers only parameters and {today}.
+* Else: greyed in the Add menu except inside an If without one; cannot be dragged out of its If; Duplicate is greyed on it.
+* Hover a Group, a Records block, and an If with an Else: check the outline, light and dark.
+
 ## Known limits (not bugs)
 
 * {start} and {end} outside a Records block show a sample range.
-* Parameters cannot yet be used in filters or date ranges.
-* Reports cannot yet be run from the meeting editors.
 * Songs show numbers, not titles.
 * Special-event and circuit-visit weeks are listed like normal weeks.
 * Column widths are not checked: widths that add up to more than 100 % overflow.
@@ -60,9 +67,7 @@ Thank you for testing. This page lists things worth trying and what to tell the 
 
 ## What is coming
 
-* Parameters as filter values and as a date range's start and end.
-* Running a report from the meeting editors (with the parameter questions beside the report).
-* An **If** block (show something only for the first or last record, or only when a value is set, with an optional **Else**).
+* Running a report from other editors (with the parameter questions beside the report).
 * More fields (for example the individual students and assistants of each part).
 
 ## What to tell the developer
