@@ -1,0 +1,30 @@
+# Report Builder
+
+The Report Builder lets you design your own reports from the information in the MSA database, without writing any XSLT. You build a report from **blocks** (headings, text, lists of records, tables, columns and so on), see the result straight away in a live preview, and save the report to use again.
+
+## A first report in five steps
+
+1. Open the Report Builder and click **New** in the Saved Reports toolbar.
+1. Click **Add after** and choose **Heading**. Type a title and click OK. The preview updates at once.
+1. Add a **Records** block. This chooses *which* information the report uses: pick a source (for example *Weekend meetings*) and a date range.
+1. Select the Records block, click **Add inside** and add a **Table**. Choose the columns you want (for example Meeting date, Talk theme, Speaker).
+1. Click **Save** and give the report a name. It now appears in the Saved Reports list.
+
+## Topics
+
+| **Topic** | **What it covers** |
+| --- | --- |
+| [The Report Builder window](<report-builder-window>) | The saved reports list, the blocks list, the toolbars, the Preview / XSL / CSS tabs, menus and keys |
+| [Blocks](<report-builder-blocks>) | Every block type: Report, Heading, Text, Paragraph, Field, Separator, Records, Table, Columns, Column and Group |
+| [Records, sorting and filtering](<report-builder-records>) | Choosing the information: source, date range, nested records, sort order, filters with AND / OR |
+| [Sources and Fields](<report-builder-sources-and-field>) | The fields you can use from Midweek meetings, Weekend meetings and Away talks |
+| [Appearance](<report-builder-appearance>) | Fonts, colours, light and dark, spacing, and how a look is inherited from the Report to its blocks |
+| [Parameters and placeholders](<report-builder-parameters>) | Questions asked when the report is made, and {today}, {row}, {name} and the other placeholders in your text |
+| [Testing notes and what is coming](<report-builder-testing>) | Things to try, known limits and the next features |
+
+
+## Good to know
+
+* A report is saved as a small file (extension .msarb) in the Report Builder folder inside MSA's data folder. These files are included in MSA's backups.
+* The report you see in the preview is exactly what the finished report looks like. It follows MSA's light or dark appearance.
+* Nothing you do in the builder changes your schedule data. A report only reads the data.

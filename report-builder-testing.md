@@ -1,0 +1,83 @@
+# Testing
+
+# Testing notes and what is coming
+
+Thank you for testing. This page lists things worth trying and what to tell the developer.
+
+## Before you start
+
+* Use the two sample reports as a guide: **Sample - All Blocks** and **Sample - Home and Away Talks**. They are in your Saved Reports list. Open one, change things, and use **Save As** to keep your changes under another name. (If a sample is missing, use **Import** to load the .msarb file you were sent.)
+* If the **Preview** shows placeholders such as {today} as typed instead of the date, the program's report generator file is out of date. Ask the developer for the latest copy.
+
+## Things to try
+
+**Basics**
+
+* Make a new report: Heading, Text with Printed on {today}, Separator.
+* Open and save; close and reopen; Save As; Copy; Rename; Delete; Export then Import.
+* Edit a block, press Cancel, check nothing changed. Add a block and Cancel, check it is removed.
+
+**Records and tables**
+
+* Records on each of the three sources, with a Table inside. Try each date range choice.
+* Sort by two fields. Filter with and and or. Filter for an empty value.
+* Nested Records: Weekend meetings with Away talks inside, linked on Week. Try (Not linked).
+* Change a Records block's source after adding columns: check the warning appears.
+
+**Layout**
+
+* Field with Before / After text, and a custom date format.
+* Paragraph with several pieces and different "Between pieces" text.
+* Columns with different widths, a Records block inside a column.
+* Group selected blocks, then Ungroup.
+* Move blocks with the buttons, with Alt+Up / Alt+Down, and by dragging.
+
+**Appearance**
+
+* Change the report font on the Report row; check blocks follow.
+* Give a Group a colour and a bold setting; switch bold off for one block inside.
+* Check light and dark colours (MSA in dark mode, and the preview).
+* Banner on a Heading.
+
+**Placeholders and parameters**
+
+* {today} in a Text, a Heading and a Field's Before.
+* {row} and {rows} inside Records, and inside a nested Records.
+* {{today}} shows {today}; a misspelt placeholder stays as typed.
+* Add parameters of each type on the Report row; use {name} in text; use **View \> Parameter Values...**.
+* Dark mode: the **{ }** menu and the parameter windows.
+
+## Known limits (not bugs)
+
+* {start} and {end} outside a Records block show a sample range.
+* Parameters cannot yet be used in filters or date ranges.
+* Reports cannot yet be run from the meeting editors.
+* Songs show numbers, not titles.
+* Special-event and circuit-visit weeks are listed like normal weeks.
+* Column widths are not checked: widths that add up to more than 100 % overflow.
+* Paper size is set in PDF settings, not on the Report row.
+* Placeholder names are English.
+
+## What is coming
+
+* Parameters as filter values and as a date range's start and end.
+* Running a report from the meeting editors (with the parameter questions beside the report).
+* An **If** block (show something only for the first or last record, or only when a value is set, with an optional **Else**).
+* More fields (for example the individual students and assistants of each part).
+
+## What to tell the developer
+
+For anything that looks wrong, please send:
+
+* what you did, step by step, and what you expected,
+* what happened instead (a screenshot of the window and the Preview helps),
+* the report: **Export** it from the Saved Reports toolbar and send the .msarb file,
+* whether MSA was in light or dark appearance, and the screen scaling if the window looked cramped.
+
+*This help is kept up to date as the Report Builder changes. Ask for the latest copy before a new round of testing.*
+
+## Navigation
+
+* Parent topic: [Report Builder](<report-builder>)
+* Previous topic: [Sources and Fields](<report-builder-sources-and-field>)
+* Next topic: [Window](<report-builder-window>)

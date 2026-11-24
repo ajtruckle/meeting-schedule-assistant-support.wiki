@@ -1,0 +1,86 @@
+# Parameters
+
+# Parameters and placeholders
+
+**Placeholders** put changing values into your text: today's date, the number of the current record, or an answer to a question the report asks. **Parameters** are those questions.
+
+## Placeholders
+
+A placeholder is a word in curly brackets, typed in a Heading, a Text block or a Field's **Before** / **After** text. When the report is made, MSA replaces it with its value.
+
+Instead of typing it, click the **{ }** button next to the text box and choose from the list; the placeholder goes in at the cursor (or replaces the selected text).
+
+| **Placeholder** | **Shows** | **Where it works** |
+| --- | --- | --- |
+| {today} | Today's date | Anywhere |
+| {start} | The first date of the Records block's date range | Anywhere (see note) |
+| {end} | The last date of the date range | Anywhere (see note) |
+| {row} | The number of the current record (1, 2, 3...) | Only inside a Records block |
+| {rows} | How many records there are | Only inside a Records block |
+| {name} | The value of a parameter you declared | Anywhere |
+
+
+{row} and {rows} count the records *after* sorting and filtering. Inside a nested Records block they count the records **under the current outer record** and start again at 1 for each one.
+
+**Note on {start} and {end} outside a Records block.** Inside a Records block they show that block's real range. Outside one they currently show a *sample* range (the start of this month to the end of the month three months on). This will change.
+
+### Examples
+
+| **Type this** | **Result** |
+| --- | --- |
+| Printed on {today} | Printed on 24 November 2026 |
+| Heading inside Records: Talks from {start} to {end} | Talks from 2 November 2026 to 28 December 2026 |
+| Field **Before** {row}.&nbsp; | &#49;. 2. 3. ... in front of each record |
+| Field **Before** {row} of {rows}:&nbsp; | &#49; of 4: 2 of 4: ... |
+
+
+### Showing curly brackets
+
+To show a real { or }, type it twice: {{ shows { and }} shows }. So {{today}} shows the word {today}.
+
+### When a placeholder is not recognised
+
+A placeholder the builder does not know (a typing mistake, or a parameter that has since been deleted), or {row} / {rows} used outside a Records block, is **left as typed** so you can see and fix it.
+
+The placeholder names are always English ({today}, not a translation), in every language.
+
+## Parameters
+
+A parameter is a question the report asks. You declare them on the **Report** row: open it and click **Parameters...**. You can have up to **8** parameters.
+
+For each parameter you set:
+
+| **Setting** | **Meaning** |
+| --- | --- |
+| **Name** | The word used in {name}. Letters, digits and \_, starting with a letter, and unique. today, start, end, row and rows are reserved. |
+| **Label** | The question shown to the person running the report |
+| **Type** | Text, Number (whole numbers), Date, Yes / No, or Choice (a list you type, one item per line) |
+| **Default** | The starting answer. A Date can default to **Today**. |
+
+
+The **order** of the list is the order the questions are asked. Use **Add**, **Remove**, **Move Up** and **Move Down**.
+
+You can use a parameter's value in text with {name}: a Date appears in MSA's date format, Yes / No as Yes or No.
+
+### Answering the questions
+
+In the Report Builder, **View \> Parameter Values...** opens a small window that asks the questions (the item is greyed out when the report has no parameters). Click OK and the preview is made again with your answers. The answers are remembered for next time, except a Date whose default is Today, which always starts at today.
+
+The preview refreshes by itself as you edit; it does not stop to ask. It uses the last answers (or the defaults).
+
+### Not built yet
+
+The first version lets you use a parameter in text. Two more uses come next:
+
+* as a **filter value** (for example "Chairman contains {brother}"), and
+* as the **start and end** of a Records date range.
+
+An *empty* parameter will then mean "no limit": a filter that refers to an empty parameter is skipped, and an empty date end is left open. So a Choice left blank means "everyone".
+
+Running a builder report from the meeting editors, with the questions shown beside the report, is planned for later.
+
+## Navigation
+
+* Parent topic: [Report Builder](<report-builder>)
+* Previous topic: [Blocks](<report-builder-blocks>)
+* Next topic: [Records](<report-builder-records>)

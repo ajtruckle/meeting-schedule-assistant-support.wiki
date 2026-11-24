@@ -48,4 +48,4 @@ See [Common Features](<msa-editors-common-features>) for information that applie
 
 * Parent topic: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
 * Previous topic: [Menu Bar](<msa-menu-bar>)
-* Next topic: [Revision History](<msa-revision-history>)
+* Next topic: [Report Builder](<report-builder>)

@@ -66,5 +66,5 @@
 ## Navigation
 
 * Parent topic: [Meeting Schedule Assistant](<MeetingScheduleAssistant>)
-* Previous topic: [Editors](<msa-editors>)
+* Previous topic: [Report Builder](<report-builder>)
 * Next topic: [Contacting Me](<contact-form>)

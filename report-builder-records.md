@@ -1,0 +1,116 @@
+# Records
+
+# Records, sorting and filtering
+
+A **Records** block chooses *which information* the report uses, then repeats the blocks inside it **once for every record**. Think of it as "for each week in this period, do this". The Records editor has these parts.
+
+## Source
+
+Choose where the information comes from:
+
+* **Midweek meetings**: one record for each week (the whole meeting: chairman, talks, students, prayers and so on).
+* **Weekend meetings**: one record for each week with a weekend meeting (chairman, speaker, talk, Watchtower Study and so on).
+* **Away talks**: one record for each talk given away (speaker from the congregation, time, congregation visited).
+
+The fields you can use are listed in [Sources and Fields](<report-builder-sources-and-field>).
+
+If you change the source of a block that already uses fields the new source does not have (columns, fields, filters, sort orders), you are told which will be removed and can say Yes or No.
+
+## Date range
+
+Which weeks to include. Choose one:
+
+| **Choice** | **Meaning** |
+| --- | --- |
+| **All dates** | Every week MSA has |
+| **Last N months** | The N months up to this week |
+| **Next N months** | N months starting this week |
+| **From ... to ...** | Two fixed dates you pick |
+| **Period** | This / last / next **service year** (1 September to 31 August) or this / last / next calendar **year** |
+| **From year ... for N years** | N calendar years starting with the year you enter |
+
+
+"Last", "next" and "Period" are worked out from today's date every time the report runs, so a saved report never goes out of date. A start date is moved back to the Monday of its week.
+
+## Sort
+
+A list of fields and a direction (**ascending** or **descending**). The first row is the main sort; later rows break ties. Use **Add**, **Remove**, **Move Up** and **Move Down** to build the list. With no sort rows, records come in the order MSA reads them (normally by date).
+
+## Filter
+
+Filters keep only the records you want. The Filter tab is a list of **conditions**. Each condition has a **Field**, a **Test** and a **Value**.
+
+Add conditions with **Add**; every row after the first starts with **and** or **or**:
+
+* **and**: both conditions must be true,
+* **or**: either may be true.
+
+**and** is stronger than **or**. Read the list like a sentence, where each **or** starts a new set of "and" conditions. For example:
+
+Chairman contains Smith
+
+or&nbsp; Opening prayer contains Smith
+
+shows weeks where Smith is chairman or gives the opening prayer. And
+
+Week \>= (a start date)
+
+and Chairman = (empty)
+
+shows weeks from that date that have no chairman.
+
+### Tests
+
+The tests offered depend on the kind of field:
+
+| **Field kind** | **Tests** |
+| --- | --- |
+| Text (names, themes...) | equals, does not equal, contains, does not contain, starts with, ends with |
+| Number (talk number) | \= \!= \< \<= \> \>= |
+| Date (Week, Meeting date) | the same symbols, with a date picker for the value |
+| Time (Meeting time) | the same symbols, with a time picker |
+| Yes / No (Confirmed, Symposium) | equals Yes or No |
+
+
+Matching of text is not case sensitive. A name field can hold several names ("Smith, John, Jones, Peter" for a part with two helpers), so **contains** is usually the test you want when looking for a person.
+
+### Empty and not empty
+
+To find records where a field is empty, use **equals** (or =) and leave the value empty. To find records where it has a value, use **does not equal** (or \!=) and leave the value empty. For dates and times, untick the picker's box to leave it empty.
+
+### Using a parameter as the value
+
+A filter's value can be a **parameter**, so the person running the report chooses the name. That feature arrives with the parameters update (see [Parameters and placeholders](<report-builder-parameters>)).
+
+## Records inside Records (nested)
+
+A Records block can be put **inside another Records block**. For every outer record the inner block shows only the records that **match** it. The commonest use is **Weekend meetings** (outer) with **Away talks** (inner): each week shows its own away talks.
+
+The editor of an inner Records block has a **Link** group:
+
+* **Outer record field**: a field of the outer source (for example Week),
+* **This record field**: a field of this block's source (for example Week).
+
+Records are shown where the two values are equal. The suggested link is **Week = Week**. Choose **(Not linked)** to show *all* of the inner block's records under every outer record.
+
+Good to know:
+
+* With a link set, the inner block's own **Date range** is greyed out: it follows the outer block. Its Sort and Filter still apply.
+* If the outer record has no matching inner records, the inner block shows its "no rows" message, for that week only.
+* Fields inside the inner block read the **inner** source. Fields of the outer record cannot be used inside the inner block.
+
+## What goes inside a Records block
+
+Anything that shows data: **Table**, **Field**, **Paragraph**, **Columns**, **Group**, and also **Heading**, **Text** and **Separator** (repeated for every record, which is handy for a line between records). Placeholders such as {row} can be used inside a Records block (see [Parameters and placeholders](<report-builder-parameters>)).
+
+If there are no records, the block shows a "No rows" message instead.
+
+## Appearance tab
+
+The Records block has an **Appearance** tab. Settings here (font, colours and so on) apply to everything inside the block unless a block inside changes them. See [Appearance](<report-builder-appearance>).
+
+## Navigation
+
+* Parent topic: [Report Builder](<report-builder>)
+* Previous topic: [Parameters](<report-builder-parameters>)
+* Next topic: [Sources and Fields](<report-builder-sources-and-field>)

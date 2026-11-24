@@ -25,7 +25,7 @@ The menu includes:
 (*link:* [https://www.publictalksoftware.co.uk/public-talks/](<https://www.publictalksoftware.co.uk/public-talks/>))
 * **Visits Rota** — a simple application for managing visits to the elderly, infirm, and those needing shepherding\
 (*link:* [https://www.publictalksoftware.co.uk/visits-rota/](<https://www.publictalksoftware.co.uk/visits-rota/>))
-* **Stopwatch** — Opens the built‑in Stopwatch, a stopwatch and countdown timer for timing meeting parts.
+* **Stopwatch** — Opens the built‑in [Stopwatch](<msa-tools-menu#STOPWATCH>), a stopwatch and countdown timer for timing meeting parts.
 * **More Tools** — Additional utilities, such as Center Cursor on Screen, which helps audio‑visual teams find the mouse pointer across multiple monitors.
 
 These tools work alongside Meeting Schedule Assistant to support a wider range of congregation scheduling needs.
