@@ -2,9 +2,9 @@
 
 # Sources and fields
 
-A **source** is a kind of record: a week of the midweek meeting, a weekend meeting, or an away talk. A **field** is one piece of information in a record. Fields are used in [Table](<report-builder-blocks#\_Table>) columns, [Field](<report-builder-blocks#\_Field>) blocks, and in [sort orders and filters](<report-builder-records>). The names below are as they appear in the builder's lists.
+A **source** is a kind of record: a week of the midweek meeting, a weekend meeting, an away talk, a congregation, a publisher and so on. A **field** is one piece of information in a record. Fields are used in [Table](<report-builder-blocks#\_Table>) columns, [Field](<report-builder-blocks#\_Field>) blocks, and in [sort orders and filters](<report-builder-records>). The names below are as they appear in the builder's lists.
 
-Dates are shown in MSA's date format (or your own, with **Use Custom Date**). Times follow the 12 / 24 hour setting in the meeting editor's Date and Time settings.
+Dates are shown in MSA's date format (or your own, with **Use Custom Date**). Times follow the 12 / 24 hour setting in the meeting editor's Date and Time settings. Day names (for example a meeting day) are shown in your Windows language.
 
 ## Midweek meetings
 
@@ -77,10 +77,180 @@ One record per talk given away (talks that MSA's speakers give in other congrega
 
 A standalone **Away talks** Records block lists every away talk, including those of weeks where there is no weekend meeting. When the block is inside a Weekend meetings block (see [nested Records](<report-builder-records#\_Records,\_sorting\_and\_filtering>)) you see only the talks of that week.
 
+## Public talks
+
+One record for each talk in the public talks list. The titles come from the public talks file for MSA's language; if there is none for that language, the English titles are used.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Talk number, Talk theme |  |
+| Category |  |
+| Outline date | The date of the outline (a date) |
+| Media |  |
+| Excluded | Yes / No |
+| Excluded from | The date the exclusion applies from (a date) |
+| Note |  |
+| Times heard | How many times the talk has been given |
+| Last heard | The date the talk was last given (a date) |
+| Next booked | The date of the next booking (a date) |
+
+
+## Congregations
+
+One record for each congregation.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Name |  |
+| Local | Yes / No: your own congregation |
+| Talk coordinator |  |
+| Midweek day, Midweek time |  |
+| Weekend day, Weekend time |  |
+| Last invited | The date a speaker was last invited (a date) |
+| Map link, Meeting link |  |
+| Notes |  |
+| Memo 1 to Memo 5 | The memo fields of the congregation |
+
+
+## Speakers
+
+One record for each visiting speaker.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Congregation, Speaker |  |
+| Speaker key | The speaker and congregation together ("Speaker / Congregation"); used to link to Speaker talks |
+| Ministerial servant | Yes / No |
+| Not available | Yes / No |
+| Speaker link |  |
+| Notes |  |
+| Memo 1 to Memo 5 |  |
+| Talk count | How many talks the speaker gives |
+| Talks | The talk numbers, joined with commas |
+
+
+## Speaker talks
+
+One record for each talk that a speaker can give.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Congregation, Speaker, Speaker key | As for Speakers |
+| Talk number, Talk theme |  |
+| Favourite | Yes / No |
+
+
+## Meeting attendance
+
+One record for each attendance entry of **your own congregation**. Other congregations are not included.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Week, Meeting date | Dates |
+| Meeting type | Midweek or weekend |
+| In person, Online |  |
+| Total |  |
+
+
+## Attendance by month
+
+One record for each month, with the average attendance. The averages can have decimals, so they are text and can't be used in number filters.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Year, Month |  |
+| Midweek average, Weekend average |  |
+
+
+## Publishers
+
+One record for each publisher.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Name |  |
+| Gender | Male or Female |
+| Appointed |  |
+| Serving |  |
+| Group | The field service group name (empty if the publisher has no group) |
+| Group overseer, Group assistant | Yes / No |
+| Available midweek, Available weekend | Yes / No |
+| Foreign language group | Yes / No |
+| Notes |  |
+
+
+Each role a publisher can be given is a Yes / No field starting with **Can**, so they do not clash with the role fields of the meetings. For example **Can chairman**, **Can prayer**, **Can host**, **Can co-host**, **Can Zoom attendant**, **Can interpreter**, **Can sound**, **Can microphones**, **Can attendant**, **Can platform attendant**, **Can student Bible reading**, **Can student talk**, **Can assistant**, **Can OCLM treasures**, **Can OCLM gems**, **Can OCLM living**, **Can conductor CBS**, **Can reader CBS**, **Can aux class counsellor**, **Can weekend chairman**, **Can weekend prayer**, **Can Watchtower conductor**, **Can Watchtower reader**, **Can Bible verses reader** and **Can demonstrations**. Use them in a filter such as *Can chairman equals Yes* to list the brothers who can chair.
+
+## Field service groups
+
+One record for each field service group.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Name |  |
+| Overseer, Assistant |  |
+| Members | The publishers in the group, joined with commas |
+
+
+## Field ministry meetings
+
+One record for each field ministry meeting arrangement.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Day |  |
+| Arrangement |  |
+| Meet time | Time (a time) |
+| Conductor |  |
+| Location, Map link |  |
+
+
+## Special events
+
+One record for each special event.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Week, Event date | Dates |
+| Event, Location |  |
+| Start time, End time | Times |
+| All day, Weekend event | Yes / No |
+| Speaker, Theme |  |
+| Opening song, Closing song | Song numbers (and the titles in the Title fields) |
+| Video, Audio, Zoom | Yes / No |
+| Chairman, Opening prayer, Closing prayer, Bread prayer, Wine prayer |  |
+| Image path, Image width percent | The name of the image file; the picture itself is not included |
+| Text before image, Text after image |  |
+| Reminder set | Yes / No |
+
+
+## Reminders
+
+One record for each reminder.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Week | The Monday of the week (a date) |
+| Reminder | The reminder text |
+
+
+## Backup log
+
+One record for each backup MSA has made.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Week | The Monday of the week of the backup (a date) |
+| Backup date, Backup time | Date and time |
+| Type, Mode |  |
+| Path | Where the backup was saved |
+
+
 ## Which fields a source cannot show
 
 * Only what is in the tables above is available. Information MSA does not store per week (for example song titles) is not available; song fields show numbers.
 * Special event weeks, weeks with no meeting and circuit overseer visits are listed like any other week and are not flagged.
+* Not yet available: a publisher's dates not available, default exclusions and custom assignments, a speaker's dates not available, a congregation's meeting time changes, and the special event type.
 
 If a field you need is missing, tell the developer. New fields are added to the sources over time.
 

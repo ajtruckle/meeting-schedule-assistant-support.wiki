@@ -11,6 +11,18 @@ Choose where the information comes from:
 * **Midweek meetings**: one record for each week (the whole meeting: chairman, talks, students, prayers and so on).
 * **Weekend meetings**: one record for each week with a weekend meeting (chairman, speaker, talk, Watchtower Study and so on).
 * **Away talks**: one record for each talk given away (speaker from the congregation, time, congregation visited).
+* **Public talks**: one record for each talk in the public talks list, with how often it has been heard.
+* **Congregations**: one record for each congregation.
+* **Speakers**: one record for each visiting speaker.
+* **Speaker talks**: one record for each talk a speaker can give.
+* **Meeting attendance**: one record for each meeting attendance entry of your own congregation.
+* **Attendance by month**: one record for each month, with the average attendance.
+* **Publishers**: one record for each publisher.
+* **Field service groups**: one record for each field service group.
+* **Field ministry meetings**: one record for each field ministry meeting arrangement.
+* **Special events**: one record for each special event.
+* **Reminders**: one record for each reminder.
+* **Backup log**: one record for each backup MSA has made.
 
 The fields you can use are listed in [Sources and Fields](<report-builder-sources-and-field>).
 
@@ -33,11 +45,15 @@ Which weeks to include. Choose one:
 
 "Last", "next" and "Period" are worked out from today's date every time the report runs, so a saved report never goes out of date. A start date is moved back to the Monday of its week.
 
+The date range only applies to sources whose records belong to a week: **Midweek meetings**, **Weekend meetings**, **Away talks**, **Meeting attendance**, **Special events**, **Reminders** and **Backup log**. The other sources (Public talks, Congregations, Speakers, Speaker talks, Attendance by month, Publishers, Field service groups and Field ministry meetings) always list every record and ignore the date range.
+
 With **Parameters**, the person running the report chooses the dates (see [Parameters and placeholders](<report-builder-parameters>)). If both are blank, every week is used. Weeks before the From date or after the To date are left out. A Records block inside another one that is linked to it follows the outer block's range.
 
 ## Sort
 
 A list of fields and a direction (**ascending** or **descending**). The first row is the main sort; later rows break ties. Use **Add**, **Remove**, **Move Up** and **Move Down** to build the list. With no sort rows, records come in the order MSA reads them (normally by date).
+
+Number fields (such as Talk number) sort by their value, so talk 20 comes before talk 100. Date and Time fields sort by date and time. Text fields sort alphabetically, ignoring capital letters. Empty values come first when ascending.
 
 ## Filter
 
@@ -72,7 +88,7 @@ The tests offered depend on the kind of field:
 | Number (talk number) | \= \!= \< \<= \> \>= |
 | Date (Week, Meeting date) | the same symbols, with a date picker for the value |
 | Time (Meeting time) | the same symbols, with a time picker |
-| Yes / No (Confirmed, Symposium) | equals Yes or No |
+| Yes / No (Confirmed, Symposium, Local, Serving, Can chairman...) | equals Yes or No |
 
 
 Matching of text is not case sensitive. A name field can hold several names ("Smith, John, Jones, Peter" for a part with two helpers), so **contains** is usually the test you want when looking for a person.
@@ -87,12 +103,20 @@ A filter's value can be a **parameter**, so the person running the report choose
 
 ## Records inside Records (nested)
 
-A Records block can be put **inside another Records block**. For every outer record the inner block shows only the records that **match** it. The commonest use is **Weekend meetings** (outer) with **Away talks** (inner): each week shows its own away talks.
+A Records block can be put **inside another Records block**. For every outer record the inner block shows only the records that **match** it. The commonest use is **Weekend meetings** (outer) with **Away talks** (inner): each week shows its own away talks. Other useful pairs:
 
 The editor of an inner Records block has a **Link** group:
 
 * **Outer record field**: a field of the outer source (for example Week),
 * **This record field**: a field of this block's source (for example Week).
+
+| **Outer source** | **Inner source** | **Link (outer = inner)** |
+| --- | --- | --- |
+| Congregations | Speakers | Name = Congregation |
+| Speakers | Speaker talks | Speaker key = Speaker key |
+| Public talks | Speaker talks | Talk number = Talk number |
+| Field service groups | Publishers | Name = Group |
+
 
 Records are shown where the two values are equal. The suggested link is **Week = Week**. Choose **(Not linked)** to show *all* of the inner block's records under every outer record.
 
