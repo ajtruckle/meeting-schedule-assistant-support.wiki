@@ -10,6 +10,7 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 | [Heading](<report-builder-blocks#heading>) | A title (three levels) | No |
 | [Text](<report-builder-blocks#text>) | A line or paragraph of your own text, today's date, or the date range | No |
 | [Separator](<report-builder-blocks#separator>) | A horizontal line | No |
+| [Image](<report-builder-blocks#\_Image>) | A picture from a file or a web address | No |
 | [Records](<report-builder-blocks#records>) | Chooses which information is used and repeats its blocks for each record | Yes |
 | [Table](<report-builder-blocks#table>) | A ready-made table of the records | No (goes inside Records) |
 | [Field](<report-builder-blocks#field>) | One value from the current record | No (goes inside Records) |
@@ -18,18 +19,22 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 | [Group](<report-builder-blocks#group>) | Gathers blocks so they share one look | Yes |
 | [If](<report-builder-blocks#\_If\_and\_else>) | Shows its blocks only when a test passes (first or last record, odd or even, or a condition) | Yes |
 | [Else](<report-builder-blocks#\_If\_and\_else>) | Shows its blocks when the If before it did not pass | Yes (only inside an If) |
+| [Comment](<report-builder-blocks#\_Comment>) | A note to yourself about the report; it prints nothing | No |
 
 
 ## Where each block can go
 
 * **Field** and **Table** only make sense for a record, so they can only go inside a **Records** block (directly, or inside a Paragraph, Columns or Group that is inside Records). **Table** must sit directly inside Records.
-* A **Paragraph** holds only Text and Field blocks.
+
+- A **Paragraph** holds only Text and Field blocks, so an **Image** cannot go inside one.
+
 * **Columns** holds only **Column** blocks. A Column cannot hold a Table.
 * A **Group** can hold anything except a Table or a Column.
 * Blocks can be nested only a limited number of levels deep. If you try to go deeper you get a message.
 
 - An **If** can go anywhere a Group can. A **Table** or **Column** cannot go inside an If or an Else.
 - An **Else** can only go inside an If, and an If can have only one. The Else is always the last block in its If.
+- A Comment can go anywhere except inside a Paragraph.
 
 When a choice is not allowed at the selected place it is greyed out in the Add menu.
 
@@ -61,6 +66,20 @@ Use {today} inside ordinary text when you want the date in the middle of a sente
 ## Separator
 
 A horizontal line. Choose its **width** (% of the page), **thickness** (thin, medium, thick) and **line style** (solid, dashed, dotted, double). You can give the line and an optional background a colour for light and dark appearance. A colour left on **(Default)** uses the report's text colour.
+
+## Image
+
+Shows a picture. In the editor:
+
+* **File**: browse for the picture (PNG, JPG, GIF, BMP, SVG, WebP, AVIF or ICO). You can also type a web address. TIFF pictures cannot be shown.
+* **Alternative text**: a short description, shown if the picture cannot be loaded.
+* **Width (%)**: how much of the available space the picture uses, from 1 to 100. Leave it empty to show the picture at its actual size. A picture is never wider than the space it sits in.
+
+On the Appearance part of the editor you can set the **alignment** (left, centre or right), a **background colour** for light and dark appearance, and the spacing. The font settings have no effect on a picture.
+
+The report only links to the picture; it does not keep a copy. If you move, rename or delete the file, the picture no longer appears. Pictures are not included in MSA backups. A block with no file shows nothing.
+
+An Image can go inside Columns, Records, Group and If blocks.
 
 ## Records
 
@@ -139,6 +158,9 @@ To show something else when the test fails, select the If, click **Add inside** 
 In the blocks list an If shows its row test and the number of conditions (for example Not last · 2), and the Else sits at the same indent as its If.
 
 Example: Records, then a Field for the chairman, then an If with Row = **Not last** containing a Separator. This gives a line between records but none after the last.
+
+**Comment**\
+A Comment explains how your report works. It prints nothing and has no appearance settings. Type as many lines as you like. It shows in grey in the blocks list, and you can move, duplicate and delete it like any other block. To put one inside Columns, select the Columns block and choose Add inside.
 
 ## The Appearance tabs
 
