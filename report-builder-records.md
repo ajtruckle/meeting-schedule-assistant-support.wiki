@@ -7,6 +7,8 @@ A **Records** block chooses *which information* the report uses, then repeats th
 Choose where the information comes from:
 
 * **Midweek meetings**: one record for each week (the whole meeting: chairman, talks, students, prayers and so on).
+* **Midweek parts**: one record for each programme item that is not a student item (songs, comments, talks, Living as Christians parts, Congregation Bible Study).
+* **Student items**: one record for each Bible reading, student item, discussion with video and What Would You Say? item, per class.
 * **Weekend meetings**: one record for each week with a weekend meeting (chairman, speaker, talk, Watchtower Study and so on).
 * **Away talks**: one record for each talk given away (speaker from the congregation, time, congregation visited).
 * **Public talks**: one record for each talk in the public talks list, with how often it has been heard.

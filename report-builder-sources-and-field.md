@@ -31,6 +31,48 @@ One record per week. Every role is a field, in the order of the meeting:
 
 If a role is filled by more than one person (for example several students), the names are shown together, separated by commas.
 
+## Midweek parts
+
+One record for each item of the midweek programme that is not a student item, in meeting order.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Week | The Monday of the week (a date) |
+| Meeting date | The date of the meeting (a date) |
+| Section | &#49; opening, 2 Treasures, 4 Living as Christians, 5 closing |
+| Number | The item number, as in the built-in reports |
+| Assignment | song\_open, opening\_comments, treasure1, treasure2, song\_middle, living1, living2, living2b, living3, cbs, closing\_comments or song\_close. Use it in filters and If blocks |
+| Name | The brother. For the opening and closing songs, the one giving the prayer; for comments, the chairman |
+| Reader | Congregation Bible Study only |
+| Theme | The part's theme, the song title or custom song text, or the comments label |
+| Method |  |
+| Song | The song number |
+| Minutes, Start Time, End Time |  |
+
+
+## Student items
+
+One record for each item in each class: the Bible reading, the student items, the discussion with video items and What Would You Say?. Records come in meeting order.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Week | The Monday of the week (a date) |
+| Meeting date | The date of the meeting (a date) |
+| Item key | The same for every class of one item, so a nested Records block can be linked by it |
+| Item kind | reading, student, discussion or wwys. Use it in filters and If blocks |
+| Number | The item number, as in the built-in reports |
+| Class | &#48; main hall, 1 or 2 for the auxiliary classes |
+| Type | The type of student item (empty for discussion and What Would You Say?) |
+| Talk | Yes for a student item that is a talk |
+| Theme | Discussion and What Would You Say? only |
+| Material |  |
+| Student | The student. For discussion and What Would You Say?, the brother taking the item |
+| Assistant | Student items only |
+| Study point, Lesson, Study point reference | Bible reading and student items only |
+| Prompt 1, Prompt 2, Prompt 3 | What Would You Say? only, for the prompts that are ticked |
+| Minutes, Start time, End time |  |
+
+
 ## Weekend meetings
 
 One record per week that has a weekend meeting.
@@ -55,6 +97,9 @@ One record per week that has a weekend meeting.
 | Opening song, Middle song, Closing song | The song numbers |
 | Miscellaneous |  |
 | Away speakers | The names of the speakers going away that week, joined with commas |
+| No meeting, Locked, Special event | Yes / No |
+| Circuit Visit, Circuit visit (group) | Yes / No |
+| Circuit overseer | The circuit overseer's name |
 
 
 Private notes are not available to reports.
@@ -246,8 +291,7 @@ One record for each backup MSA has made.
 
 ## Which fields a source cannot show
 
-* Only what is in the tables above is available. Information MSA does not store per week (for example song titles) is not available; song fields show numbers.
-* Special event weeks, weeks with no meeting and circuit overseer visits are listed like any other week and are not flagged.
+* Only what is in the tables above is available. Information MSA does not store per week is not available; song fields show numbers.
 * Not yet available: a publisher's dates not available, default exclusions and custom assignments, a speaker's dates not available, a congregation's meeting time changes, and the special event type.
 
 If a field you need is missing, tell the developer. New fields are added to the sources over time.

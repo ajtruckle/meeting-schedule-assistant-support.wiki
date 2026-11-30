@@ -72,11 +72,6 @@ Thank you for testing. This page lists things worth trying and what to tell the 
 * Paper size is set in PDF settings, not on the Report row.
 * Placeholder names are English.
 
-## What is coming
-
-* Running a report from other editors (with the parameter questions beside the report).
-* More fields (for example the individual students and assistants of each part).
-
 ## What to tell the developer
 
 For anything that looks wrong, please send:
