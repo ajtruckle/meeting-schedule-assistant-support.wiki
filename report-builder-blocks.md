@@ -1,7 +1,5 @@
 # Blocks
 
-# Blocks
-
 A report is a list of blocks, shown from top to bottom. Add blocks with **Add after** / **Add inside** (see [The Report Builder window](<report-builder-window>)). Double-click a block, or press Enter, to open its editor. Every editor has the same **OK / Cancel** buttons; Cancel on a block you have just added removes it again.
 
 | **Block** | **Use it for** | **Can hold other blocks?** |
@@ -21,6 +19,10 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 | [Else](<report-builder-blocks#\_If\_and\_else>) | Shows its blocks when the If before it did not pass | Yes (only inside an If) |
 | [Comment](<report-builder-blocks#\_Comment>) | A note to yourself about the report; it prints nothing | No |
 
+
+**Undo and redo:** Press Ctrl+Z to undo a change to the report and Ctrl+Y to redo it. Both are also on the Edit menu and on the right-click menu. Up to 50 changes are kept until you open another report or close this one.
+
+**Cut, copy and paste:** Select a block (or Shift+click to select several), then use Ctrl+X or Ctrl+C. Ctrl+A selects all the blocks. The blocks inside a selected block are shaded to show that they are included. Ctrl+V pastes after the selected block, and Ctrl+Shift+V pastes inside it. You can also paste into another report. Blocks can only be pasted where they are allowed. If they use fields that are not available there, you are asked before those items are removed.
 
 ## Where each block can go
 
@@ -42,10 +44,11 @@ When a choice is not allowed at the selected place it is greyed out in the Add m
 
 The first row of the blocks list. It cannot be moved, removed or copied. Open it to set the look of the **whole** report.
 
-* **Page**: Portrait or Landscape, and the page margin in millimetres (0 to 50).
-* **Table**: three switches for every table in the report: **Striped rows**, **Compact** (tighter rows), **Borders**.
-* **Appearance**: the report's font, size, bold / italic / underline, alignment, line spacing and colours. Every block starts from these and can override them. See [Appearance ](<report-builder-appearance>).
-* **Parameters...**: questions the report asks when it is run. See [Parameters and placeholders](<report-builder-parameters>).
+* **Page**: paper size (A4 or Letter), Portrait or Landscape, and the top, bottom, left and right margins in millimetres (0 to 50). A sketch shows the page. A new report starts with the values in PDF settings.
+
+- **Table**: three switches for every table in the report: **Striped rows**, **Compact** (tighter rows), **Borders**.
+- **Appearance**: the report's font, size, bold / italic / underline, alignment, line spacing and colours. Every block starts from these and can override them. See [Appearance ](<report-builder-appearance>).
+- **Parameters...**: questions the report asks when it is run. See [Parameters and placeholders](<report-builder-parameters>).
 
 The row's grey summary shows the font and size (and, when there are parameters, the number of them, for example {2}).
 
@@ -69,15 +72,20 @@ A horizontal line. Choose its **width** (% of the page), **thickness** (thin, me
 
 ## Image
 
-Shows a picture. In the editor:
+Shows a picture: either one fixed picture, or a different one for each record. In the editor:
 
 * **File**: browse for the picture (PNG, JPG, GIF, BMP, SVG, WebP, AVIF or ICO). You can also type a web address. TIFF pictures cannot be shown.
+* **Field**: available when the Image is inside a Records block. Choose the field that holds each record's picture, such as the image of a special event. A record without a picture shows nothing.
 * **Alternative text**: a short description, shown if the picture cannot be loaded.
 * **Width (%)**: how much of the available space the picture uses, from 1 to 100. Leave it empty to show the picture at its actual size. A picture is never wider than the space it sits in.
+* **Width field**: used with **Field**. Takes the width from each record, such as the image width of a special event. If a record has no width, **Width (%)** is used. Choose **(Default)** to use **Width (%)** for every record.
+* **Alignment**: left, centre or right.
 
-On the Appearance part of the editor you can set the **alignment** (left, centre or right), a **background colour** for light and dark appearance, and the spacing. The font settings have no effect on a picture.
+The **Preview** shows the picture with your width, alignment and background settings. With **Field**, it shows the first record that has a picture. SVG pictures and web addresses cannot be previewed, but they still appear in the report.
 
-The report only links to the picture; it does not keep a copy. If you move, rename or delete the file, the picture no longer appears. Pictures are not included in MSA backups. A block with no file shows nothing.
+On the **Colours** tab you can set a **background colour** for light and dark appearance. On the **Layout** tab you can set the space above and below, and page breaks.
+
+The report only links to the picture; it does not keep a copy. If you move, rename or delete the file, the picture no longer appears. Pictures are not included in MSA backups. A block with no file or field shows nothing.
 
 An Image can go inside Columns, Records, Group and If blocks.
 
@@ -135,6 +143,8 @@ Inside a Records block a Paragraph is repeated for each record, so it is the usu
 A **Columns** block lays out its **Column** blocks side by side, like columns in a magazine. When you add a Columns block it starts with two columns. In its editor, **Number of columns** (1 to 6) adds or removes columns; you are asked first if a column you are removing has blocks in it.
 
 Each **Column** has a **Width (%)** (0 or empty means the columns share the remaining space equally) and can hold other blocks: Heading, Text, Field, Paragraph, Records, Group and so on. The widths of all columns should add up to 100 or less.
+
+Tick **Grid lines** to draw a box round the columns with a line between them. The thickness, colours and padding come from the Columns block's Border page; its Sides ticks are not used. Without grid lines, you can give each Column its own border.
 
 Example: a line of away talks in aligned columns for date, time, speaker, congregation and theme.
 

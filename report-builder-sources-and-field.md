@@ -1,7 +1,5 @@
 # Sources and Fields
 
-# Sources and fields
-
 A **source** is a kind of record: a week of the midweek meeting, a weekend meeting, an away talk, a congregation, a publisher and so on. A **field** is one piece of information in a record. Fields are used in [Table](<report-builder-blocks#\_Table>) columns, [Field](<report-builder-blocks#\_Field>) blocks, and in [sort orders and filters](<report-builder-records>). The names below are as they appear in the builder's lists.
 
 Dates are shown in MSA's date format (or your own, with **Use Custom Date**). Times follow the 12 / 24 hour setting in the meeting editor's Date and Time settings. Day names (for example a meeting day) are shown in your Windows language.

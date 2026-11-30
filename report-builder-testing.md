@@ -1,7 +1,5 @@
 # Testing
 
-# Testing notes and what is coming
-
 Thank you for testing. This page lists things worth trying and what to tell the developer.
 
 ## Before you start

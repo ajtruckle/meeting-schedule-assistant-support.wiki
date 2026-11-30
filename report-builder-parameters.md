@@ -1,7 +1,5 @@
 # Parameters
 
-# Parameters and placeholders
-
 **Placeholders** put changing values into your text: today's date, the number of the current record, or an answer to a question the report asks. **Parameters** are those questions.
 
 ## Placeholders

@@ -1,7 +1,5 @@
 # Window
 
-# The Report Builder window
-
 The window has two sides. The left side holds the list of saved reports and the list of blocks in the open report. The right side shows the result in three tabs: **Preview**, **XSL** and **CSS**. **View \> Swap Sides** puts the lists on the other side. You can drag the splitter bars to change the sizes.
 
 ## Saved Reports
@@ -23,6 +21,8 @@ A list of your saved reports with a toolbar above it.
 
 
 If you try to leave a report with unsaved changes you are asked whether to save them.
+
+**Large toolbar** – the toolbar across the top of the window gives quick access to the report commands, Undo, Redo, Cut, Copy and Paste, the block commands and Parameters. Hover over a button to see its name. If the window is narrow, the buttons wrap onto another row. To show
 
 ## Blocks
 

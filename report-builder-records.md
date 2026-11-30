@@ -1,7 +1,5 @@
 # Records
 
-# Records, sorting and filtering
-
 A **Records** block chooses *which information* the report uses, then repeats the blocks inside it **once for every record**. Think of it as "for each week in this period, do this". The Records editor has these parts.
 
 ## Source

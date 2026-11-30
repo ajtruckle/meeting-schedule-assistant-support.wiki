@@ -19,6 +19,16 @@ Every block can have its own look: font, size, style, alignment, colours and spa
 **Layout** page
 
 * **Line spacing**, **Space above**, **Space below**, and **Page break** before or after the block.
+* **Vertical alignment** – sets where the content sits when there is spare height: Top, Middle or Bottom. It is available for Columns, Column and Table blocks. A Column uses its Columns block's setting unless you choose its own. The default is Top.
+
+**Border** page (not on the Report row)
+
+* **Sides**: tick Top, Bottom, Left and Right for the lines you want.
+* **Thickness**: thin, medium or thick.
+* **Colour**, for light and for dark appearance. **(Default)** uses the report's normal line colour.
+* **Padding**: the space inside the block. With a border and (Default), there is a little padding so text does not touch the line.
+* To show two bordered blocks as one box with a single line between them, give the upper one a bottom line and **Space below** 0 pt, and the lower one a top line with no space above. This also works from one record to the next.
+* On an Image, the border goes round the picture. Tables ignore padding.
 
 The little preview shows the effect in light and dark appearance, including what the block inherits.
 
@@ -38,7 +48,7 @@ A block uses its own setting when it has one. Otherwise it uses the nearest cont
 
 **Passed down** (inherited): font, size, bold, italic, underline, alignment, line spacing, text colour.
 
-**Not passed down** (belong to the block's own box): background colour, banner, space above and below, page breaks. A container's background still shows behind its contents.
+**Not passed down** (belong to the block's own box): background colour, banner, space above and below, page breaks, border and padding. A container's background still shows behind its contents.
 
 Practical uses:
 
@@ -51,11 +61,12 @@ Practical uses:
 * Headings keep their own line height and weight unless you change them on the heading.
 * A heading's size is relative: Level 1 is 175 %, Level 2 140 % and Level 3 115 % of the inherited size.
 * Table cell alignment is chosen per column in the Table block.
-* Table style (striped, compact, borders), page orientation and margin are set on the Report row only.
+
+- Table style (striped, compact, borders), paper size, orientation and margins are set on the Report row only.
 
 ## Printing and PDF
 
-The Report row's orientation and margin are written into the report. Paper size and scale are still set separately, in **PDF settings** (right-click in the preview). Making the paper size part of the Report row is planned.
+The preview shows the report on a sheet the size of the page, with its margins. Printing and PDF export use the paper size, orientation and margins set on the Report row. Scale and background graphics are still set in **PDF settings** (right-click in the preview).
 
 ## Navigation
 
