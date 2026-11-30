@@ -63,7 +63,7 @@ Choose what to **Show**:
 * **Text**: your own words. The **{ }** button inserts placeholders such as {today}.
 * **Date range**: the report's date range, written out.
 * **Today**: today's date.
-* **Expression**: a value worked out by an [expressions](<report-builder-expressions>), for example Concat("Today is ", FormatDate({today}, "%A %#d %B")). Type it, or press **...** to open the Expression window. The **{ }** button is not used here. Switching to another kind and back keeps what you typed, until you close the editor.
+* **Expression**: a value worked out by an [expression](<report-builder-expressions>), for example Concat("Today is ", FormatDate({today}, "%A %#d %B")). Type it, or press **...** to open the Expression window. The **{ }** button is not used here. Switching to another kind and back keeps what you typed, until you close the editor.
 
 Use {today} inside ordinary text when you want the date in the middle of a sentence, for example Printed on {today}.
 
