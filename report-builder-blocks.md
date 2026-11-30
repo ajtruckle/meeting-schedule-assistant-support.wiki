@@ -63,6 +63,7 @@ Choose what to **Show**:
 * **Text**: your own words. The **{ }** button inserts placeholders such as {today}.
 * **Date range**: the report's date range, written out.
 * **Today**: today's date.
+* **Expression**: a value worked out by an [expressions](<report-builder-expressions>), for example Concat("Today is ", FormatDate({today}, "%A %#d %B")). Type it, or press **...** to open the Expression window. The **{ }** button is not used here. Switching to another kind and back keeps what you typed, until you close the editor.
 
 Use {today} inside ordinary text when you want the date in the middle of a sentence, for example Printed on {today}.
 
@@ -111,7 +112,8 @@ Use **Add**, **Remove**, **Move Up** and **Move Down** to build the list. **Add 
 
 One value from the current record, for example the chairman or the meeting date. Choose the **Name** (the field), and optionally:
 
-* **Before** and **After**: text shown before and after the value, for example Chairman: . They only appear when the field has a value. The **{ }** button inserts placeholders (it goes into whichever of the two boxes you used last).
+* **Expression**: tick it to show the result of an [expression](<report-builder-expressions>) instead of the field, for example Upper(chairman). Type it, or press **...** to open the Expression window. **Name** and **Use Custom Date** are greyed out while it is ticked (use **FormatDate** for a date). Ticked but left empty counts as not ticked.
+* **Before** and **After**: text shown before and after the value, for example Chairman: . They only appear when there is a value. The **{ }** button inserts placeholders (it goes into whichever of the two boxes you used last).
 * **Use Custom Date** (date fields only): choose how the date is written. Type a format such as %a, %b %d, or pick one from the list. The sample line shows the result.
 
 A Field is drawn as its own line. To put several values on one line, use a Paragraph.
@@ -161,7 +163,8 @@ An **If** shows the blocks inside it only when its test passes. Use it for thing
 The If editor has a **Row** list and a **Condition** tab. Both must pass.
 
 * **Row** (only when the If is inside a Records block): **Any**, **First**, **Last**, **Not first**, **Not last**, **Odd** or **Even**. The count is of the records after sorting and filtering, and inside a nested Records block it starts again for each outer record. Outside a Records block only **Any** is offered.
-* **Condition**: works like a Records filter, with a **Field**, a **Test** and a **Value**, joined by **and** / **or** (**and** is stronger). The Field list holds the fields of the surrounding Records block's source (not offered outside a Records block), the report's parameters shown as {name}, and {today}. A parameter is tested as its own type. As in Records filters, a condition that refers to an empty parameter is skipped and passes. A condition on a field the record does not have passes.
+* **Condition**: works like a Records filter, with a **Field**, a **Test** and a **Value**, joined by **and** / **or** (**and** is stronger). The Field list holds the fields of the surrounding Records block's source (not offered outside a Records block), the report's parameters shown as {name}, {today} and **Expression...**. A parameter is tested as its own type. As in Records filters, a condition that refers to an empty parameter is skipped and passes. A condition on a field the record does not have passes.
+* **Expression...**: tests what an [expression](<report-builder-expressions>) gives, for example Length(chairman) equals 0. Choosing it opens the Expression window; after **OK** the expression appears in the Field list, starting with =. The tests offered follow the result: number tests for a number, date tests for a date, otherwise text tests. To change it, choose **Expression...** again: the window opens with the row's expression. **Cancel** leaves the row as it was.
 
 To show something else when the test fails, select the If, click **Add inside** and choose **Else**. The Else holds its own blocks. It cannot be moved out of its If, cannot be duplicated, and always stays last. Duplicating an If copies its Else too.
 

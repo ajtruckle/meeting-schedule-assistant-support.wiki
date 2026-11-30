@@ -16,6 +16,7 @@ The Report Builder lets you design your own reports from the information in the 
 | --- | --- |
 | [The Report Builder window](<report-builder-window>) | The saved reports list, the blocks list, the toolbars, the Preview / XSL / CSS tabs, menus and keys |
 | [Blocks](<report-builder-blocks>) | Every block type: Report, Heading, Text, Paragraph, Field, Separator, Records, Table, Columns, Column and Group |
+| [Expressions](<report-builder-expressions>) | Working values out with functions such as Upper, Concat and FormatDate, and the Expression window |
 | [Records, sorting and filtering](<report-builder-records>) | Choosing the information: source, date range, nested records, sort order, filters with AND / OR |
 | [Sources and Fields](<report-builder-sources-and-field>) | The fields you can use from the meetings, public talks, congregations, speakers, attendance, publishers, field service groups, special events, reminders and the backup log |
 | [Appearance](<report-builder-appearance>) | Fonts, colours, light and dark, spacing, and how a look is inherited from the Report to its blocks |

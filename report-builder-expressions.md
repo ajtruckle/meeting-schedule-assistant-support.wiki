@@ -1,0 +1,83 @@
+# Expressions
+
+An **expression** works a value out when the report is made: a field, a parameter or a fixed text, changed by a **function** such as Upper or FormatDate. For example, Upper(chairman) shows the chairman's name in capitals.
+
+## Where you can use one
+
+| **Place** | **How** |
+| --- | --- |
+| [Field](<report-builder-blocks#\_Field>) block | Tick **Expression** |
+| [Text](<report-builder-blocks#\_Text>) block | Set **Show** to **Expression** |
+| [If](<report-builder-blocks#\_If\_and\_else>) condition | Choose **Expression...** in the **Field** list |
+
+
+In the blocks list a Field or Text with an expression shows **=** followed by the expression. Records filters and Table columns cannot use expressions.
+
+## The Expression window
+
+Press **...** beside the expression (in an If, choosing **Expression...** opens the window).
+
+* **Expression**: type here.
+* **Insert \> Value**: a field, a parameter, {today}, or (inside Records) {row} and {rows}. **Insert** puts it in at the cursor.
+* **Insert \> Function**: **Insert** puts the function in at the cursor. If you have selected some text, it becomes the function's first value.
+
+- **Help panel** (with the information icon): click anywhere inside a function, or on its name, to see how it is written, which value the cursor is in, what the function does and what that part gives. The value the cursor is in, or the function's name, is shown bold and underlined. With functions inside functions, the help is for the innermost one round the cursor. Choosing a function in the list shows its help too.
+
+* A warning sign and a message appear while something is wrong. **OK** is only accepted when the expression is right.
+* **Result**: what the expression gives for the **first record** of the source, using the parameters' starting values. {row} and {rows} therefore show 1 here. **(empty)** means there is nothing to show. The line is blank if the expression is not right yet, or there is no record to try it on.
+
+## How to write one
+
+* An expression is one value or one function. Functions can be put inside each other: Upper(Left(Speaker, 3)).
+* There are no signs such as + or \&. Use **Add**, **Subtract** and **Concat**.
+* **Fields** are typed as the Value list shows them (capital letters matter): Speaker, MeetingDate, chairman. They only work inside a Records block.
+* **Parameters** and built-in values go in curly brackets: {name}, {today}, {row}, {rows}.
+* **Fixed text** goes in double quotes: "Chairman: ". To show a double quote inside it, type it twice.
+* **Whole numbers** are typed as they are: 7, -1.
+* Values are separated by commas. Function names are always English; capital letters do not matter in them.
+* An expression can be up to 500 characters long, with functions up to 10 deep.
+
+## Functions
+
+| **Function** | **Gives** |
+| --- | --- |
+| Upper(text) | The text in upper case |
+| Lower(text) | The text in lower case |
+| Proper(text) | Each word with a capital first letter |
+| Trim(text) | The text without spaces at either end |
+| Left(text, count) | That many characters from the start |
+| Right(text, count) | That many characters from the end |
+| Replace(text, find, with) | The text with every occurrence of *find* changed to *with* (capital letters must match) |
+| Concat(value, value, ...) | &#50; to 10 values joined together |
+| IfEmpty(value, otherwise) | The value, or *otherwise* when the value is empty or only spaces |
+| Length(text) | The number of characters |
+| Add(number, number) | The two whole numbers added |
+| Subtract(number, number) | The first whole number less the second |
+| FormatDate(date, format) | The date written with date codes (see[ Custom date formats](<report-builder-blocks#\_Custom\_date\_formats>)) |
+| AddDays(date, days) | The date moved on by that many days (back with a minus) |
+| Date(year, month, day) | A date made from three numbers |
+
+
+## Dates
+
+A date on its own, including the result of **AddDays** or **Date**, appears as year-month-day (2026-11-30). Put **FormatDate** round it to choose how it is written.
+
+## When a result is empty
+
+A function that is given a value it cannot use (for example a word where a number or date is needed, or month 13) gives an **empty** result. The report is still made.
+
+## Examples
+
+| **Expression** | **Result** |
+| --- | --- |
+| IfEmpty(Upper(chairman), "(no chairman yet)") | The chairman in capitals, or the note when nobody is assigned |
+| Concat(FormatDate(MeetingDate, "%#d %B"), ": ", Speaker) | &#54; December: John Smith |
+| FormatDate(Date(Year, Month, 1), "%B %Y") | November 2026 (source Attendance by month) |
+
+
+The sample report **Sample - Expressions** shows more.
+
+## Navigation
+
+* Parent topic: [Report Builder](<report-builder>)
+* Previous topic: [Window](<report-builder-window>)

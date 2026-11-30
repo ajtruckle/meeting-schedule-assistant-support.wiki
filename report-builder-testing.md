@@ -4,8 +4,9 @@ Thank you for testing. This page lists things worth trying and what to tell the 
 
 ## Before you start
 
-* Use the two sample reports as a guide: **Sample - All Blocks** and **Sample - Home and Away Talks**. They are in your Saved Reports list. Open one, change things, and use **Save As** to keep your changes under another name. (If a sample is missing, use **Import** to load the .msarb file you were sent.)
-* If the **Preview** shows placeholders such as {today} as typed instead of the date, the program's report generator file is out of date. Ask the developer for the latest copy.
+* Use the three sample reports as a guide: **Sample - All Blocks**, **Sample - Expressions** and **Sample - Home and Away Talks**. They are in your Saved Reports list and are read only. Open one, change things, and use **Save As** to keep your changes under another name. (If a sample is missing, use **Import** to load the .msarb file you were sent.)
+
+- If the **Preview** shows placeholders such as {today} as typed instead of the date, the program's report generator file is out of date. Ask the developer for the latest copy.
 
 ## Things to try
 
@@ -53,6 +54,14 @@ Thank you for testing. This page lists things worth trying and what to tell the 
 * An If outside Records: Row offers only Any; Field offers only parameters and {today}.
 * Else: greyed in the Add menu except inside an If without one; cannot be dragged out of its If; Duplicate is greyed on it.
 * Hover a Group, a Records block, and an If with an Else: check the outline, light and dark.
+
+**Expressions**
+
+* Open **Sample - Expressions**; use **View \> Parameter Values...** and type another name.
+* A Field with **Expression** ticked, and a Text of the kind **Expression**. Try each function once.
+* In the Expression window, click inside functions placed inside each other, inside quoted text, and in a function you have not finished typing: check the **Help**.
+* Type mistakes (a missing bracket or quote, an unknown name): check the message.
+* An If condition with **Expression...**: a number result offers number tests. Open the If and press OK: the condition stays. **Cancel** in the Expression window changes nothing.
 
 ## Known limits (not bugs)
 

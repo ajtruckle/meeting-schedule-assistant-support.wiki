@@ -22,13 +22,13 @@ A list of your saved reports with a toolbar above it.
 
 If you try to leave a report with unsaved changes you are asked whether to save them.
 
-**Large toolbar** – the toolbar across the top of the window gives quick access to the report commands, Undo, Redo, Cut, Copy and Paste, the block commands and Parameters. Hover over a button to see its name. If the window is narrow, the buttons wrap onto another row. To show
+**Large toolbar** – the toolbar across the top of the window gives quick access to the report commands, Undo, Redo, Cut, Copy and Paste, the block commands and Parameters. Hover over a button to see its name. If the window is narrow, the buttons wrap onto another row.
 
 ## Blocks
 
 Below the reports is the **blocks list**: the report as an outline. The first row is always the **Report** row, which holds the settings of the whole report. Under it come your blocks in the order they appear in the report. A block that can hold other blocks (Records, Paragraph, Columns, Column, Group) has an arrow to open and close it, and the list remembers which are closed.
 
-Each row shows the block's icon, its type, and a grey summary (for example the heading text, or the source and number of blocks inside a Records block).
+Each row shows the block's icon, its type, and a grey summary (for example the heading text, or the source and number of blocks inside a Records block). A Field or Text that uses an [expressions ](<report-builder-expressions>) shows **=** and the start of the expression.
 
 Hover over a row and a thin outline appears round the block that holds it (a Group, Records, Paragraph, Columns, If and so on). An If and its Else are outlined together. It is only a visual aid and is hidden while you drag a block. The Add menus now list **If** and **Else**; **Else** is greyed unless the selected block is an If without an Else.
 
@@ -79,9 +79,10 @@ Click a block, then **Shift+click** another block with the same parent (or use *
 
 ## Where reports are kept
 
-Each report is one .msarb file in the Report Builder folder inside MSA's data folder. These files are part of MSA's backups. Two sample reports, **Sample - All Blocks** and **Sample - Home and Away Talks**, are installed the first time and are a good way to see what each block does.
+Each report is one .msarb file in the Report Builder folder inside MSA's data folder. These files are part of MSA's backups. Three sample reports, **Sample - All Blocks**, **Sample - Expressions** and **Sample - Home and Away Talks**, come with MSA and are a good way to see what each block does. They are read only and are replaced when MSA brings a newer copy, so use **Save As** to keep your own version.
 
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
 * Previous topic: [Testing](<report-builder-testing>)
+* Next topic: [Expressions](<report-builder-expressions>)
