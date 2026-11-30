@@ -28,7 +28,7 @@ If you try to leave a report with unsaved changes you are asked whether to save 
 
 Below the reports is the **blocks list**: the report as an outline. The first row is always the **Report** row, which holds the settings of the whole report. Under it come your blocks in the order they appear in the report. A block that can hold other blocks (Records, Paragraph, Columns, Column, Group) has an arrow to open and close it, and the list remembers which are closed.
 
-Each row shows the block's icon, its type, and a grey summary (for example the heading text, or the source and number of blocks inside a Records block). A Field or Text that uses an [expressions ](<report-builder-expressions>) shows **=** and the start of the expression.
+Each row shows the block's icon, its type, and a grey summary (for example the heading text, or the source and number of blocks inside a Records block). A Field or Text that uses an [expression](<report-builder-expressions>) shows **=** and the start of the expression.
 
 Hover over a row and a thin outline appears round the block that holds it (a Group, Records, Paragraph, Columns, If and so on). An If and its Else are outlined together. It is only a visual aid and is hidden while you drag a block. The Add menus now list **If** and **Else**; **Else** is greyed unless the selected block is an If without an Else.
 
