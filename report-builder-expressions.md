@@ -30,14 +30,15 @@ Press **...** beside the expression (in an If, choosing **Expression...** opens 
 
 ## How to write one
 
-* An expression is one value or one function. Functions can be put inside each other: Upper(Left(Speaker, 3)).
-* There are no signs such as + or \&. Use **Add**, **Subtract** and **Concat**.
-* **Fields** are typed as the Value list shows them (capital letters matter): Speaker, MeetingDate, chairman. They only work inside a Records block.
-* **Parameters** and built-in values go in curly brackets: {name}, {today}, {row}, {rows}.
-* **Fixed text** goes in double quotes: "Chairman: ". To show a double quote inside it, type it twice.
-* **Whole numbers** are typed as they are: 7, -1.
-* Values are separated by commas. Function names are always English; capital letters do not matter in them.
-* An expression can be up to 500 characters long, with functions up to 10 deep.
+* An expression is one value or one function. Functions can be put inside each other: Upper(Left(Speaker, 3)). To show two together, join them with **Concat**: Concat(Upper({customHost}), " ", Upper({congregationName})).
+
+- There are no signs such as + or \&. Use **Add**, **Subtract** and **Concat**.
+- **Fields** are typed as the Value list shows them (capital letters matter): Speaker, MeetingDate, chairman. They only work inside a Records block.
+- **Parameters** and built-in values go in curly brackets: {name}, {today}, {row}, {rows}.
+- **Fixed text** goes in double quotes: "Chairman: ". To show a double quote inside it, type it twice.
+- **Whole numbers** are typed as they are: 7, -1.
+- Values are separated by commas. Function names are always English; capital letters do not matter in them.
+- An expression can be up to 500 characters long, with functions up to 10 deep.
 
 ## Functions
 
