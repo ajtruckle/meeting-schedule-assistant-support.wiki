@@ -17,6 +17,7 @@ Instead of typing it, click the **{ }** button next to the text box and choose f
 | {rows} | How many records there are | Only inside a Records block |
 | {name} | The value of a parameter you declared | Anywhere |
 | {label:Key} | A word or phrase in the report language, see Labels below | Anywhere |
+| {congregationName} | Your congregation's name (the word *Congregation* if there is none). It is also in the **{ }** list and the Expression window, for example Upper({congregationName}) | Anywhere |
 
 
 {row} and {rows} count the records *after* sorting and filtering. Inside a nested Records block they count the records **under the current outer record** and start again at 1 for each one.
@@ -54,7 +55,7 @@ Labels do not include a colon. Type it yourself: {label:Chairman}:
 | **Where** | **Type this** | **English result** |
 | --- | --- | --- |
 | Heading | {label:MeetingAttendance} | Meeting Attendance |
-| Field **Before** | {label:MainHall}:\&nbsp; | Main Hall: (then the value) |
+| Field **Before** | {label:MainHall}: | Main Hall: (then the value) |
 | Expression | Upper(Label("MainHall")) | MAIN HALL |
 | Expression | Concat(Label("Chairman"), ": ", chairman) | Chairman: John Smith |
 
