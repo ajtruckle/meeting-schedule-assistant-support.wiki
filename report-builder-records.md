@@ -20,6 +20,9 @@ Choose where the information comes from:
 * **Publishers**: one record for each publisher.
 * **Field service groups**: one record for each field service group.
 * **Field ministry meetings**: one record for each field ministry meeting arrangement.
+
+- **Meetings For Field Service**: for each week, one record for each field service meeting on each day (and one for a day with none).
+
 * **Special events**: one record for each special event.
 * **Reminders**: one record for each reminder.
 * **Backup log**: one record for each backup MSA has made.
@@ -45,7 +48,7 @@ Which weeks to include. Choose one:
 
 "Last", "next" and "Period" are worked out from today's date every time the report runs, so a saved report never goes out of date. A start date is moved back to the Monday of its week.
 
-The date range only applies to sources whose records belong to a week: **Midweek meetings**, **Weekend meetings**, **Away talks**, **Meeting attendance**, **Special events**, **Reminders** and **Backup log**. The other sources (Public talks, Congregations, Speakers, Speaker talks, Attendance by month, Publishers, Field service groups and Field ministry meetings) always list every record and ignore the date range.
+The date range only applies to sources whose records belong to a week: **Midweek meetings**, **Weekend meetings**, **Away talks**, **Meetings For Field Service**, **Meeting attendance**, **Special events**, **Reminders** and **Backup log**. The other sources (Public talks, Congregations, Speakers, Speaker talks, Attendance by month, Publishers, Field service groups and Field ministry meetings) always list every record and ignore the date range.
 
 With **Parameters**, the person running the report chooses the dates (see [Parameters and placeholders](<report-builder-parameters>)). If both are blank, every week is used. Weeks before the From date or after the To date are left out. A Records block inside another one that is linked to it follows the outer block's range.
 
