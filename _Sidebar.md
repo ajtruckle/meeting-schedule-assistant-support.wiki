@@ -68,6 +68,7 @@
 - [Introduction](report-builder)
 - [The Window](report-builder-window)
 - [Blocks](report-builder-blocks)
+- [Repeat Block](report-builder-repeat)
 - [Records, Sorting and Filtering](report-builder-records)
 - [Sources and Fields](report-builder-sources-and-field)
 - [Expressions](report-builder-expressions)
