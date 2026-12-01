@@ -50,7 +50,7 @@ For each parameter you set:
 
 | **Setting** | **Meaning** |
 | --- | --- |
-| **Name** | The word used in {name}. Letters, digits and \_ only, starting with a letter, and unique. Other characters are not accepted as you type. today, start, end, row and rows are reserved. |
+| **Name** | The word used in {name}. Letters, digits and \_ only, starting with a letter, and unique. Other characters are not accepted as you type. today, start, end, row, rows and the program's own values (such as showFieldMinistry) are reserved. |
 | **Label** | The question shown to the person running the report |
 | **Type** | Text, Number (whole numbers), Date, Yes / No, or Choice (a list you type, one item per line) |
 | **Default** | The starting answer. A Date can default to **Today**. |
