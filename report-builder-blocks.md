@@ -54,13 +54,13 @@ The row's grey summary shows the font and size (and, when there are parameters, 
 
 ## Heading
 
-A title in three levels (1 is the largest, 3 the smallest). Type the text, choose the level, and use the **{ }** button to insert a placeholder such as {today} (see [Parameters and placeholders](<report-builder-parameters>)). The Appearance part below lets you give it its own font, colours, a coloured **banner** background, and so on.
+A title in three levels (1 is the largest, 3 the smallest). Type the text, choose the level, and use the **{ }** button to insert a placeholder such as {today} (see [Parameters and placeholders](<report-builder-parameters>)). The same button inserts a translated [label](<report-builder-parameters>). The Appearance part below lets you give it its own font, colours, a coloured **banner** background, and so on.
 
 ## Text
 
 Choose what to **Show**:
 
-* **Text**: your own words. The **{ }** button inserts placeholders such as {today}.
+* **Text**: your own words. The **{ }** button inserts placeholders such as {today}. The same button inserts a translated [label](<report-builder-parameters>).&nbsp;
 * **Date range**: the report's date range, written out.
 * **Today**: today's date.
 * **Expression**: a value worked out by an [expression](<report-builder-expressions>), for example Concat("Today is ", FormatDate({today}, "%A %#d %B")). Type it, or press **...** to open the Expression window. The **{ }** button is not used here. Switching to another kind and back keeps what you typed, until you close the editor.
@@ -106,14 +106,14 @@ For each column you choose:
 * **Alignment**: left, centre or right,
 * for date fields, **Use Custom Date** and a **Format** (see below).
 
-Use **Add**, **Remove**, **Move Up** and **Move Down** to build the list. **Add All** adds every field of the source. A table needs at least one column. The table's own **Appearance** tab styles the table.
+Use **Add**, **Remove**, **Move Up** and **Move Down** to build the list. **Add All** adds every field of the source. A table needs at least one column. Column titles are printed as typed: they cannot use placeholders or labels. The table's own **Appearance** tab styles the table.
 
 ## Field
 
 One value from the current record, for example the chairman or the meeting date. Choose the **Name** (the field), and optionally:
 
 * **Expression**: tick it to show the result of an [expression](<report-builder-expressions>) instead of the field, for example Upper(chairman). Type it, or press **...** to open the Expression window. **Name** and **Use Custom Date** are greyed out while it is ticked (use **FormatDate** for a date). Ticked but left empty counts as not ticked.
-* **Before** and **After**: text shown before and after the value, for example Chairman: . They only appear when there is a value. The **{ }** button inserts placeholders (it goes into whichever of the two boxes you used last).
+* **Before** and **After**: text shown before and after the value, for example Chairman: . They only appear when there is a value. The **{ }** button inserts placeholders (it goes into whichever of the two boxes you used last). The same button inserts a translated [label](<report-builder-parameters>).&nbsp;
 * **Use Custom Date** (date fields only): choose how the date is written. Type a format such as %a, %b %d, or pick one from the list. The sample line shows the result.
 
 A Field is drawn as its own line. To put several values on one line, use a Paragraph.
@@ -185,4 +185,4 @@ Most block editors include appearance settings (the Table, Records and Group edi
 
 * Parent topic: [Report Builder](<report-builder>)
 * Previous topic: [Appearance](<report-builder-appearance>)
-* Next topic: [Parameters](<report-builder-parameters>)
+* Next topic: [Parameters and Placeholders](<report-builder-parameters>)

@@ -21,6 +21,7 @@ The Report Builder lets you design your own reports from the information in the 
 | [Sources and Fields](<report-builder-sources-and-field>) | The fields you can use from the meetings, public talks, congregations, speakers, attendance, publishers, field service groups, special events, reminders and the backup log |
 | [Appearance](<report-builder-appearance>) | Fonts, colours, light and dark, spacing, and how a look is inherited from the Report to its blocks |
 | [Parameters and placeholders](<report-builder-parameters>) | Questions asked when the report is made, and {today}, {row}, {name} and the other placeholders in your text |
+| [The Labels window](<report-builder-labels>) | Translated words for reports: finding, changing and adding labels |
 | [Testing notes and what is coming](<report-builder-testing>) | Things to try, known limits and the next features |
 
 
@@ -29,6 +30,8 @@ The Report Builder lets you design your own reports from the information in the 
 * A report is saved as a small file (extension .msarb) in the Report Builder folder inside MSA's data folder. These files are included in MSA's backups.
 * The report you see in the preview is exactly what the finished report looks like. It follows MSA's light or dark appearance.
 * Nothing you do in the builder changes your schedule data. A report only reads the data.
+
+- Use **labels** for headings such as *Chairman* so that a report prints in the user's language. See [Parameters and Placeholders](<report-builder-parameters>).
 
 ## Navigation
 

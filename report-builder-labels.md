@@ -1,0 +1,78 @@
+# The Labels window
+
+A **label** is a word or phrase, such as *Chairman* or *Main Hall*, that MSA holds in many languages. A report that uses labels prints in each user's language. The Labels window is where you look up the labels, change their texts and add your own.
+
+## Opening the window
+
+| **From** | **OK button** |
+| --- | --- |
+| **Tools \> Labels...** in the Report Builder | **OK** saves your changes |
+| **{ }** \> **Label...** in a block editor | **Insert** saves your changes and puts the selected label in the text |
+| The Expression window: arrow on the Value **Insert** button \> **Label...** | **Insert** saves your changes and puts in Label("Key") |
+
+
+**Cancel** closes the window and throws your changes away, without asking.
+
+## Finding a label
+
+The list on the left shows each label's **Key**, its **Text** and its **Type**.
+
+* **Filter**: type part of a key or of a text.
+* **Group**: show one group only, for example Midweek or Attendance.
+
+| **Type** | **Meaning** |
+| --- | --- |
+| Built-in | Comes with MSA |
+| Changed | A built-in label whose text you have changed |
+| Mine | A label you added |
+
+
+When you are inserting, double-click a label to insert it.
+
+## Changing a text
+
+The list on the right shows the selected label's text in English and in each language, including those that can be used for a foreign language group.
+
+1. Select the label on the left.
+1. Double-click the text for the language on the right, or select it and press **F2**.
+1. Type the new text and press **Enter**. **Esc** puts the old text back.
+
+An empty text means the English is used. A change affects every report that uses the label.
+
+## Adding your own label
+
+1. Click **New...**.
+1. Type a **Key**: letters A to Z and numbers, starting with a letter, for example StageManager. The key must not already be in use.
+1. Choose a **Group** and click OK.
+1. Type the English text, which is needed, then any other languages.
+
+## Delete and Reset to built-in
+
+* **Delete** removes a label you added. A report that still uses it shows the key in square brackets.
+* **Reset to built-in** removes your changes to a built-in label. Built-in labels cannot be deleted.
+
+If you click either by mistake, **Cancel** brings things back.
+
+## Using a label in a report
+
+| **Where** | **Type this** | **English result** |
+| --- | --- | --- |
+| Heading | {label:MeetingAttendance} | Meeting Attendance |
+| Field **Before** | {label:MainHall}:  | Main Hall: (then the value) |
+| Expression | Upper(Label("MainHall")) | MAIN HALL |
+
+
+Labels have no colon: type it yourself. See [Parameters and Placeholders](<report-builder-parameters>).
+
+## Good to know
+
+* The report language is MSA's language, or the group's language in foreign language group mode.
+* Your own labels and changed texts are kept in the file UserLabels.xml in the Report Builder folder, and are part of MSA's backups.
+* A report sent to someone else does not take your own labels with it.
+* Your own role names, such as *Video Operator* instead of *Host*, are not labels. They are set in the Meeting Editor's Labels window.
+
+## Navigation
+
+* Parent topic: [Report Builder](<report-builder>)
+* Previous topic: [Parameters and Placeholders](<report-builder-parameters>)
+* Next topic: [Records](<report-builder-records>)

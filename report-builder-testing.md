@@ -87,4 +87,4 @@ For anything that looks wrong, please send:
 
 * Parent topic: [Report Builder](<report-builder>)
 * Previous topic: [Sources and Fields](<report-builder-sources-and-field>)
-* Next topic: [Window](<report-builder-window>)
+* Next topic: [Report Builder window](<report-builder-window>)

@@ -190,6 +190,7 @@ One record for each attendance entry of **your own congregation**. Other congreg
 | **Field** | **What it holds** |
 | --- | --- |
 | Week, Meeting date | Dates |
+| Month start | The 1st of the meeting's month (a date) |
 | Meeting type | Midweek or weekend |
 | In person, Online |  |
 | Total |  |
@@ -201,9 +202,12 @@ One record for each month, with the average attendance. The averages can have de
 
 | **Field** | **What it holds** |
 | --- | --- |
+| Month start | The 1st of the month (a date). Use a custom date, or FormatDate(MonthStart, "%B %Y"). To list a month's meetings, link Meeting attendance to it on Month start |
 | Year, Month |  |
 | Midweek average, Weekend average |  |
 
+
+The months follow the Records block's date range.
 
 ## Publishers
 

@@ -1,4 +1,4 @@
-# Expressions
+# The Expressions window
 
 An **expression** works a value out when the report is made: a field, a parameter or a fixed text, changed by a **function** such as Upper or FormatDate. For example, Upper(chairman) shows the chairman's name in capitals.
 
@@ -18,7 +18,9 @@ In the blocks list a Field or Text with an expression shows **=** followed by th
 Press **...** beside the expression (in an If, choosing **Expression...** opens the window).
 
 * **Expression**: type here.
-* **Insert \> Value**: a field, a parameter, {today}, or (inside Records) {row} and {rows}. **Insert** puts it in at the cursor.
+
+- **Insert \> Value**: a field, a parameter, {today}, or (inside Records) {row} and {rows}. **Insert** puts it in at the cursor. The arrow on that button has **Label...**, which opens the Labels window and puts in Label("Key").
+
 * **Insert \> Function**: **Insert** puts the function in at the cursor. If you have selected some text, it becomes the function's first value.
 
 - **Help panel** (with the information icon): click anywhere inside a function, or on its name, to see how it is written, which value the cursor is in, what the function does and what that part gives. The value the cursor is in, or the function's name, is shown bold and underlined. With functions inside functions, the help is for the innermost one round the cursor. Choosing a function in the list shows its help too.
@@ -56,6 +58,7 @@ Press **...** beside the expression (in an If, choosing **Expression...** opens 
 | FormatDate(date, format) | The date written with date codes (see[ Custom date formats](<report-builder-blocks#\_Custom\_date\_formats>)) |
 | AddDays(date, days) | The date moved on by that many days (back with a minus) |
 | Date(year, month, day) | A date made from three numbers |
+| Label("Key") | The [label](<report-builder-labels>) with that key, in the report language. The key must be typed in double quotes |
 
 
 ## Dates
@@ -73,6 +76,8 @@ A function that is given a value it cannot use (for example a word where a numbe
 | IfEmpty(Upper(chairman), "(no chairman yet)") | The chairman in capitals, or the note when nobody is assigned |
 | Concat(FormatDate(MeetingDate, "%#d %B"), ": ", Speaker) | &#54; December: John Smith |
 | FormatDate(Date(Year, Month, 1), "%B %Y") | November 2026 (source Attendance by month) |
+| Upper(Label("MainHall")) | MAIN HALL (in the report language) |
+| Concat(Label("Chairman"), ": ", chairman) | Chairman: John Smith |
 
 
 The sample report **Sample - Expressions** shows more.
@@ -80,4 +85,4 @@ The sample report **Sample - Expressions** shows more.
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
-* Previous topic: [Window](<report-builder-window>)
+* Previous topic: [Report Builder window](<report-builder-window>)

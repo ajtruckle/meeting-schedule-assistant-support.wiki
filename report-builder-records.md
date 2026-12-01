@@ -142,5 +142,5 @@ The Records block has an **Appearance** tab. Settings here (font, colours and so
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
-* Previous topic: [Parameters](<report-builder-parameters>)
+* Previous topic: [The Labels window](<report-builder-labels>)
 * Next topic: [Sources and Fields](<report-builder-sources-and-field>)

@@ -1,4 +1,4 @@
-# Parameters
+# Parameters and Placeholders
 
 **Placeholders** put changing values into your text: today's date, the number of the current record, or an answer to a question the report asks. **Parameters** are those questions.
 
@@ -16,6 +16,7 @@ Instead of typing it, click the **{ }** button next to the text box and choose f
 | {row} | The number of the current record (1, 2, 3...) | Only inside a Records block |
 | {rows} | How many records there are | Only inside a Records block |
 | {name} | The value of a parameter you declared | Anywhere |
+| {label:Key} | A word or phrase in the report language, see Labels below | Anywhere |
 
 
 {row} and {rows} count the records *after* sorting and filtering. Inside a nested Records block they count the records **under the current outer record** and start again at 1 for each one.
@@ -41,6 +42,43 @@ To show a real { or }, type it twice: {{ shows { and }} shows }. So {{today}} sh
 A placeholder the builder does not know (a typing mistake, or a parameter that has since been deleted), or {row} / {rows} used outside a Records block, is **left as typed** so you can see and fix it.
 
 The placeholder names are always English ({today}, not a translation), in every language.
+
+## Labels
+
+A **label** is a word or phrase, such as *Chairman* or *Main Hall*, that MSA holds in many languages. Use labels instead of typing the words and the same report prints in each user's language. When a label has no text in that language, the English is shown. In foreign language group mode, the group's language is used.
+
+To insert one, click the **{ }** button, choose **Label...**, select the label and click **Insert**. The text box then holds, for example, {label:Chairman}. Labels work in a Heading, a Text block and a Field's **Before** / **After** text. Table column titles and parameter questions cannot use them.
+
+Labels do not include a colon. Type it yourself: {label:Chairman}:
+
+| **Where** | **Type this** | **English result** |
+| --- | --- | --- |
+| Heading | {label:MeetingAttendance} | Meeting Attendance |
+| Field **Before** | {label:MainHall}:\&nbsp; | Main Hall: (then the value) |
+| Expression | Upper(Label("MainHall")) | MAIN HALL |
+| Expression | Concat(Label("Chairman"), ": ", chairman) | Chairman: John Smith |
+
+
+A label that does not exist is shown in square brackets, for example \[Chairmann\], and the block editor tells you about it. Capital letters in the key do not matter.
+
+To look up, change or add labels, see [The Labels window](<report-builder-labels>).
+
+## Your own role names
+
+The Meeting Editor's **Labels** window lets you choose your own wording for some roles, for example *Video Operator* instead of *Host*. A report shows your wording with these placeholders:
+
+| **Placeholder** | **Role** |
+| --- | --- |
+| {customHost} | Host |
+| {customCoHost} | Co-host |
+| {customZoomAttendant} | Zoom attendant |
+| {customBibleVersesReader} | Bible verses reader |
+| {customInterpreter} | Interpreter |
+| {customHospitality} | Hospitality |
+| {customMisc} | Miscellaneous |
+
+
+They are also at the bottom of the **{ }** list (with your wording beside each), and in the Expression window's **Value** list, for example Upper({customHost}). They have no colon: type {customHost}: if you want one. They are kept for each language, and are not part of the labels described above.
 
 ## Parameters
 
@@ -91,4 +129,4 @@ An **If** block can test a parameter. In its **Condition** tab, choose the param
 
 * Parent topic: [Report Builder](<report-builder>)
 * Previous topic: [Blocks](<report-builder-blocks>)
-* Next topic: [Records](<report-builder-records>)
+* Next topic: [The Labels window](<report-builder-labels>)

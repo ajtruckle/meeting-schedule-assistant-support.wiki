@@ -1,4 +1,4 @@
-# Window
+# Report Builder window
 
 The window has two sides. The left side holds the list of saved reports and the list of blocks in the open report. The right side shows the result in three tabs: **Preview**, **XSL** and **CSS**. **View \> Swap Sides** puts the lists on the other side. You can drag the splitter bars to change the sizes.
 
@@ -77,6 +77,10 @@ Click a block, then **Shift+click** another block with the same parent (or use *
 * **Parameter Values...** asks the questions of a report that has parameters (greyed out when the report has none). See [Parameters and placeholders](<report-builder-parameters>).
 * The remaining items (Word Wrap, Whitespace, End of Line, Indentation Guides, Line Numbers, Fold Margin) change how the XSL and CSS tabs are displayed.
 
+## The Tools menu
+
+* **Labels...** opens [The Labels window](<report-builder-labels>), where you look up, add and change the translated words used in reports.
+
 ## Where reports are kept
 
 Each report is one .msarb file in the Report Builder folder inside MSA's data folder. These files are part of MSA's backups. Three sample reports, **Sample - All Blocks**, **Sample - Expressions** and **Sample - Home and Away Talks**, come with MSA and are a good way to see what each block does. They are read only and are replaced when MSA brings a newer copy, so use **Save As** to keep your own version.
@@ -85,4 +89,4 @@ Each report is one .msarb file in the Report Builder folder inside MSA's data fo
 
 * Parent topic: [Report Builder](<report-builder>)
 * Previous topic: [Testing](<report-builder-testing>)
-* Next topic: [Expressions](<report-builder-expressions>)
+* Next topic: [The Expressions window](<report-builder-expressions>)
