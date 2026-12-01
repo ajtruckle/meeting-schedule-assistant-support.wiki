@@ -237,7 +237,7 @@ One record for each field service group.
 
 ## Field ministry meetings
 
-One record for each field ministry meeting arrangement.
+One record for each field ministry meeting in the default arrangement. For the meetings of particular weeks, use **Meetings For Field Service**.
 
 | **Field** | **What it holds** |
 | --- | --- |
@@ -247,6 +247,26 @@ One record for each field ministry meeting arrangement.
 | Conductor |  |
 | Location, Map link |  |
 
+
+## Meetings For Field Service
+
+The field service meetings of each week, one record for each meeting on each day. A day with no meeting still has one record, so a weekly grid can show all seven days. A week with its own arrangement shows that arrangement (even if it has no meetings); every other week shows the default arrangement. The date range applies to this source.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Week | The Monday of the week (a date) |
+| Meeting date | The date of that day (a date) |
+| Day number | &#49; Monday to 7 Sunday. Use it in filters |
+| Day, Day (short) | The day name, in full and short |
+| Order | &#49;, 2... for the meetings of a day; 0 on a day with no meeting |
+| Has meeting | Yes / No. Filter on Yes to list only real meetings |
+| Meeting time | Time (a time) |
+| Conductor, Location, Map link |  |
+| Arrangement | The arrangement number |
+| Most meetings per day | The largest number of meetings on any one day of that week |
+
+
+For an example, see the end of the sample report **Sample - Workbook S-140 Midweek**. Under each week it shows a grid with the days across the top and rows for the time, conductor and location, with room for three meetings a day. It is printed only when **Include Field Ministry information** is ticked.
 
 ## Special events
 
