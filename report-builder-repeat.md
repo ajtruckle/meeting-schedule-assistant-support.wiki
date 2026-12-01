@@ -1,0 +1,46 @@
+# Repeat
+
+A **Repeat** block shows the blocks inside it once for each **pass**, and gives every pass a value you can use inside. It saves you building the same thing seven times, once for each day of the week, or once for each meeting on a day.
+
+## How it works
+
+* **Name**: a short name for the value, for example day. Inside the Repeat you write {day} to use the current value.
+* **Count from / to / step**: the passes count from the first number to the second. **Step** is optional (the default is 1); a negative step counts down, for example from 3 to 1 with a step of -1.
+* **Each of these values**: instead of counting, type the values one on each line. There is one pass for each line.
+* **Arrange**: **One below the other** shows the passes one after another, exactly as if you had written the blocks out several times. **Side by side** puts each pass in its own cell of equal width, and **Grid lines** draws lines between the cells.
+* A Repeat shows at most 100 passes.
+
+From, to and step can each be a number, a field of the [Records](<report-builder-blocks#records>) block round the Repeat (for example MaxPerDay), a {parameter}, the value of another Repeat round this one, or an [expression](<report-builder-expressions>). If **to** is empty, or the numbers are not whole numbers, there are no passes.
+
+## Using the value
+
+{day} works in:
+
+* [Heading](<report-builder-blocks#heading>) and [Text](<report-builder-blocks#text>) blocks, and in the **Before** and **After** text of a Field.
+* [Expressions](<report-builder-expressions>), where it is listed with the other values.
+* A Records **filter value**, for example *DayNumber equals* {day}. The same Records is then filtered again for every pass.
+* An [If](<report-builder-blocks#\_If\_and\_else>) condition. A counting Repeat gives a number, so you get the number tests; a list of values gives text.
+
+Press the **{ }** button in a block's window to see the Repeat names you can use there.
+
+## Rules
+
+* The name needs letters, digits and \_, and must start with a letter. It cannot be the name of a parameter, a built-in value (today, start, end, row, rows and so on) or another Repeat round it. Two Repeats side by side may use the same name.
+* A Repeat can hold any block except a Table, a Column or an Else. A Table must sit straight inside a Records, so put the Records (with its Table) inside the Repeat.
+* A Repeat cannot go inside a Paragraph, and cannot be placed straight inside a Columns block.
+* Repeats can be put inside each other. Use a different name for each.
+* **Padding** on a Repeat that is side by side is the space inside each cell. **Vertical alignment** works for side by side too.
+
+## Examples
+
+**A column for each day.** Add a Repeat named day, counting from 1 to 7, arranged **Side by side**. Inside it put one Records block, filtered *DayNumber equals* {day}. See the sample *Field Ministry Meetings*.
+
+**One block for each meeting of a day.** Add a Repeat named meeting, counting from 1 to MaxPerDay, arranged **One below the other**. Inside it, an If with the condition *Seq equals* {meeting}. See the sample *Workbook S-140 Midweek*.
+
+**A short list of values.** Add a Repeat named colour with the values Red, Green and Blue. Inside it add a Heading with the text {colour}: it shows three headings.
+
+## Navigation
+
+* Parent topic: [Report Builder](<report-builder>)
+* Previous topic: [Blocks](<report-builder-blocks>)
+* Next topic: [Parameters and Placeholders](<report-builder-parameters>)

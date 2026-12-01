@@ -17,6 +17,7 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 | [Group](<report-builder-blocks#group>) | Gathers blocks so they share one look | Yes |
 | [If](<report-builder-blocks#\_If\_and\_else>) | Shows its blocks only when a test passes (first or last record, odd or even, or a condition) | Yes |
 | [Else](<report-builder-blocks#\_If\_and\_else>) | Shows its blocks when the If before it did not pass | Yes (only inside an If) |
+| [Repeat](<report-builder-repeat>) | Shows its blocks once for each pass, counting numbers or going through a list of values, one below the other or side by side |  |
 | [Comment](<report-builder-blocks#\_Comment>) | A note to yourself about the report; it prints nothing | No |
 
 
@@ -185,4 +186,4 @@ Most block editors include appearance settings (the Table, Records and Group edi
 
 * Parent topic: [Report Builder](<report-builder>)
 * Previous topic: [Appearance](<report-builder-appearance>)
-* Next topic: [Parameters and Placeholders](<report-builder-parameters>)
+* Next topic: [Repeat](<report-builder-repeat>)

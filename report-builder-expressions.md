@@ -19,7 +19,7 @@ Press **...** beside the expression (in an If, choosing **Expression...** opens 
 
 * **Expression**: type here.
 
-- **Insert \> Value**: a field, a parameter, {today}, or (inside Records) {row} and {rows}. **Insert** puts it in at the cursor. The arrow on that button has **Label...**, which opens the Labels window and puts in Label("Key").
+- **Insert \> Value**: a field, a parameter, {today}, the value of a [Repeat](<report-builder-repeat>) round the block, or (inside Records) {row} and {rows}. **Insert** puts it in at the cursor. The arrow on that button has **Label...**, which opens the Labels window and puts in Label("Key").
 
 * **Insert \> Function**: **Insert** puts the function in at the cursor. If you have selected some text, it becomes the function's first value.
 

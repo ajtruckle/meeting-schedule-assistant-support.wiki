@@ -129,5 +129,5 @@ An **If** block can test a parameter. In its **Condition** tab, choose the param
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
-* Previous topic: [Blocks](<report-builder-blocks>)
+* Previous topic: [Repeat](<report-builder-repeat>)
 * Next topic: [The Labels window](<report-builder-labels>)
