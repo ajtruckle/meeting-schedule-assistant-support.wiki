@@ -1,211 +1,171 @@
-# Meeting Schedule Assistant
+### [Meeting Schedule Assistant](home)
 
-## Getting Started
+<details open>
+<summary><b>Getting Started</b></summary>
+
 - [Overview](msa-overview)
 - [Quick Start Guide](msa-quick-start)
-- [Using Meeting Schedule Assistant](msa)
-  - [Menu Bar](msa-menubar)
-  - [Toolbar](msa-toolbar)
+- [The Main Window](msa)
   - [Calendar](msa-calendar)
-  - [Meeting Schedules](msa-meeting-schedules)
-  - [Assignment Schedules](msa-assignment-schedules)
+  - [Toolbar](msa-toolbar)
   - [Week Overview](msa-week-overview)
-  - [Social Icons & News Feed](msa-social-news)
-- [64‑bit Edition](msa-64bit)
+- [Moving to the Database](msa-migrate-to-database)
+- [64-bit Edition](msa-64bit)
 
----
+</details>
 
-## Meeting Editor
+<details>
+<summary><b>Meeting Editor</b></summary>
+
+- [Introduction](mwb-editor)
 - [Overview](mwb-editor-overview)
-- [Menus Reference](mwb-editor-menus)
+- [Menus](mwb-editor-menus)
 - [Sections](mwb-editor-sections)
-  - [Week of Meeting](mwb-editor-section1)
-  - [Program](mwb-editor-section2)
-  - [Treasures From God's Word](mwb-editor-section3)
-  - [Field Ministry](mwb-editor-section4)
-  - [Living as Christians](mwb-editor-section5)
-  - [Assignment History](mwb-editor-section6)
-  - [Preview Mode](mwb-editor-section7)
-  - [Styles & Settings](mwb-editor-section8)
-- [Weekend Meeting Editor](mwb-editor-weekend-meeting)
-  - [Managing Away Talks](mwb-editor-weekend-manage-away)
-  - [Moving & Swapping](mwb-editor-weekend-meeting-swap)
-  - [Assignment History Panel](mwb-editor-weekend-meeting-hist)
-  - [Weekend Worksheet](mwb-editor-weekend-meeting-sheet)
-- [Foreign‑Language Mode](mwb-editor-foreign-lg)
-- [Script Builder](mwb-editor-script-builder)
+- [Weekend Meeting](mwb-editor-weekend-meeting)
+- [Selecting Students](mwb-editor-selecting-students)
+- [Foreign-Language Mode](mwb-editor-foreign-lg)
 - [Chairman's Notes](mwb-editor-chairman-notes)
-
-### Schedules
-- [Exporting](mwb-editor-file-export)
+- [Interactive Worksheet](mwb-editor-worksheet)
 - [Printing](mwb-editor-file-print)
-- [Personal Copies](mwb-editor-print-personal-copies)
-- [S‑89 Data Export](mwb-editor-export-s89-data)
-- [Workbook Transfer](mwb-editor-workbook-transfer)
-
-### Tools
-- [Student Selector](mwb-editor-selecting-students)
-- [Notes & Images](mwb-editor-notes-images)
-- [Email S‑89 Slips](mwb-editor-send-s89-email)
-- [Volunteering Data](mwb-editor-data-volunteering)
+- [Exporting](mwb-editor-file-export)
+- [S-89 Slips](mwb-editor-export-s89-data)
+  - [Email Slips](mwb-editor-send-s89-email)
+- [Import History](mwb-editor-import-history)
 - [Data Validation](mwb-editor-data-validation)
-- [Swapping Assignments](mwb-editor-swapassign-references)
+- [Stopwatch](mwb-editor-stopwatch)
 
----
+</details>
 
-## Assignments Editor
+<details>
+<summary><b>Assignments Editor</b></summary>
+
 - [Overview](srr-editor)
 - [Menus](srr-editor-menus)
-  - [File Menu](srr-editor-file-menu)
-  - [Auto Assign](srr-editor-auto-assign-menu)
-  - [Database Menu](srr-editor-database-menu)
-  - [Edit Menu](srr-editor-edit-menu)
-  - [View Menu](srr-editor-view-menu)
-  - [Options Menu](srr-editor-options-menu)
 - [Preview Tab](srr-editor-preview-tab)
+- [Auto Assign](srr-editor-auto-assign-menu)
 - [Availability Report](srr-editor-availability-report)
-- [Exporting](srr-editor-file-export)
 - [Report Settings](srr-editor-settings)
-  - [Overview](srr-editor-settings-overview)
-  - [Duty Slips](srr-editor-settings-duty-slips)
+- [Exporting](srr-editor-file-export)
 
----
+</details>
 
-## Common Editor Features
-*Tools and features shared by both the Meeting Editor and Assignments Editor*
+<details>
+<summary><b>Common Editor Features</b></summary>
+
 - [Overview](msa-editors-common-features)
 - [Context Menu](msa-editors-common-context-menu)
-- [Exporting Schedules](msa-editors-common-export)
-- [PDF Settings](msa-editors-common-pdf-settings)
+- [Find and Search](msa-editors-common-find)
+- [Zoom](msa-editors-common-zoom)
 - [Preview in Browser](msa-editors-common-preview-brows)
-- [Zoom Controls](msa-editors-common-zoom)
-- [Find & Search Tools](msa-editors-common-find)
+- [Exporting](msa-editors-common-export)
+- [PDF Settings](msa-editors-common-pdf-settings)
 
----
+</details>
 
-## Database Management
+<details>
+<summary><b>Report Builder</b></summary>
+
+- [Introduction](report-builder)
+- [The Window](report-builder-window)
+- [Blocks](report-builder-blocks)
+- [Records, Sorting and Filtering](report-builder-records)
+- [Sources and Fields](report-builder-sources-and-field)
+- [Expressions](report-builder-expressions)
+- [Parameters and Placeholders](report-builder-parameters)
+- [Labels](report-builder-labels)
+- [Appearance](report-builder-appearance)
+
+</details>
+
+<details>
+<summary><b>Report Viewer</b></summary>
+
+- [Overview](msa-tools-report-viewer)
+- [Menu Bar](msa-tools-report-viewer-menu-bar)
+- [Exporting](msa-tools-report-viewer-export)
+- Report setup
+  - [Congregations](msa-congdb-report-viewer-setup)
+  - [Publishers](msa-pubdb-report-viewer-setup)
+  - [Public Talks](msa-talkdb-report-viewer-setup)
+  - [Attendance](msa-attend-report-viewer-setup)
+
+</details>
+
+<details>
+<summary><b>Databases</b></summary>
+
 - [Congregations](msa-database-congregations)
-  - [Manager](msa-congdb-manage-congregations)
-  - [Speaker Settings](msa-congdb-speaker)
-  - [Hyperlinks](msa-congdb-congregation-links)
-  - [Time Changes](msa-congdb-times-manager)
-  - [Export](msa-congdb-congregation-export)
 - [Publishers](msa-database-publishers)
-  - [CLM Import](msa-publishers-db-import-clm)
-  - [Date Format](msa-pub-db-import-date-format)
 - [Public Talks](msa-database-publictalks)
-  - [Talk Manager](msa-talkdb-manage-public-talks)
-  - [Filtering](msa-talkdb-manage-pt-filters)
-  - [Updates](msa-talkdb-manage-pt-update)
-- [Field Ministry Manager](msa-field-ministry-manager)
 - [Field Service Groups](msa-group-manager)
+- [Field Ministry Manager](msa-field-ministry-manager)
 - [Meeting Attendance](msa-meeting-attendance)
 - [Special Events](msa-database-special-events)
-  - [Bethel Speaker](msa-database-specialevents-bspkr)
-  - [Memorial](msa-database-specialevents-mem)
-  - [Videoconferencing](msa-database-specialevents-vconf)
 - [Reminders](msa-database-reminders)
-- [Finding Entries](msa-database-find)
+- [Database Tools](msa-database-tools)
+- [Database Options](msa-database-options)
+- [Find](msa-database-find)
 
----
+</details>
 
-## Importing
+<details>
+<summary><b>Importing</b></summary>
+
 - [Overview](msa-import-menu)
+- [Bulk Import of Workbooks](msa-import-workbooks)
 - [Congregations](msa-import-congregations)
-  - [From MSA](msa-import-congregations-msa)
-  - [From NWS](msa-import-congregations-nws)
-  - [From PTS](msa-import-congregations-pts)
 - [Publishers](msa-import-publishers)
-  - [From Deckhand](msa-import-publishers-deckhand)
-  - [From Hourglass](msa-import-publishers-hourglass)
-  - [From KHS](msa-import-publishers-khs)
-  - [From NWS](msa-import-publishers-nws)
-  - [From PTS](msa-import-publishers-pts)
 - [Speakers](msa-import-speakers)
-  - [From Deckhand](msa-import-speakers-deckhand)
-  - [From Hourglass](msa-import-speakers-hourglass)
-  - [From NWS](msa-import-speakers-nws)
-- [Generic Importing](msa-pub-db-import-generic)
-  - [Getting Started](msa-import-gen-get-started)
-  - [Assignment History](msa-import-gen-assign-hist)
-  - [Column Headings](msa-import-gen-assign-hist-cols)
-  - [Method Abbreviations](msa-import-gen-assign-hist-meth)
+- [Generic Import](msa-pub-db-import-generic)
 
----
+</details>
 
-## Reports
-- [Report Viewer](msa-tools-report-viewer)
-- [Exporting Reports](msa-tools-report-viewer-export)
-- [Menu Bar](msa-tools-report-viewer-menu-bar)
-- [Setup - Congregations](msa-congdb-report-viewer-setup)
-- [Setup - Publishers](msa-pubdb-report-viewer-setup)
-- [Setup - Public Talks](msa-talkdb-report-viewer-setup)
-- [Setup - Attendance](msa-attend-report-viewer-setup)
+<details>
+<summary><b>Settings</b></summary>
 
----
-
-## Settings
-- [Settings Overview](msa-options-overview)
+- [Overview](msa-options-overview)
 - [General](msa-options-settings)
-  - [Date Formats](msa-options-settings-dateformat)
 - [Email](msa-options-email)
-  - [Google Auth](msa-options-email-google)
 - [Calendars](msa-options-calendars)
-  - [Common](msa-options-calendars-common)
-  - [Outlook](msa-options-calendars-outlook)
-    - [Authorisation](msa-calendars-outlook-auth)
-  - [Google](msa-options-calendars-google)
-    - [Authorisation](msa-calendars-google-auth)
 - [Headings](msa-options-headings)
 - [Custom Assignments](msa-options-custom-assign)
+- [Monthly Workbook Data](msa-options-monthly-data)
 - [Automatic Backup](msa-options-automatic-backup)
 - [Check for Updates](msa-options-check-for-update)
-- [Monthly Workbook Data](msa-options-monthly-data)
 
----
+</details>
 
-## Advanced
-- [Script Editor](msa-advanced-editor)
-  - [File Menu](msa-advanced-editor-menu-file)
-  - [Edit Menu](msa-advanced-editor-menu-edit)
-  - [Search](msa-advanced-editor-menu-search)
-  - [View](msa-advanced-editor-menu-view)
-- [Assignments Editor (Advanced)](msa-advanced-srr)
-  - [CSS](msa-advanced-srr-css)
-  - [XSL](msa-advanced-srr-xsl)
-  - [Duty History](msa-advanced-srr-duty-hist)
-- [Meeting Editor (Advanced)](msa-advanced-mwb)
-  - [Chairman's Worksheet](msa-advance-mwb-chairman)
-  - [Weekend Worksheet](msa-advance-mwb-weekend)
-  - [HTML Export](msa-advance-mwb-export-html)
-- [Report Viewer (Advanced)](msa-advanced-report-viewer)
-  - [Talk XML Schema](msa-advanced-talk-xml-schema)
-  - [Attendance XML Schema](msa-advanced-attend-xml-schema)
-- [Special Events (Advanced)](msa-advanced-events)
-- [Labels Database](msa-advanced-labelsinfo)
-- [How‑To Tutorials](msa-advanced-howto)
-  - [Customize CSS](msa-advanced-howto-css)
-  - [Foreign‑Language Mode](msa-advanced-howto-mwb-flgflg)
-  - [Script Builder](msa-advanced-howto-script-build)
+<details>
+<summary><b>Menus</b></summary>
 
----
-
-## Reference
-- [File Menu](msa-file-menu)
+- [Menu Bar](msa-menu-bar)
+- [File](msa-file-menu)
   - [Backup](msa-backup)
   - [Restore](msa-restore)
-  - [Install S‑89 Templates](msa-install-s89-slips)
-- [Tools Menu](msa-tools-menu)
-- [Database Menu](msa-database-menu)
-- [Options Menu](msa-options-menu)
-- [Help Menu](msa-help-menu)
-  - [About](msa-help-about)
-  - [Check Schedule Info](msa-help-check-schedule-info)
-  - [Check Update](msa-help-check-for-update)
-  - [Newsletter](msa-help-subscribe-newsletter)
+  - [Install S-89 Templates](msa-install-s89-slips)
+- [Tools](msa-tools-menu)
+- [Database](msa-database-menu)
+- [Options](msa-options-menu)
+- [Help](msa-help-menu)
+
+</details>
+
+<details>
+<summary><b>Advanced</b></summary>
+
+- [Overview](msa-advanced)
+- [Script Editor](msa-advanced-editor)
+- [Meeting Editor](msa-advanced-mwb)
+- [Assignments Editor](msa-advanced-srr)
+- [Special Events](msa-advanced-events)
+- [Talk XML Schema](msa-advanced-talk-xml-schema)
+- [Attendance XML Schema](msa-advanced-attend-xml-schema)
+- [Labels Database](msa-advanced-labelsinfo)
+- [How-To Tutorials](msa-advanced-howto)
+
+</details>
 
 ---
 
-## History & Support
 - [Revision History](msa-revision-history)
 - [Contact Me](contact-form)
