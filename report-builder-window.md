@@ -70,6 +70,17 @@ Click a block, then **Shift+click** another block with the same parent (or use *
 * **Preview** shows the finished report. It refreshes by itself every time you change something, and stays at the place you were looking at. Right-click in the preview to print, export to HTML or PDF, or change the PDF settings. **F5** refreshes it.
 * **XSL** shows the XSLT that the builder has written from your blocks. **CSS** shows the style sheet. You cannot edit them here; they are for the curious and for checking. If you change a block, they change too.
 
+## Finding a block from the preview
+
+You can use the preview to find a block in the blocks list.
+
+* **Click** any part of the preview to select the block that drew it. The blocks list scrolls to that block and highlights it. If you click inside a Group, Columns, If or Records block, the innermost block under the pointer is selected, so click the text itself to select a Field or Text block, or click its margin to select the container.
+* **Double-click** the same place to open that block's editor, as if you had double-clicked it in the blocks list.
+
+This is useful in a long report such as the S-140, where the list has hundreds of rows. Selecting a block by clicking in the preview does not move the preview, so the page stays where you are looking.
+
+A block inside a Records block appears once for every record. Clicking any copy selects the same block in the list.
+
 ## The View menu
 
 * **Swap Sides** moves the lists to the other side of the window.
