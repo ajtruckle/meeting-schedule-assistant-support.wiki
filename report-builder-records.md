@@ -44,6 +44,7 @@ Which weeks to include. Choose one:
 | **Period** | This / last / next **service year** (1 September to 31 August) or this / last / next calendar **year** |
 | **From year ... for N years** | N calendar years starting with the year you enter |
 | **Parameters** | A From and a To date taken from the report's Date parameters; a blank one leaves that end open |
+| **Parameters, with {editorFrom} and {editorTo}** | The weeks chosen in the Meeting Editor (see below) |
 
 
 "Last", "next" and "Period" are worked out from today's date every time the report runs, so a saved report never goes out of date. A start date is moved back to the Monday of its week.
@@ -51,6 +52,20 @@ Which weeks to include. Choose one:
 The date range only applies to sources whose records belong to a week: **Midweek meetings**, **Weekend meetings**, **Away talks**, **Meetings For Field Service**, **Meeting attendance**, **Special events**, **Reminders** and **Backup log**. The other sources (Public talks, Congregations, Speakers, Speaker talks, Attendance by month, Publishers, Field service groups and Field ministry meetings) always list every record and ignore the date range.
 
 With **Parameters**, the person running the report chooses the dates (see [Parameters and placeholders](<report-builder-parameters>)). If both are blank, every week is used. Weeks before the From date or after the To date are left out. A Records block inside another one that is linked to it follows the outer block's range.
+
+When a report is shown on the Meeting Editor's Report Builder tab, it can show just the weeks the editor is set to show. Choose **Parameters**, then pick **{editorFrom}** for **From** and **{editorTo}** for **To**. You must pick both.
+
+The weeks come from the editor's **Display Options** button (the Report Builder tab uses only these two items):
+
+| **Editor setting** | **The report shows** |
+| --- | --- |
+| **Current week** ticked | Only the week selected in the editor |
+| **Weeks to Include**, all weeks | Every week in the editor |
+| **Weeks to Include**, some weeks ticked | Just those weeks, even if they are not next to each other |
+| Nothing ticked | No weeks |
+
+
+You are not asked for these dates when the report runs. Outside the Meeting Editor (for example in the Report Builder's own preview) there are no editor weeks, so the range is open and every week is used.
 
 ## Sort
 
@@ -126,14 +141,16 @@ Records are shown where the two values are equal. The suggested link is **Week =
 Good to know:
 
 * With a link set, the inner block's own **Date range** is greyed out: it follows the outer block. Its Sort and Filter still apply.
-* If the outer record has no matching inner records, the inner block shows its "no rows" message, for that week only.
+
+- If the outer record has no matching inner records, the inner block shows its "no rows" message for that week only, if **Show a message when there are no records** is ticked (a Table always shows it).
+
 * Fields inside the inner block read the **inner** source. Fields of the outer record cannot be used inside the inner block.
 
 ## What goes inside a Records block
 
 Anything that shows data: **Table**, **Field**, **Paragraph**, **Columns**, **Group**, and also **Heading**, **Text**, **Separator** and **If / Else** (repeated for every record, which is handy for a line between records). Placeholders such as {row} can be used inside a Records block (see [Parameters and placeholders](<report-builder-parameters>)).
 
-If there are no records, the block shows a "No rows" message instead.
+If there are no records, the block shows nothing. To show a message instead, tick **Show a message when there are no records** on the **Records** tab. A **Table** inside the block always shows its own "no rows" message.
 
 ## Appearance tab
 
