@@ -89,7 +89,7 @@ For each parameter you set:
 
 | **Setting** | **Meaning** |
 | --- | --- |
-| **Name** | The word used in {name}. Letters, digits and \_ only, starting with a letter, and unique. Other characters are not accepted as you type. today, start, end, row, rows and the program's own values (such as showFieldMinistry) are reserved. |
+| **Name** | The word used in {name}. Letters, digits and \_ only, starting with a letter, and unique. Other characters are not accepted as you type. today, start, end, row, rows and the program's own values (such as showFieldMinistry, editorFrom, editorTo and editorWeeks) are reserved. |
 | **Label** | The question shown to the person running the report |
 | **Type** | Text, Number (whole numbers), Date, Yes / No, or Choice (a list you type, one item per line) |
 | **Default** | The starting answer. A Date can default to **Today**. |
@@ -111,7 +111,7 @@ A parameter can also control *which records* a Records block shows.
 
 **As a filter value.** On the Records block's **Filter** tab, click the **{ }** button next to the value and choose a parameter. The value then shows as {name}. Only parameters that suit the field are listed: a Text or Choice parameter for a text field, and a parameter of the same type for a number, date or Yes / No field. Choose the ticked parameter again to go back to typing a value yourself.
 
-**As a date range.** On the Records block's **Records** tab, choose **Parameters** and pick a Date parameter for **From** and for **To**. Leave one blank to leave that end open.
+**As a date range.** On the Records block's **Records** tab, choose **Parameters** and pick a Date parameter for **From** and for **To**. Leave one blank to leave that end open. Two more choices are listed for From and To: {editorFrom} and {editorTo}. They are not parameters you declare and you are not asked for them: the Meeting Editor supplies them (see [Records](<report-builder-records>)).
 
 An *empty* parameter means "no limit":
 
