@@ -2,7 +2,9 @@
 
 A Group simply holds other blocks so they can share one look (font, colours and so on, see [Appearance](<report-builder-appearance>)). It adds no extra space of its own.
 
-\[IMAGE: rb-block-group-bullets.png\]
+![Image](<lib/rb-block-group-bullets.png>)
+
+*Figure 284. Showing a group of blocks as a bullet list.*
 
 The quickest way to make one: select a run of blocks, right-click and choose **Group selected blocks**. **Ungroup** undoes it.
 

@@ -15,6 +15,10 @@ In the blocks list a Field or Text with an expression shows **=** followed by th
 
 ## The Expression window
 
+![Image](<lib/rb-expression-window.png>)
+
+*Figure 286. Writing an expression and checking its result.*
+
 Press **...** beside the expression (in an If, choosing **Expression...** opens the window).
 
 * **Expression**: type here.

@@ -6,7 +6,9 @@ One value from the current record, for example the chairman or the meeting date.
 * **Before** and **After**: text shown before and after the value, for example Chairman: . They only appear when there is a value. The **{ }** button inserts placeholders (it goes into whichever of the two boxes you used last). The same button inserts a translated [label](<report-builder-parameters>).&nbsp;
 * **Use Custom Date** (date fields only): choose how the date is written. Type a format such as %a, %b %d, or pick one from the list. The sample line shows the result.
 
-\[IMAGE: rb-block-field.png\]
+![Image](<lib/rb-block-field.png>)
+
+*Figure 279. Using an expression to control what a Field shows.*
 
 A Field is drawn as its own line. To put several values on one line, use a Paragraph.
 

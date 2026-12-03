@@ -2,7 +2,9 @@
 
 A horizontal line. Choose its **width** (% of the page), **thickness** (thin, medium, thick) and **line style** (solid, dashed, dotted, double). You can give the line and an optional background a colour for light and dark appearance. A colour left on **(Default)** uses the report's text colour.
 
-\[IMAGE: rb-block-separator.png\]
+![Image](<lib/rb-block-sepa.png>)
+
+*Figure 274. Choosing how the dividing line looks.*
 
 ## Navigation
 

@@ -2,7 +2,9 @@
 
 A one-step table. Inside a Records block, **Add inside \> Table** and choose the columns. The table shows one row for each of the records.
 
-\[IMAGE: rb-block-table.png\]
+![Image](<lib/rb-block-table.png>)
+
+*Figure 278. Choosing the columns of a table.*
 
 For each column you choose:
 

@@ -9,7 +9,9 @@ Shows a picture: either one fixed picture, or a different one for each record. I
 * **Width field**: used with **Field**. Takes the width from each record, such as the image width of a special event. If a record has no width, **Width (%)** is used. Choose **(Default)** to use **Width (%)** for every record.
 * **Alignment**: left, centre or right.
 
-\[IMAGE: rb-block-image.png\]
+![Image](<lib/rb-block-image.png>)
+
+*Figure 275. Showing a different picture for each record.*
 
 The **Preview** shows the picture with your width, alignment and background settings. With **Field**, it shows the first record that has a picture. SVG pictures and web addresses cannot be previewed, but they still appear in the report.
 

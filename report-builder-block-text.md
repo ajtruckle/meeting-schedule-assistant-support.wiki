@@ -9,7 +9,9 @@ Choose what to **Show**:
 
 Use {today} inside ordinary text when you want the date in the middle of a sentence, for example Printed on {today}.
 
-\[IMAGE: rb-block-text.png\]
+![Image](<lib/rb-block-text.png>)
+
+*Figure 273. Entering the wording for a Text block.*
 
 ## Navigation
 

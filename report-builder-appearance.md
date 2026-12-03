@@ -32,6 +32,10 @@ Every block can have its own look: font, size, style, alignment, colours and spa
 
 The little preview shows the effect in light and dark appearance, including what the block inherits.
 
+![Image](<lib/rb-appearance-border.png>)
+
+*Figure 288. Adding a border to a block.*
+
 ## Light and dark
 
 MSA's reports follow its light or dark appearance. A report always has light colours and may also have dark ones. Colours you choose for "light" are used in light appearance; those you choose for "dark" are used in dark appearance. The preview in the Report Builder shows the current appearance.

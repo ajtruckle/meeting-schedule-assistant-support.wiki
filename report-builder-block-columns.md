@@ -2,7 +2,9 @@
 
 A **Columns** block lays out its **Column** blocks side by side, like columns in a magazine. When you add a Columns block it starts with two columns.
 
-**\[IMAGE: rb-columns-editor.png\]** The Columns window
+![Image](<lib/rb-columns-editor.png>)
+
+*Figure 281. Setting the number of columns and their widths.*
 
 ### Choosing a ready-made layout
 
@@ -15,13 +17,17 @@ Click one of the small pictures to choose a layout. It sets the number of column
 
 The picture that matches your columns is outlined.
 
-**\[IMAGE: rb-columns-layouts.png\]** The ready-made layouts
+![Image](<lib/rb-columns-layouts.png>)
+
+*Figure 282. The ready-made layouts.*
 
 ### Dragging the widths
 
 The larger sketch shows each column and its share of the width. Drag the divider between two columns to change them. Only those two columns change. The divider catches on round figures (multiples of 5), but you can stop on any whole percent.
 
-**\[IMAGE: rb-columns-drag.png\]** Dragging a divider
+![Image](<lib/rb-columns-drag.png>)
+
+*Figure 283. Dragging a divider.*
 
 ### Number of columns
 

@@ -2,12 +2,13 @@
 
 The window has two sides. The left side holds the list of saved reports and the list of blocks in the open report. The right side shows the result in three tabs: **Preview**, **XSL** and **CSS**. **View \> Swap Sides** puts the lists on the other side. You can drag the splitter bars to change the sizes.
 
+![Image](<lib/rb-window-overview.png>)
+
+**Figure 269. The Report Builder window.**
+
 ## The menu bar
 
 **Report** (new, open, save, copy, rename, delete, import, export), **Edit** (undo, redo, cut, copy, paste, select all), **Block** (add, edit, duplicate, group, remove, move), **View** and **Tools**.
-
-**\[IMAGE: rb-window-overview.png\]** The whole window\
-**\[IMAGE: rb-large-toolbar.png\]** The large toolbar
 
 ## Saved Reports
 
@@ -109,9 +110,11 @@ In this window you can:
 * change the wording of a built-in label, or put it back,
 * add and delete your own labels.
 
-**OK** saves your changes and **Cancel** throws them away. See [The Labels window](<report-builder-labels>).
+![Image](<lib/rb-labels-window.png>)
 
-**\[IMAGE: rb-labels-window.png\]** The Labels window
+*Figure 270. Finding a label and editing its text in each language.*
+
+**OK** saves your changes and **Cancel** throws them away. See [The Labels window](<report-builder-labels>).
 
 ***
 

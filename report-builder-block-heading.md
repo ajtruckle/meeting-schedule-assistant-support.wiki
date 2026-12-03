@@ -2,7 +2,9 @@
 
 A title in three levels (1 is the largest, 3 the smallest). Type the text, choose the level, and use the **{ }** button to insert a placeholder such as {today} (see [Parameters and placeholders](<report-builder-parameters>)). The same button inserts a translated [label](<report-builder-parameters>). The Appearance part below lets you give it its own font, colours, a coloured **banner** background, and so on.
 
-\[IMAGE: rb-block-heading.png\]
+![Image](<lib/rb-block-heading.png>)
+
+*Figure 272. Choosing the heading text, level and appearance.*
 
 ## Navigation
 

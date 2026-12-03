@@ -2,7 +2,9 @@
 
 A **Records** block chooses *which information* the report uses, then repeats the blocks inside it **once for every record**. Think of it as "for each week in this period, do this". The Records editor has these parts.
 
-\[IMAGE: rb-block-record.png\]
+![Image](<lib/rb-block-record.png>)
+
+*Figure 277. Choosing which records the report includes.*
 
 ## Source
 
@@ -158,8 +160,6 @@ Anything that shows data: **Table**, **Field**, **Paragraph**, **Columns**, **Gr
 If there are no records, the block shows nothing. To show a message instead, tick **Show a message when there are no records** on the **Records** tab. A **Table** inside the block always shows its own "no rows" message.
 
 On the **Records** tab, **Page break \> After every ... records** starts a new page after that many records. Choose **None**, **1** to **4**, or **Meeting Editor setting** to follow the page break setting used by the Meeting Editor.
-
-**\[IMAGE: rb-records-tab.png\]** The Records tab
 
 ## Appearance tab
 

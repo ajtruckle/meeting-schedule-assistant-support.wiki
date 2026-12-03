@@ -10,7 +10,9 @@ The first row of the blocks list. It cannot be moved, removed or copied. Open it
 
 The row's grey summary shows the font and size (and, when there are parameters, the number of them, for example {2}).
 
-\[IMAGE: rb-block-report.Png\]
+![Image](<lib/rb-block-report.png>)
+
+*Figure 271. Setting up the page and the default look of the whole report.*
 
 ## Navigation
 

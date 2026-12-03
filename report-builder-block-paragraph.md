@@ -2,7 +2,9 @@
 
 Puts several pieces on **one line**, for example Smith, John: Bible reading (4 min). Inside a Paragraph you add **Text** blocks (for the wording) and **Field** blocks (for the values). In the Paragraph's editor, **Between pieces** is the text put between neighbouring pieces. The default is a single space; you can type any text, or leave it empty for none.
 
-\[IMAGE: rb-block-paragraph.png\]
+![Image](<lib/rb-block-paragraph.png>)
+
+*Figure 280. Choosing what separates the pieces of a Paragraph.*
 
 Inside a Records block a Paragraph is repeated for each record, so it is the usual way to build a one-line-per-record list.
 

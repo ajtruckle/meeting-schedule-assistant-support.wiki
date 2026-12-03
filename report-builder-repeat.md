@@ -2,7 +2,9 @@
 
 A **Repeat** block shows the blocks inside it once for each **pass**, and gives every pass a value you can use inside. It saves you building the same thing seven times, once for each day of the week, or once for each meeting on a day.
 
-\[IMAGE: rb-block-repeat.png\]
+![Image](<lib/rb-block-repeat.png>)
+
+*Figure 276. Repeating blocks a set number of times.*
 
 ## How it works
 
