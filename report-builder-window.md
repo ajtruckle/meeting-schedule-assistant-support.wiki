@@ -1,6 +1,13 @@
-# Report Builder window
+# The Window
 
 The window has two sides. The left side holds the list of saved reports and the list of blocks in the open report. The right side shows the result in three tabs: **Preview**, **XSL** and **CSS**. **View \> Swap Sides** puts the lists on the other side. You can drag the splitter bars to change the sizes.
+
+## The menu bar
+
+**Report** (new, open, save, copy, rename, delete, import, export), **Edit** (undo, redo, cut, copy, paste, select all), **Block** (add, edit, duplicate, group, remove, move), **View** and **Tools**.
+
+**\[IMAGE: rb-window-overview.png\]** The whole window\
+**\[IMAGE: rb-large-toolbar.png\]** The large toolbar
 
 ## Saved Reports
 
@@ -86,18 +93,41 @@ A block inside a Records block appears once for every record. Clicking any copy 
 * **Swap Sides** moves the lists to the other side of the window.
 * **Parameters...** opens the list of the report's parameters, where you add, change or remove them. See [Parameters and placeholders](<report-builder-parameters>).
 * **Parameter Values...** asks the questions of a report that has parameters (greyed out when the report has none). See [Parameters and placeholders](<report-builder-parameters>).
+
+- **Large Toolbar** shows or hides the toolbar across the top of the window.
+- **Weeks in the Meeting Editor** and **the current workbook period** (named by its months and year) choose which weeks the preview uses for a report whose date range is {editorFrom} to {editorTo}. The first is only listed when the builder was opened from the Meeting Editor.
+
 * The remaining items (Word Wrap, Whitespace, End of Line, Indentation Guides, Line Numbers, Fold Margin) change how the XSL and CSS tabs are displayed.
 
-## The Tools menu
+## The Tools menu: Labels
 
-* **Labels...** opens [The Labels window](<report-builder-labels>), where you look up, add and change the translated words used in reports.
+**Tools \> Labels...** opens the Labels window (the labels manager). A label is a word or phrase, such as *Chairman* or *Main Hall*, that MSA holds in many languages, so a report prints in each user's language.
+
+In this window you can:
+
+* find a label by typing part of it, or by choosing a group,
+* change the wording of a built-in label, or put it back,
+* add and delete your own labels.
+
+**OK** saves your changes and **Cancel** throws them away. See [The Labels window](<report-builder-labels>).
+
+**\[IMAGE: rb-labels-window.png\]** The Labels window
+
+***
 
 ## Where reports are kept
 
-Each report is one .msarb file in the Report Builder folder inside MSA's data folder. These files are part of MSA's backups. Three sample reports, **Sample - All Blocks**, **Sample - Expressions** and **Sample - Home and Away Talks**, come with MSA and are a good way to see what each block does. They are read only and are replaced when MSA brings a newer copy, so use **Save As** to keep your own version.
+Each report is one .msarb file in the Report Builder folder inside MSA's data folder. These files are part of MSA's backups. Five sample reports come with MSA and are a good way to see what each block does:
+
+1. **Sample - All Blocks**
+1. **Sample - Expressions**
+1. **Sample - Home and Away Talks**
+1. **Sample - Workbook S-140 Midweek**
+1. **Sample - Workbook S-140 Full**
+
+They are read only and are replaced when MSA brings a newer copy, so use **Save As** to keep your own version.
 
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
-* Previous topic: [Testing](<report-builder-testing>)
-* Next topic: [The Expressions window](<report-builder-expressions>)
+* Next topic: [Blocks](<report-builder-blocks>)

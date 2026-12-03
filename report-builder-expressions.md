@@ -1,4 +1,4 @@
-# The Expressions window
+# Expressions
 
 An **expression** works a value out when the report is made: a field, a parameter or a fixed text, changed by a **function** such as Upper or FormatDate. For example, Upper(chairman) shows the chairman's name in capitals.
 
@@ -6,9 +6,9 @@ An **expression** works a value out when the report is made: a field, a paramete
 
 | **Place** | **How** |
 | --- | --- |
-| [Field](<report-builder-blocks#\_Field>) block | Tick **Expression** |
-| [Text](<report-builder-blocks#\_Text>) block | Set **Show** to **Expression** |
-| [If](<report-builder-blocks#\_If\_and\_else>) condition | Choose **Expression...** in the **Field** list |
+| [Field](<report-builder-block-field>) block | Tick **Expression** |
+| [Text](<report-builder-block-text>) block | Set **Show** to **Expression** |
+| [If](<report-builder-block-if>) condition | Choose **Expression...** in the **Field** list |
 
 
 In the blocks list a Field or Text with an expression shows **=** followed by the expression. Records filters and Table columns cannot use expressions.
@@ -56,7 +56,7 @@ Press **...** beside the expression (in an If, choosing **Expression...** opens 
 | Length(text) | The number of characters |
 | Add(number, number) | The two whole numbers added |
 | Subtract(number, number) | The first whole number less the second |
-| FormatDate(date, format) | The date written with date codes (see[ Custom date formats](<report-builder-blocks#\_Custom\_date\_formats>)) |
+| FormatDate(date, format) | The date written with date codes (see[ Custom date f](<report-builder-blocks#\_Custom\_date\_formats>)[ormats](<report-builder-block-field#\_Custom\_date\_formats>)) |
 | AddDays(date, days) | The date moved on by that many days (back with a minus) |
 | Date(year, month, day) | A date made from three numbers |
 | Label("Key") | The [label](<report-builder-labels>) with that key, in the report language. The key must be typed in double quotes |
@@ -86,4 +86,5 @@ The sample report **Sample - Expressions** shows more.
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
-* Previous topic: [Report Builder window](<report-builder-window>)
+* Previous topic: [Sources and Fields](<report-builder-sources-and-field>)
+* Next topic: [Parameters and Placeholders](<report-builder-parameters>)

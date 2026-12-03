@@ -1,6 +1,6 @@
 # Sources and Fields
 
-A **source** is a kind of record: a week of the midweek meeting, a weekend meeting, an away talk, a congregation, a publisher and so on. A **field** is one piece of information in a record. Fields are used in [Table](<report-builder-blocks#\_Table>) columns, [Field](<report-builder-blocks#\_Field>) blocks, and in [sort orders and filters](<report-builder-records>). The names below are as they appear in the builder's lists.
+A **source** is a kind of record: a week of the midweek meeting, a weekend meeting, an away talk, a congregation, a publisher and so on. A **field** is one piece of information in a record. Fields are used in [Table](<report-builder-block-table>) columns, [Field](<report-builder-block-field>) blocks, and in [sort orders and filters](<report-builder-records#\_Sort>). The names below are as they appear in the builder's lists.
 
 Dates are shown in MSA's date format (or your own, with **Use Custom Date**). Times follow the 12 / 24 hour setting in the meeting editor's Date and Time settings. Day names (for example a meeting day) are shown in your Windows language.
 
@@ -27,6 +27,13 @@ One record per week. Every role is a field, in the order of the meeting:
 | Video conference host |  |
 | Video conference co-host |  |
 | Zoom attendant |  |
+| No meeting, Locked, Special event | Yes / No |
+| Circuit Visit, Circuit visit (group) | Yes / No |
+| Number of classes | A number |
+| Meeting time | Time of the meeting |
+| Weekly Bible reading |  |
+| Opening song, Middle song, Closing song | The song numbers |
+| Notes | The week's notes |
 
 
 If a role is filled by more than one person (for example several students), the names are shown together, separated by commas.
@@ -104,6 +111,23 @@ One record per week that has a weekend meeting.
 
 Private notes are not available to reports.
 
+## Weekend parts
+
+One record for each part of the weekend meeting, in meeting order.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Week, Meeting date | Dates |
+| Assignment | song\_open, home\_talk, song\_middle, watchtower, service\_talk or song\_close. Use it in filters and If blocks |
+| Name | The brother. For the opening and closing songs, the one giving the prayer |
+| Reader | The Watchtower Study reader |
+| Theme | The talk or study theme, or the song title |
+| Song | The song number |
+| Minutes, Start Time, End Time |  |
+
+
+**Records \> Date range**, in the "only applies to sources" paragraph, add **Midweek parts**, **Student items** and **Weekend parts** to the list.
+
 ## Away talks
 
 One record per talk given away (talks that MSA's speakers give in other congregations).
@@ -118,7 +142,7 @@ One record per talk given away (talks that MSA's speakers give in other congrega
 | Confirmed | Yes / No |
 
 
-A standalone **Away talks** Records block lists every away talk, including those of weeks where there is no weekend meeting. When the block is inside a Weekend meetings block (see [nested Records](<report-builder-records#\_Records,\_sorting\_and\_filtering>)) you see only the talks of that week.
+A standalone **Away talks** Records block lists every away talk, including those of weeks where there is no weekend meeting. When the block is inside a Weekend meetings block (see [nested Records](<report-builder-records>)) you see only the talks of that week.
 
 ## Public talks
 
@@ -323,5 +347,5 @@ If a field you need is missing, tell the developer. New fields are added to the 
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
-* Previous topic: [Records](<report-builder-records>)
-* Next topic: [Testing](<report-builder-testing>)
+* Previous topic: [Blocks](<report-builder-blocks>)
+* Next topic: [Expressions](<report-builder-expressions>)

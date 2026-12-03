@@ -1,4 +1,4 @@
-# The Labels window
+# Labels
 
 A **label** is a word or phrase, such as *Chairman* or *Main Hall*, that MSA holds in many languages. A report that uses labels prints in each user's language. The Labels window is where you look up the labels, change their texts and add your own.
 
@@ -75,4 +75,4 @@ Labels have no colon: type it yourself. See [Parameters and Placeholders](<repor
 
 * Parent topic: [Report Builder](<report-builder>)
 * Previous topic: [Parameters and Placeholders](<report-builder-parameters>)
-* Next topic: [Records](<report-builder-records>)
+* Next topic: [Appearance](<report-builder-appearance>)

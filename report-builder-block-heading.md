@@ -1,0 +1,11 @@
+# Heading
+
+A title in three levels (1 is the largest, 3 the smallest). Type the text, choose the level, and use the **{ }** button to insert a placeholder such as {today} (see [Parameters and placeholders](<report-builder-parameters>)). The same button inserts a translated [label](<report-builder-parameters>). The Appearance part below lets you give it its own font, colours, a coloured **banner** background, and so on.
+
+\[IMAGE: rb-block-heading.png\]
+
+## Navigation
+
+* Parent topic: [Blocks](<report-builder-blocks>)
+* Previous topic: [Report](<report-builder-block-report>)
+* Next topic: [Text](<report-builder-block-text>)

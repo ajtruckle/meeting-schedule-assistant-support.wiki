@@ -71,4 +71,5 @@ The preview shows the report on a sheet the size of the page, with its margins. 
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
-* Next topic: [Blocks](<report-builder-blocks>)
+* Previous topic: [Labels](<report-builder-labels>)
+* Next topic: [Running Your Reports](<report-builder-run-reports>)

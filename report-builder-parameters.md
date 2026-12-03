@@ -120,7 +120,7 @@ An *empty* parameter means "no limit":
 
 If the From date is after the To date, no records match.
 
-Running a builder report from the meeting editors, with the questions shown beside the report, is planned for later.
+Running a builder report from the meeting editors, with the questions shown beside the report.
 
 ### Using a parameter in an If
 
@@ -129,5 +129,5 @@ An **If** block can test a parameter. In its **Condition** tab, choose the param
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
-* Previous topic: [Repeat](<report-builder-repeat>)
-* Next topic: [The Labels window](<report-builder-labels>)
+* Previous topic: [Expressions](<report-builder-expressions>)
+* Next topic: [Labels](<report-builder-labels>)

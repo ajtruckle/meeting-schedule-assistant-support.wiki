@@ -2,6 +2,8 @@
 
 A **Repeat** block shows the blocks inside it once for each **pass**, and gives every pass a value you can use inside. It saves you building the same thing seven times, once for each day of the week, or once for each meeting on a day.
 
+\[IMAGE: rb-block-repeat.png\]
+
 ## How it works
 
 * **Name**: a short name for the value, for example day. Inside the Repeat you write {day} to use the current value.
@@ -10,16 +12,16 @@ A **Repeat** block shows the blocks inside it once for each **pass**, and gives 
 * **Arrange**: **One below the other** shows the passes one after another, exactly as if you had written the blocks out several times. **Side by side** puts each pass in its own cell of equal width, and **Grid lines** draws lines between the cells.
 * A Repeat shows at most 100 passes.
 
-From, to and step can each be a number, a field of the [Records](<report-builder-blocks#records>) block round the Repeat (for example MaxPerDay), a {parameter}, the value of another Repeat round this one, or an [expression](<report-builder-expressions>). If **to** is empty, or the numbers are not whole numbers, there are no passes.
+From, to and step can each be a number, a field of the [Records](<report-builder-records>) block round the Repeat (for example MaxPerDay), a {parameter}, the value of another Repeat round this one, or an [expression](<report-builder-expressions>). If **to** is empty, or the numbers are not whole numbers, there are no passes.
 
 ## Using the value
 
 {day} works in:
 
-* [Heading](<report-builder-blocks#heading>) and [Text](<report-builder-blocks#text>) blocks, and in the **Before** and **After** text of a Field.
+* [Heading](<report-builder-block-heading>) and [Text](<report-builder-block-text>) blocks, and in the **Before** and **After** text of a Field.
 * [Expressions](<report-builder-expressions>), where it is listed with the other values.
 * A Records **filter value**, for example *DayNumber equals* {day}. The same Records is then filtered again for every pass.
-* An [If](<report-builder-blocks#\_If\_and\_else>) condition. A counting Repeat gives a number, so you get the number tests; a list of values gives text.
+* An [If](<report-builder-block-if>) condition. A counting Repeat gives a number, so you get the number tests; a list of values gives text.
 
 Press the **{ }** button in a block's window to see the Repeat names you can use there.
 
@@ -41,6 +43,6 @@ Press the **{ }** button in a block's window to see the Repeat names you can use
 
 ## Navigation
 
-* Parent topic: [Report Builder](<report-builder>)
-* Previous topic: [Blocks](<report-builder-blocks>)
-* Next topic: [Parameters and Placeholders](<report-builder-parameters>)
+* Parent topic: [Blocks](<report-builder-blocks>)
+* Previous topic: [Image](<report-builder-block-image>)
+* Next topic: [Records](<report-builder-records>)

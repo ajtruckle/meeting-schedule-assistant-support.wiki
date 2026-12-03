@@ -15,13 +15,13 @@ The Report Builder lets you design your own reports from the information in the 
 | **Topic** | **What it covers** |
 | --- | --- |
 | [The Report Builder window](<report-builder-window>) | The saved reports list, the blocks list, the toolbars, the Preview / XSL / CSS tabs, menus and keys |
-| [Blocks](<report-builder-blocks>) | Every block type: Report, Heading, Text, Paragraph, Field, Separator, Records, Table, Columns, Column and Group |
-| [Expressions](<report-builder-expressions>) | Working values out with functions such as Upper, Concat and FormatDate, and the Expression window |
-| [Records, sorting and filtering](<report-builder-records>) | Choosing the information: source, date range, nested records, sort order, filters with AND / OR |
+| [Blocks](<report-builder-blocks>) | Every block type: Report, Heading, Text, Paragraph, Field, Separator, Records, Table, Columns, Column, Group, Image, If, Else, Repeat and Comment. |
 | [Sources and Fields](<report-builder-sources-and-field>) | The fields you can use from the meetings, public talks, congregations, speakers, attendance, publishers, field service groups, special events, reminders and the backup log |
-| [Appearance](<report-builder-appearance>) | Fonts, colours, light and dark, spacing, and how a look is inherited from the Report to its blocks |
+| [Expressions](<report-builder-expressions>) | Working values out with functions such as Upper, Concat and FormatDate, and the Expression window |
 | [Parameters and placeholders](<report-builder-parameters>) | Questions asked when the report is made, and {today}, {row}, {name} and the other placeholders in your text |
 | [The Labels window](<report-builder-labels>) | Translated words for reports: finding, changing and adding labels |
+| [Appearance](<report-builder-appearance>) | Fonts, colours, light and dark, spacing, and how a look is inherited from the Report to its blocks |
+| [Running your reports](<report-builder-run-reports>) | Using a saved report in the Meeting Editor and the Report Viewer |
 | [Testing notes and what is coming](<report-builder-testing>) | Things to try, known limits and the next features |
 
 

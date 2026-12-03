@@ -2,6 +2,8 @@
 
 A **Records** block chooses *which information* the report uses, then repeats the blocks inside it **once for every record**. Think of it as "for each week in this period, do this". The Records editor has these parts.
 
+\[IMAGE: rb-block-record.png\]
+
 ## Source
 
 Choose where the information comes from:
@@ -10,6 +12,9 @@ Choose where the information comes from:
 * **Midweek parts**: one record for each programme item that is not a student item (songs, comments, talks, Living as Christians parts, Congregation Bible Study).
 * **Student items**: one record for each Bible reading, student item, discussion with video and What Would You Say? item, per class.
 * **Weekend meetings**: one record for each week with a weekend meeting (chairman, speaker, talk, Watchtower Study and so on).
+
+- **Weekend parts**: one record for each song, talk and study in the weekend meeting, with its times.
+
 * **Away talks**: one record for each talk given away (speaker from the congregation, time, congregation visited).
 * **Public talks**: one record for each talk in the public talks list, with how often it has been heard.
 * **Congregations**: one record for each congregation.
@@ -117,7 +122,7 @@ To find records where a field is empty, use **equals** (or =) and leave the valu
 
 ### Using a parameter as the value
 
-A filter's value can be a **parameter**, so the person running the report chooses the name. A filter's value can be a **parameter**, so the person running the report chooses the name. Click the **{ }** button next to the value and pick one: it shows as {name}. Choose it again to go back to typing a value. If the parameter is empty (for example a Choice left blank), the filter is skipped, so every record passes. See [Parameters and placeholders](<report-builder-parameters>).
+A filter's value can be a **parameter**, so the person running the report chooses the name. Click the **{ }** button next to the value and pick one: it shows as {name}. Choose it again to go back to typing a value. If the parameter is empty (for example a Choice left blank), the filter is skipped, so every record passes. See [Parameters and placeholders](<report-builder-parameters>).
 
 ## Records inside Records (nested)
 
@@ -152,12 +157,16 @@ Anything that shows data: **Table**, **Field**, **Paragraph**, **Columns**, **Gr
 
 If there are no records, the block shows nothing. To show a message instead, tick **Show a message when there are no records** on the **Records** tab. A **Table** inside the block always shows its own "no rows" message.
 
+On the **Records** tab, **Page break \> After every ... records** starts a new page after that many records. Choose **None**, **1** to **4**, or **Meeting Editor setting** to follow the page break setting used by the Meeting Editor.
+
+**\[IMAGE: rb-records-tab.png\]** The Records tab
+
 ## Appearance tab
 
 The Records block has an **Appearance** tab. Settings here (font, colours and so on) apply to everything inside the block unless a block inside changes them. See [Appearance](<report-builder-appearance>).
 
 ## Navigation
 
-* Parent topic: [Report Builder](<report-builder>)
-* Previous topic: [The Labels window](<report-builder-labels>)
-* Next topic: [Sources and Fields](<report-builder-sources-and-field>)
+* Parent topic: [Blocks](<report-builder-blocks>)
+* Previous topic: [Repeat](<report-builder-repeat>)
+* Next topic: [Table](<report-builder-block-table>)

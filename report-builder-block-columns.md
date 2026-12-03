@@ -1,0 +1,40 @@
+# Columns
+
+A **Columns** block lays out its **Column** blocks side by side, like columns in a magazine. When you add a Columns block it starts with two columns.
+
+**\[IMAGE: rb-columns-editor.png\]** The Columns window
+
+### Choosing a ready-made layout
+
+Click one of the small pictures to choose a layout. It sets the number of columns and their widths in one go:
+
+* one column
+* two equal columns, 30 / 70 or 70 / 30
+* three equal columns, 25 / 50 / 25, 50 / 25 / 25 or 25 / 25 / 50
+* four equal columns
+
+The picture that matches your columns is outlined.
+
+**\[IMAGE: rb-columns-layouts.png\]** The ready-made layouts
+
+### Dragging the widths
+
+The larger sketch shows each column and its share of the width. Drag the divider between two columns to change them. Only those two columns change. The divider catches on round figures (multiples of 5), but you can stop on any whole percent.
+
+**\[IMAGE: rb-columns-drag.png\]** Dragging a divider
+
+### Number of columns
+
+Use **Number of columns** (1 to 6) for five or six columns, or any other number. Changing the number makes the columns equal again. You are asked first if a column you are removing has blocks in it.
+
+Each **Column** has a **Width (%)** (0 or empty means the columns share the remaining space equally) and can hold other blocks: Heading, Text, Field, Paragraph, Records, Group and so on. The widths of all columns should add up to 100 or less.
+
+Tick **Grid lines** to draw a box round the columns with a line between them. The thickness, colours and padding come from the Columns block's Border page; its Sides ticks are not used. Without grid lines, you can give each Column its own border.
+
+Example: a line of away talks in aligned columns for date, time, speaker, congregation and theme.
+
+## Navigation
+
+* Parent topic: [Blocks](<report-builder-blocks>)
+* Previous topic: [Paragraph](<report-builder-block-paragraph>)
+* Next topic: [Group](<report-builder-block-group>)

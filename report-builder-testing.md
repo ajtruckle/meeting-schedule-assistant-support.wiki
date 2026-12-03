@@ -4,9 +4,15 @@ Thank you for testing. This page lists things worth trying and what to tell the 
 
 ## Before you start
 
-* Use the three sample reports as a guide: **Sample - All Blocks**, **Sample - Expressions** and **Sample - Home and Away Talks**. They are in your Saved Reports list and are read only. Open one, change things, and use **Save As** to keep your changes under another name. (If a sample is missing, use **Import** to load the .msarb file you were sent.)
+* Use the five sample reports as a guide. They are in your Saved Reports list and are read only. Open one, change things, and use **Save As** to keep your changes under another name. (If a sample is missing, use **Import** to load the .msarb file you were sent.)
 
-- If the **Preview** shows placeholders such as {today} as typed instead of the date, the program's report generator file is out of date. Ask the developer for the latest copy.
+  1. **Sample - All Blocks**
+  1. **Sample - Expressions**
+  1. **Sample - Home and Away Talks**
+  1. **Sample - Workbook S-140 Midweek**
+  1. **Sample - Workbook S-140 Full**
+
+* If the **Preview** shows placeholders such as {today} as typed instead of the date, the program's report generator file is out of date. Ask the developer for the latest copy.
 
 ## Things to try
 
@@ -66,10 +72,9 @@ Thank you for testing. This page lists things worth trying and what to tell the 
 ## Known limits (not bugs)
 
 * {start} and {end} outside a Records block show a sample range.
-* Songs show numbers, not titles.
+* Song fields in Midweek meetings show numbers. Midweek parts and Weekend parts give the song titles.
 * Special-event and circuit-visit weeks are listed like normal weeks.
 * Column widths are not checked: widths that add up to more than 100 % overflow.
-* Paper size is set in PDF settings, not on the Report row.
 * Placeholder names are English.
 
 ## What to tell the developer
@@ -86,5 +91,4 @@ For anything that looks wrong, please send:
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
-* Previous topic: [Sources and Fields](<report-builder-sources-and-field>)
-* Next topic: [Report Builder window](<report-builder-window>)
+* Previous topic: [Running Your Reports](<report-builder-run-reports>)
