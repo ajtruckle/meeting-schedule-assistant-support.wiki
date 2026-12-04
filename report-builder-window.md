@@ -23,7 +23,7 @@ A list of your saved reports with a toolbar above it.
 | Save As | Saves it under another name |
 | Copy | Makes a copy of the selected saved report. |
 | Rename | Renames the selected report |
-| Delete | Deletes the selected report (you are asked to confirm) |
+| Delete | Deletes the selected report (you are asked to confirm) If the Meeting Editor or the Report Viewer was showing that report, it shows the first report in the list instead. |
 | Import | Loads a report file (\*.msarb) from anywhere, for example one a friend sent you, and saves it in your list |
 | Export | Saves the selected report to a file you choose, to share it |
 

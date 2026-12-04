@@ -16,6 +16,25 @@ The **Report Builder** tab lists your saved reports in the **Style** list. **Edi
 
 *Figure 290. The Report Viewer's Report Builder tab*
 
+### Copying a Report into Word
+
+To carry on working on a report in Word, copy it with **Copy for Word**. This works in the Report Builder window's preview, in the Meeting Editor's **Report Builder** tab and in the Report Viewer's **Report Builder** tab.
+
+1. Right-click the report preview and choose **Copy for Word**.
+1. When the message says that the report has been copied, switch to Word.
+1. Paste (**Ctrl+V**).
+
+The report is prepared for Word as it is copied:
+
+* Columns, and Repeats shown side by side, become Word tables.
+* Bullet lists become Word bullet lists.
+* The report's page breaks are kept.
+* Light colours are used, even when the app is in dark mode.
+
+Word lays out pages in its own way, so check the page size, the margins and where each page ends after pasting.
+
+Use **Copy for Word** rather than selecting the preview and copying it: an ordinary copy loses the column layout.
+
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)

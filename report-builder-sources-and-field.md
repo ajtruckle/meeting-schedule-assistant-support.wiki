@@ -12,6 +12,7 @@ One record per week. Every role is a field, in the order of the meeting:
 | --- | --- |
 | Week | The Monday of the week (a date) |
 | Meeting date | The date of the meeting (a date) |
+| Week heading | What the built-in reports print above a week: the week's date range, as the Meeting Editor lists it. If your Date and Time settings say to use the meeting date, it shows that date instead, in your chosen format. |
 | Chairman |  |
 | Auxiliary classroom counsellor 1 / 2 |  |
 | Opening prayer |  |
@@ -37,6 +38,8 @@ One record per week. Every role is a field, in the order of the meeting:
 
 
 If a role is filled by more than one person (for example several students), the names are shown together, separated by commas.
+
+**Week heading**: what the built-in reports print above a week. It shows the week's date range, as the Meeting Editor lists it. If your Date and Time settings say to use the meeting date, it shows that date instead, in your chosen format.
 
 ## Midweek parts
 
@@ -209,29 +212,39 @@ One record for each talk that a speaker can give.
 
 ## Meeting attendance
 
-One record for each attendance entry of **your own congregation**. Other congregations are not included.
+One record per meeting with attendance, for your own congregation.
 
 | **Field** | **What it holds** |
 | --- | --- |
-| Week, Meeting date | Dates |
+| Week | The Monday of the week (a date) |
+| Meeting date | The date of the meeting |
 | Month start | The 1st of the meeting's month (a date) |
-| Meeting type | Midweek or weekend |
-| In person, Online |  |
-| Total |  |
+| Meeting type | Midweek or Weekend |
+| In person, Online | The numbers entered |
+| Total | In person and online together |
 
 
 ## Attendance by month
 
-One record for each month, with the average attendance. The averages can have decimals, so they are text and can't be used in number filters.
+One record per month.
 
 | **Field** | **What it holds** |
 | --- | --- |
-| Month start | The 1st of the month (a date). Use a custom date, or FormatDate(MonthStart, "%B %Y"). To list a month's meetings, link Meeting attendance to it on Month start |
-| Year, Month |  |
-| Midweek average, Weekend average |  |
+| Month start | The 1st of the month (a date) |
+| Year, Month | Numbers |
+| Midweek average, Weekend average | The month's average attendance |
+| Midweek meetings, Weekend meetings | How many meetings had a total above 0 |
+| Midweek total, Weekend total | Those meetings' totals added together |
+| Midweek period average, Weekend period average | The average over all the months the report shows. It is the same on every record, so show it once |
 
 
-The months follow the Records block's date range.
+Averages count each meeting equally: all the totals divided by the number of meetings. Meetings left blank or at 0 are not counted.
+
+**Tips**
+
+* To show the month and year, use the expression FormatDate(MonthStart, "%B %Y").
+* To list each month's meetings, put a **Meeting attendance** Records block inside an **Attendance by month** one, and link them on **Month start**.
+* To show a period average once, under the last month, put it inside an **If** block set to the **last** record.
 
 ## Publishers
 
@@ -314,6 +327,28 @@ One record for each special event.
 | Text before image, Text after image |  |
 | Reminder set | Yes / No |
 
+
+## Special events in reports
+
+**Midweek meetings** and **Weekend meetings** have an **Event type** field. It is empty for a week with no special event. Use it in a filter or an If block:
+
+| **Value** | **Event** |
+| --- | --- |
+| MWBSpecialEvent | Special event |
+| MWBMemorial | Memorial |
+| MWBBethelSpeakerServiceTalk | Bethel speaker and service talk |
+| MWBVideoconferenceAssembly | Videoconference assembly |
+| MWBVideoconferenceConvention | Videoconference convention |
+| MWBCircuitOverseerMeeting | Circuit overseer visit |
+
+
+**Weekend meetings** also have a **Weekend programme** field:
+
+* **Full**: the whole weekend meeting.
+* **Study**: only the Watchtower Study (videoconference weeks).
+* **None**: no weekend meeting.
+
+The **Special events** source has these further fields: **Event type**, **Talk time**, **Opening song time** and **Closing song time**. The times follow the Meeting Editor's setting to show start or end times. Link it to a meeting source by **Week** to print an event's details in that week.
 
 ## Reminders
 
