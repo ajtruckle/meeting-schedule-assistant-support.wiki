@@ -12,7 +12,7 @@ The row's grey summary shows the font and size (and, when there are parameters, 
 
 ![Image](<lib/rb-block-report.png>)
 
-*Figure 271. Setting up the page and the default look of the whole report.*
+*Figure 272. Setting up the page and the default look of the whole report.*
 
 ## Navigation
 

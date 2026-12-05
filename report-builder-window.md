@@ -4,7 +4,7 @@ The window has two sides. The left side holds the list of saved reports and the 
 
 ![Image](<lib/rb-window-overview.png>)
 
-**Figure 269. The Report Builder window.**
+**Figure 270. The Report Builder window.**
 
 ## The menu bar
 
@@ -113,7 +113,7 @@ In this window you can:
 
 ![Image](<lib/rb-labels-window.png>)
 
-*Figure 270. Finding a label and editing its text in each language.*
+*Figure 271. Finding a label and editing its text in each language.*
 
 **OK** saves your changes and **Cancel** throws them away. See [The Labels window](<report-builder-labels>).
 

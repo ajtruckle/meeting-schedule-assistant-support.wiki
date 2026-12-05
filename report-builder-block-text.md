@@ -11,7 +11,7 @@ Use {today} inside ordinary text when you want the date in the middle of a sente
 
 ![Image](<lib/rb-block-text.png>)
 
-*Figure 273. Entering the wording for a Text block.*
+*Figure 274. Entering the wording for a Text block.*
 
 ## Navigation
 

@@ -2,6 +2,10 @@
 
 The Report Builder lets you design your own reports from the information in the MSA database, without writing any XSLT. You build a report from **blocks** (headings, text, lists of records, tables, columns and so on), see the result straight away in a live preview, and save the report to use again.
 
+![Image](<lib/rb-window.png>)
+
+*Figure 269. The left side of the Report Builder: saved reports above, the blocks of the open report below. See The Report Builder window for the full window.*
+
 ## A first report in five steps
 
 Blocks nest. **Add inside** puts a block *inside* the selected one; **Add after** puts it *alongside* it. That's how a Table ends up inside a Records block, and a Heading sits above both.

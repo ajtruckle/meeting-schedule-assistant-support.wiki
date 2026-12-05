@@ -4,7 +4,7 @@ Puts several pieces on **one line**, for example Smith, John: Bible reading (4 m
 
 ![Image](<lib/rb-block-paragraph.png>)
 
-*Figure 280. Choosing what separates the pieces of a Paragraph.*
+*Figure 281. Choosing what separates the pieces of a Paragraph.*
 
 Inside a Records block a Paragraph is repeated for each record, so it is the usual way to build a one-line-per-record list.
 

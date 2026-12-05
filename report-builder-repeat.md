@@ -4,7 +4,7 @@ A **Repeat** block shows the blocks inside it once for each **pass**, and gives 
 
 ![Image](<lib/rb-block-repeat.png>)
 
-*Figure 276. Repeating blocks a set number of times.*
+*Figure 277. Repeating blocks a set number of times.*
 
 ## How it works
 
