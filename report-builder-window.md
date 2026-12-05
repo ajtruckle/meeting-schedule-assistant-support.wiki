@@ -30,7 +30,7 @@ A list of your saved reports with a toolbar above it.
 
 If you try to leave a report with unsaved changes you are asked whether to save them.
 
-**Large toolbar** – the toolbar across the top of the window gives quick access to the report commands, Undo, Redo, Cut, Copy and Paste, the block commands and Parameters. Hover over a button to see its name. If the window is narrow, the buttons wrap onto another row.
+**Large toolbar** – the toolbar across the top of the window gives quick access to the report commands, Undo, Redo, Cut, Copy and Paste, the block commands, Parameters and Parameter Values. Hover over a button to see its name. If the window is narrow, the buttons wrap onto another row.
 
 ## Blocks
 
@@ -51,6 +51,7 @@ Hover over a row and a thin outline appears round the block that holds it (a Gro
 | Remove | Removes the block, with everything inside it |
 | Up / Down | Moves the block up or down among its neighbours |
 | Parameters | Opens the report's parameters (the same as View \> Parameters...) |
+| Parameter Values | Asks the report's questions again and remakes the preview (greyed out when the report has no parameters) |
 
 
 Choices that are not allowed at that place are greyed out. For example a **Field** or **Table** can only go inside a **Records** block. The same commands are on the right-click menu and on the **...** button that appears on the selected row. The right-click menu also has **Add before**, **Group selected blocks** and **Ungroup**.

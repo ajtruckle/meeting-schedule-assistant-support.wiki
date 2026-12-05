@@ -91,7 +91,7 @@ For each parameter you set:
 | --- | --- |
 | **Name** | The word used in {name}. Letters, digits and \_ only, starting with a letter, and unique. Other characters are not accepted as you type. today, start, end, row, rows and the program's own values (such as showFieldMinistry, editorFrom, editorTo and editorWeeks) are reserved. |
 | **Label** | The question shown to the person running the report |
-| **Type** | Text, Number (whole numbers), Date, Yes / No, or Choice (a list you type, one item per line) |
+| **Type** | Choice, Date, Number (whole numbers), Text or Yes / No. A Choice is a list to pick from, one item per line (see **Built-in lists** below). The types are listed in alphabetical order in your language. |
 | **Default** | The starting answer. A Date can default to **Today**. |
 
 
@@ -99,9 +99,25 @@ The **order** of the list is the order the questions are asked. Use **Add**, **R
 
 You can use a parameter's value in text with {name}: a Date appears in MSA's date format, Yes / No as Yes or No.
 
+### Built-in lists
+
+A Choice parameter can use a list that MSA fills in for you, so you do not have to type the names. Click the **{ }** button beside the **Choices** box and pick one:
+
+| **List** | **Offers** |
+| --- | --- |
+| {congregations} | Every congregation in the congregation database, including your own, A to Z |
+| {localSpeakers} | Every speaker of your own congregation, A to Z |
+
+
+The list is added on a new line. You can type other choices on their own lines too, and use both lists together; a name is only offered once. A list already in the box is ticked in the menu and cannot be added twice.
+
+The report keeps the list's name, not the names themselves, so it always offers the current ones, and a report you share offers the other person's names.
+
+For example, give a Choice parameter called speaker the choice {localSpeakers}, then filter a **Speaker talks** Records block with **Speaker equals** {speaker}. Leave the answer blank to show everyone.
+
 ### Answering the questions
 
-In the Report Builder, **View \> Parameter Values...** opens a small window that asks the questions (the item is greyed out when the report has no parameters). Click OK and the preview is made again with your answers. The answers are remembered for next time, except a Date whose default is Today, which always starts at today.
+In the Report Builder, click the **Parameter Values** button (the spanner) on the blocks toolbar or the large toolbar, or choose **View \> Parameter Values...**. A small window asks the questions. The button and menu item are greyed out when the report has no parameters. Click OK and the preview is made again with your answers. The answers are remembered for next time, except a Date whose default is Today, which always starts at today.
 
 The preview refreshes by itself as you edit; it does not stop to ask. It uses the last answers (or the defaults).
 
@@ -110,6 +126,8 @@ The preview refreshes by itself as you edit; it does not stop to ask. It uses th
 A parameter can also control *which records* a Records block shows.
 
 **As a filter value.** On the Records block's **Filter** tab, click the **{ }** button next to the value and choose a parameter. The value then shows as {name}. Only parameters that suit the field are listed: a Text or Choice parameter for a text field, and a parameter of the same type for a number, date or Yes / No field. Choose the ticked parameter again to go back to typing a value yourself.
+
+**Your own congregation.** For a text field the **{ }** menu also offers {congregationName}, your congregation's name. It is not a parameter, so you do not declare it and nobody is asked for it. For example, **Congregation equals {congregationName}** keeps only your own congregation's records. If MSA has no local congregation set, nothing matches.
 
 **As a date range.** On the Records block's **Records** tab, choose **Parameters** and pick a Date parameter for **From** and for **To**. Leave one blank to leave that end open. Two more choices are listed for From and To: {editorFrom} and {editorTo}. They are not parameters you declare and you are not asked for them: the Meeting Editor supplies them (see [Records](<report-builder-records>)).
 

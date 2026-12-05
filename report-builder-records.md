@@ -126,6 +126,8 @@ To find records where a field is empty, use **equals** (or =) and leave the valu
 
 A filter's value can be a **parameter**, so the person running the report chooses the name. Click the **{ }** button next to the value and pick one: it shows as {name}. Choose it again to go back to typing a value. If the parameter is empty (for example a Choice left blank), the filter is skipped, so every record passes. See [Parameters and placeholders](<report-builder-parameters>).
 
+For a text field the same menu also offers {congregationName}, so **Congregation equals {congregationName}** shows only your own congregation, without asking any question.
+
 ## Records inside Records (nested)
 
 A Records block can be put **inside another Records block**. For every outer record the inner block shows only the records that **match** it. The commonest use is **Weekend meetings** (outer) with **Away talks** (inner): each week shows its own away talks. Other useful pairs:
