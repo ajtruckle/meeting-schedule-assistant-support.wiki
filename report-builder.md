@@ -4,6 +4,8 @@ The Report Builder lets you design your own reports from the information in the 
 
 ## A first report in five steps
 
+Blocks nest. **Add inside** puts a block *inside* the selected one; **Add after** puts it *alongside* it. That's how a Table ends up inside a Records block, and a Heading sits above both.
+
 1. Open the Report Builder and click **New** in the Saved Reports toolbar.
 1. Click **Add after** and choose **Heading**. Type a title and click OK. The preview updates at once.
 1. Add a **Records** block. This chooses *which* information the report uses: pick a source (for example *Weekend meetings*) and a date range.
@@ -12,7 +14,9 @@ The Report Builder lets you design your own reports from the information in the 
 
 ## Topics
 
-| **Topic** | **What it covers** |
+Each topic covers one part of the builder, roughly in the order you'll need them — start with the window, then dip into whichever area you need.
+
+| **Topic** | **Use it to…** |
 | --- | --- |
 | [The Report Builder window](<report-builder-window>) | The saved reports list, the blocks list, the toolbars, the Preview / XSL / CSS tabs, menus and keys |
 | [Blocks](<report-builder-blocks>) | Every block type: Report, Heading, Text, Paragraph, Field, Separator, Records, Table, Columns, Column, Group, Image, If, Else, Repeat and Comment. |
