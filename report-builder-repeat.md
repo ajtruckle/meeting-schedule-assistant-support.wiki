@@ -16,6 +16,15 @@ A **Repeat** block shows the blocks inside it once for each **pass**, and gives 
 
 From, to and step can each be a number, a field of the [Records](<report-builder-records>) block round the Repeat (for example MaxPerDay), a {parameter}, the value of another Repeat round this one, or an [expression](<report-builder-expressions>). If **to** is empty, or the numbers are not whole numbers, there are no passes.
 
+### Page breaks
+
+These two settings are only available when **Arrange** is **One below the other**.
+
+* **Page break after every**: starts a new page after every 1 to 10 passes, or uses the Meeting Editor's page break setting. There is never a page break after the last pass. Choose **None** for no page breaks.
+* **Keep each pass on one page**: when the report is printed or saved as a PDF, a pass is not split across two pages. If it does not fit at the bottom of a page, the whole pass moves to the next page. A pass taller than one page is still split.
+
+The preview shows each page break as a grey band, as it does for a Records block.
+
 ## Using the value
 
 {day} works in:
