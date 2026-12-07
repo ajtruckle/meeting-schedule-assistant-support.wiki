@@ -6,7 +6,7 @@ Open the **Report Builder** preview tab and pick a report in the **Style** list.
 
 ![Image](<lib/rb-editor-tab.png>)
 
-*Figure 290. The Meeting Editor's Report Builder tab*
+*Figure 291. The Meeting Editor's Report Builder tab*
 
 ### In the Report Viewer
 
@@ -14,7 +14,7 @@ The **Report Builder** tab lists your saved reports in the **Style** list. **Edi
 
 ![Image](<lib/rb-report-viewer-tab.png>)
 
-*Figure 291. The Report Viewer's Report Builder tab*
+*Figure 292. The Report Viewer's Report Builder tab*
 
 ### Copying a Report into Word
 

@@ -11,10 +11,10 @@ Use {today} inside ordinary text when you want the date in the middle of a sente
 
 ![Image](<lib/rb-block-text.png>)
 
-*Figure 274. Entering the wording for a Text block.*
+*Figure 275. Entering the wording for a Text block.*
 
 ## Navigation
 
 * Parent topic: [Blocks](<report-builder-blocks>)
-* Previous topic: [Heading](<report-builder-block-heading>)
+* Previous topic: [Header](<report-builder-block-header>)
 * Next topic: [Separator](<report-builder-block-separator>)

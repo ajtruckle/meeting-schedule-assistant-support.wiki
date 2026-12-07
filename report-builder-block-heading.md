@@ -10,4 +10,4 @@ A title in three levels (1 is the largest, 3 the smallest). Type the text, choos
 
 * Parent topic: [Blocks](<report-builder-blocks>)
 * Previous topic: [Report](<report-builder-block-report>)
-* Next topic: [Text](<report-builder-block-text>)
+* Next topic: [Header](<report-builder-block-header>)

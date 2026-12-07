@@ -4,7 +4,7 @@ A **Columns** block lays out its **Column** blocks side by side, like columns in
 
 ![Image](<lib/rb-columns-editor.png>)
 
-*Figure 282. Setting the number of columns and their widths.*
+*Figure 283. Setting the number of columns and their widths.*
 
 ### Choosing a ready-made layout
 
@@ -19,7 +19,7 @@ The picture that matches your columns is outlined.
 
 ![Image](<lib/rb-columns-layouts.png>)
 
-*Figure 283. The ready-made layouts.*
+*Figure 284. The ready-made layouts.*
 
 ### Dragging the widths
 
@@ -27,7 +27,7 @@ The larger sketch shows each column and its share of the width. Drag the divider
 
 ![Image](<lib/rb-columns-drag.png>)
 
-*Figure 284. Dragging a divider.*
+*Figure 285. Dragging a divider.*
 
 ### Number of columns
 

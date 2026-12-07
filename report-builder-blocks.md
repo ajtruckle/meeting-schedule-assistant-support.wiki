@@ -6,6 +6,7 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 | --- | --- | --- |
 | [Report](<report-builder-block-report>) | Settings for the whole report (always the first row) | No |
 | [Heading](<report-builder-block-heading>) | A title (three levels) | No |
+| [Header](<report-builder-block-header>) | The page heading, printed at the top of every page or only the first (always the first block, at most one) | Yes |
 | [Text](<report-builder-block-text>) | A line or paragraph of your own text, today's date, or the date range | No |
 | [Separator](<report-builder-block-separator>) | A horizontal line | No |
 | [Image](<report-builder-block-image>) | A picture from a file or a web address | No |
@@ -33,6 +34,7 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 
 * **Columns** holds only **Column** blocks. A Column cannot hold a Table.
 * A **Group** can hold anything except a Table or a Column.
+* A **Header** is always the first block in the report, and a report can have only one. It can hold anything a Group can.
 * Blocks can be nested only a limited number of levels deep. If you try to go deeper you get a message.
 
 - An **If** can go anywhere a Group can. A **Table** or **Column** cannot go inside an If or an Else.
