@@ -21,9 +21,9 @@ From, to and step can each be a number, a field of the [Records](<report-builder
 These two settings are only available when **Arrange** is **One below the other**.
 
 * **Page break after every**: starts a new page after every 1 to 10 passes, or uses the Meeting Editor's page break setting. There is never a page break after the last pass. Choose **None** for no page breaks.
-* **Keep each pass on one page**: when the report is printed or saved as a PDF, a pass is not split across two pages. If it does not fit at the bottom of a page, the whole pass moves to the next page. A pass taller than one page is still split.
+* **Don't split a pass across two pages**: works with or without page breaks. When a page fills up, a pass that would be cut in half moves whole to the next page, so its heading and its text stay together. With **Page break after every** set to **None**, each page holds as many whole passes as fit. A pass taller than one page is still split.
 
-The preview shows each page break as a grey band, as it does for a Records block.
+In the preview, a dashed line with the next page's number shows where each printed page starts. Where there is a page break, the line runs through the middle of the grey band.
 
 ## Using the value
 
