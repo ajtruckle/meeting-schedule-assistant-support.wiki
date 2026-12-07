@@ -78,6 +78,7 @@ Click a block, then **Shift+click** another block with the same parent (or use *
 
 * **Preview** shows the finished report. It refreshes by itself every time you change something, and stays at the place you were looking at. Right-click in the preview to print, export to HTML or PDF, or change the PDF settings. **F5** refreshes it.
 * **XSL** shows the XSLT that the builder has written from your blocks. **CSS** shows the style sheet. You cannot edit them here; they are for the curious and for checking. If you change a block, they change too.
+* In the **Preview**, a dashed line with the next page's number shows where each printed page starts; where you set a page break, the line runs through the middle of the grey band. The lines are a guide at 100 % scale: printing at another scale, or the printer's own handling of the last lines of a page, can move a break by a line or two. They are never printed.
 
 ## Finding a block from the preview
 
