@@ -34,7 +34,7 @@ The little preview shows the effect in light and dark appearance, including what
 
 ![Image](<lib/rb-appearance-border.png>)
 
-*Figure 290. Adding a border to a block.*
+*Figure 293. Adding a border to a block.*
 
 ## Light and dark
 

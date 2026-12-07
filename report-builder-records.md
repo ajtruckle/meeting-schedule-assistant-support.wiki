@@ -4,7 +4,7 @@ A **Records** block chooses *which information* the report uses, then repeats th
 
 ![Image](<lib/rb-block-record.png>)
 
-*Figure 279. Choosing which records the report includes.*
+*Figure 281. Choosing which records the report includes.*
 
 ## Source
 

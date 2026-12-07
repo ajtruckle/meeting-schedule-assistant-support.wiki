@@ -11,7 +11,7 @@ Shows a picture: either one fixed picture, or a different one for each record. I
 
 ![Image](<lib/rb-block-image.png>)
 
-*Figure 277. Showing a different picture for each record.*
+*Figure 279. Showing a different picture for each record.*
 
 The **Preview** shows the picture with your width, alignment and background settings. With **Field**, it shows the first record that has a picture. SVG pictures and web addresses cannot be previewed, but they still appear in the report.
 

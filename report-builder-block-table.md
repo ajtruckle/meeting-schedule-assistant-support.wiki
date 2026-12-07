@@ -4,7 +4,7 @@ A one-step table. Inside a Records block, **Add inside \> Table** and choose the
 
 ![Image](<lib/rb-block-table.png>)
 
-*Figure 280. Choosing the columns of a table.*
+*Figure 282. Choosing the columns of a table.*
 
 For each column you choose:
 

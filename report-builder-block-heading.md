@@ -4,7 +4,7 @@ A title in three levels (1 is the largest, 3 the smallest). Type the text, choos
 
 ![Image](<lib/rb-block-heading.png>)
 
-*Figure 273. Choosing the heading text, level and appearance.*
+*Figure 275. Choosing the heading text, level and appearance.*
 
 ## Navigation
 

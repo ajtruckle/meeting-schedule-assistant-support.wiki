@@ -4,7 +4,7 @@ An **If** shows the blocks inside it only when its test passes. Use it for thing
 
 ![Image](<lib/rb-block-if.png>)
 
-*Figure 287. Showing blocks only when the conditions are met.*
+*Figure 290. Showing blocks only when the conditions are met.*
 
 The If editor has a **Row** list and a **Condition** tab. Both must pass.
 
@@ -25,5 +25,5 @@ Example: Records, then a Field for the chairman, then an If with Row = **Not las
 ## Navigation
 
 * Parent topic: [Blocks](<report-builder-blocks>)
-* Previous topic: [Group](<report-builder-block-group>)
+* Previous topic: [Library item](<report-builder-block-library-ite>)
 * Next topic: [Comment](<report-builder-block-comment>)

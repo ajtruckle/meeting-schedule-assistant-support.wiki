@@ -8,7 +8,7 @@ One value from the current record, for example the chairman or the meeting date.
 
 ![Image](<lib/rb-block-field.png>)
 
-*Figure 281. Using an expression to control what a Field shows.*
+*Figure 283. Using an expression to control what a Field shows.*
 
 A Field is drawn as its own line. To put several values on one line, use a Paragraph.
 

@@ -1,6 +1,6 @@
 # The Window
 
-The window has two sides. The left side holds the list of saved reports and the list of blocks in the open report. The right side shows the result in three tabs: **Preview**, **XSL** and **CSS**. **View \> Swap Sides** puts the lists on the other side. You can drag the splitter bars to change the sizes.
+The window has two sides. The left side holds the list of saved reports, the list of blocks in the open report, and the **Properties and Library** panel. The right side shows the result in three tabs: **Preview**, **XSL** and **CSS**. **View \> Swap Sides** puts the lists on the other side. You can drag the splitter bars to change the sizes.
 
 ![Image](<lib/rb-window-overview.png>)
 
@@ -8,7 +8,7 @@ The window has two sides. The left side holds the list of saved reports and the 
 
 ## The menu bar
 
-**Report** (new, open, save, copy, rename, delete, import, export), **Edit** (undo, redo, cut, copy, paste, select all), **Block** (add, edit, duplicate, group, remove, move), **View** and **Tools**.
+**Report** (new, open, save, copy, rename, delete, import, export, library), **Edit** (undo, redo, cut, copy, paste, select all), **Block** (add, edit, duplicate, group, remove, move), **View** and **Tools**. **Report \> Library...** shows the panel's Library tab.
 
 ## Saved Reports
 
@@ -28,7 +28,7 @@ A list of your saved reports with a toolbar above it.
 | Export | Saves the selected report to a file you choose, to share it |
 
 
-If you try to leave a report with unsaved changes you are asked whether to save them.
+If you leave a report with unsaved changes (with New, Open, Import or Close, or by closing the window), you are asked whether to save them. If you are editing a library item and have changed it, you are first asked whether to keep the changes to the item.
 
 **Large toolbar** – the toolbar across the top of the window gives quick access to the report commands, Undo, Redo, Cut, Copy and Paste, the block commands, Parameters and Parameter Values. Hover over a button to see its name. If the window is narrow, the buttons wrap onto another row.
 
@@ -36,7 +36,9 @@ If you try to leave a report with unsaved changes you are asked whether to save 
 
 Below the reports is the **blocks list**: the report as an outline. The first row is always the **Report** row, which holds the settings of the whole report. Under it come your blocks in the order they appear in the report. A block that can hold other blocks (Records, Paragraph, Columns, Column, Group) has an arrow to open and close it, and the list remembers which are closed.
 
-Each row shows the block's icon, its type, and a grey summary (for example the heading text, or the source and number of blocks inside a Records block). A Field or Text that uses an [expression](<report-builder-expressions>) shows **=** and the start of the expression.
+Each row shows the block's icon, its type, and a short grey summary, for example the heading text, the source of a Records block, or the name of a library item. A Paragraph or Table shows its first piece or column and how many there are, for example *Date (4)*. A Field or Text that uses an [Expressions](<report-builder-expressions>) shows **=** and the start of the expression. To see everything about a block, select it and look at the **Properties** tab below the list.
+
+While you edit a [Library item](<report-builder-block-library-ite>), the blocks list shows only the item's blocks, under an amber bar with **Inputs...**, **Discard changes** and **Back to report**. The Report row is not shown. Clicking in the preview does not select blocks while you edit an item.
 
 Hover over a row and a thin outline appears round the block that holds it (a Group, Records, Paragraph, Columns, If and so on). An If and its Else are outlined together. It is only a visual aid and is hidden while you drag a block. The Add menus now list **If** and **Else**; **Else** is greyed unless the selected block is an If without an Else.
 
@@ -54,7 +56,7 @@ Hover over a row and a thin outline appears round the block that holds it (a Gro
 | Parameter Values | Asks the report's questions again and remakes the preview (greyed out when the report has no parameters) |
 
 
-Choices that are not allowed at that place are greyed out. For example a **Field** or **Table** can only go inside a **Records** block. The same commands are on the right-click menu and on the **...** button that appears on the selected row. The right-click menu also has **Add before**, **Group selected blocks** and **Ungroup**.
+Choices that are not allowed at that place are greyed out. For example a **Field** or **Table** can only go inside a **Records** block. The same commands are on the right-click menu and on the **...** button that appears on the selected row. The right-click menu also has **Add before**, **Group selected blocks**, **Ungroup**, **Make library item...** and, on a Library item block, **Convert to blocks**. See [Library item](<report-builder-block-library-ite>).
 
 ### Moving blocks
 
@@ -73,6 +75,43 @@ Click a block, then **Shift+click** another block with the same parent (or use *
 | Alt+Up / Alt+Down | Move the block up or down |
 | Left / Right arrow | Close or open a block that holds others |
 
+
+## The Properties and Library panel
+
+Under the blocks list is a panel with two tabs. Drag the splitter bar above it to make it taller or shorter. **View \> Properties and Library** shows or hides it. The builder remembers its height, the tab you were on, and whether it is shown.
+
+### Properties
+
+The **Properties** tab lists everything about the selected block: its type, its Id (for example *b17*), its own settings, and an **Appearance** group with the look the block sets itself. The look it takes from the blocks around it is not listed. You cannot change anything here. Click **Edit**, double-click a row or press Enter to open the block's editor.
+
+When you select a run of blocks with Shift, the tab only shows how many blocks are selected.
+
+![Image](<lib/rb-panel-properties.png>)
+
+*Figure 271. The Properties tab for a Library item block.*
+
+For a Library item block, the tab shows the item's name and how many times it is used. Under **Values for this use** it lists each input of the item, written as it appears inside the item, for example *Field {field}*, and the value this use gives it. If the use gives no value, the input's default is shown in grey with *(default)*.
+
+While you edit a library item, the tab also shows **Inputs of this item** (each input with its kind and default) and **Values in each use** (Use 1, Use 2 ... with the values each one gives). Hover over a use to see which Records block it is in.
+
+### Library
+
+The **Library** tab lists the report's [library items](<report-builder-block-library-item>), with the number of inputs and uses of each. The item you are editing is shown in bold. When you select a Library item block in the blocks list, its item is selected here too.
+
+![Image](<lib/rb-panel-library.png>)
+
+*Figure 272. The Library tab.*
+
+| **Button** | **What it does** |
+| --- | --- |
+| Place | Adds a use of the selected item after the selected block. If the item has inputs, its window opens so you can fill them in. Greyed out while you edit an item |
+| Edit | Opens the item for editing (double-clicking the item, or Enter, does the same) |
+| Rename | Renames the item; every use follows |
+| Duplicate | Makes a copy named "Name (2)" |
+| Delete | Deletes the item. This is not allowed while the item is used: use **Convert to blocks** on its uses first |
+
+
+If the report has no library items yet, the tab says how to make one.
 
 ## The preview tabs
 
@@ -94,6 +133,7 @@ A block inside a Records block appears once for every record. Clicking any copy 
 ## The View menu
 
 * **Swap Sides** moves the lists to the other side of the window.
+* **Properties and Library** shows or hides the panel under the blocks list.
 * **Parameters...** opens the list of the report's parameters, where you add, change or remove them. See [Parameters and placeholders](<report-builder-parameters>).
 * **Parameter Values...** asks the questions of a report that has parameters (greyed out when the report has none). See [Parameters and placeholders](<report-builder-parameters>).
 
@@ -114,7 +154,7 @@ In this window you can:
 
 ![Image](<lib/rb-labels-window.png>)
 
-*Figure 271. Finding a label and editing its text in each language.*
+*Figure 273. Finding a label and editing its text in each language.*
 
 **OK** saves your changes and **Cancel** throws them away. See [The Labels window](<report-builder-labels>).
 
