@@ -78,7 +78,7 @@ Click a block, then **Shift+click** another block with the same parent (or use *
 
 ## The Properties and Library panel
 
-Under the blocks list is a panel with two tabs. Drag the splitter bar above it to make it taller or shorter. **View \> Properties and Library** shows or hides it. The builder remembers its height, the tab you were on, and whether it is shown.
+The **Library** tab lists the report's [library items](<report-builder-block-library-ite>), with the number of inputs and uses of each. The item you are editing is shown in bold. When you select a Library item block in the blocks list, its item is selected here too, and the text to the right of the buttons says which use it is, for example *Use 2 of 5*.
 
 ### Properties
 
@@ -105,13 +105,14 @@ The **Library** tab lists the report's [library items](<report-builder-block-lib
 | **Button** | **What it does** |
 | --- | --- |
 | Place | Adds a use of the selected item after the selected block. If the item has inputs, its window opens so you can fill them in. Greyed out while you edit an item |
+| Next Use | Selects the next place where the selected item is used, in the blocks list. Blocks that hold it are opened. After the last use it goes back to the first. Greyed out while you edit an item, or when the item is not used |
 | Edit | Opens the item for editing (double-clicking the item, or Enter, does the same) |
 | Rename | Renames the item; every use follows |
 | Duplicate | Makes a copy named "Name (2)" |
-| Delete | Deletes the item. This is not allowed while the item is used: use **Convert to blocks** on its uses first |
+| Delete | Deletes the item. This is not allowed while the item is used: use **Next Use** to find its uses, then **Convert to blocks** on each one |
 
 
-If the report has no library items yet, the tab says how to make one.
+If the report has no library items yet, the list says how to make one.
 
 ## The preview tabs
 

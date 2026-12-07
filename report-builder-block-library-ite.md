@@ -40,7 +40,7 @@ If you choose **New**, **Open**, **Import** or **Close**, or close the window, w
 
 ## The Library tab
 
-The report's items are listed in the **Library** tab of the panel under the blocks list (**Report \> Library...** takes you there). It shows how many inputs each item has and how many times it is used, and has buttons to **Place**, **Edit**, **Rename**, **Duplicate** and **Delete** an item. See [The Window](<report-builder-window>).
+The report's items are listed in the **Library** tab of the panel under the blocks list (**Report \> Library...** takes you there). It shows how many inputs each item has and how many times it is used, and has buttons to **Place**, **Edit**, **Rename**, **Duplicate** and **Delete** an item. **Next Use** finds the places where an item is used, one after the other. See [The Window](<report-builder-window>).
 
 ## Convert to blocks
 
