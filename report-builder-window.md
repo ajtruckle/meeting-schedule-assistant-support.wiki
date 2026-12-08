@@ -8,7 +8,7 @@ The window has two sides. The left side holds the list of saved reports, the lis
 
 ## The menu bar
 
-**Report** (new, open, save, copy, rename, delete, import, export, library), **Edit** (undo, redo, cut, copy, paste, select all), **Block** (add, edit, duplicate, group, remove, move), **View** and **Tools**. **Report \> Library...** shows the panel's Library tab.
+**Report** (new, open, save, copy, rename, delete, import, export, open containing folder, library), **Edit** (undo, redo, cut, copy, paste, select all), **Block** (add, edit, duplicate, group, remove, move), **View** and **Tools**. **Report \> Library...** shows the panel's Library tab.
 
 ## Saved Reports
 
@@ -27,6 +27,8 @@ A list of your saved reports with a toolbar above it.
 | Import | Loads a report file (\*.msarb) from anywhere, for example one a friend sent you, and saves it in your list |
 | Export | Saves the selected report to a file you choose, to share it |
 
+
+**Report \> Open Containing Folder** opens the folder where your reports are kept in File Explorer. If the open report has been saved, its file (\*.msarb) is selected. This is handy for backing up a report or sending it by email, but use **Import** and **Export** to bring reports in and out, so they are checked.
 
 If you leave a report with unsaved changes (with New, Open, Import or Close, or by closing the window), you are asked whether to save them. If you are editing a library item and have changed it, you are first asked whether to keep the changes to the item.
 
