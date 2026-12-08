@@ -1,6 +1,6 @@
 # The Window
 
-The window has two sides. The left side holds the list of saved reports, the list of blocks in the open report, and the **Properties and Library** panel. The right side shows the result in three tabs: **Preview**, **XSL** and **CSS**. **View \> Swap Sides** puts the lists on the other side. You can drag the splitter bars to change the sizes.
+The window has two sides. The left side holds the list of saved reports, the list of blocks in the open report, and the **Properties and Library** panel. The right side shows the **preview** of the report. **View \> Swap Sides** puts the lists on the other side. You can drag the splitter bars to change the sizes.
 
 ![Image](<lib/rb-window-overview.png>)
 
@@ -114,11 +114,24 @@ The **Library** tab lists the report's [library items](<report-builder-block-lib
 
 If the report has no library items yet, the list says how to make one.
 
-## The preview tabs
+## The preview
 
-* **Preview** shows the finished report. It refreshes by itself every time you change something, and stays at the place you were looking at. Right-click in the preview to print, export to HTML or PDF, or change the PDF settings. **F5** refreshes it.
-* **XSL** shows the XSLT that the builder has written from your blocks. **CSS** shows the style sheet. You cannot edit them here; they are for the curious and for checking. If you change a block, they change too.
-* In the **Preview**, a dashed line with the next page's number shows where each printed page starts; where you set a page break, the line runs through the middle of the grey band. The lines are a guide at 100 % scale: printing at another scale, or the printer's own handling of the last lines of a page, can move a break by a line or two. They are never printed.
+* The preview shows the finished report. It refreshes by itself every time you change something, and stays at the place you were looking at. Right-click in the preview to print, export to HTML or PDF, or change the PDF settings. **F5** refreshes it.
+* A dashed line with the next page's number shows where each printed page starts; where you set a page break, the line runs through the middle of the grey band. The lines are a guide at 100 % scale: printing at another scale, or the printer's own handling of the last lines of a page, can move a break by a line or two. They are never printed.
+
+### Seeing the script
+
+**View \> Script Editor** opens the [script editor](<msa-advanced-editor>) beside the builder with the files behind the report:
+
+| **Tab** | **What it shows** |
+| --- | --- |
+| Report.xsl | The XSLT that the builder has written from your blocks |
+| Report.css | The style sheet |
+| *name*.msarb | The saved report file (only once the report has been saved) |
+| ReportData.xml | The data the preview was made from |
+
+
+The files are read-only: they are for the curious and for checking. They follow the builder: change a block and the XSL and CSS update in the editor, and the tab you are looking at stays selected. The .msarb tab shows the report as last saved, so it changes when you save, rename or open another report. Choosing **View \> Script Editor** again goes to the open editor. Closing the builder closes the editor too.
 
 ## Finding a block from the preview
 
@@ -134,14 +147,13 @@ A block inside a Records block appears once for every record. Clicking any copy 
 ## The View menu
 
 * **Swap Sides** moves the lists to the other side of the window.
+* **Script Editor** opens the script editor with the report's XSL, CSS, .msarb and data files (read-only). See [Seeing the script](<report-builder-window#\_seeing\_the\_script>).
 * **Properties and Library** shows or hides the panel under the blocks list.
 * **Parameters...** opens the list of the report's parameters, where you add, change or remove them. See [Parameters and placeholders](<report-builder-parameters>).
 * **Parameter Values...** asks the questions of a report that has parameters (greyed out when the report has none). See [Parameters and placeholders](<report-builder-parameters>).
 
 - **Large Toolbar** shows or hides the toolbar across the top of the window.
 - **Weeks in the Meeting Editor** and **the current workbook period** (named by its months and year) choose which weeks the preview uses for a report whose date range is {editorFrom} to {editorTo}. The first is only listed when the builder was opened from the Meeting Editor.
-
-* The remaining items (Word Wrap, Whitespace, End of Line, Indentation Guides, Line Numbers, Fold Margin) change how the XSL and CSS tabs are displayed.
 
 ## The Tools menu: Labels
 
