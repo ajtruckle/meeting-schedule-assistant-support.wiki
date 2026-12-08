@@ -96,7 +96,7 @@ While you edit a library item, the tab also shows **Inputs of this item** (each 
 
 ### Library
 
-The **Library** tab lists the report's [library items](<report-builder-block-library-item>), with the number of inputs and uses of each. The item you are editing is shown in bold. When you select a Library item block in the blocks list, its item is selected here too.
+The **Library** tab lists the report's [library items](<report-builder-block-library-ite>), with the number of inputs and uses of each. The item you are editing is shown in bold. When you select a Library item block in the blocks list, its item is selected here too.
 
 ![Image](<lib/rb-panel-library.png>)
 
