@@ -307,7 +307,7 @@ The field service meetings of each week, one record for each meeting on each day
 | Most meetings per day | The largest number of meetings on any one day of that week |
 
 
-For an example, see the end of the sample report **Sample - Workbook S-140 Midweek**. Under each week it shows a grid with the days across the top and rows for the time, conductor and location, with room for three meetings a day. It is printed only when **Include Field Ministry information** is ticked.
+For an example, see the end of the report **Workbook S-140 Midweek**. Under each week it shows a grid with the days across the top and rows for the time, conductor and location, with room for three meetings a day. It is printed only when **Include Field Ministry information** is ticked.
 
 ## Special events
 

@@ -9,8 +9,9 @@ Thank you for testing. This page lists things worth trying and what to tell the 
   1. **Sample - All Blocks**
   1. **Sample - Expressions**
   1. **Sample - Home and Away Talks**
-  1. **Sample - Workbook S-140 Midweek**
-  1. **Sample - Workbook S-140 Full**
+  1. **Workbook S-140 Full**
+  1. **Workbook S-140 Midweek**
+  1. **Workbook S-140 Weekend**
 
 * If the **Preview** shows placeholders such as {today} as typed instead of the date, the program's report generator file is out of date. Ask the developer for the latest copy.
 

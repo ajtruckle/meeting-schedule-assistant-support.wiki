@@ -175,13 +175,14 @@ In this window you can:
 
 ## Where reports are kept
 
-Each report is one .msarb file in the Report Builder folder inside MSA's data folder. These files are part of MSA's backups. Five sample reports come with MSA and are a good way to see what each block does:
+Each report is one .msarb file in the Report Builder folder inside MSA's data folder. These files are part of MSA's backups. Several sample reports come with MSA and are a good way to see what each block does:
 
 1. **Sample - All Blocks**
 1. **Sample - Expressions**
 1. **Sample - Home and Away Talks**
-1. **Sample - Workbook S-140 Midweek**
-1. **Sample - Workbook S-140 Full**
+1. **Workbook S-140 Full**
+1. **Workbook S-140 Midweek**
+1. **Workbook S-140 Weekend**
 
 They are read only and are replaced when MSA brings a newer copy, so use **Save As** to keep your own version.
 
