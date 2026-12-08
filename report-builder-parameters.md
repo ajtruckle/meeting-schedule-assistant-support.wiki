@@ -89,7 +89,7 @@ For each parameter you set:
 
 | **Setting** | **Meaning** |
 | --- | --- |
-| **Name** | The word used in {name}. Letters, digits and \_ only, starting with a letter, and unique. Other characters are not accepted as you type. today, start, end, row, rows and the program's own values (such as showFieldMinistry, editorFrom, editorTo and editorWeeks) are reserved. |
+| **Name** | The word used in {name}. Letters, digits and \_ only, starting with a letter, and unique. Other characters are not accepted as you type. today, start, end, row, rows and the program's own values (such as showFieldMinistry, showDuplicates,&nbsp; editorFrom,&nbsp; editorTo and editorWeeks) are reserved. |
 | **Label** | The question shown to the person running the report |
 | **Type** | Choice, Date, Number (whole numbers), Text or Yes / No. A Choice is a list to pick from, one item per line (see **Built-in lists** below). The types are listed in alphabetical order in your language. |
 | **Default** | The starting answer. A Date can default to **Today**. |
