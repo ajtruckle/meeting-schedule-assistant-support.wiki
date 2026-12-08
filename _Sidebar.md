@@ -69,6 +69,7 @@
 - [The Window](report-builder-window)
 - [Blocks](report-builder-blocks)
   - [Report](report-builder-block-report)
+  - [Header](report-builder-block-header)
   - [Heading](report-builder-block-heading)
   - [Text](report-builder-block-text)
   - [Separator](report-builder-block-separator)
@@ -80,6 +81,7 @@
   - [Paragraph](report-builder-block-paragraph)
   - [Columns](report-builder-block-columns)
   - [Group](report-builder-block-group)
+  - [Library Item](report-builder-block-library-ite)
   - [If and Else](report-builder-block-if)
   - [Comment](report-builder-block-comment)
 - [Sources and Fields](report-builder-sources-and-field)
@@ -88,6 +90,7 @@
 - [Labels](report-builder-labels)
 - [Appearance](report-builder-appearance)
 - [Running Your Reports](report-builder-run-reports)
+- [Testing](report-builder-testing)
 
 </details>
 
