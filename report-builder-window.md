@@ -70,10 +70,26 @@ You can also drag a [library item](<report-builder-block-library-ite>) from the 
 
 Click a block, then **Shift+click** another block with the same parent (or use **Shift+Up / Shift+Down**) to select a run of blocks. With a run selected, **Group selected blocks** (right-click menu) puts them into a new Group. **Ungroup** takes a Group apart again, keeping the blocks that were inside it.
 
+### Finding a block
+
+> *Figure: The find bar. The filter button limits Find to blocks shown in the preview.*\
+Alt text: The find bar above the blocks list: magnifier, the words box, a filter button, "x of y", and the Previous and Next buttons.
+
+**Finding a block.** The bar above the blocks list finds a block by what is in it. Type some words and the list jumps to the first block that holds them: its row is selected, any collapsed block around it opens, and the preview marks it and scrolls to it. The list is not filtered, so you still see the whole report. Next to the box, **"2 of 5"** says which match you are on and how many there are, and **0 of 0** means nothing holds those words. The bar is switched off while no report is open. Use the **Next** and **Previous** buttons, or **Enter** and **Shift+Enter** in the box, to move between the matches. After the last match it goes round to the first. The matches count again when the report changes, for example after an edit or an **Undo**. Press **Ctrl+F** in the blocks list to go to the box, and **Esc** in the box to clear it and go back to the list.
+
+The same bar is above the blocks list in the [Library item window](<report-builder-block-library-ite>), where it searches the blocks of the item being edited. There, **only blocks shown in the preview** counts the item's blocks as they appear in the item's first use in the report; an item that is not used anywhere has nothing in the preview, so nothing is found while the button is on. The button starts off each time the window opens.
+
+Find ignores capital letters. It looks at the block's type, the summary shown in its row, its Id and the text it holds: the text of a **Heading**, **Text** or **Comment**; a **Field**'s field name and its text before and after; expressions; the values of an **If** condition; the headings of a **Table**'s columns; and, for a Library item, the item's name and the values you filled in. In the main list a use of a Library item is found by the item's name and its values; the blocks inside the item are found in the Library item window.
+
+**Only blocks shown in the preview.** The filter button to the left of the "2 of 5" turns this on (it looks pressed while it is on). Some blocks put nothing on the page, for example an **If** whose condition is false for the values you have chosen, or one that depends on a special event the weeks shown do not have. Find normally still finds them, so **Next** can seem to do nothing because there is nothing to mark in the preview. With the button on, Find only counts blocks that have output in the preview now, and the "x of y" counts only those, so **Next** always marks something. Click the button again to find every block. The count is worked out again each time the preview refreshes, so changing a parameter so that an **If** becomes true adds its blocks to the count. The button is off each time you open the Report Builder; it is not remembered.
+
+Find cannot see values that only exist when the report runs, such as a publisher's name or a talk title from the database. To find the block that shows one, click it in the preview (the list selects it), or search for the field name instead.
+
 ### Keys
 
 | **Key** | **Action** |
 | --- | --- |
+| Ctrl+F | Go to the find bar above the blocks list (Esc in the bar clears it and returns to the list) |
 | Enter | Edit the selected block |
 | Delete | Remove the selected block |
 | Alt+Up / Alt+Down | Move the block up or down |
@@ -147,6 +163,8 @@ You can use the preview to find a block in the blocks list.
 This is useful in a long report such as the S-140, where the list has hundreds of rows. Selecting a block by clicking in the preview does not move the preview, so the page stays where you are looking.
 
 A block inside a Records block appears once for every record. Clicking any copy selects the same block in the list.
+
+To find a block by what it says instead, use the find bar above the blocks list: see [Blocks](<report-builder-window#\_finding\_a\_block>).
 
 ## The View menu
 
