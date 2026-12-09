@@ -4,7 +4,7 @@ The page heading of your report, such as the congregation name, the report title
 
 ![Image](<lib/rb-block-header.png>)
 
-*Figure 276. Choosing where the header is printed.*
+*Figure 277. Choosing where the header is printed.*
 
 Choose **Show on**:
 

@@ -13,7 +13,7 @@ The row's grey summary shows the font and size (and, when there are parameters, 
 
 ![Report window with paper size, orientation, margins, table options, appearance settings and a Parameters button.](<lib/rb-block-report.png>)
 
-*Figure 274. Setting up the page and the default look of the whole report.*
+*Figure 275. Setting up the page and the default look of the whole report.*
 
 ### Which windows highlight duplicate names
 

@@ -4,7 +4,7 @@ A horizontal line. Choose its **width** (% of the page), **thickness** (thin, me
 
 ![Separator window with width, thickness, line style and colours for light and dark appearance.](<lib/rb-block-sepa.png>)
 
-*Figure 278. Choosing how the dividing line looks.*
+*Figure 279. Choosing how the dividing line looks.*
 
 ## Navigation
 

@@ -72,8 +72,9 @@ Click a block, then **Shift+click** another block with the same parent (or use *
 
 ### Finding a block
 
-> *Figure: The find bar. The filter button limits Find to blocks shown in the preview.*\
-Alt text: The find bar above the blocks list: magnifier, the words box, a filter button, "x of y", and the Previous and Next buttons.
+![Image](<lib/rb-window-find-bar.png>)
+
+*Figure 271. The find bar. The filter button limits Find to blocks shown in the preview.*
 
 **Finding a block.** The bar above the blocks list finds a block by what is in it. Type some words and the list jumps to the first block that holds them: its row is selected, any collapsed block around it opens, and the preview marks it and scrolls to it. The list is not filtered, so you still see the whole report. Next to the box, **"2 of 5"** says which match you are on and how many there are, and **0 of 0** means nothing holds those words. The bar is switched off while no report is open. Use the **Next** and **Previous** buttons, or **Enter** and **Shift+Enter** in the box, to move between the matches. After the last match it goes round to the first. The matches count again when the report changes, for example after an edit or an **Undo**. Press **Ctrl+F** in the blocks list to go to the box, and **Esc** in the box to clear it and go back to the list.
 
@@ -108,7 +109,7 @@ When you select a run of blocks with Shift, the tab only shows how many blocks a
 
 ![Image](<lib/rb-panel-properties.png>)
 
-*Figure 271. The Properties tab for a Library item block.*
+*Figure 272. The Properties tab for a Library item block.*
 
 For a Library item block, the tab shows the item's name and how many times it is used. Under **Values for this use** it lists each input of the item, written as it appears inside the item, for example *Field {field}*, and the value this use gives it. If the use gives no value, the input's default is shown in grey with *(default)*.
 
@@ -118,7 +119,7 @@ The **Library** tab lists the report's [library items](<report-builder-block-lib
 
 ![Image](<lib/rb-panel-library.png>)
 
-*Figure 272. The Library tab.*
+*Figure 273. The Library tab.*
 
 | **Button** | **What it does** |
 | --- | --- |
@@ -189,7 +190,7 @@ In this window you can:
 
 ![Labels window with a filter and group list, a table of labels on the left, and the selected label's text in each language on the right.](<lib/rb-labels-window.png>)
 
-*Figure 273. Finding a label and editing its text in each language.*
+*Figure 274. Finding a label and editing its text in each language.*
 
 **OK** saves your changes and **Cancel** throws them away. See [The Labels window](<report-builder-labels>).
 

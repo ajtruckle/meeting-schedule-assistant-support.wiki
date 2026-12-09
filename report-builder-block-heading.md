@@ -4,7 +4,7 @@ A title in three levels (1 is the largest, 3 the smallest). Type the text, choos
 
 ![Heading window with the text Meetings for Field Service, level 1, centred, with a blue banner sample.](<lib/rb-block-heading.png>)
 
-*Figure 275. Choosing the heading text, level and appearance.*
+*Figure 276. Choosing the heading text, level and appearance.*
 
 ## Navigation
 

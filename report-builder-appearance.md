@@ -34,7 +34,7 @@ The little preview shows the effect in light and dark appearance, including what
 
 ![Border page of the appearance settings, with sides, thickness, colours and padding, and a preview of the bordered text.](<lib/rb-appearance-border.png>)
 
-*Figure 294. Adding a border to a block.*
+*Figure 295. Adding a border to a block.*
 
 ## Light and dark
 

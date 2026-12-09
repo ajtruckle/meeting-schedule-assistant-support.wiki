@@ -4,7 +4,7 @@ A **Repeat** block shows the blocks inside it once for each **pass**, and gives 
 
 ![Repeat window named meeting, counting from 1 to MaxPerDay, arranged one below the other.](<lib/rb-block-repeat.png>)
 
-*Figure 280. Repeating blocks a set number of times.*
+*Figure 281. Repeating blocks a set number of times.*
 
 ## How it works
 

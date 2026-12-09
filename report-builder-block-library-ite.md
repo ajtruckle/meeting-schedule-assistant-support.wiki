@@ -4,7 +4,7 @@ A library item is a set of blocks that you make once and use in many places. Whe
 
 ![Image](<lib/rb-block-library-item.png>)
 
-*Figure 289. Placing a library item and filling in its inputs.*
+*Figure 290. Placing a library item and filling in its inputs.*
 
 ## Making an item
 
@@ -36,7 +36,7 @@ The item opens in its own window, called **Editing library item:** followed by t
 
 ![Image](<lib/rb-block-edit-library-item.png>)
 
-*Figure 290. The Library item window.*
+*Figure 291. The Library item window.*
 
 The left side of the window shows:
 
