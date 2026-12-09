@@ -32,9 +32,9 @@ Every block can have its own look: font, size, style, alignment, colours and spa
 
 The little preview shows the effect in light and dark appearance, including what the block inherits.
 
-![Image](<lib/rb-appearance-border.png>)
+![Border page of the appearance settings, with sides, thickness, colours and padding, and a preview of the bordered text.](<lib/rb-appearance-border.png>)
 
-*Figure 293. Adding a border to a block.*
+*Figure 294. Adding a border to a block.*
 
 ## Light and dark
 

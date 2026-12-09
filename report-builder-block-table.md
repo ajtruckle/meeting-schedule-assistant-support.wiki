@@ -2,7 +2,7 @@
 
 A one-step table. Inside a Records block, **Add inside \> Table** and choose the columns. The table shows one row for each of the records.
 
-![Image](<lib/rb-block-table.png>)
+![Table window listing the Speaker, Ministerial servant, Number of talks and Talk numbers columns with their titles and widths.](<lib/rb-block-table.png>)
 
 *Figure 282. Choosing the columns of a table.*
 

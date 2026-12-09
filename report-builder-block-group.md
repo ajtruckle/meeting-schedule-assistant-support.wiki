@@ -2,7 +2,7 @@
 
 A Group simply holds other blocks so they can share one look (font, colours and so on, see [Appearance](<report-builder-appearance>)). It adds no extra space of its own.
 
-![Image](<lib/rb-block-group-bullets.png>)
+![Group window with appearance settings and Show as a bullet list ticked.](<lib/rb-block-group-bullets.png>)
 
 *Figure 288. Showing a group of blocks as a bullet list.*
 

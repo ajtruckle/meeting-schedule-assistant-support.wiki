@@ -2,7 +2,7 @@
 
 The window has two sides. The left side holds the list of saved reports, the list of blocks in the open report, and the **Properties and Library** panel. The right side shows the **preview** of the report. **View \> Swap Sides** puts the lists on the other side. You can drag the splitter bars to change the sizes.
 
-![Image](<lib/rb-window-overview.png>)
+![overview.png	Report Builder window with saved reports and blocks lists on the left and a live preview of headings and text on the right.](<lib/rb-window-overview.png>)
 
 **Figure 270. The Report Builder window.**
 
@@ -30,7 +30,7 @@ A list of your saved reports with a toolbar above it.
 
 **Report \> Open Containing Folder** opens the folder where your reports are kept in File Explorer. If the open report has been saved, its file (\*.msarb) is selected. This is handy for backing up a report or sending it by email, but use **Import** and **Export** to bring reports in and out, so they are checked.
 
-If you leave a report with unsaved changes (with New, Open, Import or Close, or by closing the window), you are asked whether to save them. If you are editing a library item and have changed it, you are first asked whether to keep the changes to the item.
+If you leave a report with unsaved changes (with New, Open, Import or Close, or by closing the window), you are asked whether to save them.
 
 **Large toolbar** – the toolbar across the top of the window gives quick access to the report commands, Undo, Redo, Cut, Copy and Paste, the block commands, Parameters and Parameter Values. Hover over a button to see its name. If the window is narrow, the buttons wrap onto another row.
 
@@ -40,7 +40,7 @@ Below the reports is the **blocks list**: the report as an outline. The first ro
 
 Each row shows the block's icon, its type, and a short grey summary, for example the heading text, the source of a Records block, or the name of a library item. A Paragraph or Table shows its first piece or column and how many there are, for example *Date (4)*. A Field or Text that uses an [Expressions](<report-builder-expressions>) shows **=** and the start of the expression. To see everything about a block, select it and look at the **Properties** tab below the list.
 
-While you edit a [Library item](<report-builder-block-library-ite>), the blocks list shows only the item's blocks, under an amber bar with **Inputs...**, **Discard changes** and **Back to report**. The Report row is not shown. Clicking in the preview does not select blocks while you edit an item.
+To edit the blocks of a [Library item](<report-builder-block-library-ite>), double-click the item and click **Edit item**. The item opens in its own window, so this blocks list always shows the whole report.
 
 Hover over a row and a thin outline appears round the block that holds it (a Group, Records, Paragraph, Columns, If and so on). An If and its Else are outlined together. It is only a visual aid and is hidden while you drag a block. The Add menus now list **If** and **Else**; **Else** is greyed unless the selected block is an If without an Else.
 
@@ -64,6 +64,8 @@ Choices that are not allowed at that place are greyed out. For example a **Field
 
 Use Up and Down, or drag a block to a new place. While dragging, a line shows where the block will land: a line above or below a row means before or after it, a frame around a row means *inside* it. A block that cannot go there gives a message when you let go. Press **Esc** to cancel a drag.
 
+You can also drag a [library item](<report-builder-block-library-ite>) from the **Library** tab onto the blocks list. It works the same way: the line or frame shows where the use will go, the pointer shows a no-entry sign where it cannot go, and **Esc** cancels. See [The Library tab](<report-builder-window#\_library>).
+
 ### Selecting several blocks
 
 Click a block, then **Shift+click** another block with the same parent (or use **Shift+Up / Shift+Down**) to select a run of blocks. With a run selected, **Group selected blocks** (right-click menu) puts them into a new Group. **Ungroup** takes a Group apart again, keeping the blocks that were inside it.
@@ -80,7 +82,7 @@ Click a block, then **Shift+click** another block with the same parent (or use *
 
 ## The Properties and Library panel
 
-The **Library** tab lists the report's [library items](<report-builder-block-library-ite>), with the number of inputs and uses of each. The item you are editing is shown in bold. When you select a Library item block in the blocks list, its item is selected here too, and the text to the right of the buttons says which use it is, for example *Use 2 of 5*.
+The **Library** tab lists the report's [library items](<report-builder-block-library-ite>), with the number of inputs and uses of each. When you select a Library item block in the blocks list, its item is selected here too, and the text to the right of the buttons says which use it is, for example *Use 2 of 5*.
 
 ### Properties
 
@@ -94,11 +96,9 @@ When you select a run of blocks with Shift, the tab only shows how many blocks a
 
 For a Library item block, the tab shows the item's name and how many times it is used. Under **Values for this use** it lists each input of the item, written as it appears inside the item, for example *Field {field}*, and the value this use gives it. If the use gives no value, the input's default is shown in grey with *(default)*.
 
-While you edit a library item, the tab also shows **Inputs of this item** (each input with its kind and default) and **Values in each use** (Use 1, Use 2 ... with the values each one gives). Hover over a use to see which Records block it is in.
-
 ### Library
 
-The **Library** tab lists the report's [library items](<report-builder-block-library-ite>), with the number of inputs and uses of each. The item you are editing is shown in bold. When you select a Library item block in the blocks list, its item is selected here too.
+The **Library** tab lists the report's [library items](<report-builder-block-library-ite>), with the number of inputs and uses of each. When you select a Library item block in the blocks list, its item is selected here too.
 
 ![Image](<lib/rb-panel-library.png>)
 
@@ -106,13 +106,15 @@ The **Library** tab lists the report's [library items](<report-builder-block-lib
 
 | **Button** | **What it does** |
 | --- | --- |
-| Place | Adds a use of the selected item after the selected block. If the item has inputs, its window opens so you can fill them in. Greyed out while you edit an item |
-| Next Use | Selects the next place where the selected item is used, in the blocks list. Blocks that hold it are opened. After the last use it goes back to the first. Greyed out while you edit an item, or when the item is not used |
-| Edit | Opens the item for editing (double-clicking the item, or Enter, does the same) |
+| Place | Adds a use of the selected item after the selected block (or drag the item onto the blocks list to choose the spot). If the item has inputs, its window opens so you can fill them in |
+| Next Use | Selects the next place where the selected item is used, in the blocks list. Blocks that hold it are opened. After the last use it goes back to the first. Greyed out when the item is not used |
+| Edit | Opens the [Library item window](<report-builder-block-library-ite>) for the selected item (double-clicking the item, or Enter, does the same) |
 | Rename | Renames the item; every use follows |
 | Duplicate | Makes a copy named "Name (2)" |
 | Delete | Deletes the item. This is not allowed while the item is used: use **Next Use** to find its uses, then **Convert to blocks** on each one |
 
+
+**Placing by dragging.** Each item in the list has a small grip (a column of dots) to the left of its name. Press on an item and drag it onto the blocks list. A line above or below a row means before or after that block, and a frame around a row means inside it. Where the item cannot go, for example inside a Paragraph or Columns block, the pointer shows a no-entry sign and you get a message when you let go. Letting go does the same as **Place** at that spot: the use is added in one step that **Undo** takes back, and if the item has inputs, its window opens so you can fill them in. Drop an item below the last row to add it at the end, or just under the **Report** row to add it first. Press **Esc** to cancel. A short click on an item still just selects it, and double-clicking still edits it.
 
 If the report has no library items yet, the list says how to make one.
 
@@ -167,7 +169,7 @@ In this window you can:
 * change the wording of a built-in label, or put it back,
 * add and delete your own labels.
 
-![Image](<lib/rb-labels-window.png>)
+![Labels window with a filter and group list, a table of labels on the left, and the selected label's text in each language on the right.](<lib/rb-labels-window.png>)
 
 *Figure 273. Finding a label and editing its text in each language.*
 

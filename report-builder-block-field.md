@@ -7,7 +7,7 @@ One value from the current record, for example the chairman or the meeting date.
 * **Use Custom Date** (date fields only): choose how the date is written. Type a format such as %a, %b %d, or pick one from the list. The sample line shows the result.
 * **Highlight duplicate names**: tick it on a name (for example the chairman or a student) to show the name in red with white text when the same person is used more than once in that meeting of that week. Only the name is highlighted, not the Before / After text. Whether highlighting is on is set in the [Report](<report-builder-block-report>) block. The box is greyed out while **Expression** or **Use Custom Date** is ticked.
 
-![Image](<lib/rb-block-field.png>)
+![Field window with an expression, text before and after the value, and appearance settings.](<lib/rb-block-field.png>)
 
 *Figure 283. Using an expression to control what a Field shows.*
 

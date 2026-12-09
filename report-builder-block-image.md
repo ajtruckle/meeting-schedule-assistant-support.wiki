@@ -9,7 +9,7 @@ Shows a picture: either one fixed picture, or a different one for each record. I
 * **Width field**: used with **Field**. Takes the width from each record, such as the image width of a special event. If a record has no width, **Width (%)** is used. Choose **(Default)** to use **Width (%)** for every record.
 * **Alignment**: left, centre or right.
 
-![Image](<lib/rb-block-image.png>)
+![Image window with a Field and Width field chosen and a preview showing a tropical beach.](<lib/rb-block-image.png>)
 
 *Figure 279. Showing a different picture for each record.*
 

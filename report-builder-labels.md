@@ -4,9 +4,9 @@ A **label** is a word or phrase, such as *Chairman* or *Main Hall*, that MSA hol
 
 ## Opening the window
 
-![Image](<lib/rb-labels-window.png>)
+![Labels window with a filter and group list, a table of labels on the left, and the selected label's text in each language on the right.](<lib/rb-labels-window.png>)
 
-*Figure 292. Finding a label and editing its text in each language.*
+*Figure 293. Finding a label and editing its text in each language.*
 
 | **From** | **OK button** |
 | --- | --- |

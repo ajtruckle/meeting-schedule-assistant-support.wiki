@@ -2,7 +2,7 @@
 
 A **Records** block chooses *which information* the report uses, then repeats the blocks inside it **once for every record**. Think of it as "for each week in this period, do this". The Records editor has these parts.
 
-![Image](<lib/rb-block-record.png>)
+![Records window with Midweek meetings as the source and the date range taken from parameters.](<lib/rb-block-record.png>)
 
 *Figure 281. Choosing which records the report includes.*
 

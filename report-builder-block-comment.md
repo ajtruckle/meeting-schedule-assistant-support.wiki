@@ -5,4 +5,4 @@ A Comment explains how your report works. It prints nothing and has no appearanc
 ## Navigation
 
 * Parent topic: [Blocks](<report-builder-blocks>)
-* Previous topic: [If](<report-builder-block-if>)
+* Previous topic: [If and Else](<report-builder-block-if>)

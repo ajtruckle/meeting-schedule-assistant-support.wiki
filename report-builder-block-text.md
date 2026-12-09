@@ -9,7 +9,7 @@ Choose what to **Show**:
 
 Use {today} inside ordinary text when you want the date in the middle of a sentence, for example Printed on {today}.
 
-![Image](<lib/rb-block-text.png>)
+![Text window with Show set to Text, the words Start Time entered and bold selected.](<lib/rb-block-text.png>)
 
 *Figure 277. Entering the wording for a Text block.*
 
