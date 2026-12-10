@@ -6,6 +6,7 @@ The first row of the blocks list. It cannot be moved, removed or copied. Open it
 
 - **Table**: three switches for every table in the report: **Striped rows**, **Compact** (tighter rows), **Borders**.
 - **Duplicate names**: whether Fields with **Highlight duplicate names** ticked are highlighted. **As the window decides** (the default) leaves it to the window running the report (see below); **Always** and **Never** decide for every window.
+- **Highlight colours**: the **Background** and **Text** colours used for a duplicated name. Click a button to pick a colour. **Clear** goes back to the default, white text on red. One pair is used for the whole report, in every window that highlights. If you set only one of the two, the other keeps its default.
 - **Appearance**: the report's font, size, bold / italic / underline, alignment, line spacing and colours. Every block starts from these and can override them. See [Appearance ](<report-builder-appearance>).
 - **Parameters...**: questions the report asks when it is run. See [Parameters and placeholders](<report-builder-parameters>).
 
@@ -28,7 +29,7 @@ With **As the window decides**:
 
 This matches the Meeting Editor, where duplicates show only on the Editor tab.
 
-Not available yet (planned for later): a choice of colours, an If test for "is a duplicate", highlighting a person you choose, and a brother giving an away talk while also on the home weekend meeting.
+Not available yet (planned for later): an If test for "is a duplicate", highlighting a person you choose, a different colour for each Field, and a brother giving an away talk while also on the home weekend meeting.
 
 ## Navigation
 
