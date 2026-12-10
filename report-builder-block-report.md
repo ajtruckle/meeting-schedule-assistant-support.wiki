@@ -28,7 +28,7 @@ With **As the window decides**:
 
 This matches the Meeting Editor, where duplicates show only on the Editor tab.
 
-Not available yet (planned for later): highlighting in Table block columns, a choice of colours, an If test for "is a duplicate", highlighting a person you choose, and a brother giving an away talk while also on the home weekend meeting.
+Not available yet (planned for later): a choice of colours, an If test for "is a duplicate", highlighting a person you choose, and a brother giving an away talk while also on the home weekend meeting.
 
 ## Navigation
 
