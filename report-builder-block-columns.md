@@ -29,6 +29,8 @@ The larger sketch shows each column and its share of the width. Drag the divider
 
 *Figure 288. Dragging a divider.*
 
+In a Column's own window, the width hint (default: automatic) appears only once you have set a width.
+
 ### Number of columns
 
 Use **Number of columns** (1 to 6) for five or six columns, or any other number. Changing the number makes the columns equal again. You are asked first if a column you are removing has blocks in it.

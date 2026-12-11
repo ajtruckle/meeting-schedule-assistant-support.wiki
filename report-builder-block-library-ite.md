@@ -14,6 +14,8 @@ Select a block, or Shift+click to select a run of blocks, then right-click and c
 
 Choose **Add**, then **Library item**, and pick the item from the list. Or open the **Library** tab under the blocks list and **drag** the item onto the blocks list: a line shows where it will go, and it is placed when you let go. Or select the item in the **Library** tab and click **Place**. Fill in the item's inputs under **Values for this use** (if it has any). A Library item block can go anywhere a Group can go. It takes its look from where it is placed, like any other block. Use the **Appearance** tab to change the look of this one use only, for example to make it bold.
 
+Like a Group, a Library item can show its blocks as a bullet list. Tick **Show as a bullet list** to give each block in the item its own bullet and indent. A block with nothing to show gets no bullet. By default a bullet is the same colour as its text. Use **Bullet colour** to colour only the bullets: **Light appearance** is used normally and **Dark appearance** when the report is shown in dark mode. Until you choose a colour, each button shows the default (light #212529, dark #E3E5E8). **Reset** goes back to it. The colours are available when **Show as a bullet list** is ticked.
+
 ## Inputs
 
 An input is a value that can be different in each place where the item is used. For example, a **Name with label** item can have a *caption* input and a *field* input, so the same item can show "Chairman: name" or "Prayer: name".

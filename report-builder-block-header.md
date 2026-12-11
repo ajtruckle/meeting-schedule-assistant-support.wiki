@@ -8,7 +8,7 @@ The page heading of your report, such as the congregation name, the report title
 
 Choose **Show on**:
 
-* **Every page** (the default): the header is printed at the top of every page, including pages that start because the one before is full.
+* **Every page** (the default): the header is printed at the top of every page, including pages that start because the one before is full. The hint (default: every page) appears only when **First page** is chosen.
 * **First page**: the header is printed once, at the top of the report.
 
 A report can have only one Header, and it is always the first block, straight under **Report**. When you add it, it goes there whichever block is selected. It cannot be moved, dragged or duplicated, and no other block can go above it. You can remove it, cut it, or copy it into a report that has no Header yet.

@@ -9,7 +9,7 @@ A **Repeat** block shows the blocks inside it once for each **pass**, and gives 
 ## How it works
 
 * **Name**: a short name for the value, for example day. Inside the Repeat you write {day} to use the current value.
-* **Count from / to / step**: the passes count from the first number to the second. **Step** is optional (the default is 1); a negative step counts down, for example from 3 to 1 with a step of -1.
+* **Count from / to / step**: the passes count from the first number to the second. **Step** is optional (the default is 1; the hint (default: 1) appears only when the step is something else); a negative step counts down, for example from 3 to 1 with a step of -1.
 * **Each of these values**: instead of counting, type the values one on each line. There is one pass for each line.
 * **Arrange**: **One below the other** shows the passes one after another, exactly as if you had written the blocks out several times. **Side by side** puts each pass in its own cell of equal width, and **Grid lines** draws lines between the cells.
 * A Repeat shows at most 100 passes.

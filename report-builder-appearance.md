@@ -1,32 +1,32 @@
 # Appearance
 
-Every block can have its own look: font, size, style, alignment, colours and spacing. You set it in the block's **Appearance** (a page in Heading, Text and Field editors; a tab in Records, Table and Group editors).
+Every block can have its own look: font, size, style, alignment, colours and spacing. You set it in the block's **Appearance** (a page in Heading, Text and Field editors; a tab in Records, Table and Group editors). The pages look like the pages of a property sheet: white in light mode and the dark sheet colour in dark mode, with a frame round them.
 
 ## The settings
 
 **Text** page
 
-* **Font** and **Size**: pick from the list; **(Default)** uses the inherited value.
+* **Font** and **Size**: pick from the list. Until you choose, the list shows the inherited value (the default is Segoe UI, 11 pt). To go back to the inherited value, pick it again.
 * **Bold, Italic, Underline**: each box has three states. **Grey (indeterminate)** = leave as inherited. **Ticked** = on. **Unticked** = off. Because of the "off" state, a block can switch off bold that its container turned on.
-* **Alignment**: left, centre, right or justified.
+* **Alignment**: left, centre, right or justified. The default is left.
 * **Banner**: shows the text on a coloured band across the page (Heading and Text only).
 
 **Colours** page
 
-* **Text colour** and **Background colour**, each for **light** and for **dark** appearance. A colour left on **(Default)** is not set. **Clear** removes it.
+* **Text colour** and **Background colour**, each for **light** and for **dark** appearance. Until you choose a colour, the report's own colour is used, and the button shows it. **Reset** puts it back. The dark colours are used when the report is shown in dark mode.
 * If you set only a light colour, the dark appearance uses the colour the block inherits (or the normal dark text colour). Set both when the look matters in dark mode.
 
 **Layout** page
 
-* **Line spacing**, **Space above**, **Space below**, and **Page break** before or after the block.
+* **Line spacing**, **Space above**, **Space below**, and **Page break** before or after the block. Until you choose, a block uses the inherited values. The defaults are line spacing 1.4, space below 6 pt and no space above.
 * **Vertical alignment** – sets where the content sits when there is spare height: Top, Middle or Bottom. It is available for Columns, Column and Table blocks. A Column uses its Columns block's setting unless you choose its own. The default is Top.
 
 **Border** page (not on the Report row)
 
 * **Sides**: tick Top, Bottom, Left and Right for the lines you want.
 * **Thickness**: thin, medium or thick.
-* **Colour**, for light and for dark appearance. **(Default)** uses the report's normal line colour.
-* **Padding**: the space inside the block. With a border and (Default), there is a little padding so text does not touch the line.
+* **Colour**, for light and for dark appearance. Until you choose one, the report's normal line colour is used (light #DEE2E6, dark #3F4247) and the button shows it. **Reset** goes back to it.
+* **Padding**: the space inside the block. The default is 0 for a block with no border and 3 for a block with a border, so text does not touch the line.
 * To show two bordered blocks as one box with a single line between them, give the upper one a bottom line and **Space below** 0 pt, and the lower one a top line with no space above. This also works from one record to the next.
 * On an Image, the border goes round the picture. Tables ignore padding.
 
@@ -48,7 +48,7 @@ A look is passed **down** the report, like a style cascade. From top to bottom:
 1. A **container** (Group, Records, Columns, Column, Paragraph, If and Else).
 1. The **block** itself.
 
-A block uses its own setting when it has one. Otherwise it uses the nearest container's setting, and otherwise the report's. In the editors, the text next to a setting, for example (default: Segoe UI) or (default: 11pt), tells you what you get if you leave it alone, and the preview shows the effective result.
+A block uses its own setting when it has one. Otherwise it uses the nearest container's setting, and otherwise the report's. In the editors, the list or button for a setting shows the value you get if you leave it alone. The grey text next to it, for example (default: Segoe UI) or (default: 11pt), appears only when you have chosen something different, to remind you what the default is. Picking the default value again clears your choice, so the block goes back to inheriting. The preview shows the effective result.
 
 **Passed down** (inherited): font, size, bold, italic, underline, alignment, line spacing, text colour.
 
