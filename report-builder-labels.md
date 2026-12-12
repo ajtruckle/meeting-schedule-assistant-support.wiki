@@ -50,6 +50,22 @@ An empty text means the English is used. A change affects every report that uses
 1. Choose a **Group** and click OK.
 1. Type the English text, which is needed, then any other languages.
 
+## Making a label from text you have typed
+
+In a block editor you can turn words you have already typed into a label.
+
+1. Select the words in the text box, for example *Student name*.
+1. Click **{ }** and choose **Make label from selection...**.
+1. Check the suggested **Key**, for example StudentName, choose a **Group** and click **OK**. A key can only have the letters A to Z and numbers, so for words in Arabic, Russian and other alphabets the box is empty: type a key in English letters, for example MainHall.
+1. The Labels window opens on the new label. Add the text in any other languages you know.
+1. Click **Insert**.
+
+{label:StudentName} takes the place of the words. A colon after them stays in your text. **Cancel** leaves your text as it was and adds no label.
+
+The words are first put in as the English text, which every label needs. If you typed them in another language, type the English over them: your words are then kept as the text for MSA's language (or the group's language in foreign language group mode).
+
+If a label already has the same text, you are asked whether to use it instead.
+
 ## Delete and Reset to built-in
 
 * **Delete** removes a label you added. A report that still uses it shows the key in square brackets.

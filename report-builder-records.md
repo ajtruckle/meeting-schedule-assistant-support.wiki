@@ -50,7 +50,7 @@ Which weeks to include. Choose one:
 | **From ... to ...** | Two fixed dates you pick |
 | **Period** | This / last / next **service year** (1 September to 31 August) or this / last / next calendar **year** |
 | **From year ... for N years** | N calendar years starting with the year you enter |
-| **Parameters** | A From and a To date taken from the report's Date parameters; a blank one leaves that end open |
+| **Parameters** | A From and a To value, each one a Date parameter of the report, {today} or a Meeting Editor week; a blank one leaves that end open |
 | **Parameters, with {editorFrom} and {editorTo}** | The weeks chosen in the Meeting Editor (see below) |
 
 
@@ -58,7 +58,7 @@ Which weeks to include. Choose one:
 
 The date range only applies to sources whose records belong to a week: **Midweek meetings**, **Weekend meetings**, **Away talks**, **Meetings For Field Service**, **Meeting attendance**, **Special events**, **Reminders** and **Backup log**. The other sources (Public talks, Congregations, Speakers, Speaker talks, Attendance by month, Publishers, Field service groups and Field ministry meetings) always list every record and ignore the date range.
 
-With **Parameters**, the person running the report chooses the dates (see [Parameters and placeholders](<report-builder-parameters>)). If both are blank, every week is used. Weeks before the From date or after the To date are left out. A Records block inside another one that is linked to it follows the outer block's range.
+**Parameters** can always be chosen, even when the report has no Date parameters. With **Parameters**, the person running the report chooses the dates (see [Parameters and placeholders](<report-builder-parameters>)). If both are blank, every week is used. Weeks before the From date or after the To date are left out. A Records block inside another one that is linked to it follows the outer block's range.
 
 When a report is shown on the Meeting Editor's Report Builder tab, it can show just the weeks the editor is set to show. Choose **Parameters**, then pick **{editorFrom}** for **From** and **{editorTo}** for **To**. You must pick both.
 
@@ -76,7 +76,7 @@ You are not asked for these dates when the report runs. Outside the Meeting Edit
 
 ## Sort
 
-A list of fields and a direction (**ascending** or **descending**). The first row is the main sort; later rows break ties. Use **Add**, **Remove**, **Move Up** and **Move Down** to build the list. With no sort rows, records come in the order MSA reads them (normally by date).
+A list of fields and a direction (**ascending** or **descending**). The first row is the main sort; later rows break ties. Use **Add**, **Remove**, **Move Up** and **Move Down** to build the list; the **Del** key also removes the selected row. With no sort rows, records come in the order MSA reads them (normally by date).
 
 Number fields (such as Talk number) sort by their value, so talk 20 comes before talk 100. Date and Time fields sort by date and time. Text fields sort alphabetically, ignoring capital letters. Empty values come first when ascending.
 
@@ -84,7 +84,7 @@ Number fields (such as Talk number) sort by their value, so talk 20 comes before
 
 Filters keep only the records you want. The Filter tab is a list of **conditions**. Each condition has a **Field**, a **Test** and a **Value**.
 
-Add conditions with **Add**; every row after the first starts with **and** or **or**:
+Add conditions with **Add** and take them away with **Remove** or the **Del** key. Every row after the first starts with **and** or **or**:
 
 * **and**: both conditions must be true,
 * **or**: either may be true.
@@ -117,6 +117,10 @@ The tests offered depend on the kind of field:
 
 
 Matching of text is not case sensitive. A name field can hold several names ("Smith, John, Jones, Peter" for a part with two helpers), so **contains** is usually the test you want when looking for a person.
+
+### Item kind
+
+For the **Item kind** field, **Value** is a drop-down list of the known values: **reading**, **student**, **discussion** and **wwys**. You can also type a value, for example part of one for use with **contains**.
 
 ### Empty and not empty
 
