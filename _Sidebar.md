@@ -81,7 +81,7 @@
   - [Paragraph](report-builder-block-paragraph)
   - [Columns](report-builder-block-columns)
   - [Group](report-builder-block-group)
-  - [Library Item](report-builder-block-library-ite)
+  - [Snippet](report-builder-block-snippet)
   - [If and Else](report-builder-block-if)
   - [Comment](report-builder-block-comment)
 - [Sources and Fields](report-builder-sources-and-field)
