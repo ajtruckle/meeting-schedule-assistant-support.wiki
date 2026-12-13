@@ -8,7 +8,7 @@ The window has two sides. The left side holds the list of saved reports, the lis
 
 ## The menu bar
 
-**Report** (new, open, save, copy, rename, delete, import, export, open containing folder, library), **Edit** (undo, redo, cut, copy, paste, select all), **Block** (add, edit, duplicate, group, remove, move), **View** and **Tools**. **Report \> Library...** shows the panel's Library tab.
+**Report** (new, open, save, copy, rename, delete, import, export, open containing folder, snippets), **Edit** (undo, redo, cut, copy, paste, select all), **Block** (add, edit, duplicate, group, remove, move), **View** and **Tools**. **Report \> Snippets...** shows the panel's Snippets tab.
 
 ## Saved Reports
 
@@ -38,9 +38,9 @@ If you leave a report with unsaved changes (with New, Open, Import or Close, or 
 
 Below the reports is the **blocks list**: the report as an outline. The first row is always the **Report** row, which holds the settings of the whole report. Under it come your blocks in the order they appear in the report. A block that can hold other blocks (Records, Paragraph, Columns, Column, Group) has an arrow to open and close it, and the list remembers which are closed.
 
-Each row shows the block's icon, its type, and a short grey summary, for example the heading text, the source of a Records block, or the name of a library item. A Paragraph or Table shows its first piece or column and how many there are, for example *Date (4)*. A Field or Text that uses an [Expressions](<report-builder-expressions>) shows **=** and the start of the expression. To see everything about a block, select it and look at the **Properties** tab below the list.
+Each row shows the block's icon, its type, and a short grey summary, for example the heading text, the source of a Records block, or the name of a snippet. A Paragraph or Table shows its first piece or column and how many there are, for example *Date (4)*. A Field or Text that uses an [Expressions](<report-builder-expressions>) shows **=** and the start of the expression. To see everything about a block, select it and look at the **Properties** tab below the list.
 
-To edit the blocks of a [Library item](<report-builder-block-library-ite>), double-click the item and click **Edit item**. The item opens in its own window, so this blocks list always shows the whole report.
+To edit the blocks of a [Snippet](<report-builder-block-snippet>), double-click it and click **Edit snippet definition**. The item opens in its own window, so this blocks list always shows the whole report.
 
 Hover over a row and a thin outline appears round the block that holds it (a Group, Records, Paragraph, Columns, If and so on). An If and its Else are outlined together. It is only a visual aid and is hidden while you drag a block. The Add menus now list **If** and **Else**; **Else** is greyed unless the selected block is an If without an Else.
 
@@ -58,13 +58,13 @@ Hover over a row and a thin outline appears round the block that holds it (a Gro
 | Parameter Values | Asks the report's questions again and remakes the preview (greyed out when the report has no parameters) |
 
 
-Choices that are not allowed at that place are greyed out. For example a **Field** or **Table** can only go inside a **Records** block. The same commands are on the right-click menu and on the **...** button that appears on the selected row. The right-click menu also has **Add before**, **Group selected blocks**, **Ungroup**, **Make library item...** and, on a Library item block, **Convert to blocks**. See [Library item](<report-builder-block-library-ite>).
+Choices that are not allowed at that place are greyed out. For example a **Field** or **Table** can only go inside a **Records** block. The same commands are on the right-click menu and on the **...** button that appears on the selected row. The right-click menu also has **Add before**, **Group selected blocks**, **Ungroup**, **Make library item...** and, on a Library item block, **Convert to blocks**. See [Library item](<report-builder-block-snippet>).
 
 ### Moving blocks
 
 Use Up and Down, or drag a block to a new place. While dragging, a line shows where the block will land: a line above or below a row means before or after it, a frame around a row means *inside* it. A block that cannot go there gives a message when you let go. Press **Esc** to cancel a drag.
 
-You can also drag a [library item](<report-builder-block-library-ite>) from the **Library** tab onto the blocks list. It works the same way: the line or frame shows where the use will go, the pointer shows a no-entry sign where it cannot go, and **Esc** cancels. See [The Library tab](<report-builder-window#\_library>).
+You can also drag a [library item](<report-builder-block-snippet>) from the **Library** tab onto the blocks list. It works the same way: the line or frame shows where the use will go, the pointer shows a no-entry sign where it cannot go, and **Esc** cancels. See [The Library tab](<report-builder-window#\_library>).
 
 ### Selecting several blocks
 
@@ -78,7 +78,7 @@ Click a block, then **Shift+click** another block with the same parent (or use *
 
 **Finding a block.** The bar above the blocks list finds a block by what is in it. Type some words and the list jumps to the first block that holds them: its row is selected, any collapsed block around it opens, and the preview marks it and scrolls to it. The list is not filtered, so you still see the whole report. Next to the box, **"2 of 5"** says which match you are on and how many there are, and **0 of 0** means nothing holds those words. The bar is switched off while no report is open. Use the **Next** and **Previous** buttons, or **Enter** and **Shift+Enter** in the box, to move between the matches. After the last match it goes round to the first. The matches count again when the report changes, for example after an edit or an **Undo**. Press **Ctrl+F** in the blocks list to go to the box, and **Esc** in the box to clear it and go back to the list.
 
-The same bar is above the blocks list in the [Library item window](<report-builder-block-library-ite>), where it searches the blocks of the item being edited. There, **only blocks shown in the preview** counts the item's blocks as they appear in the item's first use in the report; an item that is not used anywhere has nothing in the preview, so nothing is found while the button is on. The button starts off each time the window opens.
+The same bar is above the blocks list in the [Library item window](<report-builder-block-snippet>), where it searches the blocks of the item being edited. There, **only blocks shown in the preview** counts the item's blocks as they appear in the item's first use in the report; an item that is not used anywhere has nothing in the preview, so nothing is found while the button is on. The button starts off each time the window opens.
 
 Find ignores capital letters. It looks at the block's type, the summary shown in its row, its Id and the text it holds: the text of a **Heading**, **Text** or **Comment**; a **Field**'s field name and its text before and after; expressions; the values of an **If** condition; the headings of a **Table**'s columns; and, for a Library item, the item's name and the values you filled in. In the main list a use of a Library item is found by the item's name and its values; the blocks inside the item are found in the Library item window.
 
@@ -97,9 +97,9 @@ Find cannot see values that only exist when the report runs, such as a publisher
 | Left / Right arrow | Close or open a block that holds others |
 
 
-## The Properties and Library panel
+## The Properties and Snippets panel
 
-The **Library** tab lists the report's [library items](<report-builder-block-library-ite>), with the number of inputs and uses of each. When you select a Library item block in the blocks list, its item is selected here too, and the text to the right of the buttons says which use it is, for example *Use 2 of 5*.
+The **Library** tab lists the report's [snippets](<report-builder-block-snippet>), with the number of variables and uses of each. When you select a Snippet block in the blocks list, its item is selected here too, and the text to the right of the buttons says which use it is, for example *Instance 2 of 5*.
 
 ### Properties
 
@@ -107,25 +107,29 @@ The **Properties** tab lists everything about the selected block: its type, its 
 
 When you select a run of blocks with Shift, the tab only shows how many blocks are selected.
 
-![Image](<lib/rb-panel-properties.png>)
+![Properties tab for a Library item block, listing its item name, number of uses and the value given to each input.](<lib/rb-panel-properties.png>)
 
-*Figure 272. The Properties tab for a Library item block.*
+*Figure 272. The Properties tab for Snippet block.*
 
-For a Library item block, the tab shows the item's name and how many times it is used. Under **Values for this use** it lists each input of the item, written as it appears inside the item, for example *Field {field}*, and the value this use gives it. If the use gives no value, the input's default is shown in grey with *(default)*.
+For a Snippet block, the tab shows the snippet's name and how many instances it has. **Values for this instance** lists each variable and the value this instance gives it.
 
-### Library
+Colours are shown with a small sample of the colour beside the name or code.
 
-The **Library** tab lists the report's [library items](<report-builder-block-library-ite>), with the number of inputs and uses of each. When you select a Library item block in the blocks list, its item is selected here too.
+### Snippets
 
-![Image](<lib/rb-panel-library.png>)
+The **Snippets** tab lists the report's [snippets](<report-builder-block-snippet>),with the number of **Variables** and **Uses** of each. The text beside the buttons reads, for example, *Instance 2 of 5*.
+
+Empty list: If the report has no snippets yet, the list says how to make one.
+
+![Library tab listing library items with their input and use counts, and buttons to place, find, edit, rename and delete.](<lib/rb-panel-snippets.png>)
 
 *Figure 273. The Library tab.*
 
 | **Button** | **What it does** |
 | --- | --- |
 | Place | Adds a use of the selected item after the selected block (or drag the item onto the blocks list to choose the spot). If the item has inputs, its window opens so you can fill them in |
-| Next Use | Selects the next place where the selected item is used, in the blocks list. Blocks that hold it are opened. After the last use it goes back to the first. Greyed out when the item is not used |
-| Edit | Opens the [Library item window](<report-builder-block-library-ite>) for the selected item (double-clicking the item, or Enter, does the same) |
+| Next Instance | Selects the next place where the selected item is used, in the blocks list. Blocks that hold it are opened. After the last use it goes back to the first. Greyed out when the item is not used |
+| Edit | Opens the [Snippet Definition](<report-builder-block-snippet#\_Snippet\_Definition\_Window>) window for the selected item (double-clicking the item, or Enter, does the same) |
 | Rename | Renames the item; every use follows |
 | Duplicate | Makes a copy named "Name (2)" |
 | Delete | Deletes the item. This is not allowed while the item is used: use **Next Use** to find its uses, then **Convert to blocks** on each one |

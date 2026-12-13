@@ -25,5 +25,5 @@ Example: Records, then a Field for the chairman, then an If with Row = **Not las
 ## Navigation
 
 * Parent topic: [Blocks](<report-builder-blocks>)
-* Previous topic: [Library item](<report-builder-block-library-ite>)
+* Previous topic: [Snippet](<report-builder-block-snippet>)
 * Next topic: [Comment](<report-builder-block-comment>)

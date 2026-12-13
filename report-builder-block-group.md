@@ -1,6 +1,6 @@
 # Group
 
-\+A Group simply holds other blocks so they can share one look (font, colours and so on, see [Appearance](<report-builder-appearance>)). It adds no extra space of its own.
+A Group simply holds other blocks so they can share one look (font, colours and so on, see [Appearance](<report-builder-appearance>)). It adds no extra space of its own.
 
 ![Group window with appearance settings and Show as a bullet list ticked.](<lib/rb-block-group-bullets.png>)
 
@@ -16,4 +16,4 @@ By default a bullet is the same colour as its text. Use **Bullet colour** to col
 
 * Parent topic: [Blocks](<report-builder-blocks>)
 * Previous topic: [Columns](<report-builder-block-columns>)
-* Next topic: [Library item](<report-builder-block-library-ite>)
+* Next topic: [Snippet](<report-builder-block-snippet>)
