@@ -19,6 +19,7 @@ Every block can have its own look: font, size, style, alignment, colours and spa
 **Layout** page
 
 * **Line spacing**, **Space above**, **Space below**, and **Page break** before or after the block. Until you choose, a block uses the inherited values. The defaults are line spacing 1.4, space below 6 pt and no space above.
+* **Line spacing** can be picked from the list (1.0 to 2.0) or typed, for example 1.15. A typed value must be from 1.0 to 2.0. Picking the default value, or emptying the box, goes back to the inherited value.
 * **Vertical alignment** – sets where the content sits when there is spare height: Top, Middle or Bottom. It is available for Columns, Column and Table blocks. A Column uses its Columns block's setting unless you choose its own. The default is Top.
 
 **Border** page (not on the Report row)

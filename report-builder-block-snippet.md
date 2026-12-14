@@ -16,6 +16,10 @@ Choose **Add**, then **Snippet**, and pick it from the list. Or open the **Snipp
 
 Like a Group, a snippet can show its blocks as a bullet list. Tick **Show as a bullet list** to give each block in it its own bullet and indent. A block with nothing to show gets no bullet. By default a bullet is the same colour as its text. Use **Bullet colour** to colour only the bullets: **Light appearance** is used normally and **Dark appearance** when the report is shown in dark mode. Until you choose a colour, each button shows the default (light #212529, dark #E3E5E8). **Reset** goes back to it. The colours are available when **Show as a bullet list** is ticked.
 
+A **Text** variable has a **{ }** button beside its value. It inserts a label, or a value such as today's date or a parameter, where the cursor is. You can also select some text and make it a label.
+
+**Edit snippet definition** opens the Snippet definition window on top of the Inserted Snippet window. When you close it, you are back at the instance you were filling in.
+
 ## Variables
 
 A variable is a value that can be different in each instance. For example, a **Name with label** snippet can have a *caption* variable and a *field* variable, so the same snippet can show "Chairman: name" or "Prayer: name".
@@ -43,7 +47,7 @@ The snippet opens in its own window. The report's blocks list stays as it is, be
 The left side of the window shows:
 
 * **Snippet name**. You can change it here; every instance follows.
-* **Variables**: in the order they first appear in the blocks, each with its kind and default, for example *Field {field}*. Double-click a variable, or select it and press Enter, to change its **Name**, **Label**, **Kind** and **Default**. When you rename a variable, every {name} in the snippet and every instance's value follow. If you change the kind from Text to Field and some instances hold a value that is not a field of their records, you are told which, and asked first. There is no button to add a variable: type {name} in a block.
+* **Variables**: each with its kind and default. A new variable is added at the end of the list. Select one and use the **Move Up** and **Move Down** buttons above the list to change the order, which is also the order an instance asks for them in. The heading shows how many there are: a snippet can have at most 6. Double-click a variable, or select it and press Enter, to change its **Name**, **Label**, **Kind** and **Default**. When you rename a variable, every {name} in the snippet and every instance's value follow. If you change the kind from Text to Field and some instances hold a value that is not a field of their records, you are told which, and asked first. There is no button to add a variable: type {name} in a block.
 * **Where this snippet is used**: each instance and the values it gives. If an instance gives no value, the variable's default is used.
 
 Drag the bar under the Variables list to give more room to either list.
