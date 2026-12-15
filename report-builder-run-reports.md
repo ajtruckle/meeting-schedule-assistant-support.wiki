@@ -30,6 +30,7 @@ The report is prepared for Word as it is copied:
 * Bullet lists become Word bullet lists.
 * The report's page breaks are kept.
 * Light colours are used, even when the app is in dark mode.
+* Icons are left out, because Word cannot show them. Add any you need in Word yourself.
 
 Word lays out pages in its own way, so check the page size, the margins and where each page ends after pasting.
 

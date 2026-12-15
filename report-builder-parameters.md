@@ -17,6 +17,7 @@ Instead of typing it, click the **{ }** button next to the text box and choose f
 | {rows} | How many records there are | Only inside a Records block |
 | {name} | The value of a parameter you declared | Anywhere |
 | {label:Key} | A word or phrase in the report language, see Labels below | Anywhere |
+| {icon:name} | A Font Awesome icon (solid style). {icon:regular:name} gives the outline (regular) style. See Icons below | A Heading, a Text block, and a Field's **Before** / **After** text |
 | {congregationName} | Your congregation's name (the word *Congregation* if there is none). It is also in the **{ }** list and the Expression window, for example Upper({congregationName}) | Anywhere |
 
 
@@ -63,6 +64,31 @@ Labels do not include a colon. Type it yourself: {label:Chairman}:
 A label that does not exist is shown in square brackets, for example \[Chairmann\], and the block editor tells you about it. Capital letters in the key do not matter.
 
 To look up, change or add labels, see [The Labels window](<report-builder-labels>).
+
+## Icons
+
+An **icon** is a small picture, such as a person, a book or a clock, that you put in front of a heading or a label. Icons come from Font Awesome Free and are installed with MSA, so they work without internet and in PDFs.
+
+To insert one, click the **{ }** button, choose **Icon...**, find the icon and click **OK**. The text box then holds, for example, {icon:user-check}. Icons work in a Heading, a Text block and a Field's **Before** / **After** text. Table column titles cannot use them.
+
+In the **Insert Icon** window:
+
+* Type in the search box to narrow the list. You can search by the icon's name or by what it means, for example *calendar*, *person* or *warning*. Press the Down arrow to move into the icons.
+* Click an icon, or press **Enter**, to select it. The line under the list shows its name and the placeholder it will insert. Double-click an icon to insert it at once.
+* **Solid** is the filled icon. **Regular** is the outline version. Regular is greyed out for an icon that has no outline version.
+
+The icon takes the size and colour of the text it is in, so a heading's icon is as big and as coloured as the heading. Type the space after the icon yourself:
+
+| **Type this** | **Result** |
+| --- | --- |
+| {icon:user-check} Assignments | (a person with a tick) Assignments |
+| {icon:regular:star} {label:Chairman} | (an outline star) Chairman |
+| Field **Before** {icon:book-open}  | (a book) in front of the value |
+
+
+The names in the Insert Icon window are the ones the placeholder uses. You can also type any other Font Awesome Free name yourself (lower case, with hyphens). A name that does not exist, or that needs Font Awesome Pro, shows nothing in the report.
+
+Icons are not included when you copy a report into Word.
 
 ## Your own role names
 
