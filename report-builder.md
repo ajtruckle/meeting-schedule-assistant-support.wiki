@@ -33,6 +33,18 @@ Each topic covers one part of the builder, roughly in the order you'll need them
 | [Testing notes and what is coming](<report-builder-testing>) | Things to try, known limits and the next features |
 
 
+## Sharing a report
+
+**Export** writes the report to a file. The file also carries the library snippets the report uses, and any labels of your own that it uses, so it works on another computer.
+
+**Import** adds anything in the file that you do not have. Anything you already have that is the same is left alone. If yours is different, you are asked about each one:
+
+* **Replace mine**: your snippet or label is changed. Every report of yours that uses it changes too.
+* **Add as a new name**: yours is kept, the new one is added with a number, and the imported report uses the new one.
+* **Cancel**: nothing is imported.
+
+A built-in snippet that your computer already has is never replaced. When something was added or replaced, a message lists it.
+
 ## Good to know
 
 * A report is saved as a small file (extension .msarb) in the Report Builder folder inside MSA's data folder. These files are included in MSA's backups.

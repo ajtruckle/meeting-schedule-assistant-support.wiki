@@ -117,7 +117,7 @@ Colours are shown with a small sample of the colour beside the name or code.
 
 ### Snippets
 
-The **Snippets** tab lists the report's [snippets](<report-builder-block-snippet>),with the number of **Variables** and **Uses** of each. The text beside the buttons reads, for example, *Instance 2 of 5*.
+Snippets tab: lists the report's [snippets](<report-builder-block-snippet>), your library and the built-in snippets. **Instances** shows how often this report uses each. The text beside the buttons reads, for example, *Instance 2 of 5*.
 
 Empty list: If the report has no snippets yet, the list says how to make one.
 
@@ -204,6 +204,9 @@ In this window you can:
 
 Each report is one .msarb file in the Report Builder folder inside MSA's data folder. These files are part of MSA's backups. Several sample reports come with MSA and are a good way to see what each block does:
 
+1. **Dashboard**: assignments and conflicts for each week, midweek and weekend side by side.
+1. **Meeting Attendance**: attendance by month for the service year, with averages.
+1. **Meeting Attendance - Averages by Month**: each month's averages, meetings and totals.
 1. **Sample - All Blocks**
 1. **Sample - Expressions**
 1. **Sample - Home and Away Talks**

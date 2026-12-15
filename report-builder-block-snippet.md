@@ -67,7 +67,7 @@ When the window closes, the first instance is selected in the blocks list.
 
 ## The Snippets tab
 
-The report's snippets are listed in the **Snippets** tab of the panel under the blocks list (**Report \> Snippets...** takes you there). It shows how many variables each snippet has and how many times it is used, and has buttons to **Place**, **Edit snippet blocks**, **Rename**, **Duplicate** and **Delete**. **Next Instance** finds the instances of a snippet, one after the other. You can also drag a snippet from the list onto the blocks list. See [The Window](<report-builder-window>).
+The **Snippets** tab of the panel under the blocks list (**Report \> Snippets...** takes you there) lists the snippets in three groups: **In this report**, **My library** and **Built-in**. **Type** shows **Mine**, **Changed** or **Built-in** for library snippets, and **Instances** shows how many times this report uses each one. The buttons act on the selected snippet. **Next Instance** finds its instances, one after the other. You can also drag a snippet from the list onto the blocks list. See [The Window](<report-builder-window>).
 
 ## Convert to blocks
 
@@ -77,9 +77,40 @@ Right-click a Snippet block and choose **Convert to blocks**. The instance is re
 
 When you copy blocks that use a snippet, the snippet goes with them. When you paste them into a report that already has a snippet with the same name but different blocks, the pasted one is named "Name (2)".
 
-## Later
+## The snippet library
 
-A snippet belongs to one report. A personal collection that you can share between your reports may come in a later version. A snippet cannot hold another snippet.
+A snippet can live in three places:
+
+| **Where** | **What it is** | **Who can use it** |
+| --- | --- | --- |
+| **In this report** | Saved inside the report file | That report only |
+| **My library** | Your own snippets | All your reports |
+| **Built-in** | Supplied with Meeting Schedule Assistant | All your reports |
+
+
+When you place a library snippet, the report does not get a copy. It only remembers the snippet's name. Change the library snippet once and every report that uses it changes.
+
+To use a library snippet, choose **Add**, then **Snippet**, or drag it from the **Snippets** tab. The list shows your report's snippets first, then your library, then the built-in ones.
+
+A report cannot use a library snippet if one of its parameters has the same name as one of the snippet's variables. You are told which name clashes.
+
+## Saving a snippet to your library
+
+Select a snippet under **In this report** and click **Save to my library**. You are then asked whether this report should use the library version. **Yes** removes the report's copy, so later changes to the library snippet reach this report. **No** leaves the report as it is. A snippet that uses one of the report's parameters cannot be saved to the library.
+
+## Changing a library snippet
+
+Select it in the **Snippets** tab and click **Edit snippet blocks**, or double-click it. When you click **OK**, you are asked whether to save the changes to your library, and told how many of your saved reports use the snippet.
+
+A built-in snippet is never changed. **Edit a copy** saves your own version under the same name, shown as **Changed**, and your reports use it instead. **Reset to built-in** removes your version.
+
+To change a library snippet for one report only, click **Copy into this report**, or right-click its Snippet block and choose **Convert to report snippet**.
+
+A library snippet cannot be renamed. Use **Duplicate**, then **Delete** the old one. **Delete** tells you how many saved reports use the snippet; those places then print nothing.
+
+## Missing snippets
+
+If a report uses a library snippet that this computer does not have, nothing is printed in that place. The blocks list shows **(missing)** beside the name.
 
 ## Navigation
 
