@@ -93,3 +93,4 @@ For anything that looks wrong, please send:
 
 * Parent topic: [Report Builder](<report-builder>)
 * Previous topic: [Running Your Reports](<report-builder-run-reports>)
+* Next topic: [Frequently Asked Questions](<report-builder-faq>)
