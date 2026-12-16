@@ -80,6 +80,16 @@ A list of fields and a direction (**ascending** or **descending**). The first ro
 
 Number fields (such as Talk number) sort by their value, so talk 20 comes before talk 100. Date and Time fields sort by date and time. Text fields sort alphabetically, ignoring capital letters. Empty values come first when ascending.
 
+### Letting the user choose the sort order
+
+The **Field** and **Order** lists can also hold a value in braces, such as {talkSortBy}, instead of a fixed field or order. The report then sorts by whatever that value says each time it runs.
+
+* A report shown on the **Public Talks** tab can use {talkSortBy} for the field and {talkSortOrder} for the order, so it follows that tab's **Setup** window.
+* A report shown on the **Congregations** tab can use {congSortBy} and {congSortOrder} in the same way.
+* A Text or Choice parameter of your own works too. For a field, its value is the name of the field as you see it in the Field list. For the order, use a Choice parameter with ascending and descending.
+
+If the value doesn't name a field, that sort is left out.
+
 ## Filter
 
 Filters keep only the records you want. The Filter tab is a list of **conditions**. Each condition has a **Field**, a **Test** and a **Value**.
@@ -102,6 +112,15 @@ Week \>= (a start date)
 and Chairman = (empty)
 
 shows weeks from that date that have no chairman.
+
+### is one of
+
+Shows a record when the field is one of the items in a list. It is offered for text and number fields.
+
+* Type the items with a semicolon between them, for example 3; 12; 57.
+* Or press **{ }** and pick a list. A report shown on the **Congregations** tab is offered {congList} (the congregations ticked in Setup) for text fields and {congTalkList} (the talk numbers chosen in Setup) for number fields.
+
+The whole value has to match, so 1 does not match talk 10. Capital letters don't matter. If the list is empty, every record is shown.
 
 ### Tests
 

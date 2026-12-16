@@ -22,7 +22,7 @@ Your reports are always listed on the **Report Builder** tab of the Meeting Edit
 
 | **Window** | **Tabs you can tick** |
 | --- | --- |
-| Meeting Editor | Workbook, Worksheet, Custom |
+| Meeting Editor | Editor, Workbook, Worksheet, Custom |
 | Report Viewer | Congregations, Publishers, Public Talks, Meeting Attendance |
 
 
@@ -35,6 +35,19 @@ When a report is ticked for one of the Report Viewer tabs, it can read what is c
 For example, a report ticked for **Publishers** can print {pubElders}, or use it in an **If** block to show something only when Elders is ticked in Setup.
 
 If **Use custom date format** is ticked in the tab's Setup window, dates in the report use that format. A Field or table column with a date format of its own keeps its own.
+
+In the Meeting Editor, a report ticked for **Worksheet** can read the ticks under **Selected worksheets** in the menu. Pick **Worksheet** from the **{ }** button or the **Value** list to see them:
+
+| **Value** | **Selected worksheets item** |
+| --- | --- |
+| {worksheetChairman} | Midweek Chairman |
+| {worksheetAuxClass1} | Auxiliary Class 1 |
+| {worksheetAuxClass2} | Auxiliary Class 2 |
+| {worksheetWeekendChairman} | Weekend Chairman |
+| {worksheetMemorial} | Memorial |
+
+
+Each one is true when the item is ticked. For example, put your Memorial page inside an **If** block that tests {worksheetMemorial}, and the page appears only when Memorial is ticked.
 
 ### Which windows highlight duplicate names
 
