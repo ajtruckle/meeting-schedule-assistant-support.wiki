@@ -29,7 +29,7 @@ Print, export, preview in browser and **Copy for Word** work as they do on the R
 The spanner button depends on the tab:
 
 * **Editor, Workbook, Worksheet, Custom**: it asks the report's parameter questions (greyed if there are none).
-* **Congregations, Publishers, Public Talks, Meeting Attendance**: it opens the tab's usual Setup window. Your report can use the choices you make there. If the report has parameters, the window also has a Parameters tab with its questions. Change what you need and click OK: the report is made again with the new choices.
+* **Congregations, Publishers, Public Talks, Meeting Attendance**:it opens the tab's usual Setup window. Your report can use the choices you make there. If the report has parameters, the window also has a Parameters tab with its questions. Change what you need and click OK: the report is made again with the new choices. Dates in the report use the date format from the Setup window, or the Windows short date if Use custom date is not ticked.
 
 On the **Editor** tab a report that uses the editor's weeks shows the week that is open. Pick another week in the list and the report is made again for that week. On the **Worksheet** tab, ticking or unticking an item under **Selected worksheets** makes the report again.
 

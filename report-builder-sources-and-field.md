@@ -197,6 +197,7 @@ One record for each visiting speaker.
 | Memo 1 to Memo 5 |  |
 | Talk count | How many talks the speaker gives |
 | Talks | The talk numbers, joined with commas |
+| Favourite talks | The numbers of the talks marked as the speaker's favourites, e.g. 3, 17, 42 |
 
 
 ## Speaker talks
