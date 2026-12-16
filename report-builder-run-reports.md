@@ -16,9 +16,28 @@ The **Report Builder** tab lists your saved reports in the **Style** list. **Edi
 
 *Figure 297. The Report Viewer's Report Builder tab*
 
+### On the other tabs
+
+A report can also be listed beside the built-in styles. Tick the tabs you want on the **Show this report in** tab of the [Report](<report-builder-block-report>) window and save the report.
+
+1. Open the tab, for example **Workbook** in the Meeting Editor or **Publishers** in the Report Viewer.
+1. Open the **Style** list. Your reports are below the built-in styles, each ending in **(Report Builder)**.
+1. Choose the report. It runs straight away, and the tab remembers it for next time.
+
+Print, export, preview in browser and **Copy for Word** work as they do on the Report Builder tab. The tab keeps its own zoom.
+
+The spanner button depends on the tab:
+
+* **Workbook, Worksheet, Custom**: it asks the report's parameter questions (greyed if there are none).
+* **Congregations, Publishers, Public Talks, Meeting Attendance**: it opens the tab's usual Setup window. Your report can use the choices you make there. If the report has parameters, the window also has a Parameters tab with its questions. Change what you need and click OK: the report is made again with the new choices.
+
+**Personal Copies** on the Workbook tab always uses its own template, whichever style is chosen.
+
+If you delete the report, rename it or untick the tab, the tab goes back to a built-in style.
+
 ### Copying a Report into Word
 
-To carry on working on a report in Word, copy it with **Copy for Word**. This works in the Report Builder window's preview, in the Meeting Editor's **Report Builder** tab and in the Report Viewer's **Report Builder** tab.
+To carry on working on a report in Word, copy it with **Copy for Word**. This works in the Report Builder window's preview, on the **Report Builder** tab of the Meeting Editor and of the Report Viewer, and on any other tab while it is showing one of your reports.
 
 1. Right-click the report preview and choose **Copy for Word**.
 1. When the message says that the report has been copied, switch to Word.

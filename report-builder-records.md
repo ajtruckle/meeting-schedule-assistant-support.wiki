@@ -132,6 +132,12 @@ A filter's value can be a **parameter**, so the person running the report choose
 
 For a text field the same menu also offers {congregationName}, so **Congregation equals {congregationName}** shows only your own congregation, without asking any question.
 
+Some fields have a fixed set of words that MSA shows in your language: **Gender**, **Appointed**, **Serving**, **Meeting type**, a backup's **Type** and **Mode**, and the day fields. For these the Test is **equals** or **not equals**, and you pick the Value from the drop-down list (or type it).
+
+The value is saved independently of the language, so a report filtered on **Female** or **Thursday** shows the same records when MSA runs in another language, and the value is displayed in that language.
+
+An [expression](<report-builder-expressions>) on one of these fields works on the word as it is shown, so its result changes with the language. For a report that will be used in more than one language, filter on the field itself.
+
 ## Records inside Records (nested)
 
 A Records block can be put **inside another Records block**. For every outer record the inner block shows only the records that **match** it. The commonest use is **Weekend meetings** (outer) with **Away talks** (inner): each week shows its own away talks. Other useful pairs:

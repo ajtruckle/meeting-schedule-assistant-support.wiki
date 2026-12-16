@@ -17,7 +17,7 @@ Instead of typing it, click the **{ }** button next to the text box and choose f
 | {rows} | How many records there are | Only inside a Records block |
 | {name} | The value of a parameter you declared | Anywhere |
 | {label:Key} | A word or phrase in the report language, see Labels below | Anywhere |
-| {icon:name} | A Font Awesome icon (solid style). {icon:regular:name} gives the outline (regular) style. See Icons below | A Heading, a Text block, and a Field's **Before** / **After** text |
+| {icon:name} | A Font Awesome icon (solid style). {icon:regular:name} gives the outline (regular) style. See Icons below | A Heading, a Text block, the title of a Table column, and a Field's **Before** / **After** text |
 | {congregationName} | Your congregation's name (the word *Congregation* if there is none). It is also in the **{ }** list and the Expression window, for example Upper({congregationName}) | Anywhere |
 
 
@@ -69,7 +69,7 @@ To look up, change or add labels, see [The Labels window](<report-builder-labels
 
 An **icon** is a small picture, such as a person, a book or a clock, that you put in front of a heading or a label. Icons come from Font Awesome Free and are installed with MSA, so they work without internet and in PDFs.
 
-To insert one, click the **{ }** button, choose **Icon...**, find the icon and click **OK**. The text box then holds, for example, {icon:user-check}. Icons work in a Heading, a Text block and a Field's **Before** / **After** text. Table column titles cannot use them.
+To insert one, click the **{ }** button, choose **Icon...**, find the icon and click **OK**. The text box then holds, for example, {icon:user-check}. Icons work in a Heading, the title of a Table column, a Text block and a Field's **Before** / **After** text.
 
 In the **Insert Icon** window:
 
@@ -77,7 +77,11 @@ In the **Insert Icon** window:
 * Click an icon, or press **Enter**, to select it. The line under the list shows its name and the placeholder it will insert. Double-click an icon to insert it at once.
 * **Solid** is the filled icon. **Regular** is the outline version. Regular is greyed out for an icon that has no outline version.
 
-The icon takes the size and colour of the text it is in, so a heading's icon is as big and as coloured as the heading. Type the space after the icon yourself:
+An icon is the same size and colour as the text it is in. To give it a colour of its own, click the **Colour** button in the Insert Icon window and pick a colour. Click **Reset** to go back to the colour of the text. A colour you pick is used in both the light and dark appearance, so choose one that shows on both.
+
+To change an icon you have already inserted, click inside its {icon:...} text, then choose **{ } \> Icon...** again. The window opens on that icon and its colour.
+
+If you prefer to type it, add the colour after a bar: {icon:triangle-exclamation\|#C00000}.
 
 | **Type this** | **Result** |
 | --- | --- |
