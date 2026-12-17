@@ -122,6 +122,29 @@ Shows a record when the field is one of the items in a list. It is offered for t
 
 The whole value has to match, so 1 does not match talk 10. Capital letters don't matter. If the list is empty, every record is shown.
 
+### Filtering on an expression
+
+A filter normally tests one field. It can also test what an expression gives.
+
+1. Open the Records block and go to the **Filter** tab.
+1. Click **Add**, open the Field list and choose **Expression...** at the bottom.
+1. Enter the expression, click OK, then choose the test and the value as usual.
+
+The expression is worked out for each record. It can use:
+
+* the fields of the record
+* named Records blocks round this block
+* named Records blocks inside this block, counted for that record
+
+It cannot use Count or Row of the block being filtered, because its records are not known until the filter has finished.
+
+**Example: only the weeks that have a second Living part**
+
+1. Inside the Records block for the weeks, add another Records block: source Midweek Parts, linked on Week, filtered to the second Living part, **Name** second, **Totals only** ticked.
+1. On the Filter tab of the weeks block, add a filter: **Expression...** Count("second"), test \>, value 0.
+
+Weeks without a second Living part are left out of the report.
+
 ### Tests
 
 The tests offered depend on the kind of field:

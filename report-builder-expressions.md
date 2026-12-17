@@ -66,6 +66,28 @@ Press **...** beside the expression (in an If, choosing **Expression...** opens 
 | Label("Key") | The [label](<report-builder-labels>) with that key, in the report language. The key must be typed in double quotes |
 
 
+### Duplicate names
+
+| **Function** | **What it gives** |
+| --- | --- |
+| Duplicates("midweek") | How many names are used more than once in the midweek meeting of the record's week |
+| Duplicates("weekend") | The same, for the weekend meeting |
+| DuplicateNames("midweek", ", ") | Those names, A to Z, with a comma and a space between them |
+| DuplicateNames("weekend", ", ") | The same, for the weekend meeting |
+
+
+These find the same names that **Highlight duplicate names** shows in red. They work whether highlighting is on or off.
+
+They need a week to look at, so put them inside a Records block whose source has a **Week** field. Anywhere else they give nothing. The preview result in the Expression window is empty for them; run the report to see the answer.
+
+**Example: a warning that only shows when there is something to warn about**
+
+1. Inside your Records block, add an **If** block.
+1. On its Condition tab, click **Add**. In the Field list choose **Expression...** (the last item).
+1. Type Duplicates("midweek") and click OK.
+1. Set the test to \> and the value to 0.
+1. Inside the If, add a Field block with the expression DuplicateNames("midweek", ", ").
+
 ## Dates
 
 A date on its own, including the result of **AddDays** or **Date**, appears as year-month-day (2026-11-30). Put **FormatDate** round it to choose how it is written.

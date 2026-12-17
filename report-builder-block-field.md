@@ -33,7 +33,11 @@ Anything else you type (commas, spaces, words) is shown as typed.
 
 The midweek meeting and the weekend meeting are checked **separately**: a brother who is on both meetings in the same week is not a duplicate. Names are counted for the sources Midweek meetings, Midweek parts and Student items (midweek) and Weekend meetings and Weekend parts (weekend). On the weekend, Hospitality, Misc and away talks are not counted.
 
-Tip: tick it once on the Field inside a [Library item](<report-builder-block-snippet>) (for example Student name) and every use of the item highlights.
+**Show a warning icon and how many times**
+
+Tick this as well to show a red warning triangle after a duplicated name, with the number of times the name is used in that meeting, for example ×2. It is only available while **Highlight duplicate names** is ticked. Names that are used once show nothing extra.
+
+Tip: tick it once on the Field inside a [Snippet](<report-builder-block-snippet>) (for example Student name) and every use of the snippet highlights.
 
 ## Navigation
 
