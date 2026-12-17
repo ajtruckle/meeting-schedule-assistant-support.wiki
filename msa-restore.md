@@ -31,6 +31,25 @@ During the restore process, a progress bar is displayed:
 
 *Figure 23. The progress bar shows the current status of the restore.*
 
+### How the schedule databases are restored
+
+The databases in the backup are checked before anything is restored. Nothing is restored if:
+
+* a database in the backup is damaged
+* a database was made by a newer version of Meeting Schedule Assistant (update the program first)
+* another program is using your current database (close it and try again)
+
+### Getting your previous schedules back
+
+Just before your schedule databases are replaced, a copy of them is kept in the BeforeRestore folder, inside the Database folder of your Meeting Schedule Assistant data folder. Only the copies from your most recent restore are kept.
+
+To go back to them:
+
+1. Close Meeting Schedule Assistant.
+1. Open the Database folder, then the BeforeRestore folder.
+1. Copy the .db files from BeforeRestore into the Database folder, replacing the files there.
+1. Start Meeting Schedule Assistant.
+
 ## Browse
 
 If the backup you want to restore is **not** shown in the history list, click **Browse**.

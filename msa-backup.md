@@ -22,6 +22,12 @@ The ZIP archive contains:
 
 In other words, the backup contains **everything needed to restore Meeting Schedule Assistant to its previous working state**.
 
+### How the schedule databases are backed up
+
+Meeting Schedule Assistant takes a safe copy of each schedule database and checks it before it goes into the backup.
+
+If a database cannot be copied safely (for example, because another program has locked it), a message tells you and no backup is created. Close the other program and try again.
+
 ## Off‑Site Backup Recommendations
 
 To protect against catastrophic data loss, it is recommended that you also create an **off‑site backup** by:
