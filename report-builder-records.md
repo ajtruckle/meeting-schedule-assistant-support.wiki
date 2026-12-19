@@ -4,7 +4,7 @@ A **Records** block chooses *which information* the report uses, then repeats th
 
 ![Records window with Midweek meetings as the source and the date range taken from parameters.](<lib/rb-block-record.png>)
 
-*Figure 282. Choosing which records the report includes.*
+*Figure 283. Choosing which records the report includes.*
 
 ## Source
 

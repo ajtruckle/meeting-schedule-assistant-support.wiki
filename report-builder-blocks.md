@@ -10,6 +10,8 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 | [Text](<report-builder-block-text>) | A line or paragraph of your own text, today's date, or the date range | No |
 | [Separator](<report-builder-block-separator>) | A horizontal line | No |
 | [Image](<report-builder-block-image>) | A picture from a file or a web address | No |
+| [Chart](<report-builder-block-chart>) | A line, bar or pie chart of the records | No |
+| [Repeat](<report-builder-repeat>) | Shows its blocks once for each pass, counting numbers or going through a list of values, one below the other or side by side | Yes |
 | [Records](<report-builder-records>) | Chooses which information is used and repeats its blocks for each record | Yes |
 | [Table](<report-builder-block-table>) | A ready-made table of the records | No (goes inside Records) |
 | [Field](<report-builder-block-field>) | One value from the current record | No (goes inside Records) |
@@ -19,7 +21,7 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 | [Snippet](<report-builder-block-snippet>) | A set of blocks made once and used in many places; change the definition and every instance changes | No (its blocks are edited in the definition) |
 | [If](<report-builder-block-if>) | Shows its blocks only when a test passes (first or last record, odd or even, or a condition) | Yes |
 | [Else](<report-builder-block-if>) | Shows its blocks when the If before it did not pass | Yes (only inside an If) |
-| [Repeat](<report-builder-repeat>) | Shows its blocks once for each pass, counting numbers or going through a list of values, one below the other or side by side | Yes |
+|  |  |  |
 | [Comment](<report-builder-block-comment>) | A note to yourself about the report; it prints nothing | No |
 
 
@@ -39,6 +41,7 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 * A **Group** can hold anything except a Table or a Column.
 * A **Snippet** can go anywhere a Group can. Each block in the snippet must be allowed where it is used. For example, a snippet that holds a Field can only be used inside a Records block.
 * A **Header** is always the first block in the report, and a report can have only one. It can hold anything a Group can.
+* A **Chart** can go anywhere a Records block can, except inside a Header or a Paragraph. Nothing can be put inside a Chart.
 * Blocks can be nested only a limited number of levels deep. If you try to go deeper you get a message.
 
 - An **If** can go anywhere a Group can. A **Table** or **Column** cannot go inside an If or an Else.

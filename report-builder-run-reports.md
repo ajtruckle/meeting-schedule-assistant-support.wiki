@@ -6,7 +6,7 @@ Open the **Report Builder** preview tab and pick a report in the **Style** list.
 
 ![Image](<lib/rb-editor-tab.png>)
 
-*Figure 296. The Meeting Editor's Report Builder tab*
+*Figure 297. The Meeting Editor's Report Builder tab*
 
 ### In the Report Viewer
 
@@ -14,7 +14,7 @@ The **Report Builder** tab lists your saved reports in the **Style** list. **Edi
 
 ![Image](<lib/rb-report-viewer-tab.png>)
 
-*Figure 297. The Report Viewer's Report Builder tab*
+*Figure 298. The Report Viewer's Report Builder tab*
 
 ### On the other tabs
 
@@ -48,6 +48,7 @@ To carry on working on a report in Word, copy it with **Copy for Word**. This wo
 The report is prepared for Word as it is copied:
 
 * Columns, and Repeats shown side by side, become Word tables.
+* Charts become pictures, drawn in light colours and the same size as on the screen. They cannot be edited in Word.
 * Bullet lists become Word bullet lists.
 * The report's page breaks are kept.
 * Light colours are used, even when the app is in dark mode.

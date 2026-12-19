@@ -4,7 +4,7 @@ A **Repeat** block shows the blocks inside it once for each **pass**, and gives 
 
 ![Repeat window named meeting, counting from 1 to MaxPerDay, arranged one below the other.](<lib/rb-block-repeat.png>)
 
-*Figure 281. Repeating blocks a set number of times.*
+*Figure 282. Repeating blocks a set number of times.*
 
 ## How it works
 
@@ -55,5 +55,5 @@ Press the **{ }** button in a block's window to see the Repeat names you can use
 ## Navigation
 
 * Parent topic: [Blocks](<report-builder-blocks>)
-* Previous topic: [Image](<report-builder-block-image>)
+* Previous topic: [Chart](<report-builder-block-chart>)
 * Next topic: [Records](<report-builder-records>)

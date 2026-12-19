@@ -13,7 +13,7 @@ The grey hint (default: space) appears only when the separator is not a space.
 
 ![Paragraph window with the Between pieces box and appearance settings.](<lib/rb-block-paragraph.png>)
 
-*Figure 285. Choosing what separates the pieces of a Paragraph.*
+*Figure 286. Choosing what separates the pieces of a Paragraph.*
 
 Inside a Records block a Paragraph is repeated for each record, so it is the usual way to build a one-line-per-record list.
 

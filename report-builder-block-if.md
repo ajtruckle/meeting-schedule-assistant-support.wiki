@@ -4,7 +4,7 @@ An **If** shows the blocks inside it only when its test passes. Use it for thing
 
 ![If window with Row set to Any and a condition where Item kind is like student.](<lib/rb-block-if.png>)
 
-*Figure 292. Showing blocks only when the conditions are met.*
+*Figure 293. Showing blocks only when the conditions are met.*
 
 The If editor has a **Row** list and a **Condition** tab. Both must pass.
 

@@ -77,6 +77,7 @@
   - [Repeat](report-builder-repeat)
   - [Records](report-builder-records)
   - [Table](report-builder-block-table)
+  - [Chart](report-builder-block-chart)
   - [Field](report-builder-block-field)
   - [Paragraph](report-builder-block-paragraph)
   - [Columns](report-builder-block-columns)

@@ -25,4 +25,4 @@ An Image can go inside Columns, Records, Group and If blocks.
 
 * Parent topic: [Blocks](<report-builder-blocks>)
 * Previous topic: [Separator](<report-builder-block-separator>)
-* Next topic: [Repeat](<report-builder-repeat>)
+* Next topic: [Chart](<report-builder-block-chart>)
