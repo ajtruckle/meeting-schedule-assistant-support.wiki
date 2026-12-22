@@ -390,6 +390,28 @@ One record for each backup MSA has made.
 | Path | Where the backup was saved |
 
 
+### Assignment Slips
+
+One row for each slip: the student assignments, then the opening prayer, closing prayer and Congregation Bible Study reader.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Week | The Monday of the meeting's week (a date) |
+| MeetingDate | The date of the midweek meeting |
+| SlipKind | The kind of slip: reading (Bible reading), student (other student assignments), prayer\_open, prayer\_close or cbs\_reader |
+| SlipId | The class and item number, such as 0-0 (main hall, Bible reading) or 1-2 (class 1, second student assignment). Empty for the prayers and the reader |
+| Student | The student's name. For the prayers and the reader, the brother's name |
+| Assistant | The assistant's name. Empty if there is none, and for the prayers and the reader |
+| PartNo | The part's number and name, such as "4. Starting a Conversation". The prayers and the reader have the name only |
+| Assignment | The name of the assignment, without the number |
+| SlipType | Which box to tick on the slip: reading, initialCall, returnVisit, bibleStudy, talk or other. The prayers and the reader are other |
+| StudyPointFull | The study point's title and reference, such as "Conversational Manner (th study 2)". Empty for the prayers and the reader |
+| Material | The material for the assignment. Empty for the prayers and the reader |
+| Class | &#48; (main hall), 1 or 2 (auxiliary classes). Always 0 for the prayers and the reader |
+
+
+Weeks with no midweek meeting and sample conversation videos have no slips. A prayer or reader slip appears only when a name has been entered.
+
 ## Which fields a source cannot show
 
 * Only what is in the tables above is available. Information MSA does not store per week is not available; song fields show numbers.

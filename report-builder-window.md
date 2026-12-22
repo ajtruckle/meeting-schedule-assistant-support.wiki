@@ -182,8 +182,8 @@ The selected block has a blue outline in the preview. A small tab on the outline
 * **Parameter Values...** asks the questions of a report that has parameters (greyed out when the report has none). See [Parameters and placeholders](<report-builder-parameters>).
 
 - **Large Toolbar** shows or hides the toolbar across the top of the window.
+- **Display Options...** changes settings for the preview, such as the material shown, assignment slips, selected worksheets, date and time, and page breaks. It lists only the settings the report uses, and is greyed out when there are none. They start as set in the Meeting Editor and Report Viewer. Your changes apply to this preview only and are not saved to those settings. **Reset** puts the starting values back.
 - **Weeks in the Meeting Editor** and **the current workbook period** (named by its months and year) choose which weeks the preview uses for a report whose date range is {editorFrom} to {editorTo}. The first is only listed when the builder was opened from the Meeting Editor.
-- **Selected Worksheets...** chooses which worksheets the preview shows (Midweek Chairman, Auxiliary Class 1 and 2, Weekend Chairman, Memorial). It starts with the Meeting Editor's choice, and your change applies to this preview only. It is greyed out unless the report's **Show in** includes Worksheet.
 
 ## The Tools menu: Labels
 

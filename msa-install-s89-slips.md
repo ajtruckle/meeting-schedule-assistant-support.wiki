@@ -15,10 +15,11 @@ Different languages use different versions of the S‑89 assignment slip. The ta
 | **Slip Version** | **Supported Languages** |
 | --- | --- |
 | **S‑89 (11/23)** | All remaining languages not listed below |
-| **S‑89 (11/20)** | Cinyanja (CIN), Setswana (TNA), Turkish (TRK) |
+| **S‑89 (11/20)** | Cinyanja (CIN), Lingala (LIN), Turkish (TRK) |
 | **S‑89 (10/19)** | Haitian Creole (HTC), Punjabi (PAN), Sranantongo (SRN) |
 | **S‑89 (10/18)** | Czech (CSY), Aukan (DRK), Hindi (HIN), Maltese (MLT), Saramaccan (SRM), Tamil (TAI) |
-| **S‑89 (10/17)** | Estonian (ETI), Gun (GUN), Malagasy (MGY) |
+| **S‑89 (10/17)** | Estonian (ETI), Gun (GUN), Setswana (TNA) |
+| **S‑89 (10/15)** | Malagasy (MGY): PDF only, no slips on screen |
 
 
 ## Video Tutorial
