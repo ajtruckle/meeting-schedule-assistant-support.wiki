@@ -13,6 +13,7 @@ Choose where the information comes from:
 * **Midweek meetings**: one record for each week (the whole meeting: chairman, talks, students, prayers and so on).
 * **Midweek parts**: one record for each programme item that is not a student item (songs, comments, talks, Living as Christians parts, Congregation Bible Study).
 * **Student items**: one record for each Bible reading, student item, discussion with video and What Would You Say? item, per class.
+* **Announcements**: one record for each opening or closing announcement of a midweek meeting.
 * **Weekend meetings**: one record for each week with a weekend meeting (chairman, speaker, talk, Watchtower Study and so on).
 
 - **Weekend parts**: one record for each song, talk and study in the weekend meeting, with its times.
@@ -38,6 +39,12 @@ The fields you can use are listed in [Sources and Fields](<report-builder-source
 
 If you change the source of a block that already uses fields the new source does not have (columns, fields, filters, sort orders), you are told which will be removed and can say Yes or No.
 
+## Name and Totals only
+
+Give a Records block a **Name** if you want to count or add up its records elsewhere in the report, for example weeks. The name is optional. It uses letters (A-Z), digits and \_, and starts with a letter. It cannot be the name of a parameter, a built-in value, a Repeat block round it or another Records block. A duplicated Records block has no name.
+
+Tick **Totals only** for a Records block that is there only to be counted or added up. It reads its records as usual, using its date range, link, filters and sort order, but neither it nor the blocks inside it print.
+
 ## Date range
 
 Which weeks to include. Choose one:
@@ -56,7 +63,7 @@ Which weeks to include. Choose one:
 
 "Last", "next" and "Period" are worked out from today's date every time the report runs, so a saved report never goes out of date. A start date is moved back to the Monday of its week.
 
-The date range only applies to sources whose records belong to a week: **Midweek meetings**, **Weekend meetings**, **Away talks**, **Meetings For Field Service**, **Meeting attendance**, **Special events**, **Reminders** and **Backup log**. The other sources (Public talks, Congregations, Speakers, Speaker talks, Attendance by month, Publishers, Field service groups and Field ministry meetings) always list every record and ignore the date range.
+The date range only applies to sources whose records belong to a week: **Midweek meetings**, **Midweek parts**, **Weekend meetings, Weekend parts**, **Away talks**, **Meetings For Field Service**, **Meeting attendance**, **Special events**, **Reminders,** **Backup log, Student items** and&nbsp; **Announcements**. The other sources (Public talks, Congregations, Speakers, Speaker talks, Attendance by month, Publishers, Field service groups and Field ministry meetings) always list every record and ignore the date range.
 
 **Parameters** can always be chosen, even when the report has no Date parameters. With **Parameters**, the person running the report chooses the dates (see [Parameters and placeholders](<report-builder-parameters>)). If both are blank, every week is used. Weeks before the From date or after the To date are left out. A Records block inside another one that is linked to it follows the outer block's range.
 
@@ -195,7 +202,10 @@ The editor of an inner Records block has a **Link** group:
 | Speakers | Speaker talks | Speaker key = Speaker key |
 | Public talks | Speaker talks | Talk number = Talk number |
 | Field service groups | Publishers | Name = Group |
+| Midweek meetings | Student items | Next week = Week |
 
+
+A block linked on **Next week** finds the following week even when it is after the end of the date range.
 
 Records are shown where the two values are equal. The suggested link is **Week = Week**. Choose **(Not linked)** to show *all* of the inner block's records under every outer record.
 

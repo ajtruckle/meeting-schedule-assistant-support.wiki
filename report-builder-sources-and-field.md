@@ -35,6 +35,10 @@ One record per week. Every role is a field, in the order of the meeting:
 | Weekly Bible reading |  |
 | Opening song, Middle song, Closing song | The song numbers |
 | Notes | The week's notes |
+| Review question | The week's review question |
+| Next week's review question | The following week's review question |
+| Next week | The Monday of the following week (a date). Link an inner Records block on it to show something from next week |
+| Next Week's Students | Yes / No: the week's setting for including next week's students |
 
 
 If a role is filled by more than one person (for example several students), the names are shown together, separated by commas.
@@ -58,6 +62,8 @@ One record for each item of the midweek programme that is not a student item, in
 | Method |  |
 | Song | The song number |
 | Minutes, Start Time, End Time |  |
+| Notes | The chairman's notes for that part |
+| Notes images | Pictures kept with the notes of the circuit overseer's service talk |
 
 
 ## Student items
@@ -81,6 +87,18 @@ One record for each item in each class: the Bible reading, the student items, th
 | Study point, Lesson, Study point reference | Bible reading and student items only |
 | Prompt 1, Prompt 2, Prompt 3 | What Would You Say? only, for the prompts that are ticked |
 | Minutes, Start time, End time |  |
+
+
+## Announcements
+
+One record for each announcement of a midweek meeting.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Week, Meeting date | Dates |
+| Position | opening or closing |
+| Seq | &#49;, 2, 3 ... in the order of the meeting |
+| Text | The announcement |
 
 
 ## Weekend meetings
@@ -110,9 +128,9 @@ One record per week that has a weekend meeting.
 | No meeting, Locked, Special event | Yes / No |
 | Circuit Visit, Circuit visit (group) | Yes / No |
 | Circuit overseer | The circuit overseer's name |
+| Speaker notes, Speaker notes images | The notes and pictures for the public talk |
+| Service talk notes, Service talk notes images | The notes and pictures for the circuit overseer's service talk. A Bethel speaker's service talk has none |
 
-
-Private notes are not available to reports.
 
 ## Weekend parts
 
@@ -127,9 +145,8 @@ One record for each part of the weekend meeting, in meeting order.
 | Theme | The talk or study theme, or the song title |
 | Song | The song number |
 | Minutes, Start Time, End Time |  |
+| Speaker notes, Speaker notes images | Filled on the home\_talk and service\_talk rows |
 
-
-**Records \> Date range**, in the "only applies to sources" paragraph, add **Midweek parts**, **Student items** and **Weekend parts** to the list.
 
 ## Away talks
 
@@ -376,7 +393,7 @@ One record for each backup MSA has made.
 ## Which fields a source cannot show
 
 * Only what is in the tables above is available. Information MSA does not store per week is not available; song fields show numbers.
-* Not yet available: a publisher's dates not available, default exclusions and custom assignments, a speaker's dates not available, a congregation's meeting time changes, and the special event type.
+* Not yet available: a publisher's dates not available, default exclusions and custom assignments, a speaker's dates not available, a congregation's meeting time changes.
 
 If a field you need is missing, tell the developer. New fields are added to the sources over time.
 

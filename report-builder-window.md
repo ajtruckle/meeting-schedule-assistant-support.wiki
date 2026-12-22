@@ -1,6 +1,6 @@
 # The Window
 
-The window has two sides. The left side holds the list of saved reports, the list of blocks in the open report, and the **Properties and Library** panel. The right side shows the **preview** of the report. **View \> Swap Sides** puts the lists on the other side. You can drag the splitter bars to change the sizes.
+The window has two sides. The left side holds the list of saved reports, the list of blocks in the open report, and the **Properties and Snippets** panel. The right side shows the **preview** of the report. **View \> Swap Sides** puts the lists on the other side. You can drag the splitter bars to change the sizes.
 
 ![overview.png	Report Builder window with saved reports and blocks lists on the left and a live preview of headings and text on the right.](<lib/rb-window-overview.png>)
 
@@ -8,7 +8,7 @@ The window has two sides. The left side holds the list of saved reports, the lis
 
 ## The menu bar
 
-**Report** (new, open, save, copy, rename, delete, import, export, open containing folder, snippets), **Edit** (undo, redo, cut, copy, paste, select all), **Block** (add, edit, duplicate, group, remove, move), **View** and **Tools**. **Report \> Snippets...** shows the panel's Snippets tab.
+**Report** (new, open, save, copy, rename, delete, import, export, open containing folder, snippets), **Edit** (undo, redo, cut, copy, paste, paste inside, copy appearance, paste appearance, select all), **Block** (add, edit, duplicate, group, remove, move), **View** and **Tools**. **Report \> Snippets...** shows the panel's Snippets tab.
 
 ## Saved Reports
 
@@ -58,13 +58,13 @@ Hover over a row and a thin outline appears round the block that holds it (a Gro
 | Parameter Values | Asks the report's questions again and remakes the preview (greyed out when the report has no parameters) |
 
 
-Choices that are not allowed at that place are greyed out. For example a **Field** or **Table** can only go inside a **Records** block. The same commands are on the right-click menu and on the **...** button that appears on the selected row. The right-click menu also has **Add before**, **Group selected blocks**, **Ungroup**, **Make library item...** and, on a Library item block, **Convert to blocks**. See [Library item](<report-builder-block-snippet>).
+Choices that are not allowed at that place are greyed out. For example a **Field** or **Table** can only go inside a **Records** block. The same commands are on the right-click menu and on the **...** button that appears on the selected row. The right-click menu also has **Add before**, **Group selected blocks**, **Ungroup**, **Make snippet...** and, on a Snippet block, **Convert to blocks**. See [Snippet](<report-builder-block-snippet>).
 
 ### Moving blocks
 
 Use Up and Down, or drag a block to a new place. While dragging, a line shows where the block will land: a line above or below a row means before or after it, a frame around a row means *inside* it. A block that cannot go there gives a message when you let go. Press **Esc** to cancel a drag.
 
-You can also drag a [library item](<report-builder-block-snippet>) from the **Library** tab onto the blocks list. It works the same way: the line or frame shows where the use will go, the pointer shows a no-entry sign where it cannot go, and **Esc** cancels. See [The Library tab](<report-builder-window#\_library>).
+You can also drag a [snippet](<report-builder-block-snippet>) from the **Library** tab onto the blocks list. It works the same way: the line or frame shows where the use will go, the pointer shows a no-entry sign where it cannot go, and **Esc** cancels. See [The Snippets tab](<report-builder-window#\_Snippets>).
 
 ### Selecting several blocks
 
@@ -78,7 +78,7 @@ Click a block, then **Shift+click** another block with the same parent (or use *
 
 **Finding a block.** The bar above the blocks list finds a block by what is in it. Type some words and the list jumps to the first block that holds them: its row is selected, any collapsed block around it opens, and the preview marks it and scrolls to it. The list is not filtered, so you still see the whole report. Next to the box, **"2 of 5"** says which match you are on and how many there are, and **0 of 0** means nothing holds those words. The bar is switched off while no report is open. Use the **Next** and **Previous** buttons, or **Enter** and **Shift+Enter** in the box, to move between the matches. After the last match it goes round to the first. The matches count again when the report changes, for example after an edit or an **Undo**. Press **Ctrl+F** in the blocks list to go to the box, and **Esc** in the box to clear it and go back to the list.
 
-The same bar is above the blocks list in the [Library item window](<report-builder-block-snippet>), where it searches the blocks of the item being edited. There, **only blocks shown in the preview** counts the item's blocks as they appear in the item's first use in the report; an item that is not used anywhere has nothing in the preview, so nothing is found while the button is on. The button starts off each time the window opens.
+The same bar is above the blocks list in the [Snippet definition window](<report-builder-block-snippet#\_Snippet\_Definition\_Window>), where it searches the blocks of the item being edited. There, **only blocks shown in the preview** counts the item's blocks as they appear in the item's first use in the report; an item that is not used anywhere has nothing in the preview, so nothing is found while the button is on. The button starts off each time the window opens.
 
 Find ignores capital letters. It looks at the block's type, the summary shown in its row, its Id and the text it holds: the text of a **Heading**, **Text** or **Comment**; a **Field**'s field name and its text before and after; expressions; the values of an **If** condition; the headings of a **Table**'s columns; and, for a Library item, the item's name and the values you filled in. In the main list a use of a Library item is found by the item's name and its values; the blocks inside the item are found in the Library item window.
 
@@ -99,7 +99,7 @@ Find cannot see values that only exist when the report runs, such as a publisher
 
 ## The Properties and Snippets panel
 
-The **Library** tab lists the report's [snippets](<report-builder-block-snippet>), with the number of variables and uses of each. When you select a Snippet block in the blocks list, its item is selected here too, and the text to the right of the buttons says which use it is, for example *Instance 2 of 5*.
+The **Snippets** tab lists the report's [snippets](<report-builder-block-snippet>), with the number of variables and uses of each. When you select a Snippet block in the blocks list, its item is selected here too, and the text to the right of the buttons says which use it is, for example *Instance 2 of 5*.
 
 ### Properties
 
@@ -171,16 +171,19 @@ A block inside a Records block appears once for every record. Clicking any copy 
 
 To find a block by what it says instead, use the find bar above the blocks list: see [Blocks](<report-builder-window#\_finding\_a\_block>).
 
+The selected block has a blue outline in the preview. A small tab on the outline names the type of block; for a Records block it also names the source, and for a snippet the snippet. The outline and tab are never printed.
+
 ## The View menu
 
 * **Swap Sides** moves the lists to the other side of the window.
 * **Script Editor** opens the script editor with the report's XSL, CSS, .msarb and data files (read-only). See [Seeing the script](<report-builder-window#\_seeing\_the\_script>).
-* **Properties and Library** shows or hides the panel under the blocks list.
+* **Properties and Snippets** shows or hides the panel under the blocks list.
 * **Parameters...** opens the list of the report's parameters, where you add, change or remove them. See [Parameters and placeholders](<report-builder-parameters>).
 * **Parameter Values...** asks the questions of a report that has parameters (greyed out when the report has none). See [Parameters and placeholders](<report-builder-parameters>).
 
 - **Large Toolbar** shows or hides the toolbar across the top of the window.
 - **Weeks in the Meeting Editor** and **the current workbook period** (named by its months and year) choose which weeks the preview uses for a report whose date range is {editorFrom} to {editorTo}. The first is only listed when the builder was opened from the Meeting Editor.
+- **Selected Worksheets...** chooses which worksheets the preview shows (Midweek Chairman, Auxiliary Class 1 and 2, Weekend Chairman, Memorial). It starts with the Meeting Editor's choice, and your change applies to this preview only. It is greyed out unless the report's **Show in** includes Worksheet.
 
 ## The Tools menu: Labels
 
@@ -204,17 +207,22 @@ In this window you can:
 
 Each report is one .msarb file in the Report Builder folder inside MSA's data folder. These files are part of MSA's backups. Several sample reports come with MSA and are a good way to see what each block does:
 
-1. **Dashboard**: assignments and conflicts for each week, midweek and weekend side by side.
-1. **Meeting Attendance**: attendance by month for the service year, with averages.
-1. **Meeting Attendance - Averages by Month**: each month's averages, meetings and totals.
-1. **Sample - All Blocks**
-1. **Sample - Expressions**
-1. **Sample - Home and Away Talks**
-1. **Workbook S-140 Full**
-1. **Workbook S-140 Midweek**
-1. **Workbook S-140 Weekend**
+**Built-in reports**
 
-They are read only and are replaced when MSA brings a newer copy, so use **Save As** to keep your own version.
+* **Brothers Assignments**: the brothers A to Z, with a tick for each standard duty they can be given.
+* **Congregation Report**: congregations, their speakers, or the speakers for chosen talk numbers, as set in the Congregations tab's Setup.
+* **Dashboard**: assignments and conflicts for each week, midweek and weekend side by side.
+* **Field Ministry Arrangements**: the usual meetings for field service.
+* **Field Service Groups**: a card for each group, with its overseer, assistant and members.
+* **Meeting Attendance**: attendance by month for the service year, with averages.
+* **Meeting Attendance - Averages by Month**: each month's averages, meetings and totals.
+* **Meeting Attendance - Trends**: a line chart of the attendance at each meeting.
+* **Public Talk Report**: the list of public talks, a summary and an annual review.
+* **Publishers Assignments**: what each publisher can be assigned, for midweek, weekend and duties.
+* **Workbook S-140 Full**, **Midweek** and **Weekend**
+* **Worksheet**: the meeting worksheets. It prints the chairman's worksheet, the auxiliary classroom counsellor worksheets and the weekend meeting worksheet, following the Meeting Editor's **Selected worksheets**. Each sheet starts on a new page. Parts have a notes box with your chairman's notes (or the speaker's notes and pictures) at the top, and student items have boxes for points for commendation and for development. A classroom sheet is only printed when the week has a counsellor for that class. The Memorial sheet and special event cards are not in this report yet.
+
+**Samples**: All Blocks, Databases, Expressions, Field Ministry Meetings, Home and Away Talks, Midweek Programme.
 
 ## Navigation
 

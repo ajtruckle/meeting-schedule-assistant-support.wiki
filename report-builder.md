@@ -22,7 +22,7 @@ Each topic covers one part of the builder, roughly in the order you'll need them
 
 | **Topic** | **Use it to…** |
 | --- | --- |
-| [The Report Builder window](<report-builder-window>) | The saved reports list, the blocks list, the toolbars, the Preview / XSL / CSS tabs, menus and keys |
+| [The Report Builder window](<report-builder-window>) | The saved reports list, the blocks list, the toolbars, menus and keys |
 | [Blocks](<report-builder-blocks>) | Every block type: Report, Heading, Header, Text, Separator, Image, Chart, Repeat, Records, Table, Field, Paragraph,&nbsp; Columns, Column, Group, Snippet, If, Else and Comment. |
 | [Sources and Fields](<report-builder-sources-and-field>) | The fields you can use from the meetings, public talks, congregations, speakers, attendance, publishers, field service groups, special events, reminders and the backup log |
 | [Expressions](<report-builder-expressions>) | Working values out with functions such as Upper, Concat and FormatDate, and the Expression window |
@@ -30,7 +30,7 @@ Each topic covers one part of the builder, roughly in the order you'll need them
 | [The Labels window](<report-builder-labels>) | Translated words for reports: finding, changing and adding labels |
 | [Appearance](<report-builder-appearance>) | Fonts, colours, light and dark, spacing, and how a look is inherited from the Report to its blocks |
 | [Running your reports](<report-builder-run-reports>) | Using a saved report in the Meeting Editor and the Report Viewer |
-| [Testing notes and what is coming](<report-builder-testing>) | Things to try, known limits and the next features |
+| Testing notes and what is coming | Things to try, known limits and the next features |
 
 
 ## Sharing a report

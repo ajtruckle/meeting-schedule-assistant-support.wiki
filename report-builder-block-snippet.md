@@ -4,7 +4,7 @@ A snippet is a set of blocks that you make once and use in many places. Each pla
 
 ![Library item editor with the item Song and prayer row, its four inputs and values for this use, and an Edit item blocks button.](<lib/rb-block-snippet-item.png>)
 
-*Figure 291. Placing a snippet and filling in its variables.*
+*Figure 292. Placing a snippet and filling in its variables.*
 
 ## Making a snippet
 
@@ -42,7 +42,7 @@ The snippet opens in its own window. The report's blocks list stays as it is, be
 
 ![Window for editing the library item Ministry meeting line, with its inputs, values in each use and the item's blocks.](<lib/rb-block-edit-snippet-definition.png>)
 
-*Figure 292. The Snippet definition window.*
+*Figure 293. The Snippet definition window.*
 
 The left side of the window shows:
 
@@ -115,5 +115,5 @@ If a report uses a library snippet that this computer does not have, nothing is 
 ## Navigation
 
 * Parent topic: [Blocks](<report-builder-blocks>)
-* Previous topic: [Group](<report-builder-block-group>)
+* Previous topic: [Notes area](<report-builder-block-notes-area>)
 * Next topic: [If and Else](<report-builder-block-if>)

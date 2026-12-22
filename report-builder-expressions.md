@@ -11,13 +11,13 @@ An **expression** works a value out when the report is made: a field, a paramete
 | [If](<report-builder-block-if>) condition | Choose **Expression...** in the **Field** list |
 
 
-In the blocks list a Field or Text with an expression shows **=** followed by the expression. Records filters and Table columns cannot use expressions.
+In the blocks list a Field or Text with an expression shows **=** followed by the expression. Table columns cannot use expressions.
 
 ## The Expression window
 
 ![Expression window showing an expression, lists for inserting functions and values, help for the Upper function, and the result.](<lib/rb-expression-window.png>)
 
-*Figure 294. Writing an expression and checking its result.*
+*Figure 295. Writing an expression and checking its result.*
 
 Press **...** beside the expression (in an If, choosing **Expression...** opens the window).
 
@@ -64,6 +64,15 @@ Press **...** beside the expression (in an If, choosing **Expression...** opens 
 | AddDays(date, days) | The date moved on by that many days (back with a minus) |
 | Date(year, month, day) | A date made from three numbers |
 | Label("Key") | The [label](<report-builder-labels>) with that key, in the report language. The key must be typed in double quotes |
+| Count("name") | The number of records the named Records block has here |
+| Row("name") | The number of the current record in a named Records block round your block |
+| Sum("name", "Field") | A field added up over the records. Values that are not whole numbers are left out |
+| Min("name", "Field") | The smallest value of a field in the records |
+| Max("name", "Field") | The largest value of a field in the records |
+| First("name", "Field") | A field from the first record, in that block's sort order |
+| Last("name", "Field") | A field from the last record, in that block's sort order |
+| Year(date) | The year of a date |
+| Month(date) | The month of a date, 1 to 12 |
 
 
 ### Duplicate names
@@ -87,6 +96,16 @@ They need a week to look at, so put them inside a Records block whose source has
 1. Type Duplicates("midweek") and click OK.
 1. Set the test to \> and the value to 0.
 1. Inside the If, add a Field block with the expression DuplicateNames("midweek", ", ").
+
+## Totals and counts
+
+Count, Row, Sum, Min, Max, First and Last work on the records of another block. Give that Records block a **Name** and put the name in quotes, for example Count("weeks"). The names you can use are in the Value list of the Expression window. The field also goes in quotes: Sum("meetings", "InPerson").
+
+You can name a Records block that is round your block, or one beside your block at the same level or further out (before or after it, so a Header can show the count of a list further down). You cannot name a block that is inside another Records or Repeat block unless your block is inside it too. Row only works for a block round your block. For a linked block, only the records of the current outer record are counted.
+
+A date from Min, Max, First or Last shows as year-month-day; use FormatDate to change it. The Result line stays empty for these functions: look at the preview.
+
+**Example, how many Living items each week has:** inside the Records block for the weeks, add a Records block for Midweek parts, linked on Week, **Name** living, **Totals only** ticked, filtered on Assignment starts with living. Below it, add a Text block with the expression Count("living").
 
 ## Dates
 

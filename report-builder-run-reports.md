@@ -6,7 +6,7 @@ Open the **Report Builder** preview tab and pick a report in the **Style** list.
 
 ![Image](<lib/rb-editor-tab.png>)
 
-*Figure 297. The Meeting Editor's Report Builder tab*
+*Figure 298. The Meeting Editor's Report Builder tab*
 
 ### In the Report Viewer
 
@@ -14,7 +14,7 @@ The **Report Builder** tab lists your saved reports in the **Style** list. **Edi
 
 ![Image](<lib/rb-report-viewer-tab.png>)
 
-*Figure 298. The Report Viewer's Report Builder tab*
+*Figure 299. The Report Viewer's Report Builder tab*
 
 ### On the other tabs
 
@@ -62,4 +62,4 @@ Use **Copy for Word** rather than selecting the preview and copying it: an ordin
 
 * Parent topic: [Report Builder](<report-builder>)
 * Previous topic: [Appearance](<report-builder-appearance>)
-* Next topic: [Testing](<report-builder-testing>)
+* Next topic: [Frequently Asked Questions](<report-builder-faq>)

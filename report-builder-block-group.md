@@ -16,4 +16,4 @@ By default a bullet is the same colour as its text. Use **Bullet colour** to col
 
 * Parent topic: [Blocks](<report-builder-blocks>)
 * Previous topic: [Columns](<report-builder-block-columns>)
-* Next topic: [Snippet](<report-builder-block-snippet>)
+* Next topic: [Notes area](<report-builder-block-notes-area>)

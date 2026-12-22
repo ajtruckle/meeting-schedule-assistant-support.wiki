@@ -18,6 +18,7 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 | [Paragraph](<report-builder-block-paragraph>) | Several pieces (text and fields) on one line | Yes (Text and Field only) |
 | [Columns / Column](<report-builder-block-columns>) | Side-by-side columns | Yes |
 | [Group ](<report-builder-block-group>) | Gathers blocks so they share one look | Yes |
+| [Notes area](<report-builder-block-notes-area>) | A box to write in by hand on the printed page | Yes |
 | [Snippet](<report-builder-block-snippet>) | A set of blocks made once and used in many places; change the definition and every instance changes | No (its blocks are edited in the definition) |
 | [If](<report-builder-block-if>) | Shows its blocks only when a test passes (first or last record, odd or even, or a condition) | Yes |
 | [Else](<report-builder-block-if>) | Shows its blocks when the If before it did not pass | Yes (only inside an If) |

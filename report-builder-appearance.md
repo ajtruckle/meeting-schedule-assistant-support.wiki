@@ -21,6 +21,7 @@ Every block can have its own look: font, size, style, alignment, colours and spa
 * **Line spacing**, **Space above**, **Space below**, and **Page break** before or after the block. Until you choose, a block uses the inherited values. The defaults are line spacing 1.4, space below 6 pt and no space above.
 * **Line spacing** can be picked from the list (1.0 to 2.0) or typed, for example 1.15. A typed value must be from 1.0 to 2.0. Picking the default value, or emptying the box, goes back to the inherited value.
 * **Vertical alignment** – sets where the content sits when there is spare height: Top, Middle or Bottom. It is available for Columns, Column and Table blocks. A Column uses its Columns block's setting unless you choose its own. The default is Top.
+* **Keep on one page**: stops the block being split across two printed pages. It is offered on Group, If, Else and Columns blocks.
 
 **Border** page (not on the Report row)
 
@@ -35,7 +36,7 @@ The little preview shows the effect in light and dark appearance, including what
 
 ![Border page of the appearance settings, with sides, thickness, colours and padding, and a preview of the bordered text.](<lib/rb-appearance-border.png>)
 
-*Figure 296. Adding a border to a block.*
+*Figure 297. Adding a border to a block.*
 
 ## Light and dark
 
@@ -68,6 +69,12 @@ Practical uses:
 * Table cell alignment is chosen per column in the Table block.
 
 - Table style (striped, compact, borders), paper size, orientation and margins are set on the Report row only.
+
+## Copying a look to other blocks
+
+To give several blocks the same look, set up one of them, select it and choose **Copy appearance** (right-click the block, or use the **Edit** menu). Then select another block, or a run of blocks with Shift, and choose **Paste appearance**. One Undo takes it back.
+
+The font, colours, alignment, spacing and border are copied. The text of the blocks is not changed, nor are their page breaks or Keep on one page. Settings that one of the two blocks does not have are left as they are: pasting onto a picture changes no text settings, and a separator takes only the colours.
 
 ## Printing and PDF
 
