@@ -97,6 +97,34 @@ The **Field** and **Order** lists can also hold a value in braces, such as {talk
 
 If the value doesn't name a field, that sort is left out.
 
+## Group by
+
+**Group by** is on the **Sort** tab. Leave it on **None** to repeat the blocks inside once for every record. Choose a field and the blocks repeat once for each **different value** of that field instead, so you can have a heading for each category, or a line for each field service group.
+
+A field shown directly in a grouped block is the value from the group's first record.
+
+### Listing the records of each group
+
+Add a Records block **inside** the grouped one. It starts with the same source, linked on the group's field, so it lists exactly the records of each group. The outer block's filters and date range apply to it too, and you can give it filters and a sort of its own.
+
+**Example, public talks by category:**
+
+1. Add a **Records** block and choose **Public talks**.
+1. On the **Sort** tab, sort by **Category**, then set **Group by** to **Category**.
+1. Inside it, add a **Heading**. Tick **Expression** and enter Category.
+1. Inside the same Records block, below the Heading, add a second **Records** block. Sort it by Talk number.
+1. Inside the second block, add the fields you want for each talk.
+
+### Good to know
+
+* The order of work is: date range, filters, sort, group, **Limit to**. So Limit to 5 gives the first 5 groups, each complete.
+* Groups come in the order their first record comes after sorting. For groups from A to Z, sort by the Group by field.
+* Records with nothing in the field form a group of their own. To leave them out, add a filter on the field: **does not equal** (or **\!=**), with the value left empty.
+* **Page break after every ... records** counts groups, as does an If block that tests for the first or last record.
+* A **Table** directly inside a grouped block has one line for each group. For a table for each group, put the Table inside the second Records block.
+* Groups can be placed inside groups: give the inner Records block a Group by of its own.
+* If you change the outer block's Group by to another field, the lists inside it follow.
+
 ## Filter
 
 Filters keep only the records you want. The Filter tab is a list of **conditions**. Each condition has a **Field**, a **Test** and a **Value**.

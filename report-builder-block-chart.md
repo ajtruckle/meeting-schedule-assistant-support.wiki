@@ -27,6 +27,17 @@ A Chart reads its records in the same way as a [Records](<report-builder-records
 * **Title**: the name shown in the legend. If you leave it empty, the Value is used.
 * **Colour** and **Dark colour**: the colour used in the light and in the dark appearance. **Reset** goes back to the colour MSA chooses for that position in the list.
 
+## A chart of counts
+
+A Chart normally draws one point for each record. With **Group by** set on its **Sort** tab, it draws one point for each group, so it can show counts and totals.
+
+**Example, publishers in each field service group:**
+
+1. Add a **Chart** and choose **Publishers** as the source.
+1. On the **Sort** tab, sort by **Group** and set **Group by** to **Group**.
+1. On the **Chart** tab, set **Type** to **Bar** and **Label** to **Group**.
+1. Add a series with the value Count({groupRows}) and the title Publishers.
+
 ## Good to know
 
 * A Chart draws at most 500 points. If there are more records, the first 500 are drawn and a note says so.

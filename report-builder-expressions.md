@@ -107,6 +107,16 @@ A date from Min, Max, First or Last shows as year-month-day; use FormatDate to c
 
 **Example, how many Living items each week has:** inside the Records block for the weeks, add a Records block for Midweek parts, linked on Week, **Name** living, **Totals only** ticked, filtered on Assignment starts with living. Below it, add a Text block with the expression Count("living").
 
+### Counting and adding up a group
+
+Inside a Records block that has **Group by** set, the name {groupRows} stands for the records of the current group:
+
+* Count({groupRows}) is how many records the group has.
+* Sum({groupRows}, "Total") adds up a field over the group.
+* Min, Max, First and Last work in the same way.
+
+Row({groupRows}) is not allowed. The Result line in the Expression window stays empty for {groupRows}: look at the preview.
+
 ## Dates
 
 A date on its own, including the result of **AddDays** or **Date**, appears as year-month-day (2026-11-30). Put **FormatDate** round it to choose how it is written.
