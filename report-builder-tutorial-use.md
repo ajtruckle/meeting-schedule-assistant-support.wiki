@@ -47,8 +47,8 @@ You don't have to start from nothing. Often the quickest way to the report you w
 
 It is a long report, so don't try to understand all of it. Change one thing, look, and undo it if you don't like it.
 
-> \[\!TIP\]\
-In the S-140 reports, many rows are **snippets**: sets of blocks used in many places. Change the snippet once and every place changes. See [Snippet](<report-builder-block-snippet>).
+> [!TIP]
+> In the S-140 reports, many rows are snippets: sets of blocks used in many places. Change the snippet once and every place changes. See [Snippet](<hnd-topic://126a37f3e3714818bd953a4ee4f9097c>).
 
 ## Where to go next
 
