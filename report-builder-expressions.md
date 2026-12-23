@@ -1,14 +1,19 @@
 # Expressions
 
-An **expression** works a value out when the report is made: a field, a parameter or a fixed text, changed by a **function** such as Upper or FormatDate. For example, Upper(chairman) shows the chairman's name in capitals.
+Sometimes the value you want isn't stored anywhere. It has to be worked out: a name in capitals, the number of talks in a list, or the date a week from now. That is what an **expression** is for. If you have used a formula in a spreadsheet, you will feel at home.
+
+For example, Upper(chairman) shows the chairman's name in capitals. **Upper** is a **function**: it takes what is in the brackets and gives something back.
+
+You don't have to remember any of this. The Expression window lists everything, explains it, and shows you the result as you type.
 
 ## Where you can use one
 
 | **Place** | **How** |
 | --- | --- |
-| [Field](<report-builder-block-field>) block | Tick **Expression** |
+| [Field](<report-builder-block-field>) or [Heading](<report-builder-block-heading>) block | Tick **Expression** |
 | [Text](<report-builder-block-text>) block | Set **Show** to **Expression** |
-| [If](<report-builder-block-if>) condition | Choose **Expression...** in the **Field** list |
+| [If](<report-builder-block-if>) condition, or a Records [filter](<report-builder-records>) | Choose **Expression...** in the **Field** list |
+| [Chart](<report-builder-block-chart>) label or series | Click **Expression...** |
 
 
 In the blocks list a Field or Text with an expression shows **=** followed by the expression. Table columns cannot use expressions.
@@ -17,24 +22,24 @@ In the blocks list a Field or Text with an expression shows **=** followed by th
 
 ![Expression window showing an expression, lists for inserting functions and values, help for the Upper function, and the result.](<lib/rb-expression-window.png>)
 
-*Figure 295. Writing an expression and checking its result.*
+*Figure 294. Writing an expression and checking its result.*
 
-Press **...** beside the expression (in an If, choosing **Expression...** opens the window).
+Press **...** beside the expression. In an If or a filter, choosing **Expression...** opens the window.
 
 * **Expression**: type here.
+* **Insert**: opens a menu. Whatever you choose goes in at the cursor.
 
-- **Insert \> Value**: a field, a parameter, {today}, the value of a [Repeat](<report-builder-repeat>) round the block, or (inside Records) {row} and {rows}. **Insert** puts it in at the cursor. The arrow on that button has **Label...**, which opens the Labels window and puts in Label("Key").
+  * **Function**: if you have selected some text, it becomes the function's first value.
+  * **Value**: a field, a parameter, {today}, a named Records block, the value of a [Repeat](<report-builder-repeat>) round the block, or (inside Records) {row} and {rows}.
+  * **Label...**: opens the Labels window and puts in Label("Key").
 
-* **Insert \> Function**: **Insert** puts the function in at the cursor. If you have selected some text, it becomes the function's first value.
-
-- **Help panel** (with the information icon): click anywhere inside a function, or on its name, to see how it is written, which value the cursor is in, what the function does and what that part gives. The value the cursor is in, or the function's name, is shown bold and underlined. With functions inside functions, the help is for the innermost one round the cursor. Choosing a function in the list shows its help too.
-
+* **Help panel** (with the information icon): click anywhere inside a function, or on its name, to see how it is written, which value the cursor is in, what the function does and what that part gives. The value the cursor is in, or the function's name, is shown bold and underlined. With functions inside functions, the help is for the innermost one round the cursor.
 * A warning sign and a message appear while something is wrong. **OK** is only accepted when the expression is right.
-* **Result**: what the expression gives for the **first record** of the source, using the parameters' starting values. {row} and {rows} therefore show 1 here. **(empty)** means there is nothing to show. The line is blank if the expression is not right yet, or there is no record to try it on.
+* **Result**: what the expression gives for the **first record** of the source, using the parameters' starting values. {row} and {rows} therefore show 1 here. **(empty)** means there is nothing to show. The line is blank if the expression is not right yet, or there is no record to try it on. It is also blank for a count or total that depends on the record around it: look at the preview instead.
 
 ## How to write one
 
-* An expression is one value or one function. Functions can be put inside each other: Upper(Left(Speaker, 3)). To show two together, join them with **Concat**: Concat(Upper({customHost}), " ", Upper({congregationName})).
+* An expression is one value or one function. You can put one function inside another, as in Upper(Left(Speaker, 3)). To show two things together, join them with **Concat**: Concat(Upper({customHost}), " ", Upper({congregationName})).
 
 - There are no signs such as + or \&. Use **Add**, **Subtract** and **Concat**.
 - **Fields** are typed as the Value list shows them (capital letters matter): Speaker, MeetingDate, chairman. They only work inside a Records block.
@@ -60,17 +65,17 @@ Press **...** beside the expression (in an If, choosing **Expression...** opens 
 | Length(text) | The number of characters |
 | Add(number, number) | The two whole numbers added |
 | Subtract(number, number) | The first whole number less the second |
-| FormatDate(date, format) | The date written with date codes (see[ Custom date f](<report-builder-blocks#\_Custom\_date\_formats>)[ormats](<report-builder-block-field#\_Custom\_date\_formats>)) |
+| FormatDate(date, format) | The date written with date codes (the codes are listed under [Field](<report-builder-block-field>)) |
 | AddDays(date, days) | The date moved on by that many days (back with a minus) |
 | Date(year, month, day) | A date made from three numbers |
 | Label("Key") | The [label](<report-builder-labels>) with that key, in the report language. The key must be typed in double quotes |
-| Count("name") | The number of records the named Records block has here |
-| Row("name") | The number of the current record in a named Records block round your block |
-| Sum("name", "Field") | A field added up over the records. Values that are not whole numbers are left out |
-| Min("name", "Field") | The smallest value of a field in the records |
-| Max("name", "Field") | The largest value of a field in the records |
-| First("name", "Field") | A field from the first record, in that block's sort order |
-| Last("name", "Field") | A field from the last record, in that block's sort order |
+| Count({name}) | The number of records the named Records block has here |
+| Row({name}) | The number of the current record in a named Records block round your block |
+| Sum({name}, "Field") | A field added up over the records. Values that are not whole numbers are left out |
+| Min({name}, "Field") | The smallest value of a field in the records |
+| Max({name}, "Field") | The largest value of a field in the records |
+| First({name}, "Field") | A field from the first record, in that block's sort order |
+| Last({name}, "Field") | A field from the last record, in that block's sort order |
 | Year(date) | The year of a date |
 | Month(date) | The month of a date, 1 to 12 |
 
@@ -99,13 +104,15 @@ They need a week to look at, so put them inside a Records block whose source has
 
 ## Totals and counts
 
-Count, Row, Sum, Min, Max, First and Last work on the records of another block. Give that Records block a **Name** and put the name in quotes, for example Count("weeks"). The names you can use are in the Value list of the Expression window. The field also goes in quotes: Sum("meetings", "InPerson").
+How many talks are in the list? What was the highest attendance? These functions look at *all* the records of a block, not just the current one.
+
+First give that Records block a **Name**, for example weeks. Then write the name in curly brackets: Count({weeks}). When a function also needs a field, the field goes in quotes: Sum({meetings}, "InPerson"). You will find the names under **Insert \> Value**.
 
 You can name a Records block that is round your block, or one beside your block at the same level or further out (before or after it, so a Header can show the count of a list further down). You cannot name a block that is inside another Records or Repeat block unless your block is inside it too. Row only works for a block round your block. For a linked block, only the records of the current outer record are counted.
 
-A date from Min, Max, First or Last shows as year-month-day; use FormatDate to change it. The Result line stays empty for these functions: look at the preview.
+A date from Min, Max, First or Last shows as year-month-day; use FormatDate to change it.
 
-**Example, how many Living items each week has:** inside the Records block for the weeks, add a Records block for Midweek parts, linked on Week, **Name** living, **Totals only** ticked, filtered on Assignment starts with living. Below it, add a Text block with the expression Count("living").
+**Example, how many Living items each week has:** inside the Records block for the weeks, add a Records block for Midweek parts, linked on Week, **Name** living, **Totals only** ticked, filtered on *Assignment STARTS WITH living*. Below it, add a Text block with the expression Count({living}).
 
 ### Counting and adding up a group
 
@@ -115,7 +122,7 @@ Inside a Records block that has **Group by** set, the name {groupRows} stands fo
 * Sum({groupRows}, "Total") adds up a field over the group.
 * Min, Max, First and Last work in the same way.
 
-Row({groupRows}) is not allowed. The Result line in the Expression window stays empty for {groupRows}: look at the preview.
+Row({groupRows}) is not allowed.
 
 ## Dates
 
@@ -136,7 +143,7 @@ A function that is given a value it cannot use (for example a word where a numbe
 | Concat(Label("Chairman"), ": ", chairman) | Chairman: John Smith |
 
 
-The sample report **Sample - Expressions** shows more.
+The built-in report **Sample - Expressions** shows more.
 
 ## Navigation
 

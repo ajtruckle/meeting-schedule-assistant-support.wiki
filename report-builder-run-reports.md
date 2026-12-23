@@ -1,62 +1,68 @@
 # Running Your Reports
 
-### In the Meeting Editor
+# Running Your Reports
 
-Open the **Report Builder** preview tab and pick a report in the **Style** list. The spanner button asks the report's parameter questions again (greyed if there are none). Print, export and preview in browser work on this report. **Display Options** chooses the weeks for reports that use {editorFrom} to {editorTo} (see [Records](<report-builder-records>)).
+Once a report is saved, you don't need the Report Builder to use it. It is waiting for you in the Meeting Editor and in the Report Viewer.
+
+## In the Meeting Editor
+
+Open the **Report Builder** tab and pick your report in the **Style** list.
 
 ![Image](<lib/rb-editor-tab.png>)
 
-*Figure 298. The Meeting Editor's Report Builder tab*
+*Figure 297. The Meeting Editor's Report Builder tab*
 
-### In the Report Viewer
+* **Display Options** chooses the weeks, for a report that uses **Weeks in the Meeting Editor**.
+* The **spanner** asks the report's questions again. It is greyed out if there are none.
+* The **pencil** opens the report in the Report Builder.
+* The **import** button adds a report that someone has sent you.
 
-The **Report Builder** tab lists your saved reports in the **Style** list. **Edit** opens the builder and **Setup** asks the parameter questions. There is no date range here. You can print, export to HTML or PDF and preview in a browser.
+You can print, export and preview the report in a browser as usual.
+
+## In the Report Viewer
+
+The **Report Builder** tab here works the same way. The buttons have words instead of pictures: **Edit** opens the Report Builder, and **Setup** asks the report's questions. There are no editor weeks in the Report Viewer, so a report that relies on them shows every week.
 
 ![Image](<lib/rb-report-viewer-tab.png>)
 
-*Figure 299. The Report Viewer's Report Builder tab*
+*Figure 298. The Report Viewer's Report Builder tab*
 
-### On the other tabs
+## On the other tabs
 
-A report can also be listed beside the built-in styles. Tick the tabs you want on the **Show this report in** tab of the [Report](<report-builder-block-report>) window and save the report.
+You can list a report beside the built-in styles, for example on the **Workbook** tab. Tick the tabs you want in the [Report](<report-builder-block-report>) window, under **Show this report in**, and save the report. Then:
 
-1. Open the tab, for example **Workbook** in the Meeting Editor or **Publishers** in the Report Viewer.
-1. Open the **Style** list. Your reports are below the built-in styles, each ending in **(Report Builder)**.
-1. Choose the report. It runs straight away, and the tab remembers it for next time.
+1. Open the tab.
+1. In the **Style** list, choose your report. It is below the built-in styles and ends in **(Report Builder)**.
 
-Print, export, preview in browser and **Copy for Word** work as they do on the Report Builder tab. The tab keeps its own zoom.
+The tab remembers your choice for next time. If you delete or rename the report, or untick the tab, the tab goes back to a built-in style.
 
-The spanner button depends on the tab:
+Some tabs have habits of their own:
 
-* **Editor, Workbook, Worksheet, Custom**: it asks the report's parameter questions (greyed if there are none).
-* **Congregations, Publishers, Public Talks, Meeting Attendance**:it opens the tab's usual Setup window. Your report can use the choices you make there. If the report has parameters, the window also has a Parameters tab with its questions. Change what you need and click OK: the report is made again with the new choices. Dates in the report use the date format from the Setup window, or the Windows short date if Use custom date is not ticked.
+* **Editor** shows only the week that is open. Pick another week and the report follows.
+* **Worksheet** follows the ticks under **Selected worksheets**.
+* **Slips** follows the **All / Select** list, so you can print just the slips you tick. The list is available when **Current week** is ticked.
+* **Congregations, Publishers, Public Talks** and **Meeting Attendance** open their usual Setup window, and your report can use the choices you make there. If the report has questions of its own, they are on a **Parameters** tab in the same window.
 
-On the **Editor** tab a report that uses the editor's weeks shows the week that is open. Pick another week in the list and the report is made again for that week. On the **Worksheet** tab, ticking or unticking an item under **Selected worksheets** makes the report again.
+## Personal copies
 
-**Personal Copies** on the Workbook tab always uses its own template, whichever style is chosen.
+**Personal Copies** on the Workbook tab can use your reports too. Reports ticked for **Workbook** are in its **Style** list. Each person gets a copy of the whole report, with his or her name highlighted. See [Printing Personal Copies](<mwb-editor-print-personal-copies>).
 
-If you delete the report, rename it or untick the tab, the tab goes back to a built-in style.
+## Copying a report into Word
 
-### Copying a Report into Word
+Sometimes you want to add a few words by hand before you print.
 
-To carry on working on a report in Word, copy it with **Copy for Word**. This works in the Report Builder window's preview, on the **Report Builder** tab of the Meeting Editor and of the Report Viewer, and on any other tab while it is showing one of your reports.
+1. Right-click the report and choose **Copy for Word**.
+1. Wait for the message that says it has been copied, then switch to Word.
+1. Paste with **Ctrl+V**.
 
-1. Right-click the report preview and choose **Copy for Word**.
-1. When the message says that the report has been copied, switch to Word.
-1. Paste (**Ctrl+V**).
+Use this command rather than selecting the text and copying it, because an ordinary copy loses the columns.
 
-The report is prepared for Word as it is copied:
+Word lays out a page in its own way, so check the margins and page breaks. You will also notice that:
 
-* Columns, and Repeats shown side by side, become Word tables.
-* Charts become pictures, drawn in light colours and the same size as on the screen. They cannot be edited in Word.
-* Bullet lists become Word bullet lists.
-* The report's page breaks are kept.
-* Light colours are used, even when the app is in dark mode.
-* Icons are left out, because Word cannot show them. Add any you need in Word yourself.
-
-Word lays out pages in its own way, so check the page size, the margins and where each page ends after pasting.
-
-Use **Copy for Word** rather than selecting the preview and copying it: an ordinary copy loses the column layout.
+* columns become Word tables, and bullet lists become Word lists
+* charts become pictures, which you can't edit in Word
+* icons are left out, because Word can't show them
+* light colours are used, even if MSA is in dark mode
 
 ## Navigation
 

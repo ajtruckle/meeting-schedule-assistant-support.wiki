@@ -66,6 +66,11 @@
 <summary><b>Report Builder</b></summary>
 
 - [Introduction](report-builder)
+- [Tutorial](report-builder-tutorial)
+  - [1. A List of Talks](report-builder-tutorial-start)
+  - [2. Choosing What Is Shown](report-builder-tutorial-choose)
+  - [3. Making It Look Good](report-builder-tutorial-layout)
+  - [4. Using and Sharing It](report-builder-tutorial-use)
 - [The Window](report-builder-window)
 - [Blocks](report-builder-blocks)
   - [Report](report-builder-block-report)
@@ -82,6 +87,7 @@
   - [Paragraph](report-builder-block-paragraph)
   - [Columns](report-builder-block-columns)
   - [Group](report-builder-block-group)
+  - [Notes Area](report-builder-block-notes-area)
   - [Snippet](report-builder-block-snippet)
   - [If and Else](report-builder-block-if)
   - [Comment](report-builder-block-comment)
@@ -91,7 +97,7 @@
 - [Labels](report-builder-labels)
 - [Appearance](report-builder-appearance)
 - [Running Your Reports](report-builder-run-reports)
-- [Testing](report-builder-testing)
+- [Frequently Asked Questions](report-builder-faq)
 
 </details>
 

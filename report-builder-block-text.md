@@ -11,7 +11,7 @@ Use {today} inside ordinary text when you want the date in the middle of a sente
 
 ![Text window with Show set to Text, the words Start Time entered and bold selected.](<lib/rb-block-text.png>)
 
-*Figure 278. Entering the wording for a Text block.*
+*Figure 277. Entering the wording for a Text block.*
 
 ## Navigation
 

@@ -4,7 +4,7 @@ A one-step table. Inside a Records block, **Add inside \> Table** and choose the
 
 ![Table window listing the Speaker, Ministerial servant, Number of talks and Talk numbers columns with their titles and widths.](<lib/rb-block-table.png>)
 
-*Figure 284. Choosing the columns of a table.*
+*Figure 283. Choosing the columns of a table.*
 
 For each column you choose:
 

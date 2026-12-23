@@ -4,7 +4,7 @@ Draws the records of a source as a chart: a line, bars or a pie. Use it to see a
 
 ![Chart window, Chart tab, with a line chart of meeting attendance set up with two series.](<lib/rb-block-chart.png>)
 
-*Figure 281. The Chart tab.*
+*Figure 280. The Chart tab.*
 
 A Chart reads its records in the same way as a [Records](<report-builder-records>) block, so the **Source**, **Sort** and **Filters** tabs, the date range, **Name** and the link to an outer Records block work just as they do there. What is drawn is set on the **Chart** tab.
 

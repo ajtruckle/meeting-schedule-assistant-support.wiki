@@ -103,3 +103,4 @@ Yes, they are backed up with the rest of your MSA data.
 
 * Parent topic: [Report Builder](<report-builder>)
 * Previous topic: [Running Your Reports](<report-builder-run-reports>)
+* Next topic: [Tutorial: Your First Reports](<report-builder-tutorial>)

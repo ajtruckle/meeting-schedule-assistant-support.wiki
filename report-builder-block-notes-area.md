@@ -4,7 +4,7 @@ A box to write in by hand on the printed page. The blocks inside it print at the
 
 ![Notes area window with the title Points for commendation and a minimum height of 30 mm.](<lib/NewItem 160.png>)
 
-*Figure 291. The Notes area window.*
+*Figure 290. The Notes area window.*
 
 ## Settings
 

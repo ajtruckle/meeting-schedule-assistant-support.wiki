@@ -1,8 +1,10 @@
 # Sources and Fields
 
-A **source** is a kind of record: a week of the midweek meeting, a weekend meeting, an away talk, a congregation, a publisher and so on. A **field** is one piece of information in a record. Fields are used in [Table](<report-builder-block-table>) columns, [Field](<report-builder-block-field>) blocks, and in [sort orders and filters](<report-builder-records#\_Sort>). The names below are as they appear in the builder's lists.
+This is the reference for everything a report can show. You don't need to read it through. Look up the source you are using and see what it offers.
 
-Dates are shown in MSA's date format (or your own, with **Use Custom Date**). Times follow the 12 / 24 hour setting in the meeting editor's Date and Time settings. Day names (for example a meeting day) are shown in your Windows language.
+A **source** is a kind of record: a week of the midweek meeting, an away talk, a publisher and so on. A **field** is one piece of information in it. Fields are used in [Table](<report-builder-block-table>) columns, [Field](<report-builder-block-field>) blocks, and in [sort orders and filters](<report-builder-records>). The names below are as they appear in the builder's lists.
+
+Dates are shown in MSA's date format (or your own, with **Use Custom Date**). Times follow the 12 / 24 hour setting in the meeting editor's Date and Time settings. Day and month names are shown in MSA's language.
 
 ## Midweek meetings
 
@@ -21,7 +23,8 @@ One record per week. Every role is a field, in the order of the meeting:
 | Bible reading |  |
 | Student | The student(s) with a part this week |
 | Assistant | The assistant(s) with a part this week |
-| Living as Christians part 1, part 2, part 2b, part 3 |  |
+| Living as Christians part 1, part 2, part 3 | The second and third are empty when the week does not have them |
+| Circuit Overseer Service Talk | The circuit overseer, in the week of his visit |
 | Congregation Bible study conductor |  |
 | Congregation Bible study reader |  |
 | Closing prayer |  |
@@ -31,6 +34,8 @@ One record per week. Every role is a field, in the order of the meeting:
 | No meeting, Locked, Special event | Yes / No |
 | Circuit Visit, Circuit visit (group) | Yes / No |
 | Number of classes | A number |
+| Number of Living as Christians items | A number, from 1 to 3 |
+| Event type | See **Special events in reports**, below |
 | Meeting time | Time of the meeting |
 | Weekly Bible reading |  |
 | Opening song, Middle song, Closing song | The song numbers |
@@ -42,8 +47,6 @@ One record per week. Every role is a field, in the order of the meeting:
 
 
 If a role is filled by more than one person (for example several students), the names are shown together, separated by commas.
-
-**Week heading**: what the built-in reports print above a week. It shows the week's date range, as the Meeting Editor lists it. If your Date and Time settings say to use the meeting date, it shows that date instead, in your chosen format.
 
 ## Midweek parts
 
@@ -84,7 +87,7 @@ One record for each item in each class: the Bible reading, the student items, th
 | Material |  |
 | Student | The student. For discussion and What Would You Say?, the brother taking the item |
 | Assistant | Student items only |
-| Study point, Lesson, Study point reference | Bible reading and student items only |
+| Study Point, Lesson, Study point reference, Study point title and reference | Bible reading and student items only |
 | Prompt 1, Prompt 2, Prompt 3 | What Would You Say? only, for the prompts that are ticked |
 | Minutes, Start time, End time |  |
 
@@ -97,9 +100,31 @@ One record for each announcement of a midweek meeting.
 | --- | --- |
 | Week, Meeting date | Dates |
 | Position | opening or closing |
-| Seq | &#49;, 2, 3 ... in the order of the meeting |
+| Order | &#49;, 2, 3 ... in the order of the meeting |
 | Text | The announcement |
 
+
+## Assignment Slips
+
+One row for each slip: the student assignments, then the opening prayer, closing prayer and Congregation Bible Study reader.
+
+| **Field** | **What it holds** |
+| --- | --- |
+| Week | The Monday of the meeting's week (a date) |
+| Meeting date | The date of the midweek meeting |
+| Slip kind | The kind of slip: reading (Bible reading), student (other student assignments), prayer\_open, prayer\_close or cbs\_reader |
+| Slip ID | The class and item number, such as 0-0 (main hall, Bible reading) or 1-2 (class 1, second student assignment). Empty for the prayers and the reader |
+| Student | The student's name. For the prayers and the reader, the brother's name |
+| Assistant | The assistant's name. Empty if there is none, and for the prayers and the reader |
+| Part number | The part's number and name, such as "4. Starting a Conversation". The prayers and the reader have the name only |
+| Assignment | The name of the assignment, without the number |
+| Slip type | Which box to tick on the slip: reading, initialCall, returnVisit, bibleStudy, talk or other. The prayers and the reader are other |
+| Study point title and reference | The study point's title and reference, such as "Conversational Manner (th study 2)". Empty for the prayers and the reader |
+| Material | The material for the assignment. Empty for the prayers and the reader |
+| Class | &#48; (main hall), 1 or 2 (auxiliary classes). Always 0 for the prayers and the reader |
+
+
+Weeks with no midweek meeting and sample conversation videos have no slips. A prayer or reader slip appears only when a name has been entered.
 
 ## Weekend meetings
 
@@ -189,10 +214,10 @@ One record for each congregation.
 | **Field** | **What it holds** |
 | --- | --- |
 | Name |  |
-| Local | Yes / No: your own congregation |
-| Talk coordinator |  |
-| Midweek day, Midweek time |  |
-| Weekend day, Weekend time |  |
+| Local congregation | Yes / No |
+| Talk Coordinator |  |
+| Midweek meeting day, Midweek meeting time |  |
+| Weekend meeting day, Weekend meeting time |  |
 | Last invited | The date a speaker was last invited (a date) |
 | Map link, Meeting link |  |
 | Notes |  |
@@ -206,14 +231,14 @@ One record for each visiting speaker.
 | **Field** | **What it holds** |
 | --- | --- |
 | Congregation, Speaker |  |
-| Speaker key | The speaker and congregation together ("Speaker / Congregation"); used to link to Speaker talks |
+| Speaker and congregation | The two together. Use it to link to Speaker talks |
 | Ministerial servant | Yes / No |
 | Not available | Yes / No |
 | Speaker link |  |
 | Notes |  |
 | Memo 1 to Memo 5 |  |
-| Talk count | How many talks the speaker gives |
-| Talks | The talk numbers, joined with commas |
+| Number of talks | How many talks the speaker gives |
+| Talk numbers | All the talk numbers, joined with commas |
 | Favourite talks | The numbers of the talks marked as the speaker's favourites, e.g. 3, 17, 42 |
 
 
@@ -223,7 +248,7 @@ One record for each talk that a speaker can give.
 
 | **Field** | **What it holds** |
 | --- | --- |
-| Congregation, Speaker, Speaker key | As for Speakers |
+| Congregation, Speaker, Speaker and congregation | As for Speakers |
 | Talk number, Talk theme |  |
 | Favourite | Yes / No |
 
@@ -238,7 +263,7 @@ One record per meeting with attendance, for your own congregation.
 | Meeting date | The date of the meeting |
 | Month start | The 1st of the meeting's month (a date) |
 | Meeting type | Midweek or Weekend |
-| In person, Online | The numbers entered |
+| In Person, Online | The numbers entered |
 | Total | In person and online together |
 
 
@@ -253,6 +278,7 @@ One record per month.
 | Midweek average, Weekend average | The month's average attendance |
 | Midweek meetings, Weekend meetings | How many meetings had a total above 0 |
 | Midweek total, Weekend total | Those meetings' totals added together |
+| In person total, Online total | The month's figures for each, added together |
 | Midweek period average, Weekend period average | The average over all the months the report shows. It is the same on every record, so show it once |
 
 
@@ -281,7 +307,16 @@ One record for each publisher.
 | Notes |  |
 
 
-Each role a publisher can be given is a Yes / No field starting with **Can**, so they do not clash with the role fields of the meetings. For example **Can chairman**, **Can prayer**, **Can host**, **Can co-host**, **Can Zoom attendant**, **Can interpreter**, **Can sound**, **Can microphones**, **Can attendant**, **Can platform attendant**, **Can student Bible reading**, **Can student talk**, **Can assistant**, **Can OCLM treasures**, **Can OCLM gems**, **Can OCLM living**, **Can conductor CBS**, **Can reader CBS**, **Can aux class counsellor**, **Can weekend chairman**, **Can weekend prayer**, **Can Watchtower conductor**, **Can Watchtower reader**, **Can Bible verses reader** and **Can demonstrations**. Use them in a filter such as *Can chairman equals Yes* to list the brothers who can chair.
+Each duty a publisher can be given is a Yes / No field:
+
+* **Midweek**: Chairman, Prayer, Treasures talk, Spiritual gems, Living as Christians part, Congregation Bible study conductor, Congregation Bible study reader, Auxiliary class counsellor
+* **Students**: Student Bible reading, Student talk, Student discussion, Assistant
+* **Weekend**: Weekend Chairman, Weekend Prayer, Watchtower Conductor, Watchtower Reader, Bible verses reader, Interpreter
+* **Duties**: Host, Co-host, Zoom attendant, Sound, Microphones, Attendant, Platform attendant
+
+In an [expression](<report-builder-expressions>) these fields start with **Can**, for example CanChairman, so that they are not confused with the fields of the meetings.
+
+Use one in a filter, such as *Chairman = Yes*, to list the brothers who can chair the midweek meeting.
 
 ## Field service groups
 
@@ -302,7 +337,7 @@ One record for each field ministry meeting in the default arrangement. For the m
 | --- | --- |
 | Day |  |
 | Arrangement |  |
-| Meet time | Time (a time) |
+| Meeting time | Time (a time) |
 | Conductor |  |
 | Location, Map link |  |
 
@@ -333,15 +368,15 @@ One record for each special event.
 
 | **Field** | **What it holds** |
 | --- | --- |
-| Week, Event date | Dates |
+| Week, Date | Dates |
 | Event, Location |  |
-| Start time, End time | Times |
+| Start Time, End Time | Times |
 | All day, Weekend event | Yes / No |
 | Speaker, Theme |  |
 | Opening song, Closing song | Song numbers (and the titles in the Title fields) |
 | Video, Audio, Zoom | Yes / No |
-| Chairman, Opening prayer, Closing prayer, Bread prayer, Wine prayer |  |
-| Image path, Image width percent | The name of the image file; the picture itself is not included |
+| Chairman, Opening prayer, Closing prayer, Prayer over the bread, Prayer over the wine |  |
+| Image path, Image width (%) | The name of the image file; the picture itself is not included |
 | Text before image, Text after image |  |
 | Reminder set | Yes / No |
 
@@ -385,39 +420,17 @@ One record for each backup MSA has made.
 | **Field** | **What it holds** |
 | --- | --- |
 | Week | The Monday of the week of the backup (a date) |
-| Backup date, Backup time | Date and time |
+| Date, Time | When the backup was made |
 | Type, Mode |  |
 | Path | Where the backup was saved |
 
-
-### Assignment Slips
-
-One row for each slip: the student assignments, then the opening prayer, closing prayer and Congregation Bible Study reader.
-
-| **Field** | **What it holds** |
-| --- | --- |
-| Week | The Monday of the meeting's week (a date) |
-| MeetingDate | The date of the midweek meeting |
-| SlipKind | The kind of slip: reading (Bible reading), student (other student assignments), prayer\_open, prayer\_close or cbs\_reader |
-| SlipId | The class and item number, such as 0-0 (main hall, Bible reading) or 1-2 (class 1, second student assignment). Empty for the prayers and the reader |
-| Student | The student's name. For the prayers and the reader, the brother's name |
-| Assistant | The assistant's name. Empty if there is none, and for the prayers and the reader |
-| PartNo | The part's number and name, such as "4. Starting a Conversation". The prayers and the reader have the name only |
-| Assignment | The name of the assignment, without the number |
-| SlipType | Which box to tick on the slip: reading, initialCall, returnVisit, bibleStudy, talk or other. The prayers and the reader are other |
-| StudyPointFull | The study point's title and reference, such as "Conversational Manner (th study 2)". Empty for the prayers and the reader |
-| Material | The material for the assignment. Empty for the prayers and the reader |
-| Class | &#48; (main hall), 1 or 2 (auxiliary classes). Always 0 for the prayers and the reader |
-
-
-Weeks with no midweek meeting and sample conversation videos have no slips. A prayer or reader slip appears only when a name has been entered.
 
 ## Which fields a source cannot show
 
 * Only what is in the tables above is available. Information MSA does not store per week is not available; song fields show numbers.
 * Not yet available: a publisher's dates not available, default exclusions and custom assignments, a speaker's dates not available, a congregation's meeting time changes.
 
-If a field you need is missing, tell the developer. New fields are added to the sources over time.
+If a field you need is missing, please [get in touch](<contact-form>). New ones are added over time.
 
 ## Navigation
 
