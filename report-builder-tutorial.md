@@ -1,7 +1,5 @@
 # Tutorial: Your First Reports
 
-# Tutorial: Your First Reports
-
 New to the Report Builder? Start here. These four short lessons take you from an empty page to a finished report that you can print, share and open from the Meeting Editor. Each lesson carries on from the one before, and you can stop after any of them and still have something useful.
 
 You don't need any technical knowledge, and you can't do any harm. A report only *reads* your schedules, so nothing you do here can change them. If a step goes wrong, press **Ctrl+Z** to undo it.

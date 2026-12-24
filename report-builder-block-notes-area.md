@@ -1,8 +1,8 @@
 # Notes area
 
-A box to write in by hand on the printed page. The blocks inside it print at the top, then the rest of the box is left blank, down to a minimum height. Use it for notes or feedback that someone fills in with a pen, for example a student's points for commendation and for development. Add it with **Add after** or **Add inside**, then **Notes area**. The Notes area window opens at once.
+A Notes area is a box to write in by hand on the printed page. The blocks inside it print at the top, then the rest of the box is left blank, down to a minimum height. Use it for notes or feedback that someone fills in with a pen, for example a student's points for commendation and for development.
 
-![Notes area window with the title Points for commendation and a minimum height of 30 mm.](<lib/NewItem 160.png>)
+![Image](<lib/NewItem 160.png>)
 
 *Figure 290. The Notes area window.*
 

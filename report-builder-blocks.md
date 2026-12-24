@@ -1,6 +1,10 @@
 # Blocks
 
-A report is a list of blocks, shown from top to bottom. Add blocks with **Add after** / **Add inside** (see [The Report Builder window](<report-builder-window>)). Double-click a block, or press Enter, to open its editor. Every editor has the same **OK / Cancel** buttons; Cancel on a block you have just added removes it again.
+Blocks are the pieces you build a report from. They are shown on the page in the order you see them in the list, from top to bottom.
+
+You will use five of them most of the time: **Heading** and **Text** for your own words, **Records** to fetch information, and **Table** or **Field** to show it. The rest are there for when you need them.
+
+Add a block with **Add after** or **Add inside**. Its window opens so you can fill it in. If you click **Cancel**, the new block goes away again. To change a block later, double-click it.
 
 | **Block** | **Use it for** | **Can hold other blocks?** |
 | --- | --- | --- |
@@ -10,7 +14,7 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 | [Text](<report-builder-block-text>) | A line or paragraph of your own text, today's date, or the date range | No |
 | [Separator](<report-builder-block-separator>) | A horizontal line | No |
 | [Image](<report-builder-block-image>) | A picture from a file or a web address | No |
-| [Chart](<report-builder-block-chart>) | A line, bar or pie chart of the records | No |
+| [Chart](<report-builder-block-chart>) | A line, bar or pie chart | No |
 | [Repeat](<report-builder-repeat>) | Shows its blocks once for each pass, counting numbers or going through a list of values, one below the other or side by side | Yes |
 | [Records](<report-builder-records>) | Chooses which information is used and repeats its blocks for each record | Yes |
 | [Table](<report-builder-block-table>) | A ready-made table of the records | No (goes inside Records) |
@@ -22,11 +26,12 @@ A report is a list of blocks, shown from top to bottom. Add blocks with **Add af
 | [Snippet](<report-builder-block-snippet>) | A set of blocks made once and used in many places; change the definition and every instance changes | No (its blocks are edited in the definition) |
 | [If](<report-builder-block-if>) | Shows its blocks only when a test passes (first or last record, odd or even, or a condition) | Yes |
 | [Else](<report-builder-block-if>) | Shows its blocks when the If before it did not pass | Yes (only inside an If) |
-|  |  |  |
 | [Comment](<report-builder-block-comment>) | A note to yourself about the report; it prints nothing | No |
 
 
-**Undo and redo:** Press Ctrl+Z to undo a change to the report and Ctrl+Y to redo it. Both are also on the Edit menu and on the right-click menu. Up to 50 changes are kept until you open another report or close this one.
+## Undo, copy and paste
+
+**Undo and redo**: Press Ctrl+Z to undo a change to the report and Ctrl+Y to redo it. Both are also on the Edit menu and on the right-click menu. Up to 50 changes are kept until you open another report or close this one.
 
 **Cut, copy and paste**: Select a block (or Shift+click to select several), then use Ctrl+X or Shift+Del to cut, or Ctrl+C or Ctrl+Ins to copy. Ctrl+A selects all the blocks. The blocks inside a selected block are shaded to show that they are included. Ctrl+V or Shift+Ins pastes after the selected block, and Ctrl+Shift+V or Ctrl+Shift+Ins pastes inside it. You can also paste into another report. Blocks can only be pasted where they are allowed. If they use fields that are not available there, you are asked before those items are removed. Press Del to remove the selected blocks. A Records block's Name can only be used once in a report. If you paste a named Records block into a report that already uses that name, the pasted block arrives without a name. A block that you cut and paste back keeps its name.
 

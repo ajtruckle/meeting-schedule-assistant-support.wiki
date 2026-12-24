@@ -1,17 +1,20 @@
 # Field
 
-One value from the current record, for example the chairman or the meeting date. Choose the **Name** (the field), and optionally:
+A Field shows one piece of information from the current record, for example the chairman or the meeting date. It goes inside a [Records](<report-builder-records>) block, so it is repeated for each record.
+
+Choose what to show in **Name**. The rest is optional:
 
 * **Expression**: tick it to show the result of an [expression](<report-builder-expressions>) instead of the field, for example Upper(chairman). Type it, or press **...** to open the Expression window. **Name** and **Use Custom Date** are greyed out while it is ticked (use **FormatDate** for a date). Ticked but left empty counts as not ticked.
-* **Before** and **After**: text shown before and after the value, for example Chairman: . They only appear when there is a value. The **{ }** button inserts placeholders (it goes into whichever of the two boxes you used last). The same button inserts a translated [label](<report-builder-parameters>). It also inserts an [icon](<report-builder-parameters#\_Icons>), for example a book in front of a date.
+* **Before** and **After**: text shown before and after the value, for example Chairman: . They only appear when there is a value. This is the easy way to add words such as "Chairman:" that disappear when there is no name. The **{ }** button puts in a placeholder, a [labels](<report-builder-labels>) or an icon, in whichever of the two boxes you used last.
 * **Use Custom Date** (date fields only): choose how the date is written. Type a format such as %a, %b %d, or pick one from the list. The sample line shows the result.
-* **Highlight duplicate names**: tick it on a name (for example the chairman or a student) to show the name in the report's highlight colours (white on red unless you chose others in the [Report](<report-builder-block-report>) block) when the same person is used more than once in that meeting of that week. Only the name is highlighted, not the Before / After text. Whether highlighting is on is set in the [Report](<report-builder-block-report>) block. The box is only available for fields that hold a person's name (for example Chairman, Student, Assistant, Speaker or Reader); it is greyed out for other fields, such as a theme, a time or a date, and while **Expression** or **Use Custom Date** is ticked.
+
+- **Highlight duplicate names**: tick it on a name (for example the chairman or a student) to show the name in the report's highlight colours (white on red unless you chose others in the [Report](<report-builder-block-report>) block) when the same person is used more than once in that meeting of that week. Only the name is highlighted, not the Before / After text. Whether highlighting is on is set in the [Report](<report-builder-block-report>) block. The box is only available for fields that hold a person's name (for example Chairman, Student, Assistant, Speaker or Reader); it is greyed out for other fields, such as a theme, a time or a date, and while **Expression** or **Use Custom Date** is ticked.
 
 ![Field window with an expression, text before and after the value, and appearance settings.](<lib/rb-block-field.png>)
 
 *Figure 284. Using an expression to control what a Field shows.*
 
-A Field is drawn as its own line. To put several values on one line, use a Paragraph.
+Each Field starts a new line. To put several on one line, place them in a [Paragraph](<report-builder-block-paragraph>).
 
 ### Custom date formats
 

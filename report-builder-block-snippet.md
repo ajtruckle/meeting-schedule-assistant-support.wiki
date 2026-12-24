@@ -1,8 +1,12 @@
 # Snippet
 
-A snippet is a set of blocks that you make once and use in many places. Each place is an **instance** of the snippet. When you change the snippet, every instance changes too. For example, the S-140 sample uses one **Time cell** snippet on every programme row. To change the look of all the times, you edit the snippet once.
+Do you use the same few blocks again and again? Turn them into a **snippet**. You make it once and use it wherever you like, and when you change it, every place changes with it. The S-140 reports, for example, use one **Time cell** snippet on every row. To change the look of all the times, you change that one snippet.
 
-![Library item editor with the item Song and prayer row, its four inputs and values for this use, and an Edit item blocks button.](<lib/rb-block-snippet-item.png>)
+Each place where you use a snippet is called an **instance**.
+
+**Try it.** Select a block, right-click it and choose **Make snippet...**. Then open the **Snippets** tab and drag your snippet to another place. That is all you need to get going. The rest of this topic is for when you want to do more.
+
+![Inserted Snippet window with the snippet Week song and prayer row, its four variables and their values, bullet list options and appearance settings.](<lib/rb-block-snippet-item.png>)
 
 *Figure 291. Placing a snippet and filling in its variables.*
 
@@ -40,7 +44,7 @@ Double-click a Snippet block and click **Edit snippet definition**. You can also
 
 The snippet opens in its own window. The report's blocks list stays as it is, behind the window.
 
-![Window for editing the library item Ministry meeting line, with its inputs, values in each use and the item's blocks.](<lib/rb-block-edit-snippet-definition.png>)
+![Window for editing the snippet Week song and prayer row, with its variables, the places it is used and its blocks.](<lib/rb-block-edit-snippet-definition.png>)
 
 *Figure 292. The Snippet definition window.*
 

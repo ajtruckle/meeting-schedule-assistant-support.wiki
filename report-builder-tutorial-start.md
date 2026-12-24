@@ -33,8 +33,8 @@ Now for the Records block, the "for each weekend meeting" part.
 
 Nothing new shows in the preview yet, and that is right. You have said *which* meetings to use, but not *what* to show about them.
 
-> \[\!TIP\]\
-Here in the builder, **Weeks in the Meeting Editor** gives you the current workbook period. When you use the report in the Meeting Editor, it follows the weeks you choose there.
+> [!TIP]
+> Here in the builder, Weeks in the Meeting Editor gives you the current workbook period. When you use the report in the Meeting Editor, it follows the weeks you choose there.
 
 ## Step 5: Add the table
 
@@ -46,9 +46,7 @@ The table must go *inside* the Records block, so this time you use the other but
 1. Do the same for **Speaker**, **Congregation** and **Talk theme**. Remove any column you don't want.
 1. Click **OK**.
 
-![Report Builder with a heading, a Records block and a table in the blocks list, and the finished table of weekend talks in the preview.](<lib/NewItem 161.png>)
-
-*Figure 300. Your first report.*
+![Image](<lib/rb-tutorial-list.png>)*Figure 299. Your first report.*
 
 There is your list of talks, with one row for each week. In the blocks list, the Table is indented under Records. That indent is how you can tell that it is inside.
 

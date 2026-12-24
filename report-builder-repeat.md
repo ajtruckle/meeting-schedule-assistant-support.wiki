@@ -31,7 +31,7 @@ In the preview, a dashed line with the next page's number shows where each print
 
 * [Heading](<report-builder-block-heading>) and [Text](<report-builder-block-text>) blocks, and in the **Before** and **After** text of a Field.
 * [Expressions](<report-builder-expressions>), where it is listed with the other values.
-* A Records **filter value**, for example *DayNumber equals* {day}. The same Records is then filtered again for every pass.
+* A Records **filter value**, for example *Day number =* {day}. The same Records is then filtered again for every pass.
 * An [If](<report-builder-block-if>) condition. A counting Repeat gives a number, so you get the number tests; a list of values gives text.
 
 Press the **{ }** button in a block's window to see the Repeat names you can use there.
@@ -46,9 +46,9 @@ Press the **{ }** button in a block's window to see the Repeat names you can use
 
 ## Examples
 
-**A column for each day.** Add a Repeat named day, counting from 1 to 7, arranged **Side by side**. Inside it put one Records block, filtered *DayNumber equals* {day}. See the sample *Field Ministry Meetings*.
+**A column for each day.** Add a Repeat named day, counting from 1 to 7, arranged **Side by side**. Inside it put one Records block, filtered *Day number =* {day}. The built-in report *Workbook S-140 Midweek* does this for the field service meetings.
 
-**One block for each meeting of a day.** Add a Repeat named meeting, counting from 1 to MaxPerDay, arranged **One below the other**. Inside it, an If with the condition *Seq equals* {meeting}. See the sample *Workbook S-140 Midweek*.
+**One block for each meeting of a day.** Add a Repeat named meeting, counting from 1 to MaxPerDay, arranged **One below the other**. Inside it, an If with the condition *Order =* {meeting}. *Workbook S-140 Midweek* does this too.
 
 **A short list of values.** Add a Repeat named colour with the values Red, Green and Blue. Inside it add a Heading with the text {colour}: it shows three headings.
 

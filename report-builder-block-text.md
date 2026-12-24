@@ -1,13 +1,13 @@
 # Text
 
-Choose what to **Show**:
+Use a Text block for your own words, from a single line to a whole paragraph. The **Show** list decides what it holds:
 
-* **Text**: your own words. The **{ }** button inserts placeholders such as {today}. The same button inserts a translated [label](<report-builder-parameters>). It also inserts an [icon](<report-builder-parameters#\_Icons>).
-* **Date range**: the report's date range, written out.
+* **Text**: whatever you type. The **{ }** button puts in a [placeholder](<report-builder-parameters>) such as {today}, a [label](<report-builder-labels>) or an icon.
+* **Date range**: the dates the report covers.
 * **Today**: today's date.
-* **Expression**: a value worked out by an [expression](<report-builder-expressions>), for example Concat("Today is ", FormatDate({today}, "%A %#d %B")). Type it, or press **...** to open the Expression window. The **{ }** button is not used here. Switching to another kind and back keeps what you typed, until you close the editor.
+* **Expression**: something worked out for you. Type it, or press **...** to open the [Expression](<report-builder-expressions>) window.
 
-Use {today} inside ordinary text when you want the date in the middle of a sentence, for example Printed on {today}.
+To put the date in the middle of a sentence, choose **Text** and type, for example, Printed on {today}.
 
 ![Text window with Show set to Text, the words Start Time entered and bold selected.](<lib/rb-block-text.png>)
 

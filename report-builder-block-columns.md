@@ -1,6 +1,6 @@
 # Columns
 
-A **Columns** block lays out its **Column** blocks side by side, like columns in a magazine. When you add a Columns block it starts with two columns.
+Use Columns to put things side by side, such as the midweek meeting on the left and the weekend meeting on the right. You start with two columns and can have up to six. Then add blocks inside each column.
 
 ![Columns window with three columns, grid lines ticked, ready-made layouts and widths of 7, 76 and 17 percent.](<lib/rb-columns-editor.png>)
 

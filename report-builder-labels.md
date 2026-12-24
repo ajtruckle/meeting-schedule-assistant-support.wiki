@@ -1,6 +1,8 @@
 # Labels
 
-A **label** is a word or phrase, such as *Chairman* or *Main Hall*, that MSA holds in many languages. A report that uses labels prints in each user's language. The Labels window is where you look up the labels, change their texts and add your own.
+Type the word *Chairman* in a report and it says Chairman for everyone. Use the **label** for it instead, and a brother who uses MSA in Spanish sees the Spanish word. MSA already has hundreds of labels, in many languages.
+
+The Labels window is where you look them up, change the wording and add your own.
 
 ## Opening the window
 
@@ -79,16 +81,18 @@ If you click either by mistake, **Cancel** brings things back.
 | --- | --- | --- |
 | Heading | {label:MeetingAttendance} | Meeting Attendance |
 | Field **Before** | {label:MainHall}:  | Main Hall: (then the value) |
+| Table column **Title** | {label:Chairman} | Chairman |
 | Expression | Upper(Label("MainHall")) | MAIN HALL |
+| Expression | Concat(Label("Chairman"), ": ", chairman) | Chairman: John Smith |
 
 
-Labels have no colon: type it yourself. See [Parameters and Placeholders](<report-builder-parameters>).
+Labels have no colon, so type it yourself. When a label has no text in the reader's language, the English is shown. If you type a label that doesn't exist, it appears in square brackets, for example \[Chairmann\], so you can see the mistake.
 
 ## Good to know
 
 * The report language is MSA's language, or the group's language in foreign language group mode.
 * Your own labels and changed texts are kept in the file UserLabels.xml in the Report Builder folder, and are part of MSA's backups.
-* A report sent to someone else does not take your own labels with it.
+* When you **Export** a report, any labels of yours that it uses go with it.
 * Your own role names, such as *Video Operator* instead of *Host*, are not labels. They are set in the Meeting Editor's Labels window.
 
 ## Navigation

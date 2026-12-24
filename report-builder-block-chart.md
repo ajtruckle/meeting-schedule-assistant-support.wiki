@@ -1,21 +1,22 @@
 # Chart
 
-Draws the records of a source as a chart: a line, bars or a pie. Use it to see a trend at a glance, for example the attendance at each meeting, or the monthly averages. Add it with **Add after** or **Add inside**, then **Chart**. The Chart window opens at once.
+A chart lets you see something at a glance that would take a while to read in a table, such as whether attendance is going up. You can draw a line, bars or a pie.
 
 ![Chart window, Chart tab, with a line chart of meeting attendance set up with two series.](<lib/rb-block-chart.png>)
 
 *Figure 280. The Chart tab.*
 
-A Chart reads its records in the same way as a [Records](<report-builder-records>) block, so the **Source**, **Sort** and **Filters** tabs, the date range, **Name** and the link to an outer Records block work just as they do there. What is drawn is set on the **Chart** tab.
+A chart gets its information in the same way as a [Records](<report-builder-records>) block. The source, the dates, the sort and the filters all work just as they do there. The extra tab, **Chart**, says what to draw. The two things it must have are a **Label**, which names each point, and at least one **Series**, which gives the values.
 
 ## The Chart tab
 
 * **Type**: Line, Bar, Stacked bar, Horizontal bar, Pie or Doughnut.
-* **Label**: what names each point, bar or slice (for example the date of a meeting). Pick a field from the list, or press **Expression** to write a formula. A date field is shown as a short date; to choose another format, use the Expression window, for example FormatDate(MonthStart, "%b %Y").
+* **Label**: what names each point, bar or slice (for example the date of a meeting). Pick a field from the list, or press **Expression** to write a formula. For a date, choose how it is written in **Format**.
 * **Series**: the values to draw. Each series is one line, or one bar in each group. Use the small toolbar to add, remove or move a series, or double-click one to edit it. A chart can have up to 8 series.
 * **Title**: a heading above the chart. You can use labels ({label:Name}), parameters and {today}, as in a Text block.
 * **X axis title** and **Y axis title**: titles for the two axes. They are not used by a Pie or Doughnut.
 * **Legend**: where the key to the series is shown: Top, Bottom, Right or None.
+* **Show values**: writes each value on its bar, point or slice. A slice of a pie also shows its label, unless the slice is too thin. It works best with only a few points.
 * **Pie slices**: for a Pie or Doughnut only. **One per row** draws a slice for each record, using the first series. **One per series** draws a slice for each series, adding up its values over all the records, for example In person against Online for a whole period.
 * **Height** (in points) and **Width** (as a percentage of the space the chart sits in).
 * **Start at zero**: the value axis begins at 0. Clear it to zoom in on small changes.
@@ -31,7 +32,7 @@ A Chart reads its records in the same way as a [Records](<report-builder-records
 
 A Chart normally draws one point for each record. With **Group by** set on its **Sort** tab, it draws one point for each group, so it can show counts and totals.
 
-**Example, publishers in each field service group:**
+**Example: publishers in each field service group**
 
 1. Add a **Chart** and choose **Publishers** as the source.
 1. On the **Sort** tab, sort by **Group** and set **Group by** to **Group**.
@@ -43,10 +44,11 @@ A Chart normally draws one point for each record. With **Group by** set on its *
 * A Chart draws at most 500 points. If there are more records, the first 500 are drawn and a note says so.
 * The chart follows the light or dark appearance of MSA, and is always drawn in light colours when you print, save a PDF or use **Copy for Word**.
 * In Word the chart arrives as a picture, not as a chart you can edit.
-* The chart has no animation, cannot be clicked or zoomed, and shows no figures on the bars or slices.
+* The chart has no animation, and cannot be clicked or zoomed. To see the figures, tick **Show values**.
 * In the Title, an icon ({icon:name}) is shown, but the axis and series titles show only text.
 * A Chart cannot hold other blocks, and cannot go inside a Header. It can go inside Records (one chart for each record), Columns, Group, If and Repeat.
-* You can give the Chart a **Name** and count its points in an expression with Count("name").
+* To draw only the first few records, for example a "Top 10", use **Limit to** on the **Sort** tab. See [Records](<report-builder-records>).
+* You can give the Chart a **Name** and count its points in an expression, for example Count({attendance}).
 
 ## Navigation
 

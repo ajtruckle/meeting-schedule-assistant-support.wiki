@@ -1,6 +1,12 @@
 # Heading
 
-A title in three levels (1 is the largest, 3 the smallest). Type the text, choose the level, and use the **{ }** button to insert a placeholder such as {today} (see [Parameters and placeholders](<report-builder-parameters>)). The same button inserts a translated [label](<report-builder-parameters>). The same button also inserts an [icon](<report-builder-parameters#\_Icons>), a small picture in front of the heading text. The Appearance part below lets you give it its own font, colours, a coloured **banner** background, and so on.
+A title for your report, or for a part of it. There are three levels: 1 is the largest and 3 the smallest.
+
+Type the **Text**, choose the **Level**, and set the look lower down. To make a heading stand out, give it a background colour and tick **Banner**: the colour then runs across the page.
+
+The **{ }** button puts something in for you at the cursor: today's date or another [placeholder ](<report-builder-parameters>), a [label](<report-builder-labels>) that changes with the language, or an icon.
+
+Inside a Records block a heading often needs to show a value, such as the category or the date. Tick **Expression** and enter a field name, or press **...** to build something longer. See [Expressions](<report-builder-expressions>).
 
 ![Heading window with the text Meetings for Field Service, level 1, centred, with a blue banner sample.](<lib/rb-block-heading.png>)
 

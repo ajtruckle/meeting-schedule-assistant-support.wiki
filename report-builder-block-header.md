@@ -1,8 +1,8 @@
 # Header
 
-The page heading of your report, such as the congregation name, the report title and a line under them. A Header holds other blocks, like a [Group](<report-builder-block-group>), and can print them at the top of every page.
+Use a Header for whatever belongs at the top of the page, such as the congregation name, the title and a line under them. Unlike an ordinary heading, it can be repeated on every page. It holds other blocks, like a [Group](<report-builder-block-group>), so you can put anything you like in it.
 
-![Image](<lib/rb-block-header.png>)
+![Header editor with Show on set to Every page, and the Text tab for font, size and alignment with light and dark samples.](<lib/rb-block-header.png>)
 
 *Figure 276. Choosing where the header is printed.*
 

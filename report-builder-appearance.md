@@ -1,6 +1,10 @@
 # Appearance
 
-Every block can have its own look: font, size, style, alignment, colours and spacing. You set it in the block's **Appearance** (a page in Heading, Text and Field editors; a tab in Records, Table and Group editors). The pages look like the pages of a property sheet: white in light mode and the dark sheet colour in dark mode, with a frame round them.
+The secret to a good-looking report is to set as little as possible. Choose a font on the **Report** row and every block uses it. Give a **Group** a colour and everything in it follows. You only need to change a single block when you want it to look different.
+
+This works because looks are passed down, from the report to the blocks that hold others, and from those to the blocks inside. A block uses its own setting if it has one. If not, it takes the nearest one above it.
+
+You will find the settings in the block's own window: lower down in Heading, Text and Field, and on the **Appearance** tab in Records, Table and others.
 
 ## The settings
 
@@ -42,15 +46,15 @@ The little preview shows the effect in light and dark appearance, including what
 
 MSA's reports follow its light or dark appearance. A report always has light colours and may also have dark ones. Colours you choose for "light" are used in light appearance; those you choose for "dark" are used in dark appearance. The preview in the Report Builder shows the current appearance.
 
-## Inheritance: where a block's look comes from
+## Where a block's look comes from
 
-A look is passed **down** the report, like a style cascade. From top to bottom:
+From top to bottom:
 
 1. The **Report** row (the font, size, colours and so on of the whole report).
-1. A **container** (Group, Records, Columns, Column, Paragraph, If and Else).
+1. A **block that holds others** (Group, Records, Columns, Column, Paragraph, If and Else).
 1. The **block** itself.
 
-A block uses its own setting when it has one. Otherwise it uses the nearest container's setting, and otherwise the report's. In the editors, the list or button for a setting shows the value you get if you leave it alone. The grey text next to it, for example (default: Segoe UI) or (default: 11pt), appears only when you have chosen something different, to remind you what the default is. Picking the default value again clears your choice, so the block goes back to inheriting. The preview shows the effective result.
+In a block's window, the list or button for a setting shows the value you get if you leave it alone. The grey text next to it, for example (default: Segoe UI) or (default: 11pt), appears only when you have chosen something different, to remind you what the default is. Picking the default value again clears your choice, so the block goes back to inheriting. The preview shows the effective result.
 
 **Passed down** (inherited): font, size, bold, italic, underline, alignment, line spacing, text colour.
 

@@ -1,6 +1,8 @@
 # Comment
 
-A Comment explains how your report works. It prints nothing and has no appearance settings. Type as many lines as you like. It shows in grey in the blocks list, and you can move, duplicate and delete it like any other block. To put one inside Columns, select the Columns block and choose Add inside.
+A Comment is a note to yourself. In six months' time you may not remember why you set up a filter in a certain way, so write it down here. It shows in grey in the blocks list and is never printed.
+
+Type as many lines as you like. You can put a Comment anywhere except inside a Paragraph.
 
 ## Navigation
 

@@ -6,7 +6,7 @@ Quick answers to common questions about the Report Builder. Each answer links to
 
 ### Where do I start?
 
-Open one of the sample reports in the **Saved Reports** list and click through its blocks. **Sample - All Blocks** is a good first one. When you want to make your own, follow [A first report in five steps](<report-builder#\_A\_first\_report\_in\_five\_steps>).
+With the [tutorial](<report-builder-tutorial>). It takes you through a real report in four short lessons. If you would rather look around first, open **Sample - All Blocks** in the **Saved Reports** list and click through its blocks.
 
 ### Do I need to know XSLT or any programming?
 
@@ -18,13 +18,17 @@ No. A report only reads your data. Nothing you do in the Report Builder changes 
 
 ### How do I change one of the built-in reports?
 
-The built-in reports are read only. Open the one you want, click **Save As** and give it a new name. You can then change your copy as much as you like. See [The Window](<report-builder-window>).
+The built-in reports have a padlock and can't be changed. Open the one you want, click **Save As** and give it a new name. You can then change your copy as much as you like. See [The Window](<report-builder-window>).
 
 ## Showing information
 
 ### What is the difference between Add after and Add inside?
 
 **Add after** puts the new block alongside the selected one. **Add inside** puts it inside the selected one. For example, a Table that lists your meetings goes *inside* a Records block, while a title for the report goes *before or after* it.
+
+### Why is Save greyed out?
+
+Your report is new and doesn't have a name yet. Click **Save As**, or press **Ctrl+S**.
 
 ### What is a Records block?
 
@@ -39,7 +43,7 @@ Check these in turn:
 1. Is a **filter** leaving everything out? Remove it for a moment to see.
 1. Is the content inside an **If** whose test is not being met?
 
-Tip: tick **Show a message when there are no records** in the Records block, so that you can tell when nothing was found. See [Records](<report-builder-records>).
+**Tip**: tick **Show a message when there are no records** in the Records block, so that you can tell when nothing was found. See [Records](<report-builder-records>).
 
 ### Why does the same thing appear over and over?
 
@@ -54,6 +58,10 @@ A Field is drawn on its own line. Add a **Paragraph** and put the Fields inside 
 ### How do I put things side by side?
 
 Use a **Columns** block and put your blocks inside each Column. You can pick a ready-made layout or drag the column widths. See [Columns](<report-builder-block-columns>).
+
+### Why can't I add a Table?
+
+A Table must go straight inside a **Records** block. Select the Records block and use **Add inside**.
 
 ### How do I add a label such as "Chairman:" that disappears when there is no name?
 
@@ -91,9 +99,17 @@ Right-click in the preview and choose to print or to export to PDF. Paper size, 
 
 Yes. Right-click in the preview, choose **Copy for Word**, then paste into Word. See [Running Your Reports](<report-builder-run-reports>).
 
+### Why does the preview show different weeks from the Meeting Editor?
+
+If you opened the Report Builder from the main window, it doesn't know which weeks you have open, so it shows the current workbook period. In the Meeting Editor the report follows the weeks you choose there. See [The Window](<report-builder-window>).
+
 ### Can I give my report to someone else?
 
-Yes. Select it and click **Export**, then send them the file. They click **Import** to add it to their own list. Any snippets and labels of yours that the report uses go with it. See [Report Builder](<report-builder>).
+Yes. Select it and click **Export**, then send them the file. They click **Import** to add it to their own list. Any snippets and labels of yours that the report uses go with it, but none of your schedules. See [Report Builder](<report-builder>).
+
+### Where can I find more reports?
+
+Have a look in the [Report Builder discussions](<https://github.com/ajtruckle/meeting-schedule-assistant-support/discussions/categories/report-builder>) on GitHub. Download a report and click **Import**. You are welcome to post your own there too.
 
 ### Are my reports included in MSA's backups?
 

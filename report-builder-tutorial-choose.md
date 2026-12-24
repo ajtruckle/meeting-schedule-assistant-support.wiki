@@ -56,9 +56,7 @@ Then use the answer:
 
 To try it, click the **Parameter Values** button (the spanner) above the blocks list. Choose a congregation and click **OK**. Now click the spanner again and leave the answer empty: every congregation is back. An empty answer always means "don't filter".
 
-![Records window on the Filter tab, with one filter for weeks that have a speaker and one that uses the visitingFrom parameter.](<lib/NewItem 162.png>)
-
-*Figure 301. Two filters: one fixed, and one that uses the answer to a question.*
+![Image](<lib/rb-tutorial-filter.png>)*Figure 300. Two filters: one fixed, and one that uses the answer to a question.*
 
 Save the report before you go on.
 
