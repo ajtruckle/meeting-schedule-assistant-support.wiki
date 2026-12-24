@@ -4,7 +4,7 @@ A Table is the quickest way to show a list. Put it straight inside a Records blo
 
 ![Table window listing the Meeting date, Meeting time, Chairman, Opening prayer and Watchtower Study reader columns.](<lib/rb-block-table.png>)
 
-*Figure 283. Choosing the columns of a table.*
+*Figure 285. Choosing the columns of a table.*
 
 For each column you choose:
 

@@ -4,7 +4,7 @@ The first row of every report is the **Report** row. Whatever you set here appli
 
 ![Report window with paper size, orientation, margins, table options, appearance settings and a Parameters button.](<lib/rb-block-report.png>)
 
-*Figure 274. Setting up the page and the default look of the whole report.*
+*Figure 276. Setting up the page and the default look of the whole report.*
 
 ## The Report tab
 

@@ -11,7 +11,7 @@ To put the date in the middle of a sentence, choose **Text** and type, for examp
 
 ![Text window with Show set to Text, the words Start Time entered and bold selected.](<lib/rb-block-text.png>)
 
-*Figure 277. Entering the wording for a Text block.*
+*Figure 279. Entering the wording for a Text block.*
 
 ## Navigation
 

@@ -22,7 +22,7 @@ In the blocks list a Field or Text with an expression shows **=** followed by th
 
 ![Expression window showing an expression, lists for inserting functions and values, help for the Upper function, and the result.](<lib/rb-expression-window.png>)
 
-*Figure 294. Writing an expression and checking its result.*
+*Figure 296. Writing an expression and checking its result.*
 
 Press **...** beside the expression. In an If or a filter, choosing **Expression...** opens the window.
 

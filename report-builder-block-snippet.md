@@ -8,7 +8,7 @@ Each place where you use a snippet is called an **instance**.
 
 ![Inserted Snippet window with the snippet Week song and prayer row, its four variables and their values, bullet list options and appearance settings.](<lib/rb-block-snippet-item.png>)
 
-*Figure 291. Placing a snippet and filling in its variables.*
+*Figure 293. Placing a snippet and filling in its variables.*
 
 ## Making a snippet
 
@@ -46,7 +46,7 @@ The snippet opens in its own window. The report's blocks list stays as it is, be
 
 ![Window for editing the snippet Week song and prayer row, with its variables, the places it is used and its blocks.](<lib/rb-block-edit-snippet-definition.png>)
 
-*Figure 292. The Snippet definition window.*
+*Figure 294. The Snippet definition window.*
 
 The left side of the window shows:
 

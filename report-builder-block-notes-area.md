@@ -4,7 +4,7 @@ A Notes area is a box to write in by hand on the printed page. The blocks inside
 
 ![Image](<lib/NewItem 160.png>)
 
-*Figure 290. The Notes area window.*
+*Figure 292. The Notes area window.*
 
 ## Settings
 

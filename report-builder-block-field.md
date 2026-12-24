@@ -12,7 +12,7 @@ Choose what to show in **Name**. The rest is optional:
 
 ![Field window with an expression, text before and after the value, and appearance settings.](<lib/rb-block-field.png>)
 
-*Figure 284. Using an expression to control what a Field shows.*
+*Figure 286. Using an expression to control what a Field shows.*
 
 Each Field starts a new line. To put several on one line, place them in a [Paragraph](<report-builder-block-paragraph>).
 

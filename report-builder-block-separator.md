@@ -4,7 +4,7 @@ A Separator draws a line across the page. Use it to divide one part of the repor
 
 ![Separator window with width, thickness, line style and colours for light and dark appearance.](<lib/rb-block-sepa.png>)
 
-*Figure 278. Choosing how the dividing line looks.*
+*Figure 280. Choosing how the dividing line looks.*
 
 ## Navigation
 

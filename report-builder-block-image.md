@@ -11,7 +11,7 @@ Use an Image block to show a picture. It can be the same picture every time, suc
 
 ![Image window with a Field and Width field chosen and a preview showing a tropical beach.](<lib/rb-block-image.png>)
 
-*Figure 279. Showing a different picture for each record.*
+*Figure 281. Showing a different picture for each record.*
 
 The **Preview** shows the picture with your width, alignment and background settings. With **Field**, it shows the first record that has a picture. SVG pictures and web addresses cannot be previewed, but they still appear in the report.
 

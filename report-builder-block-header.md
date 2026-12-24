@@ -4,7 +4,7 @@ Use a Header for whatever belongs at the top of the page, such as the congregati
 
 ![Header editor with Show on set to Every page, and the Text tab for font, size and alignment with light and dark samples.](<lib/rb-block-header.png>)
 
-*Figure 276. Choosing where the header is printed.*
+*Figure 278. Choosing where the header is printed.*
 
 Choose **Show on**:
 

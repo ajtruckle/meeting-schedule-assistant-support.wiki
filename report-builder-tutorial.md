@@ -26,11 +26,11 @@ The first half of that sentence is the Records block. The second half is what yo
 
 ## Before you start
 
-The lessons use your weekend meetings, so you need a few weeks with a speaker and a talk in the current workbook period. If you only schedule the midweek meeting, choose **Midweek meetings** wherever a lesson says **Weekend meetings**, and pick fields such as **Chairman** and **Opening prayer** instead.
+You need weekend meeting data to follow these lessons: a few weeks in the current workbook period with a speaker, congregation and talk filled in.
 
 Ready? Go to [Lesson 1](<report-builder-tutorial-start>).
 
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
-* Previous topic: [Frequently Asked Questions](<report-builder-faq>)
+* Next topic: [The Window](<report-builder-window>)

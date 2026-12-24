@@ -4,7 +4,7 @@ Use Columns to put things side by side, such as the midweek meeting on the left 
 
 ![Columns window with three columns, grid lines ticked, ready-made layouts and widths of 7, 76 and 17 percent.](<lib/rb-columns-editor.png>)
 
-*Figure 286. Setting the number of columns and their widths.*
+*Figure 288. Setting the number of columns and their widths.*
 
 ### Choosing a ready-made layout
 
@@ -19,7 +19,7 @@ The picture that matches your columns is outlined.
 
 ![Row of nine ready-made column layouts with the third selected, above a sketch showing widths of 30 and 70 percent.](<lib/rb-columns-layouts.png>)
 
-*Figure 287. The ready-made layouts.*
+*Figure 289. The ready-made layouts.*
 
 ### Dragging the widths
 
@@ -27,7 +27,7 @@ The larger sketch shows each column and its share of the width. Drag the divider
 
 ![Two-column sketch with a double-headed arrow pointer on the divider and widths of 35 and 65 percent.](<lib/rb-columns-drag.png>)
 
-*Figure 288. Dragging a divider.*
+*Figure 290. Dragging a divider.*
 
 In a Column's own window, the width hint (default: automatic) appears only once you have set a width.
 

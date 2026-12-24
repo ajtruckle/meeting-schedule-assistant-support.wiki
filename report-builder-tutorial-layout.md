@@ -2,7 +2,13 @@
 
 A table is quick, but every row looks the same. In this lesson you will swap it for a card for each week: a bold date, the speaker and theme, and the chairman, with a line between one week and the next.
 
-Open **Weekend talks**, click **Save As** and call the copy **Weekend cards**. Your first report stays as it was.
+## Before you start: make a copy
+
+1. Open **Weekend talks**.
+1. Click **Save As** and call the copy **Weekend cards**. Your first report stays as it was.
+1. Click the **Parameter Values** button (the spanner).
+1. Leave **Which congregation?** empty.
+1. Click **OK**. All the congregations are shown.
 
 ## Step 1: Swap the table for a Group
 
@@ -52,11 +58,12 @@ You want a line after each card, but not after the last one. That "but not" is a
 
 ## Step 6: Add a heading to every page
 
-1. Click **Add after** and choose **Header**. Leave **Show on** as **Every page** and click **OK**. The Header goes to the top of the report by itself.
+1. Select the **Records** block, click **Add after** and choose **Header**. Leave **Show on** as **Every page** and click **OK**. The Header goes to the top of the report by itself.
 1. Select the Header, click **Add inside** and choose **Text**.
-1. Click **{ }** and choose **{congregationName}**. Set **Alignment** to centre and click **OK**.
+1. Click **{ }** and choose **{congregationName}**.
+1. Set **Alignment** to centre and click **OK**.
 
-![Report Builder showing a card for each week in the preview, with the date in bold, the speaker and congregation, the theme and the chairman.](<lib/NewItem 163.png>)
+![Image](<lib/rb-tutorial-cards.png>)
 
 *Figure 302. A card for each week.*
 

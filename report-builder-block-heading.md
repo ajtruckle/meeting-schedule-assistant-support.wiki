@@ -10,7 +10,7 @@ Inside a Records block a heading often needs to show a value, such as the catego
 
 ![Heading window with the text Meetings for Field Service, level 1, centred, with a blue banner sample.](<lib/rb-block-heading.png>)
 
-*Figure 275. Choosing the heading text, level and appearance.*
+*Figure 277. Choosing the heading text, level and appearance.*
 
 ## Navigation
 

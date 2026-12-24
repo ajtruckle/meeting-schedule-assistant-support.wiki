@@ -6,7 +6,7 @@ If this is new to you, [Lesson 1 of the tutorial](<report-builder-tutorial-start
 
 ![Records window with Midweek meetings as the source and the date range taken from parameters.](<lib/rb-block-record.png>)
 
-*Figure 282. Choosing which records the report includes.*
+*Figure 284. Choosing which records the report includes.*
 
 The **source** is at the top of the window, because everything else depends on it. The tabs below set the dates, the order, the filters and the look.
 

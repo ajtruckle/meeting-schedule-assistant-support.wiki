@@ -8,7 +8,7 @@ An **If** shows the blocks inside it only when something is true. Use it for thi
 
 ![If window with Row set to Any and a condition where Item kind is like student.](<lib/rb-block-if.png>)
 
-*Figure 293. Showing blocks only when the conditions are met.*
+*Figure 295. Showing blocks only when the conditions are met.*
 
 You can test two things, and if you use both, both must be true.
 

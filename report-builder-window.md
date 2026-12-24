@@ -4,7 +4,7 @@ The Report Builder window has two sides. On the left you choose a report and bui
 
 ![overview.png	Report Builder window with saved reports and blocks lists on the left and a live preview of headings and text on the right.](<lib/rb-window-overview.png>)
 
-**Figure 270. The Report Builder window.**
+**Figure 272. The Report Builder window.**
 
 The left side has three parts, from top to bottom:
 
@@ -81,7 +81,7 @@ In a long report, such as the S-140, you will want some help to find the right b
 
 ![Image](<lib/rb-window-find-bar.png>)
 
-*Figure 271. The find bar. The filter button limits Find to blocks shown in the preview.*
+*Figure 273. The find bar. The filter button limits Find to blocks shown in the preview.*
 
 &nbsp;
 
@@ -117,7 +117,7 @@ Under **Appearance** you only see what is set on the block itself, not what it t
 
 ![Properties tab for a Library item block, listing its item name, number of uses and the value given to each input.](<lib/rb-panel-properties.png>)
 
-*Figure 272. The Properties tab for Snippet block.*
+*Figure 274. The Properties tab for Snippet block.*
 
 ### Snippets
 
@@ -125,7 +125,7 @@ A **snippet** is a set of blocks that you make once and use in many places. This
 
 ![Library tab listing library items with their input and use counts, and buttons to place, find, edit, rename and delete.](<lib/rb-panel-snippets.png>)
 
-*Figure 273. The Snippets tab.*
+*Figure 275. The Snippets tab.*
 
 | **Button** | **What it does** |
 | --- | --- |
@@ -202,4 +202,5 @@ The sentences above and below the details on a **Student Assignment Slip** are t
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
+* Previous topic: [Tutorial: Your First Reports](<report-builder-tutorial>)
 * Next topic: [Blocks](<report-builder-blocks>)

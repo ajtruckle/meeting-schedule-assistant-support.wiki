@@ -46,7 +46,7 @@ The table must go *inside* the Records block, so this time you use the other but
 1. Do the same for **Speaker**, **Congregation** and **Talk theme**. Remove any column you don't want.
 1. Click **OK**.
 
-![Image](<lib/rb-tutorial-list.png>)*Figure 299. Your first report.*
+![Image](<lib/rb-tutorial-list.png>)*Figure 270. Your first report.*
 
 There is your list of talks, with one row for each week. In the blocks list, the Table is indented under Records. That indent is how you can tell that it is inside.
 

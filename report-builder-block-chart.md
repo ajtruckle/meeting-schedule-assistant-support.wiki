@@ -4,7 +4,7 @@ A chart lets you see something at a glance that would take a while to read in a 
 
 ![Chart window, Chart tab, with a line chart of meeting attendance set up with two series.](<lib/rb-block-chart.png>)
 
-*Figure 280. The Chart tab.*
+*Figure 282. The Chart tab.*
 
 A chart gets its information in the same way as a [Records](<report-builder-records>) block. The source, the dates, the sort and the filters all work just as they do there. The extra tab, **Chart**, says what to draw. The two things it must have are a **Label**, which names each point, and at least one **Series**, which gives the values.
 

@@ -4,7 +4,7 @@ A Group holds blocks that belong together. Give the Group a font, a colour or a 
 
 ![Group window with appearance settings and Show as a bullet list ticked.](<lib/rb-block-group-bullets.png>)
 
-*Figure 289. Showing a group of blocks as a bullet list.*
+*Figure 291. Showing a group of blocks as a bullet list.*
 
 The quickest way to make one: select a run of blocks, right-click and choose **Group selected blocks**. **Ungroup** undoes it.
 
