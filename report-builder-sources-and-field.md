@@ -2,10 +2,6 @@
 
 This is the reference for everything a report can show. You don't need to read it through. Look up the source you are using and see what it offers.
 
-![Image](<lib/rb-xml-file-window.png>)
-
-*Figure 296. Picking fields from your own XML file and previewing the records.*
-
 A **source** is a kind of record: a week of the midweek meeting, an away talk, a publisher and so on. A **field** is one piece of information in it. Fields are used in [Table](<report-builder-block-table>) columns, [Field](<report-builder-block-field>) blocks, and in [sort orders and filters](<report-builder-records>). The names below are as they appear in the builder's lists.
 
 Dates are shown in MSA's date format (or your own, with **Use Custom Date**). Times follow the 12 / 24 hour setting in the meeting editor's Date and Time settings. Day and month names are shown in MSA's language.

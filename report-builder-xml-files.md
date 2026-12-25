@@ -2,6 +2,10 @@
 
 You can use an XML file of your own as the source of a Records block. MSA never changes the file and never copies it: it is read each time the report runs.
 
+![Image](<lib/rb-xml-file-window.png>)
+
+*Figure 296. Picking fields from your own XML file and previewing the records.*
+
 ## The example file
 
 This example uses a small file of study notes:
