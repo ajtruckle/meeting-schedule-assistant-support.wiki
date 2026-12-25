@@ -10,7 +10,7 @@ Open the **Report Builder** tab and pick your report in the **Style** list.
 
 ![Image](<lib/rb-editor-tab.png>)
 
-*Figure 299. The Meeting Editor's Report Builder tab*
+*Figure 300. The Meeting Editor's Report Builder tab*
 
 * **Display Options** chooses the weeks, for a report that uses **Weeks in the Meeting Editor**.
 * The **spanner** asks the report's questions again. It is greyed out if there are none.
@@ -25,7 +25,7 @@ The **Report Builder** tab here works the same way. The buttons have words inste
 
 ![Image](<lib/rb-report-viewer-tab.png>)
 
-*Figure 300. The Report Viewer's Report Builder tab*
+*Figure 301. The Report Viewer's Report Builder tab*
 
 ## On the other tabs
 

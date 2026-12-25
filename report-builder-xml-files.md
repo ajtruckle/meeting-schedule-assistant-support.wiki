@@ -23,7 +23,7 @@ This example uses a small file of study notes:
 1. In the Report Builder choose **Tools \> XML Files**, then **Add**.
 1. Choose the file. Its contents are shown as a tree.
 1. Change the **Name** if you wish, for example to *Study notes*.
-1. Double-click **@Date**, **@Number** and **Title** to add them as fields. To add an element that holds other elements, with all their text, select it and click **Add**.
+1. Open a branch to see what is inside it, then double-click **@Date**, **@Number** and **Title** to add them as separate fields. (If you select **Part** itself and click **Add**, you get just one field, with all the text inside the part run together.)
 1. Check the **Type** of each field: Text, Number or a date in the order your file uses.
 1. **One record for each** says what a record is. Here it is **Part**, so the Date of each record is the date of the week the part is in.
 1. Check the **Preview**, then click **OK** in both windows.

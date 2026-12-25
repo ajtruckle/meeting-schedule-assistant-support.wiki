@@ -8,7 +8,7 @@ The Labels window is where you look them up, change the wording and add your own
 
 ![Labels window with a filter and group list, a table of labels on the left, and the selected label's text in each language on the right.](<lib/rb-labels-window.png>)
 
-*Figure 297. Finding a label and editing its text in each language.*
+*Figure 298. Finding a label and editing its text in each language.*
 
 | **From** | **OK button** |
 | --- | --- |
