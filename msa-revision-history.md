@@ -4,6 +4,7 @@
 
 * New [Report Builder](<report-builder>): design your own reports without editing XSL, using blocks such as tables, columns, charts, images and reusable snippets. Choose what to show with filters and parameters, start from the built-in reports, and share reports by importing and exporting them.
 * The Meeting Editor now uses the **“Sing Out Joyfully” to Jehovah** songbook in Gujarati, beginning the week of January 4, 2027, and a number of song titles were updated.&nbsp;
+* Excluded public talks can now have an end date, so a talk can be excluded between two dates. The **Exclude talk** check box has been replaced by a tick box inside the [Exclude from](<msa-talkdb-manage-public-talks#EXCLUDE\_FROM>) date, and the Public Talk reports show the end date too.
 * Fixed excluded public talks not being hidden from the correct date in the Meeting Editor and Away Talk window, and a booked talk losing its talk number if it was later excluded. The Away Talk window also opens faster.
 
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.2.0 - 2027 Edition (18.11.2026)

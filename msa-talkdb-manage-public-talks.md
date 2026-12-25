@@ -122,13 +122,26 @@ The software refreshes **Count** and **Last given** automatically at startup, pr
 
 ## Availability
 
+Sometimes a talk must not be given for a while. Set the period here.
+
 **Exclude from**
 
-Specify the date from which the talk is excluded from selection.
+The first day the talk is excluded. Tick the box inside the date to exclude the talk. Untick it to remove the exclusion.
 
-**Exclude talk**
+**End date**
 
-Temporarily removes the talk from selection lists when managing talk exchanges.
+The last day the talk is excluded. It is optional: leave it unticked to exclude the talk with no end. You can set it only when **Exclude from** is ticked, and it cannot be before that date.
+
+For example, to exclude a talk from January to September 2027, set **Exclude from** to 1 January 2027 and **End date** to 30 September 2027.
+
+How an exclusion behaves:
+
+* The **Meeting Editor** and **Away Talk** window hide the talk only for meetings that fall inside the period. It is offered for meetings before and after it.
+* A talk already booked for a week stays in that week.
+* The excluded icon shows as soon as you set the exclusion, even if it starts in the future.
+* Once the end date has passed, the talk is no longer treated as excluded. The dates stay here as a record until you change them.
+
+**Also in this topic:** retake Figure 73, because the window layout has changed (the **Exclude talk** check box has gone and **End date** is new).
 
 ## Supporting Tools
 

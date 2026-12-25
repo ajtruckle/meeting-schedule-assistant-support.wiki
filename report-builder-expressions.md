@@ -148,5 +148,5 @@ The built-in report **Sample - Expressions** shows more.
 ## Navigation
 
 * Parent topic: [Report Builder](<report-builder>)
-* Previous topic: [Sources and Fields](<report-builder-sources-and-field>)
+* Previous topic: [XML Files](<report-builder-xml-files>)
 * Next topic: [Parameters and Placeholders](<report-builder-parameters>)

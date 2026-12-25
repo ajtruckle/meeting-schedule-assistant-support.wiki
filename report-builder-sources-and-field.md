@@ -6,6 +6,8 @@ A **source** is a kind of record: a week of the midweek meeting, an away talk, a
 
 Dates are shown in MSA's date format (or your own, with **Use Custom Date**). Times follow the 12 / 24 hour setting in the meeting editor's Date and Time settings. Day and month names are shown in MSA's language.
 
+Your own XML files can be sources too: see [XML Files](<report-builder-xml-files>).
+
 ## Midweek meetings
 
 One record per week. Every role is a field, in the order of the meeting:
@@ -200,7 +202,8 @@ One record for each talk in the public talks list. The titles come from the publ
 | Outline date | The date of the outline (a date) |
 | Media |  |
 | Excluded | Yes / No |
-| Excluded from | The date the exclusion applies from (a date) |
+| Excluded from | The date the exclusion applies from (a date). Blank if the talk is not excluded or the period has ended |
+| Excluded until | The last excluded day (a date). Blank if there is no end date |
 | Note |  |
 | Times heard | How many times the talk has been given |
 | Last heard | The date the talk was last given (a date) |
@@ -436,4 +439,4 @@ If a field you need is missing, please [get in touch](<contact-form>). New ones 
 
 * Parent topic: [Report Builder](<report-builder>)
 * Previous topic: [Blocks](<report-builder-blocks>)
-* Next topic: [Expressions](<report-builder-expressions>)
+* Next topic: [XML Files](<report-builder-xml-files>)

@@ -87,11 +87,11 @@ Check each public talk assigned to the speaker. Click the check box, or press **
 
 ### Excluded Talks
 
-A talk that has been excluded in the **Public Talk Manager** shows an **excluded** icon in the **Status** column. Hover over the icon to see the date from which the talk is excluded.
+A talk that has been excluded in the **Public Talk Manager** shows an **excluded** icon in the **Status** column. Hover over the icon to see the date the exclusion starts and, if there is one, the date it ends. The icon goes once the end date has passed.
 
 ![Image](<lib/MAP\_DLG\_Speaker\_Excluded\_Talks.png>)
 
-The talk stays in the list, so you can still check it or mark it as a favourite. The **Meeting Editor** (**Weekend** tab) stops offering the talk from its exclusion date onwards.
+The talk stays in the list, so you can still check it or mark it as a favourite. The **Meeting Editor** (**Weekend** tab) does not offer the talk for meetings that fall inside the excluded period.
 
 **See also: [**Public Talk Manager](<msa-talkdb-manage-public-talks>)
 

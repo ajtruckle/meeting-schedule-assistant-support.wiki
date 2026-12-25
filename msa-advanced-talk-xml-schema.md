@@ -60,6 +60,11 @@ Focuses on individual talk assignments with detailed metadata and talk statistic
 
 * Excluded - Boolean indicating if the talk is excluded from scheduling ("true"/"false")
 
+- ExcludedTo (conditional) - The last excluded day. Appears when Excluded="true" and the exclusion has an end date
+
+  - **Attributes:** Date attributes (same structure as LastInvited)
+  - **Content:** Formatted date
+
 **Child Elements:**
 
 * Number - Talk number (1-194)

@@ -172,6 +172,8 @@ Click the **{ }** button beside the value to use a parameter. If the reader leav
 
 For text fields the same button offers {congregationName}, so *Congregation LIKE {congregationName}* keeps only your own congregation.
 
+**Outer record.** In a Records block inside another Records block, the **{ }** button of a filter value has **Outer record** at the end. Choose a field of the outer record, and the filter compares with its value in the record being printed. The choice offers fields of the same type as the field you filter; a text field also offers number fields. It is not offered for "is one of".
+
 ### is one of
 
 Use this to match any item in a list. Type the items with semicolons between them, such as 3; 12; 57. The whole value has to match, so 1 does not match talk 10. If the list is empty, every record is shown.
