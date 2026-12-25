@@ -48,10 +48,19 @@ Use the dropdown list to select the report **style** that you want to use.
 
 ![Schedule Style setting](<lib/DLG\_MWBEditor\_PersonalCopies\_PropertiesStyle.png>)
 
-There is currently only one report style that is installed with the application. It is based on the existing *Workbook-S-140* style. The only difference is that the logic in the document has been adjusted to create a multiple set of schedules based on the publishers you have selected. Also, it has an associated style sheet document (CSS) file where the background highlight colour has been set to yellow.
+The list has two parts:
+
+* the **templates**: the style that comes with MSA, and any you have imported
+* below the line, the [Report Builder](<report-builder>) reports that are set to show on the **Workbook** tab, listed as *Name (Report Builder)*
+
+Your choice is remembered.
+
+With a Report Builder report, each person gets a copy of the whole report, starting on a new page, with his or her name at the top. The name is highlighted in yellow wherever the report shows it on its own. For people who only have weekend parts, choose a report that includes the weekend meeting.
+
+With a template, the highlight colour comes from its style sheet (CSS) file.
 
 ## Import Template
 
-![Import Styles button](<lib/IMG\_ImportStyle.png>)Click this button to display a file selection window. You can then select **CSS/XSL** files and important them directly into the application. The file selection window is filtered to display the files with the right file names.
+![Image](<lib/IMG\_ImportStyle.png>) Click this button to display a file selection window. You can then select **CSS/XSL** files or a Report Builder report (**\*.msarb**) and import them directly into the application. The file selection window is filtered to display the files with the right file names.
 
 ![Note Icon](<lib/IMG\_Note.png>)It is beyond the scope of this help topic to explain the fundamentals of writing bespoke XSL templates. **Disclaimer: You import and use third party XSL/CSS files at your own risk.**

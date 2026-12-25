@@ -99,3 +99,8 @@ Pressing **Yes** will cause the editor to export the information again (**withou
 
 
 ![Note Icon](<lib/IMG\_Note.png>)These validation checks are not to be considered as exhaustive and are there to help reduce any errors in the information you provide.
+
+## Navigation
+
+* Parent topic: [Meeting Editor](<mwb-editor>)
+* Previous topic: [Monthly Workbook Data - Volunteering](<mwb-editor-data-volunteering>)

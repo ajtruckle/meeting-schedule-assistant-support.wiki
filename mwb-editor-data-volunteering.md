@@ -29,3 +29,9 @@ To ensure a smooth workflow, volunteers should be able to allocate time to provi
 1. **Zip and Send:** Zip the file and email it to the Meeting Schedule Assistant author for uploading. You can also use **CTRL+F7** to automate this process and view a detailed progress log.
 
 **Important Note:** Only volunteers should use the **F7** function. Unauthorized use can lead to data loss.
+
+## Navigation
+
+* Parent topic: [Meeting Editor](<mwb-editor>)
+* Previous topic: [Swapping Assignments and Referencing Schedules](<mwb-editor-swapassign-references>)
+* Next topic: [Monthly Workbook Data - Validation](<mwb-editor-data-validation>)

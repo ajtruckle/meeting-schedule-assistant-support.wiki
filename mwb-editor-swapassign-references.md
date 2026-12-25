@@ -18,20 +18,14 @@ It is possible to swap between **different** types of assignment if you need to.
 
 ![Swap Assignments Confirmation](<lib/DLG\_MWBEditor\_SwapAssignMessage.png>)
 
-What if you need to swap with an assignment on **another schedule**? Please read on\!
+## Swapping with another workbook period
 
-## Referenced Schedules
+You can swap with a week in the previous or next workbook period too. The swap menu lists those weeks along with the ones in the open period. A locked week is greyed out.
 
-You do this by **referencing** in another schedule into the Editor.
+If you have changes that are not saved yet, you are asked about them before the swap.
 
-![File Menu - Reference Schedule](<lib/MNU\_Item\_ReferenceSchedule.png>)
+## Navigation
 
-When you have made the needed changes to the referenced schedule you should **close** it. This will show you a file selection window for you to save the schedule. It will also offer to update the history and calendars as usual. Then it unloads the schedule from the editor.
-
-## Swapping Assignments with a Referenced Schedule
-
-It is possible to swap assignments with a loaded reference schedule. The process is exactly the same:
-
-![Swap Assignments menu - Referenced](<lib/MNU\_SwapAssign2.png>)
-
-You will see that all referenced assignments are indicated with a **symbol**.
+* Parent topic: [Meeting Editor](<mwb-editor>)
+* Previous topic: [Student Selector Window](<mwb-editor-selecting-students>)
+* Next topic: [Monthly Workbook Data - Volunteering](<mwb-editor-data-volunteering>)

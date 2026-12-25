@@ -27,7 +27,7 @@ If you need to use a song not in the songbook:
 *Figure 238. Editing the custom title for the middle song using the text editor dialog*
 
 * Hover over the pencil icon to preview the current custom text.
-* Custom text is saved to the MWB data file and appears on the schedule.
+* Custom text is saved with the week and appears on the schedule.
 
 ![Custom song title - tooltip](<lib/DLG\_MWBEditor\_SongMiddleCustom\_Tooltip.png>)
 

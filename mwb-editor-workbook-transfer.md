@@ -1,6 +1,6 @@
 # Meeting Workbook Transfer
 
-The **Meeting Workbook Transfer** tools are available from the **File** menu.
+The **Meeting Workbook Transfer** tools are on the main window. Click the arrow on the **Meeting Editor** button and choose **Meeting Workbook Transfer**.
 
 ![File menu item — Meeting Workbook Transfer](<lib/MNU\_Item\_MeetingWorkbookTransfer.jpg>)
 
@@ -21,8 +21,6 @@ The target database is updated using the following rules (in order of priority):
 * Merge **Congregation** if it does not exist in the target database.
 * Merge **Speaker** if it does not exist in the target database.
 * Otherwise **replace** all assigned talk outline numbers.
-
-![Notes Icon](<lib/IMG\_Note.png>)The **Meeting Workbook Transfer** tools are disabled if you have a [Referenced Schedule](<mwb-editor-file-menu#REFERENCED\_SCHEDULES>) attached.
 
 There are two modes:
 
@@ -48,13 +46,15 @@ There are two modes:
 
 A file window is displayed for you to select the MWT transfer file to import. And then you will see the settings window for you to customize which data will be imported.
 
-![Notes Icon](<lib/IMG\_Note.png>)Don't forget to **update assignment history** after the transfer has completed. You can do this when you [save](<mwb-editor-file-menu#SAVE>) the schedule.
-
-&nbsp;
-
 | **Weeks to include** | Select one or more weeks to import from the selected MWT transfer file. **All weeks** are selected by default. |
 | :---: | --- |
 | **Assignments to include** | Select one or more types of assignments to import from the selected MWT transfer file. You can only select from the sections that are stored in the MWT transfer. **All available sections** are selected by default. |
 | **Where to save images** | Use the **Browse** icon on the right to select where to save any special event media. It defaults to the applications working data folder. ![Notes Icon](<lib/IMG\_Note.png>)Existing special event data will be **automatically added** (or **overwritten**) with the imported special event data. **This operation can't be undone.** |
 | **Import** | Click this button to import MWT transfer file into your active schedule. ![Notes Icon](<lib/IMG\_Note.png>)At-least **one week** and **one section** needs to be selected for the **Import** button to be enabled. |
 | **Cancel** | Click this button to abort the MWT transfer. |
+
+
+## Navigation
+
+* Parent topic: [File Menu](<mwb-editor-file-menu>)
+* Next topic: [Import](<mwb-editor-import-history>)

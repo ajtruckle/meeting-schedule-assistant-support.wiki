@@ -14,7 +14,7 @@ The meeting dates are automatically calculated based on the start and end weeks 
 
 ## Padlock Icon
 
-Click the 🔒 padlock icon to lock the editor for the selected week. This prevents accidental changes to assignments. Click it again to unlock. The lock status is saved in the MWB data file for each week.
+Click the 🔒 padlock icon to lock the editor for the selected week. This prevents accidental changes to assignments. Click it again to unlock. The lock is saved with each week. A locked week is never changed by Auto Assign or by a swap.
 
 ## Bible Reading
 

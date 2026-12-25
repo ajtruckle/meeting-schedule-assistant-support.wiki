@@ -86,3 +86,9 @@ Simply click the button and it will copy that assignment slip (in HTML format) o
 ## Advanced Customisation
 
 You can also change how the slips are displayed by adjusting the default template files. You could override the wording if you really wanted to.
+
+## Navigation
+
+* Parent topic: [Meeting Editor](<mwb-editor>)
+* Previous topic: [Notes and Images](<mwb-editor-notes-images>)
+* Next topic: [Student Selector Window](<mwb-editor-selecting-students>)

@@ -12,7 +12,7 @@ Use the dropdown list to select the report **style** that you want to use. Sever
 
 ## ![Import Template Icon](<lib/IMG\_ImportStyle.png>)Import Template
 
-Click this button to display a **file selection** window. You can then select **CSS/XSL** files or a **ZIP Archive** and import them directly into the application. The list of files is filtered to display those with the right file names.
+Click this button to display a **file selection** window. You can then select **CSS/XSL** files a **ZIP Archive**, or a Report Builder report (**\*.msarb**), and import them directly into the application. The list of files is filtered to display those with the right file names.
 
 ![Note Icon](<lib/IMG\_Note.png>)It is beyond the scope of this help topic to explain the fundamentals of writing bespoke XSL templates. Disclaimer: You import and use third party XSL/CSS files at your own risk.
 
@@ -43,3 +43,5 @@ The choices that are displayed on this window will change from week to week. You
 In addition, you can use the check boxes at the top to quickly select / deselect all items for a given class.
 
 Use this feature when you have already issued the slips and are now making some re-adjustments and only need to print one or two.
+
+The list also works with the Report Builder report **Student Assignment Slips**. It has slips for the students only, so the **Other** choices (prayers and reader) are greyed out.

@@ -1,5 +1,11 @@
 # Revision History
 
+## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.3.0 - 2027 Edition (x.01.2027)
+
+* New [Report Builder](<report-builder>): design your own reports without editing XSL, using blocks such as tables, columns, charts, images and reusable snippets. Choose what to show with filters and parameters, start from the built-in reports, and share reports by importing and exporting them.
+* The Meeting Editor now uses the **“Sing Out Joyfully” to Jehovah** songbook in Gujarati, beginning the week of January 4, 2027, and a number of song titles were updated.&nbsp;
+* Fixed excluded public talks not being hidden from the correct date in the Meeting Editor and Away Talk window, and a booked talk losing its talk number if it was later excluded. The Away Talk window also opens faster.
+
 ## ![New Version Icon](<lib/IMG\_NewVersion.png>)Version 27.2.0 - 2027 Edition (18.11.2026)
 
 * New: the public talk list now has a filter box. Type a talk number or some text to narrow the list. This also works in the Away Talk window.

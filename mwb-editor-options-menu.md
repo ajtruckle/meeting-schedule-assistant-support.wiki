@@ -88,7 +88,7 @@ The selected language affects several areas of the Meeting Editor, including:
 1. Assignment History.
 1. Special Events available for the schedule.
 
-The setting is saved in the **MWB data file** and becomes the default for future schedules.
+The setting is remembered and becomes the default the next time you open the editor.
 
 ![Foreign-Language Group tooltip on the statusbar](<lib/DLG\_MWBEditor\_StatusBar\_ForeignLanguageGroup.png>)
 

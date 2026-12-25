@@ -1,6 +1,6 @@
 # Section 7: Preview Mode
 
-There are **five** different views available to preview your schedule. Each serves a unique purpose:
+There are **six** different views available to preview your schedule. Each serves a unique purpose:
 
 ![Preview tabs](<lib/DLG\_MWBEditor\_Section6.png>)
 
@@ -19,6 +19,8 @@ Displays the **Chairman’s** and **Auxiliary Counsellor’s worksheets**.
 Displays the **S-89 assignment slips** for printing or review.
 * **Custom**\
 Displays any **extra reports** you’ve created yourself.
+* **Report Builder**\
+Displays the reports you have made with the [Report Builder](<report-builder>), and the ones that come with it.
 
 ## Toolbar Buttons
 

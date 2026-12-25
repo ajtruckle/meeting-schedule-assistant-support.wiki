@@ -20,3 +20,8 @@ It is possible to display a **numbered list of items** as part of your comment. 
 ![Displaying numbered lists in your comments](<lib/DLG\_ChairmanNotes\_NumberedList.jpg>)
 
 ![Note Icon](<lib/IMG\_Note.png>)You can use more complex HTML if you want (like using **classes** to style your elements) but this is beyond the scope of this help topic.
+
+## Navigation
+
+* Parent topic: [Notes and Images](<mwb-editor-notes-images>)
+* Previous topic: [Notes: Hotkeys](<mwb-editor-notes-hotkeys>)

@@ -33,7 +33,7 @@ To open the [Assignment History](<mwb-editor-view-menu#ASSIGNMENT\_HISTORY>) win
 
 ⚠️Note: This tool is not used to automatically assign roles. It assists with manual scheduling for balanced rotation.
 
-🗃️ Retention Policy: Assignment history is stored for 5 years. Older data is automatically purged when the editor is opened to help keep file sizes manageable.
+🗃️ The history comes straight from the weeks in your database. Nothing is removed unless you ask for it. See **Retention** in [Database Tools](<msa-database-tools>).
 
 ## Full History Tab
 
@@ -68,20 +68,9 @@ You can filter the assignment list to show specific types of assignments (e.g., 
 
 * ✍️ **Manual Entries Are Tracked**\
 Even if you manually type in a name (e.g., for closing prayer), it will still appear in the history—though not in the dropdown list.
-* 💾 **History Prompt on Save**\
-When saving a Christian Life and Ministry schedule, you’ll be prompted to update the assignment history.
+* 💾 **Always Up to Date**\
+Saving a week updates the history. There is nothing else to do.
 * 🪟 **Resizable and Floating**\
 The dialog window can be resized and moved. It updates automatically as you work in different parts of the editor.
 * 👆 **Click to Select**\
 Click a name in the history to quickly assign them. You can also use the standard dropdowns if you prefer.
-
-## Delete from Assignment History
-
-To remove an entry from the history:
-
-1. Right-click the name in the history window.
-1. Select **Delete** from the context menu.
-
-⚠️ **Warning**: This action is permanent. The name is completely removed from the history file and cannot be undone.
-
-Normally, manual deletion isn't necessary. Inactive names are automatically purged over time. However, it can be useful if someone has moved away or is no longer eligible for assignments.
