@@ -54,7 +54,7 @@ Hover over a row and a thin outline appears round the block that holds it. It he
 | Duplicate | Makes a copy, with everything inside it |
 | Remove | Removes the block, with everything inside it |
 | Up / Down | Moves the block among its neighbours |
-| Parameters | Opens the questions the report asks. See [Parameters](<report-builder-parameters>) |
+| Parameters | Opens the questions the report asks. See[ Parameters](<report-builder-parameters>) |
 | Parameter Values | Asks those questions again and remakes the preview |
 | Display Options | Changes the settings the preview uses. See **Trying different settings** below |
 
@@ -143,7 +143,7 @@ A **snippet** is a set of blocks that you make once and use in many places. This
 
 ## Seeing the script
 
-Curious about what goes on behind the scenes? **View \> Script Editor** opens the [script editor](<msa-advanced-editor>) with the files that the Report Builder has written for you: the XSLT, the style sheet, the saved report and the data. They are read-only, and they update as you change the report. You never need them to make a report.
+Curious about what goes on behind the scenes? **View \> Script Editor** opens the [Script Editor](<msa-advanced-editor>) with the files that the Report Builder has written for you: the XSLT, the style sheet, the saved report and the data. They are read-only, and they update as you change the report. You never need them to make a report.
 
 ## Keys
 

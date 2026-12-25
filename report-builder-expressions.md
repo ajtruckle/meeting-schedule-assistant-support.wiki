@@ -68,7 +68,7 @@ Press **...** beside the expression. In an If or a filter, choosing **Expression
 | FormatDate(date, format) | The date written with date codes (the codes are listed under [Field](<report-builder-block-field>)) |
 | AddDays(date, days) | The date moved on by that many days (back with a minus) |
 | Date(year, month, day) | A date made from three numbers |
-| Label("Key") | The [label](<report-builder-labels>) with that key, in the report language. The key must be typed in double quotes |
+| Label("Key") | The [Label](<report-builder-labels>) with that key, in the report language. The key must be typed in double quotes |
 | Count({name}) | The number of records the named Records block has here |
 | Row({name}) | The number of the current record in a named Records block round your block |
 | Sum({name}, "Field") | A field added up over the records. Values that are not whole numbers are left out |
